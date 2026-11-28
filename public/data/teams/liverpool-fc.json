@@ -1,0 +1,50 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Liverpool",
+  "founded": 1892,
+  "venueId": "anfield",
+  "description": "Liverpool are an English club with six European Cup / Champions League titles.",
+  "honours": [
+    {
+      "title": "European Cup / UEFA Champions League",
+      "years": [
+        1977,
+        1978,
+        1981,
+        1984,
+        2005,
+        2019
+      ],
+      "count": 6
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "manchester-united"
+  ],
+  "competitionIds": [
+    "english-premier-league",
+    "uefa-champions-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "liverpool-fc",
+  "name": "Liverpool FC",
+  "shortName": "LIV",
+  "sportId": "football",
+  "countryId": "england"
+}

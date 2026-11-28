@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Sportiya">
+  <rect width="32" height="32" rx="9" fill="#0b1426"/>
+  <path d="M22.2 10.2c-1.5-1.9-3.9-2.9-6.6-2.9-3.8 0-6.6 1.9-6.6 4.9 0 6.5 14 3.6 14 9.9 0 3-2.9 4.8-6.9 4.8-2.9 0-5.4-1-7-2.9" fill="none" stroke="#eaf0fa" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="24.6" cy="7.6" r="2.4" fill="#27e39b"/>
+</svg>

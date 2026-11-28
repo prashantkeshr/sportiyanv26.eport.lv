@@ -1,0 +1,71 @@
+{
+  "id": "india",
+  "name": "India",
+  "code": "IND",
+  "region": "Asia",
+  "hue": 28,
+  "sportsOverview": "India is cricket's largest market and home to the Indian Premier League. Field hockey, wrestling, badminton, kabaddi, chess and athletics are significant, with javelin and shooting delivering Olympic breakthroughs. The country is a rising force in chess and an emerging football and kabaddi market.",
+  "associations": [
+    {
+      "name": "Board of Control for Cricket in India (BCCI)",
+      "sportId": "cricket"
+    },
+    {
+      "name": "All India Football Federation (AIFF)",
+      "sportId": "football"
+    },
+    {
+      "name": "Hockey India",
+      "sportId": "field-hockey"
+    },
+    {
+      "name": "Badminton Association of India (BAI)",
+      "sportId": "badminton"
+    },
+    {
+      "name": "Athletics Federation of India (AFI)",
+      "sportId": "athletics"
+    },
+    {
+      "name": "Wrestling Federation of India",
+      "sportId": "wrestling"
+    },
+    {
+      "name": "All India Chess Federation (AICF)",
+      "sportId": "chess"
+    },
+    {
+      "name": "Amateur Kabaddi Federation of India",
+      "sportId": "kabaddi"
+    },
+    {
+      "name": "Kho Kho Federation of India",
+      "sportId": "kho-kho"
+    },
+    {
+      "name": "Indian Olympic Association (IOA)",
+      "sportId": null
+    },
+    {
+      "name": "Paralympic Committee of India",
+      "sportId": null
+    }
+  ],
+  "majorSportIds": [
+    "cricket",
+    "field-hockey",
+    "badminton",
+    "kabaddi",
+    "chess",
+    "athletics",
+    "wrestling",
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

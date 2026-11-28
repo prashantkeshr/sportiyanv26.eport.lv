@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "Roland Garros"
+  ],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "French Tennis Federation",
+  "format": "Knockout draws on clay in Paris.",
+  "frequency": "Annual",
+  "firstEdition": 1891,
+  "officialSite": "https://www.rolandgarros.com",
+  "description": "The clay-court Grand Slam in Paris.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": "Winner rolls are not yet loaded.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ITF",
+      "url": "https://www.itftennis.com"
+    }
+  ],
+  "id": "french-open",
+  "name": "French Open (Roland Garros)",
+  "shortName": "Roland Garros",
+  "sportId": "tennis"
+}

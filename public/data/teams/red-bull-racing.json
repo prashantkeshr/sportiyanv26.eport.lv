@@ -1,0 +1,43 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Milton Keynes",
+  "founded": 2005,
+  "venueId": null,
+  "description": "Red Bull Racing entered Formula 1 in 2005 and won the Constructors' Championship six times through 2023.",
+  "honours": [
+    {
+      "title": "Constructors' Championship",
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2022,
+        2023
+      ],
+      "count": 6
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "formula-1-world-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Formula 1",
+      "url": "https://www.formula1.com"
+    }
+  ],
+  "id": "red-bull-racing",
+  "name": "Red Bull Racing",
+  "shortName": "RBR",
+  "sportId": "formula-1",
+  "countryId": "united-kingdom"
+}

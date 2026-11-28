@@ -1,0 +1,46 @@
+{
+  "id": "viktor-axelsen",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Odense, Denmark",
+  "status": "active",
+  "role": "Singles",
+  "bio": "Viktor Axelsen won Olympic singles gold at Tokyo 2020 and Paris 2024.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, Tokyo 2020 and Paris 2024"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BWF",
+      "url": "https://bwfbadminton.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Viktor Axelsen",
+  "sportId": "badminton",
+  "countryId": "denmark",
+  "birthDate": "1994-01-04"
+}

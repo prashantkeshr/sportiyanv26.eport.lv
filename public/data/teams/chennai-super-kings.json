@@ -1,0 +1,44 @@
+{
+  "aliases": [],
+  "kind": "franchise",
+  "gender": "men",
+  "city": "Chennai",
+  "founded": 2008,
+  "venueId": "chepauk",
+  "description": "Chennai Super Kings are an Indian Premier League franchise based in Chennai.",
+  "honours": [
+    {
+      "title": "Indian Premier League",
+      "years": [
+        2010,
+        2011,
+        2018,
+        2021,
+        2023
+      ],
+      "count": 5
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "mumbai-indians"
+  ],
+  "competitionIds": [
+    "indian-premier-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "IPL",
+      "url": "https://www.iplt20.com"
+    }
+  ],
+  "id": "chennai-super-kings",
+  "name": "Chennai Super Kings",
+  "shortName": "CSK",
+  "sportId": "cricket",
+  "countryId": "india"
+}

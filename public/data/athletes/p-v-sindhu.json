@@ -1,0 +1,43 @@
+{
+  "id": "p-v-sindhu",
+  "aliases": [
+    "PV Sindhu",
+    "Sindhu",
+    "Pusarla Venkata Sindhu"
+  ],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Hyderabad, India",
+  "status": "active",
+  "role": "Singles",
+  "bio": "P. V. Sindhu won Olympic silver at Rio 2016 and bronze at Tokyo 2020 and became world champion in 2019.",
+  "playingStyle": null,
+  "achievements": [
+    "2019 BWF World Champion",
+    "Olympic silver (2016) and bronze (2020)"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BWF",
+      "url": "https://bwfbadminton.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "P. V. Sindhu",
+  "sportId": "badminton",
+  "countryId": "india",
+  "birthDate": "1995-07-05"
+}

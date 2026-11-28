@@ -1,0 +1,137 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "FIH",
+  "format": "Pool stage followed by crossovers and knockouts.",
+  "frequency": "Every four years",
+  "firstEdition": 1971,
+  "officialSite": "https://www.fih.hockey",
+  "description": "The men's world championship of field hockey, first held in 1971.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1971",
+      "winner": "Pakistan",
+      "runnerUp": "Spain",
+      "host": "Spain",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1973",
+      "winner": "Netherlands",
+      "runnerUp": "India",
+      "host": "Netherlands",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1975",
+      "winner": "India",
+      "runnerUp": "Pakistan",
+      "host": "Malaysia",
+      "winnerTeamId": "india-hockey-men"
+    },
+    {
+      "year": "1978",
+      "winner": "Pakistan",
+      "runnerUp": "Netherlands",
+      "host": "Argentina",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "Pakistan",
+      "runnerUp": "West Germany",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": "England",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "Netherlands",
+      "runnerUp": "Pakistan",
+      "host": "Pakistan",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Pakistan",
+      "runnerUp": "Netherlands",
+      "host": "Australia",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Netherlands",
+      "runnerUp": "Spain",
+      "host": "Netherlands",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Germany",
+      "runnerUp": "Australia",
+      "host": "Malaysia",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Germany",
+      "runnerUp": "Australia",
+      "host": "Germany",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Australia",
+      "runnerUp": "Germany",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Australia",
+      "runnerUp": "Netherlands",
+      "host": "Netherlands",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Belgium",
+      "runnerUp": "Netherlands",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Germany",
+      "runnerUp": "Belgium",
+      "host": "India",
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winners listed through 2023.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIH",
+      "url": "https://www.fih.hockey"
+    }
+  ],
+  "id": "fih-hockey-world-cup",
+  "name": "FIH Hockey World Cup",
+  "shortName": "Hockey World Cup",
+  "sportId": "field-hockey"
+}

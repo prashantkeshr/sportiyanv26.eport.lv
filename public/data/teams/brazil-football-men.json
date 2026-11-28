@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "Seleção"
+  ],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "Brazil men hold a record five FIFA World Cup titles.",
+  "honours": [
+    {
+      "title": "FIFA World Cup",
+      "years": [
+        1958,
+        1962,
+        1970,
+        1994,
+        2002
+      ],
+      "count": 5
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "argentina-football-men"
+  ],
+  "competitionIds": [
+    "fifa-world-cup"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "brazil-football-men",
+  "name": "Brazil (Men's Football)",
+  "shortName": "BRA",
+  "sportId": "football",
+  "countryId": "brazil"
+}

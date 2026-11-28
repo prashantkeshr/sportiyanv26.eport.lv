@@ -1,0 +1,42 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "Germany (including West Germany) have won the FIFA World Cup four times.",
+  "honours": [
+    {
+      "title": "FIFA World Cup",
+      "years": [
+        1954,
+        1974,
+        1990,
+        2014
+      ],
+      "count": 4,
+      "note": "The 1954, 1974 and 1990 titles were won as West Germany."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "fifa-world-cup"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "germany-football-men",
+  "name": "Germany (Men's Football)",
+  "shortName": "GER",
+  "sportId": "football",
+  "countryId": "germany"
+}

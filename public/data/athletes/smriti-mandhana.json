@@ -1,0 +1,40 @@
+{
+  "id": "smriti-mandhana",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Mumbai, India",
+  "status": "active",
+  "role": "Opening batter",
+  "bio": "Smriti Mandhana is a left-handed opening batter for India women and captain of Royal Challengers Bengaluru in the Women's Premier League.",
+  "playingStyle": null,
+  "achievements": [
+    "Leading India women opener across formats"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Smriti Mandhana",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1996-07-18"
+}

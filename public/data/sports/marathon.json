@@ -1,0 +1,40 @@
+{
+  "id": "marathon",
+  "name": "Marathon",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Footprints",
+  "tagline": "The 42.195 km test of endurance.",
+  "description": "The marathon is a road race of 42.195 kilometres. The World Marathon Majors in Tokyo, Boston, London, Berlin, Chicago, New York and Sydney anchor the calendar.",
+  "rules": [
+    "The distance is exactly 42.195 km.",
+    "The first to cross the line wins; times are chip-recorded.",
+    "Course certification governs record eligibility.",
+    "Pacemaker rules vary by event."
+  ],
+  "format": "Mass-participation road races with an elite field.",
+  "governingBody": {
+    "name": "World Athletics",
+    "url": "https://worldathletics.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "42k",
+    "marathon"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://worldathletics.org"
+    }
+  ],
+  "lastVerified": null
+}

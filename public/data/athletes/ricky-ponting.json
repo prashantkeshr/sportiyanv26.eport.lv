@@ -1,0 +1,98 @@
+{
+  "id": "ricky-ponting",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "australia-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Launceston, Australia",
+  "status": "retired",
+  "role": "Batter / captain",
+  "bio": "Ricky Ponting captained Australia to consecutive ICC Cricket World Cup titles in 2003 and 2007 and scored over 13,000 runs in both Test and ODI cricket.",
+  "playingStyle": null,
+  "achievements": [
+    "Captain of the 2003 and 2007 World Cup winning sides",
+    "Over 13,000 runs in both Tests and ODIs"
+  ],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 168,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 13378,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 51.85,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 41,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 375,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 13704,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 42.03,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 30,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Ricky Ponting",
+  "sportId": "cricket",
+  "countryId": "australia",
+  "birthDate": "1974-12-19"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "south-korea",
+  "name": "South Korea",
+  "code": "KOR",
+  "region": "Asia",
+  "hue": 225,
+  "sportsOverview": "South Korea is a leader in archery, taekwondo, short-track speed skating and football.",
+  "associations": [],
+  "majorSportIds": [
+    "archery",
+    "taekwondo",
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

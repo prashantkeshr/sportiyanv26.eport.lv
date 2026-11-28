@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "World Athletics",
+  "format": "Heats, semi-finals and finals across track, field and road events.",
+  "frequency": "Every two years (odd years)",
+  "firstEdition": 1983,
+  "officialSite": "https://worldathletics.org",
+  "description": "The global championship of athletics, first held in Helsinki in 1983.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "World Athletics",
+      "url": "https://worldathletics.org"
+    }
+  ],
+  "id": "world-athletics-championships",
+  "name": "World Athletics Championships",
+  "shortName": "Worlds (Athletics)",
+  "sportId": "athletics"
+}

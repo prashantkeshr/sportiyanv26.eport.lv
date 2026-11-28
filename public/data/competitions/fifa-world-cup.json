@@ -1,0 +1,192 @@
+{
+  "aliases": [
+    "World Cup",
+    "WC",
+    "FIFA WC"
+  ],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "FIFA",
+  "format": "Qualifying competitions worldwide feed a finals tournament with a group stage followed by knockout rounds. The 2026 edition expanded the finals field.",
+  "frequency": "Every four years",
+  "firstEdition": 1930,
+  "officialSite": "https://www.fifa.com",
+  "description": "The FIFA World Cup is the global championship of men's national football teams. Brazil have won it five times, Germany and Italy four times each, and Argentina three.",
+  "qualification": "Continental qualifying tournaments; the host nation(s) qualify automatically.",
+  "previousWinners": [
+    {
+      "year": "1930",
+      "winner": "Uruguay",
+      "runnerUp": "Argentina",
+      "host": "Uruguay",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1934",
+      "winner": "Italy",
+      "runnerUp": "Czechoslovakia",
+      "host": "Italy",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1938",
+      "winner": "Italy",
+      "runnerUp": "Hungary",
+      "host": "France",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1950",
+      "winner": "Uruguay",
+      "runnerUp": "Brazil",
+      "host": "Brazil",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1954",
+      "winner": "West Germany",
+      "runnerUp": "Hungary",
+      "host": "Switzerland",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1958",
+      "winner": "Brazil",
+      "runnerUp": "Sweden",
+      "host": "Sweden",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1962",
+      "winner": "Brazil",
+      "runnerUp": "Czechoslovakia",
+      "host": "Chile",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1966",
+      "winner": "England",
+      "runnerUp": "West Germany",
+      "host": "England",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1970",
+      "winner": "Brazil",
+      "runnerUp": "Italy",
+      "host": "Mexico",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1974",
+      "winner": "West Germany",
+      "runnerUp": "Netherlands",
+      "host": "West Germany",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1978",
+      "winner": "Argentina",
+      "runnerUp": "Netherlands",
+      "host": "Argentina",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "Italy",
+      "runnerUp": "West Germany",
+      "host": "Spain",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "Argentina",
+      "runnerUp": "West Germany",
+      "host": "Mexico",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "West Germany",
+      "runnerUp": "Argentina",
+      "host": "Italy",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Brazil",
+      "runnerUp": "Italy",
+      "host": "United States",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "France",
+      "runnerUp": "Brazil",
+      "host": "France",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Brazil",
+      "runnerUp": "Germany",
+      "host": "South Korea / Japan",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Italy",
+      "runnerUp": "France",
+      "host": "Germany",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Spain",
+      "runnerUp": "Netherlands",
+      "host": "South Africa",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Germany",
+      "runnerUp": "Argentina",
+      "host": "Brazil",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "France",
+      "runnerUp": "Croatia",
+      "host": "Russia",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Argentina",
+      "runnerUp": "France",
+      "host": "Qatar",
+      "winnerTeamId": "argentina-football-men"
+    }
+  ],
+  "previousWinnersNote": "Winners listed through the 2022 edition. Later editions are added after verification against FIFA.",
+  "seasonIds": [
+    "fifa-world-cup-2022"
+  ],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "fifa-world-cup",
+  "name": "FIFA World Cup",
+  "shortName": "World Cup",
+  "sportId": "football"
+}

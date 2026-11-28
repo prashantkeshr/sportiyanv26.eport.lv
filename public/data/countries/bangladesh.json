@@ -1,0 +1,25 @@
+{
+  "id": "bangladesh",
+  "name": "Bangladesh",
+  "code": "BAN",
+  "region": "Asia",
+  "hue": 160,
+  "sportsOverview": "Bangladesh has grown into a full cricket nation with a passionate fan base and has seen football and kabaddi grow.",
+  "associations": [
+    {
+      "name": "Bangladesh Cricket Board",
+      "sportId": "cricket"
+    }
+  ],
+  "majorSportIds": [
+    "cricket",
+    "kabaddi"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,37 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "San Francisco",
+  "founded": 1946,
+  "venueId": null,
+  "description": "The Warriors began as the Philadelphia Warriors in 1946.",
+  "honours": [
+    {
+      "title": "NBA Championship",
+      "years": [],
+      "count": 7,
+      "note": "Count through the 2022 title."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "nba"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    }
+  ],
+  "id": "golden-state-warriors",
+  "name": "Golden State Warriors",
+  "shortName": "GSW",
+  "sportId": "basketball",
+  "countryId": "united-states"
+}

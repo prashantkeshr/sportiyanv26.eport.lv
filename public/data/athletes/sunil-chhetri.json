@@ -1,0 +1,32 @@
+{
+  "id": "sunil-chhetri",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Secunderabad, India",
+  "status": "active",
+  "role": "Striker",
+  "bio": "Sunil Chhetri is India's all-time leading international goalscorer and has captained the national team for over a decade.",
+  "playingStyle": null,
+  "achievements": [
+    "India's record international goalscorer"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Sunil Chhetri",
+  "sportId": "football",
+  "countryId": "india",
+  "birthDate": "1984-08-03"
+}

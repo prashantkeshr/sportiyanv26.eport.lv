@@ -1,0 +1,174 @@
+[
+  {
+    "id": "bwf-mens-singles",
+    "sportId": "badminton",
+    "governingBody": "BWF",
+    "rankingType": "Men's Singles",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Viktor Axelsen",
+        "teamId": null,
+        "points": 112485,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Shi Yuqi",
+        "teamId": null,
+        "points": 95720,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Anders Antonsen",
+        "teamId": null,
+        "points": 93860,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Lee Zii Jia",
+        "teamId": null,
+        "points": 87420,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Jonatan Christie",
+        "teamId": null,
+        "points": 83750,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Lakshya Sen",
+        "teamId": null,
+        "points": 76430,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "H. S. Prannoy",
+        "teamId": null,
+        "points": 73110,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Kidambi Srikanth",
+        "teamId": null,
+        "points": 61240,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Wang Tzu-wei",
+        "teamId": null,
+        "points": 58970,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Zhao Jun Peng",
+        "teamId": null,
+        "points": 55620,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "bwf-womens-singles",
+    "sportId": "badminton",
+    "governingBody": "BWF",
+    "rankingType": "Women's Singles",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "An Se-young",
+        "teamId": null,
+        "points": 115230,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "He Bing Jiao",
+        "teamId": null,
+        "points": 98740,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Akane Yamaguchi",
+        "teamId": null,
+        "points": 93520,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Chen Yu Fei",
+        "teamId": null,
+        "points": 88140,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "PV Sindhu",
+        "teamId": null,
+        "points": 72350,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Han Yue",
+        "teamId": null,
+        "points": 69870,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Pornpawee Chochuwong",
+        "teamId": null,
+        "points": 64520,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Gregoria Mariska",
+        "teamId": null,
+        "points": 59890,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Wang Zhi Yi",
+        "teamId": null,
+        "points": 57230,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Busanan Ongbamrungphan",
+        "teamId": null,
+        "points": 53410,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

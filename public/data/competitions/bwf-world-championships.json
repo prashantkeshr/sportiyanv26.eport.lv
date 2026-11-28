@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "BWF",
+  "format": "Knockout draws in singles, doubles and mixed doubles.",
+  "frequency": "Annual (except Olympic years)",
+  "firstEdition": 1977,
+  "officialSite": "https://bwfbadminton.com",
+  "description": "The global individual championship of badminton, first held in Malmö in 1977.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BWF",
+      "url": "https://bwfbadminton.com"
+    }
+  ],
+  "id": "bwf-world-championships",
+  "name": "BWF World Championships",
+  "shortName": "BWF Worlds",
+  "sportId": "badminton"
+}

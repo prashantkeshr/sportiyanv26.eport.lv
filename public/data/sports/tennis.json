@@ -1,0 +1,78 @@
+{
+  "id": "tennis",
+  "name": "Tennis",
+  "category": "major",
+  "layout": "tennis",
+  "icon": "Circle",
+  "tagline": "One-on-one endurance on grass, clay and hard court.",
+  "description": "Tennis is played singly or in doubles across a net. Its year is organised around the four Grand Slams, the ATP and WTA tours and team events such as the Davis Cup and Billie Jean King Cup.",
+  "rules": [
+    "A game is won by the first player to four points with a two-point margin (0, 15, 30, 40, game).",
+    "A set is typically first to six games with a two-game margin, with a tiebreak at six-all in most events.",
+    "Men's Grand Slam matches are best of five sets; most other matches are best of three.",
+    "The ball must land inside the lines of the opponent's court after crossing the net."
+  ],
+  "format": "Knockout draws of 32, 64 or 128 players; round-robin stages in some tour finals.",
+  "governingBody": {
+    "name": "International Tennis Federation (ITF)",
+    "url": "https://www.itftennis.com"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "lawn tennis",
+    "tennis"
+  ],
+  "hue": 78,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "badminton",
+    "table-tennis",
+    "wheelchair-tennis"
+  ],
+  "glossary": [
+    {
+      "term": "Ace",
+      "definition": "A serve that the receiver fails to touch."
+    },
+    {
+      "term": "Break point",
+      "definition": "A point which, if won by the receiver, wins the game on the server's serve."
+    },
+    {
+      "term": "Deuce",
+      "definition": "A tied game at 40–40 requiring two consecutive points to win."
+    },
+    {
+      "term": "Tiebreak",
+      "definition": "A special game played when a set reaches six games all."
+    },
+    {
+      "term": "Double fault",
+      "definition": "Two consecutive service faults, giving the point to the receiver."
+    },
+    {
+      "term": "Grand Slam",
+      "definition": "One of the four major tournaments: Australian Open, French Open, Wimbledon and US Open."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1877,
+      "text": "The first Wimbledon Championships are played."
+    },
+    {
+      "year": 1968,
+      "text": "The Open Era begins, allowing professionals at the Grand Slams."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.itftennis.com"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,157 @@
+{
+  "aliases": [
+    "IPL"
+  ],
+  "level": "domestic",
+  "gender": "men",
+  "countryId": "india",
+  "regionLabel": null,
+  "organizer": "BCCI",
+  "format": "Franchise T20 league with a league stage followed by playoffs.",
+  "frequency": "Annual",
+  "firstEdition": 2008,
+  "officialSite": "https://www.iplt20.com",
+  "description": "India's franchise Twenty20 cricket league, first played in 2008.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2008",
+      "winner": "Rajasthan Royals",
+      "runnerUp": "Chennai Super Kings",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Deccan Chargers",
+      "runnerUp": "Royal Challengers Bangalore",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Chennai Super Kings",
+      "runnerUp": "Mumbai Indians",
+      "host": null,
+      "winnerTeamId": "chennai-super-kings"
+    },
+    {
+      "year": "2011",
+      "winner": "Chennai Super Kings",
+      "runnerUp": "Royal Challengers Bangalore",
+      "host": null,
+      "winnerTeamId": "chennai-super-kings"
+    },
+    {
+      "year": "2012",
+      "winner": "Kolkata Knight Riders",
+      "runnerUp": "Chennai Super Kings",
+      "host": null,
+      "winnerTeamId": "kolkata-knight-riders"
+    },
+    {
+      "year": "2013",
+      "winner": "Mumbai Indians",
+      "runnerUp": "Chennai Super Kings",
+      "host": null,
+      "winnerTeamId": "mumbai-indians"
+    },
+    {
+      "year": "2014",
+      "winner": "Kolkata Knight Riders",
+      "runnerUp": "Punjab Kings",
+      "host": null,
+      "winnerTeamId": "kolkata-knight-riders"
+    },
+    {
+      "year": "2015",
+      "winner": "Mumbai Indians",
+      "runnerUp": "Chennai Super Kings",
+      "host": null,
+      "winnerTeamId": "mumbai-indians"
+    },
+    {
+      "year": "2016",
+      "winner": "Sunrisers Hyderabad",
+      "runnerUp": "Royal Challengers Bangalore",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Mumbai Indians",
+      "runnerUp": "Rising Pune Supergiant",
+      "host": null,
+      "winnerTeamId": "mumbai-indians"
+    },
+    {
+      "year": "2018",
+      "winner": "Chennai Super Kings",
+      "runnerUp": "Sunrisers Hyderabad",
+      "host": null,
+      "winnerTeamId": "chennai-super-kings"
+    },
+    {
+      "year": "2019",
+      "winner": "Mumbai Indians",
+      "runnerUp": "Chennai Super Kings",
+      "host": null,
+      "winnerTeamId": "mumbai-indians"
+    },
+    {
+      "year": "2020",
+      "winner": "Mumbai Indians",
+      "runnerUp": "Delhi Capitals",
+      "host": null,
+      "winnerTeamId": "mumbai-indians"
+    },
+    {
+      "year": "2021",
+      "winner": "Chennai Super Kings",
+      "runnerUp": "Kolkata Knight Riders",
+      "host": null,
+      "winnerTeamId": "chennai-super-kings"
+    },
+    {
+      "year": "2022",
+      "winner": "Gujarat Titans",
+      "runnerUp": "Rajasthan Royals",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Chennai Super Kings",
+      "runnerUp": "Gujarat Titans",
+      "host": null,
+      "winnerTeamId": "chennai-super-kings"
+    },
+    {
+      "year": "2024",
+      "winner": "Kolkata Knight Riders",
+      "runnerUp": "Sunrisers Hyderabad",
+      "host": null,
+      "winnerTeamId": "kolkata-knight-riders"
+    }
+  ],
+  "previousWinnersNote": "Winners listed through 2024.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "IPL",
+      "url": "https://www.iplt20.com"
+    },
+    {
+      "label": "BCCI",
+      "url": "https://www.bcci.tv"
+    }
+  ],
+  "id": "indian-premier-league",
+  "name": "Indian Premier League",
+  "shortName": "IPL",
+  "sportId": "cricket"
+}

@@ -1,0 +1,109 @@
+/* ── Sportiya Design Tokens ─────────────────────────────────────── */
+
+:root {
+  /* Brand palette */
+  --color-bg:           #0a0f1e;
+  --color-bg-elevated:  #111827;
+  --color-bg-card:      #1a2235;
+  --color-bg-hover:     #1f2d47;
+  --color-border:       #2a3a5c;
+  --color-border-subtle:#1e2d4a;
+
+  --color-text:         #e8ecf4;
+  --color-text-muted:   #8b9bb8;
+  --color-text-faint:   #4a5a7a;
+
+  --color-accent:       #00e676;
+  --color-accent-dim:   rgba(0, 230, 118, 0.15);
+  --color-accent-hover: #00ff85;
+
+  --color-brand:        #3b82f6;
+  --color-brand-dim:    rgba(59, 130, 246, 0.15);
+
+  /* Sport accent hues — mapped by sport layout */
+  --color-cricket:      hsl(100 70% 50%);
+  --color-football:     hsl(220 85% 60%);
+  --color-basketball:   hsl(28 90% 55%);
+  --color-tennis:       hsl(55 85% 55%);
+  --color-motorsport:   hsl(355 80% 58%);
+
+  /* Status */
+  --color-live:         #ef4444;
+  --color-upcoming:     #f59e0b;
+  --color-completed:    #6b7280;
+  --color-gold:         #fbbf24;
+  --color-silver:       #9ca3af;
+  --color-bronze:       #d97706;
+
+  /* Typography */
+  --font-sans:   'Inter Variable', system-ui, sans-serif;
+  --font-display:'Manrope Variable', 'Inter Variable', system-ui, sans-serif;
+  --font-mono:   'JetBrains Mono', ui-monospace, monospace;
+
+  --text-xs:    0.75rem;
+  --text-sm:    0.875rem;
+  --text-base:  1rem;
+  --text-lg:    1.125rem;
+  --text-xl:    1.25rem;
+  --text-2xl:   1.5rem;
+  --text-3xl:   1.875rem;
+  --text-4xl:   2.25rem;
+  --text-5xl:   3rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Layout */
+  --max-width:  1280px;
+  --nav-height: 60px;
+  --gutter:     1rem;
+
+  /* Radius */
+  --radius-sm:  4px;
+  --radius:     8px;
+  --radius-lg:  12px;
+  --radius-xl:  16px;
+  --radius-full:9999px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 12px rgba(0,0,0,0.4);
+  --shadow-popup:0 8px 32px rgba(0,0,0,0.6);
+
+  /* Transitions */
+  --transition: 150ms ease;
+  --transition-slow: 300ms ease;
+}
+
+/* Light theme override */
+:root[data-theme='light'] {
+  --color-bg:           #f0f4f8;
+  --color-bg-elevated:  #ffffff;
+  --color-bg-card:      #ffffff;
+  --color-bg-hover:     #e8edf5;
+  --color-border:       #d1d9e6;
+  --color-border-subtle:#e2e8f0;
+
+  --color-text:         #111827;
+  --color-text-muted:   #4b5563;
+  --color-text-faint:   #9ca3af;
+
+  --color-accent:       #059669;
+  --color-accent-dim:   rgba(5, 150, 105, 0.12);
+  --color-accent-hover: #047857;
+
+  --color-brand:        #2563eb;
+  --color-brand-dim:    rgba(37, 99, 235, 0.12);
+
+  --shadow-card: 0 1px 6px rgba(0,0,0,0.08);
+  --shadow-popup:0 4px 24px rgba(0,0,0,0.12);
+}

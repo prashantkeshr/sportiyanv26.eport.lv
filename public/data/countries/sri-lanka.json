@@ -1,0 +1,24 @@
+{
+  "id": "sri-lanka",
+  "name": "Sri Lanka",
+  "code": "SRI",
+  "region": "Asia",
+  "hue": 175,
+  "sportsOverview": "Sri Lanka won the Cricket World Cup in 1996 and produced Muttiah Muralitharan, the leading Test wicket-taker.",
+  "associations": [
+    {
+      "name": "Sri Lanka Cricket",
+      "sportId": "cricket"
+    }
+  ],
+  "majorSportIds": [
+    "cricket"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "new-zealand",
+  "name": "New Zealand",
+  "code": "NZL",
+  "region": "Oceania",
+  "hue": 195,
+  "sportsOverview": "New Zealand is synonymous with rugby (the All Blacks) and also strong in cricket, rowing and sailing.",
+  "associations": [
+    {
+      "name": "New Zealand Cricket",
+      "sportId": "cricket"
+    }
+  ],
+  "majorSportIds": [
+    "rugby",
+    "cricket",
+    "rowing",
+    "sailing"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,95 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "FIFA",
+  "format": "Group stage followed by knockout rounds.",
+  "frequency": "Every four years",
+  "firstEdition": 1991,
+  "officialSite": "https://www.fifa.com",
+  "description": "The global championship of women's national football teams, first held in 1991 in China.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1991",
+      "winner": "United States",
+      "runnerUp": "Norway",
+      "host": "China",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1995",
+      "winner": "Norway",
+      "runnerUp": "Germany",
+      "host": "Sweden",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1999",
+      "winner": "United States",
+      "runnerUp": "China",
+      "host": "United States",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2003",
+      "winner": "Germany",
+      "runnerUp": "Sweden",
+      "host": "United States",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Germany",
+      "runnerUp": "Brazil",
+      "host": "China",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Japan",
+      "runnerUp": "United States",
+      "host": "Germany",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": "Canada",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "United States",
+      "runnerUp": "Netherlands",
+      "host": "France",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Spain",
+      "runnerUp": "England",
+      "host": "Australia / New Zealand",
+      "winnerTeamId": "spain-football-women"
+    }
+  ],
+  "previousWinnersNote": "Winners listed through the 2023 edition.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "fifa-womens-world-cup",
+  "name": "FIFA Women's World Cup",
+  "shortName": "Women's World Cup",
+  "sportId": "football"
+}

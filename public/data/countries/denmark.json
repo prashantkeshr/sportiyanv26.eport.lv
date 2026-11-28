@@ -1,0 +1,21 @@
+{
+  "id": "denmark",
+  "name": "Denmark",
+  "code": "DEN",
+  "region": "Europe",
+  "hue": 355,
+  "sportsOverview": "Denmark has world-class badminton and handball programs and a strong football tradition.",
+  "associations": [],
+  "majorSportIds": [
+    "badminton",
+    "handball",
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

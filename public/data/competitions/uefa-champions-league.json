@@ -1,0 +1,217 @@
+{
+  "aliases": [
+    "UCL",
+    "European Cup"
+  ],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": "Europe",
+  "organizer": "UEFA",
+  "format": "League phase followed by knockout rounds; the competition was known as the European Cup until the 1992–93 rebrand.",
+  "frequency": "Annual",
+  "firstEdition": 1955,
+  "officialSite": "https://www.uefa.com",
+  "description": "Europe's premier club football competition, organised by UEFA.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2000",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2001",
+      "winner": "Bayern Munich",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2003",
+      "winner": "AC Milan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2004",
+      "winner": "Porto",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Liverpool",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "liverpool-fc"
+    },
+    {
+      "year": "2006",
+      "winner": "FC Barcelona",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "fc-barcelona"
+    },
+    {
+      "year": "2007",
+      "winner": "AC Milan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Manchester United",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "manchester-united"
+    },
+    {
+      "year": "2009",
+      "winner": "FC Barcelona",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "fc-barcelona"
+    },
+    {
+      "year": "2010",
+      "winner": "Inter Milan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "FC Barcelona",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "fc-barcelona"
+    },
+    {
+      "year": "2012",
+      "winner": "Chelsea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Bayern Munich",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2015",
+      "winner": "FC Barcelona",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "fc-barcelona"
+    },
+    {
+      "year": "2016",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2017",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2018",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2019",
+      "winner": "Liverpool",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "liverpool-fc"
+    },
+    {
+      "year": "2020",
+      "winner": "Bayern Munich",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Chelsea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2023",
+      "winner": "Manchester City",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Real Madrid",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "real-madrid"
+    },
+    {
+      "year": "2025",
+      "winner": "Paris Saint-Germain",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Listed from 2000 onward; the full roll of honour dates from 1955–56.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "uefa-champions-league",
+  "name": "UEFA Champions League",
+  "shortName": "Champions League",
+  "sportId": "football"
+}

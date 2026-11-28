@@ -1,0 +1,55 @@
+{
+  "id": "virat-kohli",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-men",
+    "royal-challengers-bengaluru"
+  ],
+  "gender": "men",
+  "birthPlace": "Delhi, India",
+  "status": "active",
+  "role": "Batter",
+  "bio": "Virat Kohli captained India across formats and scored 765 runs at the 2023 Cricket World Cup, the most by a batter in a single edition.",
+  "playingStyle": null,
+  "achievements": [
+    "Most runs in a single ICC Cricket World Cup: 765 (2023)",
+    "Player of the Match in the 2024 T20 World Cup final"
+  ],
+  "statistics": [],
+  "timeline": [
+    {
+      "year": 2011,
+      "text": "Part of India's 2011 Cricket World Cup-winning squad."
+    },
+    {
+      "year": 2023,
+      "text": "Scores 765 runs at the 2023 ICC Cricket World Cup."
+    },
+    {
+      "year": 2024,
+      "text": "Part of India's T20 World Cup-winning squad."
+    }
+  ],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Virat Kohli",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1988-11-05"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "sitting-volleyball",
+  "name": "Sitting Volleyball",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Volleyball",
+  "tagline": "Volleyball played from the floor.",
+  "description": "In sitting volleyball players must keep a part of their body in contact with the floor when playing the ball.",
+  "rules": [
+    "Six players per team.",
+    "A lower net and smaller court are used.",
+    "Rally scoring applies.",
+    "Blocking serves is allowed."
+  ],
+  "format": "Pool and knockouts.",
+  "governingBody": {
+    "name": "World ParaVolley",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "sitting-volleyball"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

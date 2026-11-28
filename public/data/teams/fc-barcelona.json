@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Barca",
+    "Barça"
+  ],
+  "kind": "club",
+  "gender": "men",
+  "city": "Barcelona",
+  "founded": 1899,
+  "venueId": "camp-nou",
+  "description": "FC Barcelona are a Catalan club with five European Cup / Champions League titles.",
+  "honours": [
+    {
+      "title": "European Cup / UEFA Champions League",
+      "years": [
+        1992,
+        2006,
+        2009,
+        2011,
+        2015
+      ],
+      "count": 5
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "real-madrid"
+  ],
+  "competitionIds": [
+    "uefa-champions-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "fc-barcelona",
+  "name": "FC Barcelona",
+  "shortName": "FCB",
+  "sportId": "football",
+  "countryId": "spain"
+}

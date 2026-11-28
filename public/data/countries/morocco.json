@@ -1,0 +1,19 @@
+{
+  "id": "morocco",
+  "name": "Morocco",
+  "code": "MAR",
+  "region": "Africa",
+  "hue": 10,
+  "sportsOverview": "Morocco became the first African nation to reach a World Cup semi-final in 2022.",
+  "associations": [],
+  "majorSportIds": [
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

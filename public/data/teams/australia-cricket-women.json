@@ -1,0 +1,60 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "women",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "Australia women have been the most successful team in the ICC Women's Cricket World Cup and the Women's T20 World Cup.",
+  "honours": [
+    {
+      "title": "ICC Women's Cricket World Cup",
+      "years": [
+        1978,
+        1982,
+        1988,
+        1997,
+        2005,
+        2013,
+        2022
+      ],
+      "count": 7
+    },
+    {
+      "title": "ICC Women's T20 World Cup",
+      "years": [
+        2010,
+        2012,
+        2014,
+        2018,
+        2020,
+        2023
+      ],
+      "count": 6
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "icc-womens-cricket-world-cup"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    }
+  ],
+  "id": "australia-cricket-women",
+  "name": "Australia (Women's Cricket)",
+  "shortName": "AUS-W",
+  "sportId": "cricket",
+  "countryId": "australia"
+}

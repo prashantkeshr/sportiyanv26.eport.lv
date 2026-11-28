@@ -1,0 +1,38 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "women",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "Spain women won the FIFA Women's World Cup in 2023.",
+  "honours": [
+    {
+      "title": "FIFA Women's World Cup",
+      "years": [
+        2023
+      ],
+      "count": 1
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "fifa-womens-world-cup"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "spain-football-women",
+  "name": "Spain (Women's Football)",
+  "shortName": "ESP-W",
+  "sportId": "football",
+  "countryId": "spain"
+}

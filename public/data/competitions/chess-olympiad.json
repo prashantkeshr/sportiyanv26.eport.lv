@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "FIDE",
+  "format": "Team Swiss-system event with Open and Women's sections.",
+  "frequency": "Every two years",
+  "firstEdition": 1927,
+  "officialSite": "https://www.fide.com",
+  "description": "The Chess Olympiad is the biennial team chess championship. India won both the Open and Women's sections in Budapest in 2024.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIDE",
+      "url": "https://www.fide.com"
+    }
+  ],
+  "id": "chess-olympiad",
+  "name": "Chess Olympiad",
+  "shortName": "Chess Olympiad",
+  "sportId": "chess"
+}

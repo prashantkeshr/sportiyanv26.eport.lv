@@ -1,0 +1,38 @@
+{
+  "id": "carrom",
+  "name": "Carrom",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Disc3",
+  "tagline": "A tabletop flicking game popular across South Asia.",
+  "description": "Carrom is played on a square board where players flick a striker to pocket their coloured discs.",
+  "rules": [
+    "Players pocket their discs, then the queen, covered.",
+    "Fouls cost a disc.",
+    "Boards are decided by points.",
+    "Singles and doubles are played."
+  ],
+  "format": "Knockout events.",
+  "governingBody": {
+    "name": "International Carrom Federation",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "carrom"
+  ],
+  "hue": 38,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

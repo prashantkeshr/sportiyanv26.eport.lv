@@ -1,0 +1,28 @@
+{
+  "id": "united-kingdom",
+  "name": "Great Britain & Northern Ireland",
+  "code": "GBR",
+  "region": "Europe",
+  "hue": 225,
+  "sportsOverview": "Great Britain competes as a single team at the Olympic and Paralympic Games, performing strongly in cycling, rowing, athletics and sailing.",
+  "associations": [
+    {
+      "name": "British Olympic Association",
+      "sportId": null
+    }
+  ],
+  "majorSportIds": [
+    "cycling",
+    "rowing",
+    "athletics",
+    "sailing",
+    "tennis"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

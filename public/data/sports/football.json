@@ -1,0 +1,95 @@
+{
+  "id": "football",
+  "name": "Football",
+  "category": "major",
+  "layout": "football",
+  "icon": "Goal",
+  "tagline": "The world game, played in more countries than any other.",
+  "description": "Association football (soccer) is contested by two teams of eleven who try to put a ball into the opposing goal without using their hands or arms. It has the largest global audience of any sport, from the FIFA World Cup to community leagues.",
+  "rules": [
+    "Two teams of eleven play two 45-minute halves plus stoppage time.",
+    "Only the goalkeeper may handle the ball inside their own penalty area.",
+    "A player is in an offside position if nearer to the opponents' goal line than both the ball and the second-last opponent, when involved in active play.",
+    "Knockout matches level after extra time are settled by a penalty shootout."
+  ],
+  "format": "League seasons, cup knockouts, group-plus-knockout tournaments and two-leg ties.",
+  "governingBody": {
+    "name": "FIFA",
+    "url": "https://www.fifa.com"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "soccer",
+    "association football",
+    "football"
+  ],
+  "hue": 148,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "cricket",
+    "basketball",
+    "rugby"
+  ],
+  "glossary": [
+    {
+      "term": "Offside",
+      "definition": "An attacking player is offside if nearer to the goal line than the ball and the second-last opponent when the ball is played to them, unless in their own half or level."
+    },
+    {
+      "term": "VAR",
+      "definition": "Video Assistant Referee: officials who review goals, penalties, direct red cards and mistaken identity."
+    },
+    {
+      "term": "Clean sheet",
+      "definition": "A match in which a team concedes no goals."
+    },
+    {
+      "term": "Expected goals (xG)",
+      "definition": "A probability-based measure of shot quality; data-provider dependent."
+    },
+    {
+      "term": "Set piece",
+      "definition": "A planned restart such as a corner, free kick or throw-in."
+    },
+    {
+      "term": "Away goals",
+      "definition": "A former tiebreak in two-leg ties, abolished in UEFA club competitions from 2021–22."
+    },
+    {
+      "term": "Hat-trick",
+      "definition": "Three goals by one player in a match."
+    },
+    {
+      "term": "Formation",
+      "definition": "The tactical arrangement of outfield players, e.g. 4-3-3."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1930,
+      "text": "The first FIFA World Cup is held in Uruguay, won by the hosts."
+    },
+    {
+      "year": 1991,
+      "text": "The first FIFA Women's World Cup is held in China."
+    },
+    {
+      "year": 1992,
+      "text": "The UEFA Champions League is rebranded in the format later adopted widely."
+    },
+    {
+      "year": 2022,
+      "text": "Argentina win the World Cup in Qatar, beating France on penalties after a 3–3 draw."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "lastVerified": null
+}

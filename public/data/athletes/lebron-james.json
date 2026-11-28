@@ -1,0 +1,56 @@
+{
+  "id": "lebron-james",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "los-angeles-lakers"
+  ],
+  "gender": "men",
+  "birthPlace": "Akron, Ohio, United States",
+  "status": "active",
+  "role": "Forward",
+  "bio": "LeBron James became the NBA's all-time leading scorer in 2023 and has won four NBA championships.",
+  "playingStyle": null,
+  "achievements": [
+    "Four NBA championships",
+    "NBA all-time leading scorer (passed Kareem Abdul-Jabbar in 2023)"
+  ],
+  "statistics": [
+    {
+      "id": "nba.titles",
+      "label": "NBA championships (player)",
+      "value": 4,
+      "scope": "NBA",
+      "asOf": "Through 2020 title"
+    },
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 3,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "LeBron James",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1984-12-30"
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "cricket-test-most-runs",
+    "sportId": "cricket",
+    "category": "Batting - Test",
+    "title": "Most Test Runs (Men)",
+    "holder": {
+      "name": "Sachin Tendulkar",
+      "athleteId": "sachin-tendulkar",
+      "countryId": "india"
+    },
+    "value": 15921,
+    "unit": "runs",
+    "context": "200 Tests, 1989-2013",
+    "date": "2013-11-16",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "cricket-test-most-wickets",
+    "sportId": "cricket",
+    "category": "Bowling - Test",
+    "title": "Most Test Wickets (Men)",
+    "holder": {
+      "name": "Muttiah Muralitharan",
+      "countryId": "sri-lanka"
+    },
+    "value": 800,
+    "unit": "wickets",
+    "context": "133 Tests, 1992-2010",
+    "date": "2010-07-22",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "cricket-odi-most-runs",
+    "sportId": "cricket",
+    "category": "Batting - ODI",
+    "title": "Most ODI Runs (Men)",
+    "holder": {
+      "name": "Sachin Tendulkar",
+      "athleteId": "sachin-tendulkar",
+      "countryId": "india"
+    },
+    "value": 18426,
+    "unit": "runs",
+    "context": "463 ODIs, 1989-2012",
+    "date": "2012-03-18",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "cricket-odi-highest-score-individual",
+    "sportId": "cricket",
+    "category": "Batting - ODI",
+    "title": "Highest Individual Score (Men's ODI)",
+    "holder": {
+      "name": "Rohit Sharma",
+      "athleteId": "rohit-sharma",
+      "countryId": "india"
+    },
+    "value": 264,
+    "unit": "runs",
+    "context": "vs Sri Lanka at Eden Gardens, 2014",
+    "date": "2014-11-13",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "cricket-t20i-fastest-fifty",
+    "sportId": "cricket",
+    "category": "Batting - T20I",
+    "title": "Fastest T20I Fifty (Men)",
+    "holder": {
+      "name": "Yuvraj Singh",
+      "countryId": "india"
+    },
+    "value": 12,
+    "unit": "balls",
+    "context": "vs England at Durban, 2007 T20 World Cup",
+    "date": "2007-09-19",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "cricket-test-highest-team",
+    "sportId": "cricket",
+    "category": "Team - Test",
+    "title": "Highest Team Total (Test)",
+    "holder": {
+      "name": "Sri Lanka",
+      "teamId": "sri-lanka",
+      "countryId": "sri-lanka"
+    },
+    "value": 952,
+    "unit": "runs",
+    "context": "Sri Lanka 952/6 d vs India at Colombo, 1997",
+    "date": "1997-08-04",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "cricket-odi-highest-team",
+    "sportId": "cricket",
+    "category": "Team - ODI",
+    "title": "Highest Team Total (ODI)",
+    "holder": {
+      "name": "England",
+      "teamId": "england",
+      "countryId": "england"
+    },
+    "value": 498,
+    "unit": "runs",
+    "context": "England 498/4 vs Netherlands at Amstelveen, 2022",
+    "date": "2022-06-17",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "id": "argentina",
+  "name": "Argentina",
+  "code": "ARG",
+  "region": "South America",
+  "hue": 200,
+  "sportsOverview": "Argentina is a football powerhouse with three World Cup titles and also excels in rugby, hockey, basketball and tennis.",
+  "associations": [
+    {
+      "name": "Argentine Football Association (AFA)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "rugby",
+    "field-hockey",
+    "basketball"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

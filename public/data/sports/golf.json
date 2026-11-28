@@ -1,0 +1,61 @@
+{
+  "id": "golf",
+  "name": "Golf",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Flag",
+  "tagline": "Lowest score wins over 72 holes of strategy.",
+  "description": "Golf is played on courses of 18 holes, with the aim of completing each in the fewest strokes. Professional golf is organised around the four men's majors, four women's majors, the Ryder and Solheim Cups and global tours.",
+  "rules": [
+    "Players count the strokes taken to put the ball in each hole.",
+    "Stroke-play events add scores across typically four rounds; match play is decided hole by hole.",
+    "Par is the expected number of strokes for a hole.",
+    "Penalty strokes are added for rule breaches."
+  ],
+  "format": "Four-round stroke play with cuts after two rounds; team match-play formats such as the Ryder Cup.",
+  "governingBody": {
+    "name": "The R&A / USGA (rules); tours govern competitions",
+    "url": "https://www.randa.org"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "pga",
+    "golf"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [
+    {
+      "term": "Par",
+      "definition": "The standard number of strokes expected for a hole or course."
+    },
+    {
+      "term": "Birdie",
+      "definition": "One stroke under par on a hole."
+    },
+    {
+      "term": "Eagle",
+      "definition": "Two strokes under par on a hole."
+    },
+    {
+      "term": "Bogey",
+      "definition": "One stroke over par on a hole."
+    },
+    {
+      "term": "Cut",
+      "definition": "The score threshold after which players continue to the final rounds."
+    }
+  ],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.randa.org"
+    }
+  ],
+  "lastVerified": null
+}

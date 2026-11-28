@@ -1,0 +1,27 @@
+{
+  "id": "spain",
+  "name": "Spain",
+  "code": "ESP",
+  "region": "Europe",
+  "hue": 12,
+  "sportsOverview": "Spain won the men's World Cup in 2010 and the women's in 2023, and is strong in tennis, basketball, handball and cycling.",
+  "associations": [
+    {
+      "name": "Royal Spanish Football Federation (RFEF)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "tennis",
+    "basketball",
+    "handball"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,45 @@
+{
+  "id": "kareem-abdul-jabbar",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "los-angeles-lakers"
+  ],
+  "gender": "men",
+  "birthPlace": "New York City, United States",
+  "status": "retired",
+  "role": "Center",
+  "bio": "Kareem Abdul-Jabbar won six NBA championships and held the league scoring record for nearly four decades.",
+  "playingStyle": null,
+  "achievements": [
+    "Six NBA championships",
+    "NBA scoring record holder from 1984 to 2023"
+  ],
+  "statistics": [
+    {
+      "id": "nba.titles",
+      "label": "NBA championships (player)",
+      "value": 6,
+      "scope": "NBA",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Kareem Abdul-Jabbar",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1947-04-16"
+}

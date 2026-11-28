@@ -1,0 +1,45 @@
+{
+  "aliases": [
+    "Olympics",
+    "Summer Olympics"
+  ],
+  "level": "multisport",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "International Olympic Committee",
+  "format": "A multi-sport event with medal competitions across summer sports; the Winter Games are held separately.",
+  "frequency": "Every four years",
+  "firstEdition": 1896,
+  "officialSite": "https://olympics.com",
+  "description": "The Olympic Games are the leading international multi-sport event. The modern Summer Games began in Athens in 1896.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [
+    "olympic-games-2024",
+    "olympic-games-2020"
+  ],
+  "historyId": "olympic-games",
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Olympics.com",
+      "url": "https://olympics.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "International Olympic Committee",
+      "url": "https://olympics.com/ioc"
+    }
+  ],
+  "id": "olympic-games",
+  "name": "Olympic Games",
+  "shortName": "Olympics",
+  "sportId": null
+}

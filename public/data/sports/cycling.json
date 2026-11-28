@@ -1,0 +1,39 @@
+{
+  "id": "cycling",
+  "name": "Cycling",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Bike",
+  "tagline": "Road, track, mountain bike and BMX.",
+  "description": "Cycling spans road racing, track, BMX and mountain biking. The Grand Tours — Tour de France, Giro d'Italia and Vuelta a España — are the best-known road events.",
+  "rules": [
+    "Road races are won by the first rider across the line.",
+    "Stage races combine times across stages.",
+    "Track events use velodromes and points systems.",
+    "Equipment regulation is managed by the UCI."
+  ],
+  "format": "One-day classics, stage races, track championships.",
+  "governingBody": {
+    "name": "Union Cycliste Internationale (UCI)",
+    "url": "https://www.uci.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "cycling"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.uci.org"
+    }
+  ],
+  "lastVerified": null
+}

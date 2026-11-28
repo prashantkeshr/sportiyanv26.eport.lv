@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "Tennis Australia",
+  "format": "Knockout draws on hard courts in Melbourne.",
+  "frequency": "Annual",
+  "firstEdition": 1905,
+  "officialSite": "https://ausopen.com",
+  "description": "The first Grand Slam tennis tournament of the year, played in Melbourne.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": "Winner rolls are not yet loaded.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ITF",
+      "url": "https://www.itftennis.com"
+    }
+  ],
+  "id": "australian-open",
+  "name": "Australian Open",
+  "shortName": "AO",
+  "sportId": "tennis"
+}

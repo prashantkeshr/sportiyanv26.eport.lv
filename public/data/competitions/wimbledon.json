@@ -1,0 +1,38 @@
+{
+  "aliases": [
+    "The Championships"
+  ],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "All England Lawn Tennis Club",
+  "format": "Knockout draws on grass; men's best of five sets, women's best of three.",
+  "frequency": "Annual",
+  "firstEdition": 1877,
+  "officialSite": "https://www.wimbledon.com",
+  "description": "The oldest tennis tournament in the world, played on grass at the All England Club in London since 1877.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": "Winner rolls are not yet loaded; consult wimbledon.com.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Wimbledon",
+      "url": "https://www.wimbledon.com"
+    },
+    {
+      "label": "ITF",
+      "url": "https://www.itftennis.com"
+    }
+  ],
+  "id": "wimbledon",
+  "name": "Wimbledon (The Championships)",
+  "shortName": "Wimbledon",
+  "sportId": "tennis",
+  "venueNote": "All England Lawn Tennis and Croquet Club, London."
+}

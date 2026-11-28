@@ -1,0 +1,39 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "England men won the FIFA World Cup in 1966.",
+  "honours": [
+    {
+      "title": "FIFA World Cup",
+      "years": [
+        1966
+      ],
+      "count": 1
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "fifa-world-cup",
+    "uefa-european-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "england-football-men",
+  "name": "England (Men's Football)",
+  "shortName": "ENG",
+  "sportId": "football",
+  "countryId": "england"
+}

@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "T20 WC",
+    "T20 World Cup"
+  ],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "ICC",
+  "format": "Group stage followed by Super stage or knockout rounds, depending on edition.",
+  "frequency": "Every two years (varies)",
+  "firstEdition": 2007,
+  "officialSite": "https://www.icc-cricket.com",
+  "description": "The global championship of men's Twenty20 International cricket.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "India",
+      "runnerUp": "Pakistan",
+      "host": "South Africa",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Pakistan",
+      "runnerUp": "Sri Lanka",
+      "host": "England",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "England",
+      "runnerUp": "Australia",
+      "host": "West Indies",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "West Indies",
+      "runnerUp": "Sri Lanka",
+      "host": "Sri Lanka",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Sri Lanka",
+      "runnerUp": "India",
+      "host": "Bangladesh",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "West Indies",
+      "runnerUp": "England",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Australia",
+      "runnerUp": "New Zealand",
+      "host": "UAE / Oman",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "England",
+      "runnerUp": "Pakistan",
+      "host": "Australia",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "India",
+      "runnerUp": "South Africa",
+      "host": "United States / West Indies",
+      "winnerTeamId": "india-cricket-men"
+    }
+  ],
+  "previousWinnersNote": "Winners listed through the 2024 edition.",
+  "seasonIds": [
+    "icc-t20-world-cup-2024"
+  ],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    }
+  ],
+  "id": "icc-t20-world-cup",
+  "name": "ICC Men's T20 World Cup",
+  "shortName": "T20 World Cup",
+  "sportId": "cricket"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "rally",
+  "name": "Rally",
+  "category": "motorsport",
+  "layout": "motorsport",
+  "icon": "Route",
+  "tagline": "Time trials on gravel, tarmac and snow.",
+  "description": "Rallying is staged on closed special stages on public or private roads, with crews timed individually. The World Rally Championship is its leading series.",
+  "rules": [
+    "A driver and co-driver complete timed special stages against the clock.",
+    "Cumulative stage time decides the order.",
+    "Road sections link the stages and must be completed within time controls.",
+    "Notes read by the co-driver guide the crew through unseen corners."
+  ],
+  "format": "Multi-day events combining many stages.",
+  "governingBody": {
+    "name": "FIA",
+    "url": "https://www.fia.com"
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "wrc",
+    "rally"
+  ],
+  "hue": 12,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fia.com"
+    }
+  ],
+  "lastVerified": null
+}

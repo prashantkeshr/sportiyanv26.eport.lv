@@ -1,0 +1,113 @@
+{
+  "id": "cricket",
+  "name": "Cricket",
+  "category": "major",
+  "layout": "cricket",
+  "icon": "Target",
+  "tagline": "A bat-and-ball game of patience, power and pace.",
+  "description": "Cricket is played between two teams of eleven, alternating between batting and fielding. It is contested in Test, One Day International and Twenty20 formats and is followed most intensely across South Asia, Australia, England, the Caribbean and Southern Africa.",
+  "rules": [
+    "A batting side tries to score runs while the fielding side tries to take ten wickets or bowl out the innings.",
+    "An over is six legal deliveries bowled from one end by a single bowler.",
+    "Test matches allow two innings per side over up to five days; limited-overs formats restrict each innings to a fixed number of overs.",
+    "The side with more runs, once all innings are complete, wins the match."
+  ],
+  "format": "Test (up to 5 days), ODI (50 overs a side), T20 (20 overs a side), plus domestic and franchise formats.",
+  "governingBody": {
+    "name": "International Cricket Council (ICC)",
+    "url": "https://www.icc-cricket.com"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "cric",
+    "test cricket",
+    "t20",
+    "odi",
+    "cricket"
+  ],
+  "hue": 158,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "football",
+    "baseball",
+    "softball"
+  ],
+  "glossary": [
+    {
+      "term": "Wicket",
+      "definition": "Both the set of three stumps and bails and the dismissal of a batter; \"taking a wicket\" means getting a batter out."
+    },
+    {
+      "term": "Over",
+      "definition": "A sequence of six legal deliveries bowled by one bowler from one end."
+    },
+    {
+      "term": "Maiden",
+      "definition": "An over in which the batting side scores no runs off the bat."
+    },
+    {
+      "term": "LBW",
+      "definition": "Leg before wicket: a dismissal when the ball would have hit the stumps but strikes the batter's pad or body first, subject to conditions."
+    },
+    {
+      "term": "Powerplay",
+      "definition": "A limited-overs phase in which fielding restrictions apply to encourage scoring."
+    },
+    {
+      "term": "Net run rate",
+      "definition": "A tie-breaker in tournaments: the average runs per over scored minus the average conceded across the competition."
+    },
+    {
+      "term": "Strike rate",
+      "definition": "Runs scored per 100 balls faced by a batter; or balls bowled per wicket for a bowler."
+    },
+    {
+      "term": "Economy rate",
+      "definition": "Average runs conceded per over by a bowler."
+    },
+    {
+      "term": "DLS method",
+      "definition": "Duckworth–Lewis–Stern: a mathematical method for setting revised targets when rain shortens a limited-overs match."
+    },
+    {
+      "term": "Declaration",
+      "definition": "In multi-day cricket, a captain ends their side's innings voluntarily."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1877,
+      "text": "The first officially recognised Test match is played in Melbourne between Australia and England."
+    },
+    {
+      "year": 1971,
+      "text": "The first One Day International is played in Melbourne after a Test match was abandoned."
+    },
+    {
+      "year": 1975,
+      "text": "The first Cricket World Cup is held in England and won by the West Indies."
+    },
+    {
+      "year": 1983,
+      "text": "India win the Cricket World Cup at Lord's, beating the West Indies by 43 runs."
+    },
+    {
+      "year": 2008,
+      "text": "The Indian Premier League begins, popularising franchise T20 cricket."
+    },
+    {
+      "year": 2011,
+      "text": "India win the Cricket World Cup at home, beating Sri Lanka in Mumbai."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.icc-cricket.com"
+    }
+  ],
+  "lastVerified": null
+}

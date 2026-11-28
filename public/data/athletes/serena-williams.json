@@ -1,0 +1,50 @@
+{
+  "id": "serena-williams",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Saginaw, Michigan, United States",
+  "status": "retired",
+  "role": "Singles / doubles",
+  "bio": "Serena Williams won 23 Grand Slam singles titles in the Open Era and four Olympic gold medals across singles and doubles.",
+  "playingStyle": null,
+  "achievements": [
+    "23 Grand Slam singles titles",
+    "Four Olympic gold medals"
+  ],
+  "statistics": [
+    {
+      "id": "gs.singles",
+      "label": "Grand Slam singles titles",
+      "value": 23,
+      "scope": "Grand Slam",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 4,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "WTA",
+      "url": "https://www.wtatennis.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Serena Williams",
+  "sportId": "tennis",
+  "countryId": "united-states",
+  "birthDate": "1981-09-26"
+}

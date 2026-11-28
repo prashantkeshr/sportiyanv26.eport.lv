@@ -1,0 +1,44 @@
+{
+  "aliases": [],
+  "kind": "franchise",
+  "gender": "men",
+  "city": "Mumbai",
+  "founded": 2008,
+  "venueId": "wankhede-stadium",
+  "description": "Mumbai Indians are an Indian Premier League franchise based in Mumbai.",
+  "honours": [
+    {
+      "title": "Indian Premier League",
+      "years": [
+        2013,
+        2015,
+        2017,
+        2019,
+        2020
+      ],
+      "count": 5
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "chennai-super-kings"
+  ],
+  "competitionIds": [
+    "indian-premier-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "IPL",
+      "url": "https://www.iplt20.com"
+    }
+  ],
+  "id": "mumbai-indians",
+  "name": "Mumbai Indians",
+  "shortName": "MI",
+  "sportId": "cricket",
+  "countryId": "india"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "norway",
+  "name": "Norway",
+  "code": "NOR",
+  "region": "Europe",
+  "hue": 5,
+  "sportsOverview": "Norway excels in winter sports and women's football and handball.",
+  "associations": [],
+  "majorSportIds": [
+    "skiing",
+    "handball"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

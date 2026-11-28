@@ -1,0 +1,39 @@
+{
+  "id": "judo",
+  "name": "Judo",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "Throws, holds and control.",
+  "description": "Judo is a Japanese grappling sport whose goal is to throw an opponent to the ground, immobilise them or force submission.",
+  "rules": [
+    "An ippon wins the contest outright.",
+    "Scores come from throws, hold-downs, chokes and armlocks.",
+    "Contests are four minutes for seniors with a golden score period if tied.",
+    "Athletes compete in weight categories."
+  ],
+  "format": "Knockout brackets with repechage.",
+  "governingBody": {
+    "name": "International Judo Federation (IJF)",
+    "url": "https://www.ijf.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "judo"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.ijf.org"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,19 @@
+{
+  "id": "qatar",
+  "name": "Qatar",
+  "code": "QAT",
+  "region": "Asia",
+  "hue": 340,
+  "sportsOverview": "Qatar hosted the 2022 FIFA World Cup and has invested heavily in sports infrastructure.",
+  "associations": [],
+  "majorSportIds": [
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

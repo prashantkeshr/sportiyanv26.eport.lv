@@ -1,0 +1,39 @@
+{
+  "id": "skiing",
+  "name": "Skiing",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Snowflake",
+  "tagline": "Alpine, Nordic and freestyle.",
+  "description": "Skiing competitions include alpine downhill, slalom, cross-country, ski jumping and freestyle.",
+  "rules": [
+    "Alpine events are timed through gates.",
+    "Cross-country races are timed over distance.",
+    "Ski jumping combines distance and style.",
+    "Freestyle events are judged."
+  ],
+  "format": "World Cup circuits and championships.",
+  "governingBody": {
+    "name": "International Ski and Snowboard Federation (FIS)",
+    "url": "https://www.fis-ski.com"
+  },
+  "olympic": "winter",
+  "paralympic": true,
+  "aliases": [
+    "skiing"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fis-ski.com"
+    }
+  ],
+  "lastVerified": null
+}

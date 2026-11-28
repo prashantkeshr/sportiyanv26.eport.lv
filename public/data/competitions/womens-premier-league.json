@@ -1,0 +1,48 @@
+{
+  "aliases": [
+    "WPL"
+  ],
+  "level": "domestic",
+  "gender": "women",
+  "countryId": "india",
+  "regionLabel": null,
+  "organizer": "BCCI",
+  "format": "Franchise T20 league.",
+  "frequency": "Annual",
+  "firstEdition": 2023,
+  "officialSite": "https://www.bcci.tv",
+  "description": "India's franchise women's Twenty20 league, first played in 2023.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2023",
+      "winner": "Mumbai Indians",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Royal Challengers Bangalore",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winners listed through 2024.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BCCI",
+      "url": "https://www.bcci.tv"
+    }
+  ],
+  "id": "womens-premier-league",
+  "name": "Women's Premier League",
+  "shortName": "WPL",
+  "sportId": "cricket"
+}

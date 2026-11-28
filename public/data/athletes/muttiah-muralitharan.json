@@ -1,0 +1,73 @@
+{
+  "id": "muttiah-muralitharan",
+  "aliases": [
+    "Murali"
+  ],
+  "disciplines": [],
+  "teamIds": [
+    "sri-lanka-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Kandy, Sri Lanka",
+  "status": "retired",
+  "role": "Off-spin bowler",
+  "bio": "Muttiah Muralitharan took 800 Test wickets and 534 ODI wickets, the most in both formats at his retirement.",
+  "playingStyle": null,
+  "achievements": [
+    "Most Test wickets: 800",
+    "Most ODI wickets: 534 (at retirement)",
+    "Part of Sri Lanka's 1996 World Cup squad"
+  ],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 133,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.wickets",
+      "label": "Test wickets",
+      "value": 800,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 350,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.wickets",
+      "label": "ODI wickets",
+      "value": 534,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Muttiah Muralitharan",
+  "sportId": "cricket",
+  "countryId": "sri-lanka",
+  "birthDate": "1972-04-17"
+}

@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "PKL"
+  ],
+  "level": "domestic",
+  "gender": "men",
+  "countryId": "india",
+  "regionLabel": null,
+  "organizer": "Mashal Sports",
+  "format": "Franchise league with playoffs.",
+  "frequency": "Annual",
+  "firstEdition": 2014,
+  "officialSite": "https://www.prokabaddi.com",
+  "description": "India's franchise kabaddi league, first played in 2014.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "Season 1 (2014)",
+      "winner": "Jaipur Pink Panthers",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 2 (2015)",
+      "winner": "U Mumba",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "u-mumba"
+    },
+    {
+      "year": "Season 3 (2016)",
+      "winner": "Patna Pirates",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "patna-pirates"
+    },
+    {
+      "year": "Season 4 (2016)",
+      "winner": "Patna Pirates",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "patna-pirates"
+    },
+    {
+      "year": "Season 5 (2017)",
+      "winner": "Patna Pirates",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "patna-pirates"
+    },
+    {
+      "year": "Season 6 (2018)",
+      "winner": "Bengaluru Bulls",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 7 (2019)",
+      "winner": "Bengal Warriors",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 8 (2021–22)",
+      "winner": "Dabang Delhi KC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 9 (2022)",
+      "winner": "Jaipur Pink Panthers",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 10 (2023–24)",
+      "winner": "Puneri Paltan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Champions listed through Season 10.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Pro Kabaddi League",
+      "url": "https://www.prokabaddi.com"
+    }
+  ],
+  "id": "pro-kabaddi-league",
+  "name": "Pro Kabaddi League",
+  "shortName": "PKL",
+  "sportId": "kabaddi"
+}

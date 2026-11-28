@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Blue Tigers"
+  ],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "The India men's national football team, nicknamed the Blue Tigers, is governed by the AIFF. India qualified for the 1950 World Cup but did not take part.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "indian-super-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "india-football-men",
+  "name": "India (Men's Football)",
+  "shortName": "IND",
+  "sportId": "football",
+  "countryId": "india"
+}

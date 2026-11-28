@@ -1,0 +1,39 @@
+{
+  "id": "wheelchair-tennis",
+  "name": "Wheelchair Tennis",
+  "category": "adaptive",
+  "layout": "tennis",
+  "icon": "Circle",
+  "tagline": "Tennis with a two-bounce rule.",
+  "description": "Wheelchair tennis follows standard tennis rules with the ball allowed two bounces, and is part of the Grand Slams.",
+  "rules": [
+    "The ball may bounce twice.",
+    "Standard court and scoring apply.",
+    "Quad and open divisions exist.",
+    "Doubles are played."
+  ],
+  "format": "Knockout draws.",
+  "governingBody": {
+    "name": "ITF",
+    "url": "https://www.itftennis.com"
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "wheelchair-tennis"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.itftennis.com"
+    }
+  ],
+  "lastVerified": null
+}

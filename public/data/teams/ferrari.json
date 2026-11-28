@@ -1,0 +1,43 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Maranello",
+  "founded": 1929,
+  "venueId": null,
+  "description": "Ferrari is the only team to have competed in every Formula 1 World Championship season since 1950.",
+  "honours": [
+    {
+      "title": "Constructors' Championship",
+      "years": [],
+      "count": 16,
+      "note": "Count through 2008."
+    },
+    {
+      "title": "Drivers' Championship",
+      "years": [],
+      "count": 15,
+      "note": "Count through 2008."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "formula-1-world-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Formula 1",
+      "url": "https://www.formula1.com"
+    }
+  ],
+  "id": "ferrari",
+  "name": "Scuderia Ferrari",
+  "shortName": "FER",
+  "sportId": "formula-1",
+  "countryId": "italy"
+}

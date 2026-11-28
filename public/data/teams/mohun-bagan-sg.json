@@ -1,0 +1,36 @@
+{
+  "aliases": [
+    "Mohun Bagan",
+    "ATK Mohun Bagan"
+  ],
+  "kind": "club",
+  "gender": "men",
+  "city": "Kolkata",
+  "founded": 1889,
+  "venueId": "salt-lake-stadium",
+  "description": "Mohun Bagan, founded in 1889, is among Asia's oldest football clubs. In 1911 it became the first Indian club to win the IFA Shield.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "indian-super-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Indian Super League",
+      "url": "https://www.indiansuperleague.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "id": "mohun-bagan-sg",
+  "name": "Mohun Bagan Super Giant",
+  "shortName": "MBSG",
+  "sportId": "football",
+  "countryId": "india"
+}

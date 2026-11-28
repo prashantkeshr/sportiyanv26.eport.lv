@@ -1,0 +1,39 @@
+{
+  "id": "rowing",
+  "name": "Rowing",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Waves",
+  "tagline": "Boats, rhythm and relentless power.",
+  "description": "Rowing is contested over a 2,000 m course in sculls (two oars each) and sweep boats (one oar each).",
+  "rules": [
+    "Boats race to the line over 2,000 m.",
+    "Heats feed repechage, semi-finals and finals.",
+    "Crews may include a coxswain.",
+    "Lightweight events exist in some championships."
+  ],
+  "format": "Heats and finals.",
+  "governingBody": {
+    "name": "World Rowing",
+    "url": "https://worldrowing.com"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "rowing"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://worldrowing.com"
+    }
+  ],
+  "lastVerified": null
+}

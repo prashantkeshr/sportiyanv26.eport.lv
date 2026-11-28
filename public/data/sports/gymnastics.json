@@ -1,0 +1,39 @@
+{
+  "id": "gymnastics",
+  "name": "Gymnastics",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Medal",
+  "tagline": "Artistic, rhythmic and trampoline disciplines.",
+  "description": "Gymnastics encompasses artistic, rhythmic, trampoline, acrobatic and aerobic disciplines. Artistic gymnastics events include vault, floor, beam and bars.",
+  "rules": [
+    "Scores combine difficulty and execution.",
+    "Apparatus events are judged by panels.",
+    "All-around titles sum scores across apparatus.",
+    "Penalties apply for deviations."
+  ],
+  "format": "Qualification, finals and team events.",
+  "governingBody": {
+    "name": "International Gymnastics Federation (FIG)",
+    "url": "https://www.gymnastics.sport"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "gymnastics"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.gymnastics.sport"
+    }
+  ],
+  "lastVerified": null
+}

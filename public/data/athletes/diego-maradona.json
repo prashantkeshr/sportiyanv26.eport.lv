@@ -1,0 +1,51 @@
+{
+  "id": "diego-maradona",
+  "aliases": [
+    "Maradona"
+  ],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "legend",
+  "role": "Attacking midfielder / forward",
+  "bio": "Diego Maradona captained Argentina to the 1986 FIFA World Cup, winning the Golden Ball. He died on 25 November 2020.",
+  "playingStyle": null,
+  "achievements": [
+    "1986 FIFA World Cup winner and Golden Ball"
+  ],
+  "statistics": [
+    {
+      "id": "wc.appearances",
+      "label": "World Cup appearances",
+      "value": 21,
+      "scope": "FIFA World Cup",
+      "asOf": "Career total"
+    },
+    {
+      "id": "wc.goals",
+      "label": "World Cup goals",
+      "value": 8,
+      "scope": "FIFA World Cup",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Diego Maradona",
+  "sportId": "football",
+  "countryId": "argentina",
+  "birthDate": "1960-10-30"
+}

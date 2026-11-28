@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "kind": "franchise",
+  "gender": "men",
+  "city": "Mumbai",
+  "founded": 2014,
+  "venueId": null,
+  "description": "U Mumba are a Pro Kabaddi League franchise from Mumbai.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "pro-kabaddi-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Pro Kabaddi League",
+      "url": "https://www.prokabaddi.com"
+    }
+  ],
+  "id": "u-mumba",
+  "name": "U Mumba",
+  "shortName": "UMU",
+  "sportId": "kabaddi",
+  "countryId": "india"
+}

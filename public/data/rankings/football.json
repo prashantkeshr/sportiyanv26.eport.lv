@@ -1,0 +1,181 @@
+[
+  {
+    "id": "fifa-mens-world",
+    "sportId": "football",
+    "governingBody": "FIFA",
+    "rankingType": "Men's World Ranking",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Argentina",
+        "teamId": "argentina",
+        "points": 1890.68,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "France",
+        "teamId": "france",
+        "points": 1856.67,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 1818.09,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Spain",
+        "teamId": "spain",
+        "points": 1816.76,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Brazil",
+        "teamId": "brazil",
+        "points": 1812.56,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Portugal",
+        "teamId": "portugal",
+        "points": 1796.08,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Netherlands",
+        "teamId": "netherlands",
+        "points": 1795.86,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Belgium",
+        "teamId": null,
+        "points": 1783.49,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Italy",
+        "teamId": "italy",
+        "points": 1769.71,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Germany",
+        "teamId": "germany",
+        "points": 1753.9,
+        "change": 0
+      },
+      {
+        "rank": 67,
+        "label": "India",
+        "teamId": "india",
+        "points": 1215.98,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "fifa-womens-world",
+    "sportId": "football",
+    "governingBody": "FIFA",
+    "rankingType": "Women's World Ranking",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Spain",
+        "teamId": "spain",
+        "points": 2104.67,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "USA",
+        "teamId": "united-states",
+        "points": 2074.99,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 2057.43,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Germany",
+        "teamId": "germany",
+        "points": 2043.21,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "France",
+        "teamId": "france",
+        "points": 2039.55,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 2024.11,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Canada",
+        "teamId": "canada",
+        "points": 2016.8,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Netherlands",
+        "teamId": "netherlands",
+        "points": 2008.45,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Sweden",
+        "teamId": null,
+        "points": 2003.9,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Japan",
+        "teamId": "japan",
+        "points": 1996.32,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

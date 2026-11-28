@@ -1,0 +1,20 @@
+{
+  "id": "mexico",
+  "name": "Mexico",
+  "code": "MEX",
+  "region": "North America",
+  "hue": 140,
+  "sportsOverview": "Mexico has hosted two men's World Cups (1970, 1986) co-hosted the 2026 World Cup with Canada and the USA, and is known for boxing and football.",
+  "associations": [],
+  "majorSportIds": [
+    "football",
+    "boxing"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

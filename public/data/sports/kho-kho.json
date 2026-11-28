@@ -1,0 +1,38 @@
+{
+  "id": "kho-kho",
+  "name": "Kho-Kho",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Users",
+  "tagline": "A tag game of chasers and runners.",
+  "description": "Kho-kho is a traditional Indian tag sport in which chasers pursue runners across a rectangular field. Ultimate Kho Kho and national championships have raised its profile.",
+  "rules": [
+    "A chasing team tries to tag runners within a time limit.",
+    "Chasers sit in alternating directions and must obey rules about turns.",
+    "Matches consist of two turns each of chasing and defending.",
+    "Points are awarded per dismissal."
+  ],
+  "format": "Turn-based innings.",
+  "governingBody": {
+    "name": "Kho Kho Federation of India",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "kho-kho"
+  ],
+  "hue": 38,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

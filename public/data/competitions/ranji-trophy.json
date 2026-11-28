@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "level": "domestic",
+  "gender": "men",
+  "countryId": "india",
+  "regionLabel": null,
+  "organizer": "BCCI",
+  "format": "First-class (multi-day) competition between state and regional teams.",
+  "frequency": "Annual",
+  "firstEdition": 1934,
+  "officialSite": "https://www.bcci.tv",
+  "description": "India's premier domestic first-class cricket championship, first played in the 1934–35 season.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BCCI",
+      "url": "https://www.bcci.tv"
+    }
+  ],
+  "id": "ranji-trophy",
+  "name": "Ranji Trophy",
+  "sportId": "cricket"
+}

@@ -1,0 +1,57 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "India men have won eight Olympic gold medals in field hockey, including six in a row from 1928 to 1956, and bronze medals at Tokyo 2020 and Paris 2024.",
+  "honours": [
+    {
+      "title": "Olympic gold medal",
+      "years": [
+        1928,
+        1932,
+        1936,
+        1948,
+        1952,
+        1956,
+        1964,
+        1980
+      ],
+      "count": 8
+    },
+    {
+      "title": "FIH Hockey World Cup",
+      "years": [
+        1975
+      ],
+      "count": 1
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "fih-hockey-world-cup",
+    "olympic-games"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIH",
+      "url": "https://www.fih.hockey"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    }
+  ],
+  "id": "india-hockey-men",
+  "name": "India (Men's Hockey)",
+  "shortName": "IND",
+  "sportId": "field-hockey",
+  "countryId": "india"
+}

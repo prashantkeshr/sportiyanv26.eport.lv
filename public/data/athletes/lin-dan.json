@@ -1,0 +1,46 @@
+{
+  "id": "lin-dan",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Longyan, China",
+  "status": "retired",
+  "role": "Singles",
+  "bio": "Lin Dan won Olympic singles gold in 2008 and 2012 and five world championship titles.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold in 2008 and 2012"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BWF",
+      "url": "https://bwfbadminton.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Lin Dan",
+  "sportId": "badminton",
+  "countryId": "china",
+  "birthDate": "1983-10-14"
+}

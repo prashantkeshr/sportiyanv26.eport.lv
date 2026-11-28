@@ -1,0 +1,88 @@
+[
+  {
+    "id": "wa-mens-100m-alltime",
+    "sportId": "athletics",
+    "governingBody": "World Athletics",
+    "rankingType": "Men's 100m All-Time",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Usain Bolt (JAM) – 9.58s, Berlin 2009",
+        "teamId": null,
+        "points": 9.58,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Tyson Gay (USA) – 9.69s, Shanghai 2009",
+        "teamId": null,
+        "points": 9.69,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Yohan Blake (JAM) – 9.69s, Lausanne 2012",
+        "teamId": null,
+        "points": 9.69,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Asafa Powell (JAM) – 9.72s, Lausanne 2008",
+        "teamId": null,
+        "points": 9.72,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Nesta Carter (JAM) – 9.78s, Rieti 2010",
+        "teamId": null,
+        "points": 9.78,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Mo Greene (USA) – 9.79s, Athens 1999",
+        "teamId": null,
+        "points": 9.79,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Steve Mullings (JAM) – 9.80s, Eugene 2011",
+        "teamId": null,
+        "points": 9.8,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Trayvon Bromell (USA) – 9.80s, Eugene 2021",
+        "teamId": null,
+        "points": 9.8,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Noah Lyles (USA) – 9.79s, Paris 2024",
+        "teamId": null,
+        "points": 9.79,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Kishane Thompson (JAM) – 9.79s, Paris 2024",
+        "teamId": null,
+        "points": 9.79,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

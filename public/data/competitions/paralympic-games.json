@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "Paralympics"
+  ],
+  "level": "multisport",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "International Paralympic Committee",
+  "format": "A multi-sport event for athletes with impairments, with classification determining fair competition.",
+  "frequency": "Every four years",
+  "firstEdition": 1960,
+  "officialSite": "https://www.paralympic.org",
+  "description": "The Paralympic Games are the leading international multi-sport event for athletes with impairments, first held in Rome in 1960.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": "paralympic-games",
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "International Paralympic Committee",
+      "url": "https://www.paralympic.org"
+    }
+  ],
+  "id": "paralympic-games",
+  "name": "Paralympic Games",
+  "shortName": "Paralympics",
+  "sportId": null
+}

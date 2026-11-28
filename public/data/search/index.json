@@ -1,0 +1,2386 @@
+[
+  {
+    "id": "cricket",
+    "type": "sport",
+    "label": "Cricket",
+    "tags": [
+      "cric",
+      "test cricket",
+      "t20",
+      "odi",
+      "cricket"
+    ],
+    "route": "/sports/cricket"
+  },
+  {
+    "id": "football",
+    "type": "sport",
+    "label": "Football",
+    "tags": [
+      "soccer",
+      "association football",
+      "football"
+    ],
+    "route": "/sports/football"
+  },
+  {
+    "id": "basketball",
+    "type": "sport",
+    "label": "Basketball",
+    "tags": [
+      "hoops",
+      "nba",
+      "basketball"
+    ],
+    "route": "/sports/basketball"
+  },
+  {
+    "id": "tennis",
+    "type": "sport",
+    "label": "Tennis",
+    "tags": [
+      "lawn tennis",
+      "tennis"
+    ],
+    "route": "/sports/tennis"
+  },
+  {
+    "id": "badminton",
+    "type": "sport",
+    "label": "Badminton",
+    "tags": [
+      "shuttle",
+      "badminton"
+    ],
+    "route": "/sports/badminton"
+  },
+  {
+    "id": "field-hockey",
+    "type": "sport",
+    "label": "Hockey (Field)",
+    "tags": [
+      "hockey",
+      "field hockey",
+      "hockey-field"
+    ],
+    "route": "/sports/field-hockey"
+  },
+  {
+    "id": "ice-hockey",
+    "type": "sport",
+    "label": "Hockey (Ice)",
+    "tags": [
+      "nhl",
+      "hockey-ice"
+    ],
+    "route": "/sports/ice-hockey"
+  },
+  {
+    "id": "volleyball",
+    "type": "sport",
+    "label": "Volleyball",
+    "tags": [
+      "beach volleyball",
+      "volleyball"
+    ],
+    "route": "/sports/volleyball"
+  },
+  {
+    "id": "rugby",
+    "type": "sport",
+    "label": "Rugby",
+    "tags": [
+      "rugby union",
+      "rugby league",
+      "sevens",
+      "rugby"
+    ],
+    "route": "/sports/rugby"
+  },
+  {
+    "id": "baseball",
+    "type": "sport",
+    "label": "Baseball",
+    "tags": [
+      "mlb",
+      "baseball"
+    ],
+    "route": "/sports/baseball"
+  },
+  {
+    "id": "softball",
+    "type": "sport",
+    "label": "Softball",
+    "tags": [
+      "softball"
+    ],
+    "route": "/sports/softball"
+  },
+  {
+    "id": "golf",
+    "type": "sport",
+    "label": "Golf",
+    "tags": [
+      "pga",
+      "golf"
+    ],
+    "route": "/sports/golf"
+  },
+  {
+    "id": "table-tennis",
+    "type": "sport",
+    "label": "Table Tennis",
+    "tags": [
+      "ping pong",
+      "tt",
+      "table-tennis"
+    ],
+    "route": "/sports/table-tennis"
+  },
+  {
+    "id": "handball",
+    "type": "sport",
+    "label": "Handball",
+    "tags": [
+      "handball"
+    ],
+    "route": "/sports/handball"
+  },
+  {
+    "id": "formula-1",
+    "type": "sport",
+    "label": "Formula 1",
+    "tags": [
+      "f1",
+      "grand prix",
+      "formula one",
+      "formula-1"
+    ],
+    "route": "/sports/formula-1"
+  },
+  {
+    "id": "motogp",
+    "type": "sport",
+    "label": "MotoGP",
+    "tags": [
+      "moto gp",
+      "motogp"
+    ],
+    "route": "/sports/motogp"
+  },
+  {
+    "id": "rally",
+    "type": "sport",
+    "label": "Rally",
+    "tags": [
+      "wrc",
+      "rally"
+    ],
+    "route": "/sports/rally"
+  },
+  {
+    "id": "endurance-racing",
+    "type": "sport",
+    "label": "Endurance Racing",
+    "tags": [
+      "le mans",
+      "wec",
+      "endurance-racing"
+    ],
+    "route": "/sports/endurance-racing"
+  },
+  {
+    "id": "nascar",
+    "type": "sport",
+    "label": "NASCAR",
+    "tags": [
+      "nascar"
+    ],
+    "route": "/sports/nascar"
+  },
+  {
+    "id": "boxing",
+    "type": "sport",
+    "label": "Boxing",
+    "tags": [
+      "boxing"
+    ],
+    "route": "/sports/boxing"
+  },
+  {
+    "id": "mma",
+    "type": "sport",
+    "label": "Mixed Martial Arts",
+    "tags": [
+      "ufc",
+      "cage fighting",
+      "mixed-martial-arts"
+    ],
+    "route": "/sports/mma"
+  },
+  {
+    "id": "wrestling",
+    "type": "sport",
+    "label": "Wrestling",
+    "tags": [
+      "kushti",
+      "wrestling"
+    ],
+    "route": "/sports/wrestling"
+  },
+  {
+    "id": "judo",
+    "type": "sport",
+    "label": "Judo",
+    "tags": [
+      "judo"
+    ],
+    "route": "/sports/judo"
+  },
+  {
+    "id": "taekwondo",
+    "type": "sport",
+    "label": "Taekwondo",
+    "tags": [
+      "taekwondo"
+    ],
+    "route": "/sports/taekwondo"
+  },
+  {
+    "id": "karate",
+    "type": "sport",
+    "label": "Karate",
+    "tags": [
+      "karate"
+    ],
+    "route": "/sports/karate"
+  },
+  {
+    "id": "fencing",
+    "type": "sport",
+    "label": "Fencing",
+    "tags": [
+      "fencing"
+    ],
+    "route": "/sports/fencing"
+  },
+  {
+    "id": "athletics",
+    "type": "sport",
+    "label": "Athletics",
+    "tags": [
+      "track and field",
+      "track & field",
+      "athletics"
+    ],
+    "route": "/sports/athletics"
+  },
+  {
+    "id": "marathon",
+    "type": "sport",
+    "label": "Marathon",
+    "tags": [
+      "42k",
+      "marathon"
+    ],
+    "route": "/sports/marathon"
+  },
+  {
+    "id": "swimming",
+    "type": "sport",
+    "label": "Swimming",
+    "tags": [
+      "swimming"
+    ],
+    "route": "/sports/swimming"
+  },
+  {
+    "id": "gymnastics",
+    "type": "sport",
+    "label": "Gymnastics",
+    "tags": [
+      "gymnastics"
+    ],
+    "route": "/sports/gymnastics"
+  },
+  {
+    "id": "weightlifting",
+    "type": "sport",
+    "label": "Weightlifting",
+    "tags": [
+      "weightlifting"
+    ],
+    "route": "/sports/weightlifting"
+  },
+  {
+    "id": "cycling",
+    "type": "sport",
+    "label": "Cycling",
+    "tags": [
+      "cycling"
+    ],
+    "route": "/sports/cycling"
+  },
+  {
+    "id": "triathlon",
+    "type": "sport",
+    "label": "Triathlon",
+    "tags": [
+      "triathlon"
+    ],
+    "route": "/sports/triathlon"
+  },
+  {
+    "id": "rowing",
+    "type": "sport",
+    "label": "Rowing",
+    "tags": [
+      "rowing"
+    ],
+    "route": "/sports/rowing"
+  },
+  {
+    "id": "archery",
+    "type": "sport",
+    "label": "Archery",
+    "tags": [
+      "archery"
+    ],
+    "route": "/sports/archery"
+  },
+  {
+    "id": "shooting",
+    "type": "sport",
+    "label": "Shooting",
+    "tags": [
+      "shooting"
+    ],
+    "route": "/sports/shooting"
+  },
+  {
+    "id": "diving",
+    "type": "sport",
+    "label": "Diving",
+    "tags": [
+      "diving"
+    ],
+    "route": "/sports/diving"
+  },
+  {
+    "id": "equestrian",
+    "type": "sport",
+    "label": "Equestrian",
+    "tags": [
+      "equestrian"
+    ],
+    "route": "/sports/equestrian"
+  },
+  {
+    "id": "sailing",
+    "type": "sport",
+    "label": "Sailing",
+    "tags": [
+      "sailing"
+    ],
+    "route": "/sports/sailing"
+  },
+  {
+    "id": "skateboarding",
+    "type": "sport",
+    "label": "Skateboarding",
+    "tags": [
+      "skateboarding"
+    ],
+    "route": "/sports/skateboarding"
+  },
+  {
+    "id": "surfing",
+    "type": "sport",
+    "label": "Surfing",
+    "tags": [
+      "surfing"
+    ],
+    "route": "/sports/surfing"
+  },
+  {
+    "id": "skiing",
+    "type": "sport",
+    "label": "Skiing",
+    "tags": [
+      "skiing"
+    ],
+    "route": "/sports/skiing"
+  },
+  {
+    "id": "snowboarding",
+    "type": "sport",
+    "label": "Snowboarding",
+    "tags": [
+      "snowboarding"
+    ],
+    "route": "/sports/snowboarding"
+  },
+  {
+    "id": "figure-skating",
+    "type": "sport",
+    "label": "Figure Skating",
+    "tags": [
+      "figure-skating"
+    ],
+    "route": "/sports/figure-skating"
+  },
+  {
+    "id": "kabaddi",
+    "type": "sport",
+    "label": "Kabaddi",
+    "tags": [
+      "pro kabaddi",
+      "kabaddi"
+    ],
+    "route": "/sports/kabaddi"
+  },
+  {
+    "id": "kho-kho",
+    "type": "sport",
+    "label": "Kho-Kho",
+    "tags": [
+      "kho-kho"
+    ],
+    "route": "/sports/kho-kho"
+  },
+  {
+    "id": "esports",
+    "type": "sport",
+    "label": "Esports",
+    "tags": [
+      "gaming",
+      "esports"
+    ],
+    "route": "/sports/esports"
+  },
+  {
+    "id": "chess",
+    "type": "sport",
+    "label": "Chess",
+    "tags": [
+      "shatranj",
+      "chess"
+    ],
+    "route": "/sports/chess"
+  },
+  {
+    "id": "sepak-takraw",
+    "type": "sport",
+    "label": "Sepak Takraw",
+    "tags": [
+      "sepak-takraw"
+    ],
+    "route": "/sports/sepak-takraw"
+  },
+  {
+    "id": "mallakhamb",
+    "type": "sport",
+    "label": "Mallakhamb",
+    "tags": [
+      "mallakhamb"
+    ],
+    "route": "/sports/mallakhamb"
+  },
+  {
+    "id": "carrom",
+    "type": "sport",
+    "label": "Carrom",
+    "tags": [
+      "carrom"
+    ],
+    "route": "/sports/carrom"
+  },
+  {
+    "id": "para-athletics",
+    "type": "sport",
+    "label": "Para Athletics",
+    "tags": [
+      "para-athletics"
+    ],
+    "route": "/sports/para-athletics"
+  },
+  {
+    "id": "para-swimming",
+    "type": "sport",
+    "label": "Para Swimming",
+    "tags": [
+      "para-swimming"
+    ],
+    "route": "/sports/para-swimming"
+  },
+  {
+    "id": "wheelchair-basketball",
+    "type": "sport",
+    "label": "Wheelchair Basketball",
+    "tags": [
+      "wheelchair-basketball"
+    ],
+    "route": "/sports/wheelchair-basketball"
+  },
+  {
+    "id": "wheelchair-tennis",
+    "type": "sport",
+    "label": "Wheelchair Tennis",
+    "tags": [
+      "wheelchair-tennis"
+    ],
+    "route": "/sports/wheelchair-tennis"
+  },
+  {
+    "id": "goalball",
+    "type": "sport",
+    "label": "Goalball",
+    "tags": [
+      "goalball"
+    ],
+    "route": "/sports/goalball"
+  },
+  {
+    "id": "boccia",
+    "type": "sport",
+    "label": "Boccia",
+    "tags": [
+      "boccia"
+    ],
+    "route": "/sports/boccia"
+  },
+  {
+    "id": "sitting-volleyball",
+    "type": "sport",
+    "label": "Sitting Volleyball",
+    "tags": [
+      "sitting-volleyball"
+    ],
+    "route": "/sports/sitting-volleyball"
+  },
+  {
+    "id": "para-badminton",
+    "type": "sport",
+    "label": "Para Badminton",
+    "tags": [
+      "para-badminton"
+    ],
+    "route": "/sports/para-badminton"
+  },
+  {
+    "id": "para-powerlifting",
+    "type": "sport",
+    "label": "Para Powerlifting",
+    "tags": [
+      "para-powerlifting"
+    ],
+    "route": "/sports/para-powerlifting"
+  },
+  {
+    "id": "india",
+    "type": "country",
+    "label": "India",
+    "tags": [
+      "IND"
+    ],
+    "route": "/countries/india"
+  },
+  {
+    "id": "united-states",
+    "type": "country",
+    "label": "United States",
+    "tags": [
+      "USA"
+    ],
+    "route": "/countries/united-states"
+  },
+  {
+    "id": "england",
+    "type": "country",
+    "label": "England",
+    "tags": [
+      "ENG"
+    ],
+    "route": "/countries/england"
+  },
+  {
+    "id": "united-kingdom",
+    "type": "country",
+    "label": "Great Britain & Northern Ireland",
+    "tags": [
+      "GBR"
+    ],
+    "route": "/countries/united-kingdom"
+  },
+  {
+    "id": "australia",
+    "type": "country",
+    "label": "Australia",
+    "tags": [
+      "AUS"
+    ],
+    "route": "/countries/australia"
+  },
+  {
+    "id": "argentina",
+    "type": "country",
+    "label": "Argentina",
+    "tags": [
+      "ARG"
+    ],
+    "route": "/countries/argentina"
+  },
+  {
+    "id": "france",
+    "type": "country",
+    "label": "France",
+    "tags": [
+      "FRA"
+    ],
+    "route": "/countries/france"
+  },
+  {
+    "id": "brazil",
+    "type": "country",
+    "label": "Brazil",
+    "tags": [
+      "BRA"
+    ],
+    "route": "/countries/brazil"
+  },
+  {
+    "id": "germany",
+    "type": "country",
+    "label": "Germany",
+    "tags": [
+      "GER"
+    ],
+    "route": "/countries/germany"
+  },
+  {
+    "id": "spain",
+    "type": "country",
+    "label": "Spain",
+    "tags": [
+      "ESP"
+    ],
+    "route": "/countries/spain"
+  },
+  {
+    "id": "italy",
+    "type": "country",
+    "label": "Italy",
+    "tags": [
+      "ITA"
+    ],
+    "route": "/countries/italy"
+  },
+  {
+    "id": "jamaica",
+    "type": "country",
+    "label": "Jamaica",
+    "tags": [
+      "JAM"
+    ],
+    "route": "/countries/jamaica"
+  },
+  {
+    "id": "kenya",
+    "type": "country",
+    "label": "Kenya",
+    "tags": [
+      "KEN"
+    ],
+    "route": "/countries/kenya"
+  },
+  {
+    "id": "ethiopia",
+    "type": "country",
+    "label": "Ethiopia",
+    "tags": [
+      "ETH"
+    ],
+    "route": "/countries/ethiopia"
+  },
+  {
+    "id": "japan",
+    "type": "country",
+    "label": "Japan",
+    "tags": [
+      "JPN"
+    ],
+    "route": "/countries/japan"
+  },
+  {
+    "id": "china",
+    "type": "country",
+    "label": "China",
+    "tags": [
+      "CHN"
+    ],
+    "route": "/countries/china"
+  },
+  {
+    "id": "south-africa",
+    "type": "country",
+    "label": "South Africa",
+    "tags": [
+      "RSA"
+    ],
+    "route": "/countries/south-africa"
+  },
+  {
+    "id": "new-zealand",
+    "type": "country",
+    "label": "New Zealand",
+    "tags": [
+      "NZL"
+    ],
+    "route": "/countries/new-zealand"
+  },
+  {
+    "id": "pakistan",
+    "type": "country",
+    "label": "Pakistan",
+    "tags": [
+      "PAK"
+    ],
+    "route": "/countries/pakistan"
+  },
+  {
+    "id": "sri-lanka",
+    "type": "country",
+    "label": "Sri Lanka",
+    "tags": [
+      "SRI"
+    ],
+    "route": "/countries/sri-lanka"
+  },
+  {
+    "id": "bangladesh",
+    "type": "country",
+    "label": "Bangladesh",
+    "tags": [
+      "BAN"
+    ],
+    "route": "/countries/bangladesh"
+  },
+  {
+    "id": "west-indies",
+    "type": "country",
+    "label": "West Indies",
+    "tags": [
+      "WIN"
+    ],
+    "route": "/countries/west-indies"
+  },
+  {
+    "id": "netherlands",
+    "type": "country",
+    "label": "Netherlands",
+    "tags": [
+      "NED"
+    ],
+    "route": "/countries/netherlands"
+  },
+  {
+    "id": "portugal",
+    "type": "country",
+    "label": "Portugal",
+    "tags": [
+      "POR"
+    ],
+    "route": "/countries/portugal"
+  },
+  {
+    "id": "norway",
+    "type": "country",
+    "label": "Norway",
+    "tags": [
+      "NOR"
+    ],
+    "route": "/countries/norway"
+  },
+  {
+    "id": "canada",
+    "type": "country",
+    "label": "Canada",
+    "tags": [
+      "CAN"
+    ],
+    "route": "/countries/canada"
+  },
+  {
+    "id": "croatia",
+    "type": "country",
+    "label": "Croatia",
+    "tags": [
+      "CRO"
+    ],
+    "route": "/countries/croatia"
+  },
+  {
+    "id": "morocco",
+    "type": "country",
+    "label": "Morocco",
+    "tags": [
+      "MAR"
+    ],
+    "route": "/countries/morocco"
+  },
+  {
+    "id": "qatar",
+    "type": "country",
+    "label": "Qatar",
+    "tags": [
+      "QAT"
+    ],
+    "route": "/countries/qatar"
+  },
+  {
+    "id": "serbia",
+    "type": "country",
+    "label": "Serbia",
+    "tags": [
+      "SRB"
+    ],
+    "route": "/countries/serbia"
+  },
+  {
+    "id": "denmark",
+    "type": "country",
+    "label": "Denmark",
+    "tags": [
+      "DEN"
+    ],
+    "route": "/countries/denmark"
+  },
+  {
+    "id": "indonesia",
+    "type": "country",
+    "label": "Indonesia",
+    "tags": [
+      "INA"
+    ],
+    "route": "/countries/indonesia"
+  },
+  {
+    "id": "switzerland",
+    "type": "country",
+    "label": "Switzerland",
+    "tags": [
+      "SUI"
+    ],
+    "route": "/countries/switzerland"
+  },
+  {
+    "id": "south-korea",
+    "type": "country",
+    "label": "South Korea",
+    "tags": [
+      "KOR"
+    ],
+    "route": "/countries/south-korea"
+  },
+  {
+    "id": "uruguay",
+    "type": "country",
+    "label": "Uruguay",
+    "tags": [
+      "URU"
+    ],
+    "route": "/countries/uruguay"
+  },
+  {
+    "id": "hungary",
+    "type": "country",
+    "label": "Hungary",
+    "tags": [
+      "HUN"
+    ],
+    "route": "/countries/hungary"
+  },
+  {
+    "id": "mexico",
+    "type": "country",
+    "label": "Mexico",
+    "tags": [
+      "MEX"
+    ],
+    "route": "/countries/mexico"
+  },
+  {
+    "id": "sachin-tendulkar",
+    "type": "athlete",
+    "label": "Sachin Tendulkar",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/sachin-tendulkar"
+  },
+  {
+    "id": "ricky-ponting",
+    "type": "athlete",
+    "label": "Ricky Ponting",
+    "tags": [
+      "cricket",
+      "australia"
+    ],
+    "route": "/athletes/ricky-ponting"
+  },
+  {
+    "id": "brian-lara",
+    "type": "athlete",
+    "label": "Brian Lara",
+    "tags": [
+      "cricket",
+      "west-indies"
+    ],
+    "route": "/athletes/brian-lara"
+  },
+  {
+    "id": "jacques-kallis",
+    "type": "athlete",
+    "label": "Jacques Kallis",
+    "tags": [
+      "cricket",
+      "south-africa"
+    ],
+    "route": "/athletes/jacques-kallis"
+  },
+  {
+    "id": "rahul-dravid",
+    "type": "athlete",
+    "label": "Rahul Dravid",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/rahul-dravid"
+  },
+  {
+    "id": "sunil-gavaskar",
+    "type": "athlete",
+    "label": "Sunil Gavaskar",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/sunil-gavaskar"
+  },
+  {
+    "id": "kapil-dev",
+    "type": "athlete",
+    "label": "Kapil Dev",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/kapil-dev"
+  },
+  {
+    "id": "muttiah-muralitharan",
+    "type": "athlete",
+    "label": "Muttiah Muralitharan",
+    "tags": [
+      "cricket",
+      "sri-lanka"
+    ],
+    "route": "/athletes/muttiah-muralitharan"
+  },
+  {
+    "id": "shane-warne",
+    "type": "athlete",
+    "label": "Shane Warne",
+    "tags": [
+      "cricket",
+      "australia"
+    ],
+    "route": "/athletes/shane-warne"
+  },
+  {
+    "id": "virat-kohli",
+    "type": "athlete",
+    "label": "Virat Kohli",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/virat-kohli"
+  },
+  {
+    "id": "rohit-sharma",
+    "type": "athlete",
+    "label": "Rohit Sharma",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/rohit-sharma"
+  },
+  {
+    "id": "ms-dhoni",
+    "type": "athlete",
+    "label": "MS Dhoni",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/ms-dhoni"
+  },
+  {
+    "id": "jasprit-bumrah",
+    "type": "athlete",
+    "label": "Jasprit Bumrah",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/jasprit-bumrah"
+  },
+  {
+    "id": "mithali-raj",
+    "type": "athlete",
+    "label": "Mithali Raj",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/mithali-raj"
+  },
+  {
+    "id": "smriti-mandhana",
+    "type": "athlete",
+    "label": "Smriti Mandhana",
+    "tags": [
+      "cricket",
+      "india"
+    ],
+    "route": "/athletes/smriti-mandhana"
+  },
+  {
+    "id": "lionel-messi",
+    "type": "athlete",
+    "label": "Lionel Messi",
+    "tags": [
+      "football",
+      "argentina"
+    ],
+    "route": "/athletes/lionel-messi"
+  },
+  {
+    "id": "cristiano-ronaldo",
+    "type": "athlete",
+    "label": "Cristiano Ronaldo",
+    "tags": [
+      "football",
+      "portugal"
+    ],
+    "route": "/athletes/cristiano-ronaldo"
+  },
+  {
+    "id": "pele",
+    "type": "athlete",
+    "label": "Pelé",
+    "tags": [
+      "football",
+      "brazil"
+    ],
+    "route": "/athletes/pele"
+  },
+  {
+    "id": "diego-maradona",
+    "type": "athlete",
+    "label": "Diego Maradona",
+    "tags": [
+      "football",
+      "argentina"
+    ],
+    "route": "/athletes/diego-maradona"
+  },
+  {
+    "id": "miroslav-klose",
+    "type": "athlete",
+    "label": "Miroslav Klose",
+    "tags": [
+      "football",
+      "germany"
+    ],
+    "route": "/athletes/miroslav-klose"
+  },
+  {
+    "id": "kylian-mbappe",
+    "type": "athlete",
+    "label": "Kylian Mbappé",
+    "tags": [
+      "football",
+      "france"
+    ],
+    "route": "/athletes/kylian-mbappe"
+  },
+  {
+    "id": "sunil-chhetri",
+    "type": "athlete",
+    "label": "Sunil Chhetri",
+    "tags": [
+      "football",
+      "india"
+    ],
+    "route": "/athletes/sunil-chhetri"
+  },
+  {
+    "id": "alexia-putellas",
+    "type": "athlete",
+    "label": "Alexia Putellas",
+    "tags": [
+      "football",
+      "spain"
+    ],
+    "route": "/athletes/alexia-putellas"
+  },
+  {
+    "id": "roger-federer",
+    "type": "athlete",
+    "label": "Roger Federer",
+    "tags": [
+      "tennis",
+      "switzerland"
+    ],
+    "route": "/athletes/roger-federer"
+  },
+  {
+    "id": "rafael-nadal",
+    "type": "athlete",
+    "label": "Rafael Nadal",
+    "tags": [
+      "tennis",
+      "spain"
+    ],
+    "route": "/athletes/rafael-nadal"
+  },
+  {
+    "id": "novak-djokovic",
+    "type": "athlete",
+    "label": "Novak Djokovic",
+    "tags": [
+      "tennis",
+      "serbia"
+    ],
+    "route": "/athletes/novak-djokovic"
+  },
+  {
+    "id": "serena-williams",
+    "type": "athlete",
+    "label": "Serena Williams",
+    "tags": [
+      "tennis",
+      "united-states"
+    ],
+    "route": "/athletes/serena-williams"
+  },
+  {
+    "id": "usain-bolt",
+    "type": "athlete",
+    "label": "Usain Bolt",
+    "tags": [
+      "athletics",
+      "jamaica"
+    ],
+    "route": "/athletes/usain-bolt"
+  },
+  {
+    "id": "neeraj-chopra",
+    "type": "athlete",
+    "label": "Neeraj Chopra",
+    "tags": [
+      "athletics",
+      "india"
+    ],
+    "route": "/athletes/neeraj-chopra"
+  },
+  {
+    "id": "michael-phelps",
+    "type": "athlete",
+    "label": "Michael Phelps",
+    "tags": [
+      "swimming",
+      "united-states"
+    ],
+    "route": "/athletes/michael-phelps"
+  },
+  {
+    "id": "simone-biles",
+    "type": "athlete",
+    "label": "Simone Biles",
+    "tags": [
+      "gymnastics",
+      "united-states"
+    ],
+    "route": "/athletes/simone-biles"
+  },
+  {
+    "id": "mary-kom",
+    "type": "athlete",
+    "label": "Mary Kom",
+    "tags": [
+      "boxing",
+      "india"
+    ],
+    "route": "/athletes/mary-kom"
+  },
+  {
+    "id": "mirabai-chanu",
+    "type": "athlete",
+    "label": "Mirabai Chanu",
+    "tags": [
+      "weightlifting",
+      "india"
+    ],
+    "route": "/athletes/mirabai-chanu"
+  },
+  {
+    "id": "abhinav-bindra",
+    "type": "athlete",
+    "label": "Abhinav Bindra",
+    "tags": [
+      "shooting",
+      "india"
+    ],
+    "route": "/athletes/abhinav-bindra"
+  },
+  {
+    "id": "dhyan-chand",
+    "type": "athlete",
+    "label": "Dhyan Chand",
+    "tags": [
+      "field-hockey",
+      "india"
+    ],
+    "route": "/athletes/dhyan-chand"
+  },
+  {
+    "id": "p-v-sindhu",
+    "type": "athlete",
+    "label": "P. V. Sindhu",
+    "tags": [
+      "badminton",
+      "india"
+    ],
+    "route": "/athletes/p-v-sindhu"
+  },
+  {
+    "id": "viktor-axelsen",
+    "type": "athlete",
+    "label": "Viktor Axelsen",
+    "tags": [
+      "badminton",
+      "denmark"
+    ],
+    "route": "/athletes/viktor-axelsen"
+  },
+  {
+    "id": "carolina-marin",
+    "type": "athlete",
+    "label": "Carolina Marín",
+    "tags": [
+      "badminton",
+      "spain"
+    ],
+    "route": "/athletes/carolina-marin"
+  },
+  {
+    "id": "lin-dan",
+    "type": "athlete",
+    "label": "Lin Dan",
+    "tags": [
+      "badminton",
+      "china"
+    ],
+    "route": "/athletes/lin-dan"
+  },
+  {
+    "id": "michael-jordan",
+    "type": "athlete",
+    "label": "Michael Jordan",
+    "tags": [
+      "basketball",
+      "united-states"
+    ],
+    "route": "/athletes/michael-jordan"
+  },
+  {
+    "id": "lebron-james",
+    "type": "athlete",
+    "label": "LeBron James",
+    "tags": [
+      "basketball",
+      "united-states"
+    ],
+    "route": "/athletes/lebron-james"
+  },
+  {
+    "id": "kareem-abdul-jabbar",
+    "type": "athlete",
+    "label": "Kareem Abdul-Jabbar",
+    "tags": [
+      "basketball",
+      "united-states"
+    ],
+    "route": "/athletes/kareem-abdul-jabbar"
+  },
+  {
+    "id": "wilt-chamberlain",
+    "type": "athlete",
+    "label": "Wilt Chamberlain",
+    "tags": [
+      "basketball",
+      "united-states"
+    ],
+    "route": "/athletes/wilt-chamberlain"
+  },
+  {
+    "id": "lewis-hamilton",
+    "type": "athlete",
+    "label": "Lewis Hamilton",
+    "tags": [
+      "formula-1",
+      "united-kingdom"
+    ],
+    "route": "/athletes/lewis-hamilton"
+  },
+  {
+    "id": "michael-schumacher",
+    "type": "athlete",
+    "label": "Michael Schumacher",
+    "tags": [
+      "formula-1",
+      "germany"
+    ],
+    "route": "/athletes/michael-schumacher"
+  },
+  {
+    "id": "max-verstappen",
+    "type": "athlete",
+    "label": "Max Verstappen",
+    "tags": [
+      "formula-1",
+      "netherlands"
+    ],
+    "route": "/athletes/max-verstappen"
+  },
+  {
+    "id": "magnus-carlsen",
+    "type": "athlete",
+    "label": "Magnus Carlsen",
+    "tags": [
+      "chess",
+      "norway"
+    ],
+    "route": "/athletes/magnus-carlsen"
+  },
+  {
+    "id": "viswanathan-anand",
+    "type": "athlete",
+    "label": "Viswanathan Anand",
+    "tags": [
+      "chess",
+      "india"
+    ],
+    "route": "/athletes/viswanathan-anand"
+  },
+  {
+    "id": "d-gukesh",
+    "type": "athlete",
+    "label": "D. Gukesh",
+    "tags": [
+      "chess",
+      "india"
+    ],
+    "route": "/athletes/d-gukesh"
+  },
+  {
+    "id": "india-cricket-men",
+    "type": "team",
+    "label": "India (Men's Cricket)",
+    "tags": [
+      "IND",
+      "cricket",
+      "india"
+    ],
+    "route": "/teams/india-cricket-men"
+  },
+  {
+    "id": "india-cricket-women",
+    "type": "team",
+    "label": "India (Women's Cricket)",
+    "tags": [
+      "IND-W",
+      "cricket",
+      "india"
+    ],
+    "route": "/teams/india-cricket-women"
+  },
+  {
+    "id": "australia-cricket-men",
+    "type": "team",
+    "label": "Australia (Men's Cricket)",
+    "tags": [
+      "AUS",
+      "cricket",
+      "australia"
+    ],
+    "route": "/teams/australia-cricket-men"
+  },
+  {
+    "id": "australia-cricket-women",
+    "type": "team",
+    "label": "Australia (Women's Cricket)",
+    "tags": [
+      "AUS-W",
+      "cricket",
+      "australia"
+    ],
+    "route": "/teams/australia-cricket-women"
+  },
+  {
+    "id": "england-cricket-men",
+    "type": "team",
+    "label": "England (Men's Cricket)",
+    "tags": [
+      "ENG",
+      "cricket",
+      "england"
+    ],
+    "route": "/teams/england-cricket-men"
+  },
+  {
+    "id": "west-indies-cricket-men",
+    "type": "team",
+    "label": "West Indies (Men's Cricket)",
+    "tags": [
+      "WI",
+      "cricket",
+      "west-indies"
+    ],
+    "route": "/teams/west-indies-cricket-men"
+  },
+  {
+    "id": "pakistan-cricket-men",
+    "type": "team",
+    "label": "Pakistan (Men's Cricket)",
+    "tags": [
+      "PAK",
+      "cricket",
+      "pakistan"
+    ],
+    "route": "/teams/pakistan-cricket-men"
+  },
+  {
+    "id": "sri-lanka-cricket-men",
+    "type": "team",
+    "label": "Sri Lanka (Men's Cricket)",
+    "tags": [
+      "SL",
+      "cricket",
+      "sri-lanka"
+    ],
+    "route": "/teams/sri-lanka-cricket-men"
+  },
+  {
+    "id": "south-africa-cricket-men",
+    "type": "team",
+    "label": "South Africa (Men's Cricket)",
+    "tags": [
+      "RSA",
+      "cricket",
+      "south-africa"
+    ],
+    "route": "/teams/south-africa-cricket-men"
+  },
+  {
+    "id": "new-zealand-cricket-men",
+    "type": "team",
+    "label": "New Zealand (Men's Cricket)",
+    "tags": [
+      "NZ",
+      "cricket",
+      "new-zealand"
+    ],
+    "route": "/teams/new-zealand-cricket-men"
+  },
+  {
+    "id": "mumbai-indians",
+    "type": "team",
+    "label": "Mumbai Indians",
+    "tags": [
+      "MI",
+      "cricket",
+      "india"
+    ],
+    "route": "/teams/mumbai-indians"
+  },
+  {
+    "id": "chennai-super-kings",
+    "type": "team",
+    "label": "Chennai Super Kings",
+    "tags": [
+      "CSK",
+      "cricket",
+      "india"
+    ],
+    "route": "/teams/chennai-super-kings"
+  },
+  {
+    "id": "kolkata-knight-riders",
+    "type": "team",
+    "label": "Kolkata Knight Riders",
+    "tags": [
+      "KKR",
+      "cricket",
+      "india"
+    ],
+    "route": "/teams/kolkata-knight-riders"
+  },
+  {
+    "id": "royal-challengers-bengaluru",
+    "type": "team",
+    "label": "Royal Challengers Bengaluru",
+    "tags": [
+      "RCB",
+      "cricket",
+      "india"
+    ],
+    "route": "/teams/royal-challengers-bengaluru"
+  },
+  {
+    "id": "argentina-football-men",
+    "type": "team",
+    "label": "Argentina (Men's Football)",
+    "tags": [
+      "ARG",
+      "football",
+      "argentina"
+    ],
+    "route": "/teams/argentina-football-men"
+  },
+  {
+    "id": "france-football-men",
+    "type": "team",
+    "label": "France (Men's Football)",
+    "tags": [
+      "FRA",
+      "football",
+      "france"
+    ],
+    "route": "/teams/france-football-men"
+  },
+  {
+    "id": "brazil-football-men",
+    "type": "team",
+    "label": "Brazil (Men's Football)",
+    "tags": [
+      "BRA",
+      "football",
+      "brazil"
+    ],
+    "route": "/teams/brazil-football-men"
+  },
+  {
+    "id": "germany-football-men",
+    "type": "team",
+    "label": "Germany (Men's Football)",
+    "tags": [
+      "GER",
+      "football",
+      "germany"
+    ],
+    "route": "/teams/germany-football-men"
+  },
+  {
+    "id": "england-football-men",
+    "type": "team",
+    "label": "England (Men's Football)",
+    "tags": [
+      "ENG",
+      "football",
+      "england"
+    ],
+    "route": "/teams/england-football-men"
+  },
+  {
+    "id": "india-football-men",
+    "type": "team",
+    "label": "India (Men's Football)",
+    "tags": [
+      "IND",
+      "football",
+      "india"
+    ],
+    "route": "/teams/india-football-men"
+  },
+  {
+    "id": "spain-football-women",
+    "type": "team",
+    "label": "Spain (Women's Football)",
+    "tags": [
+      "ESP-W",
+      "football",
+      "spain"
+    ],
+    "route": "/teams/spain-football-women"
+  },
+  {
+    "id": "usa-football-women",
+    "type": "team",
+    "label": "United States (Women's Football)",
+    "tags": [
+      "USA-W",
+      "football",
+      "united-states"
+    ],
+    "route": "/teams/usa-football-women"
+  },
+  {
+    "id": "real-madrid",
+    "type": "team",
+    "label": "Real Madrid",
+    "tags": [
+      "RMA",
+      "football",
+      "spain"
+    ],
+    "route": "/teams/real-madrid"
+  },
+  {
+    "id": "fc-barcelona",
+    "type": "team",
+    "label": "FC Barcelona",
+    "tags": [
+      "FCB",
+      "football",
+      "spain"
+    ],
+    "route": "/teams/fc-barcelona"
+  },
+  {
+    "id": "manchester-united",
+    "type": "team",
+    "label": "Manchester United",
+    "tags": [
+      "MUN",
+      "football",
+      "england"
+    ],
+    "route": "/teams/manchester-united"
+  },
+  {
+    "id": "liverpool-fc",
+    "type": "team",
+    "label": "Liverpool FC",
+    "tags": [
+      "LIV",
+      "football",
+      "england"
+    ],
+    "route": "/teams/liverpool-fc"
+  },
+  {
+    "id": "arsenal-fc",
+    "type": "team",
+    "label": "Arsenal FC",
+    "tags": [
+      "ARS",
+      "football",
+      "england"
+    ],
+    "route": "/teams/arsenal-fc"
+  },
+  {
+    "id": "mohun-bagan-sg",
+    "type": "team",
+    "label": "Mohun Bagan Super Giant",
+    "tags": [
+      "MBSG",
+      "football",
+      "india"
+    ],
+    "route": "/teams/mohun-bagan-sg"
+  },
+  {
+    "id": "mumbai-city-fc",
+    "type": "team",
+    "label": "Mumbai City FC",
+    "tags": [
+      "MCFC",
+      "football",
+      "india"
+    ],
+    "route": "/teams/mumbai-city-fc"
+  },
+  {
+    "id": "kerala-blasters",
+    "type": "team",
+    "label": "Kerala Blasters FC",
+    "tags": [
+      "KBFC",
+      "football",
+      "india"
+    ],
+    "route": "/teams/kerala-blasters"
+  },
+  {
+    "id": "los-angeles-lakers",
+    "type": "team",
+    "label": "Los Angeles Lakers",
+    "tags": [
+      "LAL",
+      "basketball",
+      "united-states"
+    ],
+    "route": "/teams/los-angeles-lakers"
+  },
+  {
+    "id": "boston-celtics",
+    "type": "team",
+    "label": "Boston Celtics",
+    "tags": [
+      "BOS",
+      "basketball",
+      "united-states"
+    ],
+    "route": "/teams/boston-celtics"
+  },
+  {
+    "id": "golden-state-warriors",
+    "type": "team",
+    "label": "Golden State Warriors",
+    "tags": [
+      "GSW",
+      "basketball",
+      "united-states"
+    ],
+    "route": "/teams/golden-state-warriors"
+  },
+  {
+    "id": "chicago-bulls",
+    "type": "team",
+    "label": "Chicago Bulls",
+    "tags": [
+      "CHI",
+      "basketball",
+      "united-states"
+    ],
+    "route": "/teams/chicago-bulls"
+  },
+  {
+    "id": "usa-basketball-men",
+    "type": "team",
+    "label": "United States (Men's Basketball)",
+    "tags": [
+      "USA",
+      "basketball",
+      "united-states"
+    ],
+    "route": "/teams/usa-basketball-men"
+  },
+  {
+    "id": "ferrari",
+    "type": "team",
+    "label": "Scuderia Ferrari",
+    "tags": [
+      "FER",
+      "formula-1",
+      "italy"
+    ],
+    "route": "/teams/ferrari"
+  },
+  {
+    "id": "mclaren",
+    "type": "team",
+    "label": "McLaren",
+    "tags": [
+      "MCL",
+      "formula-1",
+      "united-kingdom"
+    ],
+    "route": "/teams/mclaren"
+  },
+  {
+    "id": "red-bull-racing",
+    "type": "team",
+    "label": "Red Bull Racing",
+    "tags": [
+      "RBR",
+      "formula-1",
+      "united-kingdom"
+    ],
+    "route": "/teams/red-bull-racing"
+  },
+  {
+    "id": "mercedes-f1",
+    "type": "team",
+    "label": "Mercedes-AMG Petronas",
+    "tags": [
+      "MER",
+      "formula-1",
+      "germany"
+    ],
+    "route": "/teams/mercedes-f1"
+  },
+  {
+    "id": "williams-f1",
+    "type": "team",
+    "label": "Williams Racing",
+    "tags": [
+      "WIL",
+      "formula-1",
+      "united-kingdom"
+    ],
+    "route": "/teams/williams-f1"
+  },
+  {
+    "id": "india-hockey-men",
+    "type": "team",
+    "label": "India (Men's Hockey)",
+    "tags": [
+      "IND",
+      "field-hockey",
+      "india"
+    ],
+    "route": "/teams/india-hockey-men"
+  },
+  {
+    "id": "india-kabaddi-men",
+    "type": "team",
+    "label": "India (Men's Kabaddi)",
+    "tags": [
+      "IND",
+      "kabaddi",
+      "india"
+    ],
+    "route": "/teams/india-kabaddi-men"
+  },
+  {
+    "id": "patna-pirates",
+    "type": "team",
+    "label": "Patna Pirates",
+    "tags": [
+      "PAT",
+      "kabaddi",
+      "india"
+    ],
+    "route": "/teams/patna-pirates"
+  },
+  {
+    "id": "u-mumba",
+    "type": "team",
+    "label": "U Mumba",
+    "tags": [
+      "UMU",
+      "kabaddi",
+      "india"
+    ],
+    "route": "/teams/u-mumba"
+  },
+  {
+    "id": "fifa-world-cup",
+    "type": "competition",
+    "label": "FIFA World Cup",
+    "tags": [
+      "World Cup",
+      "football"
+    ],
+    "route": "/competitions/fifa-world-cup"
+  },
+  {
+    "id": "fifa-womens-world-cup",
+    "type": "competition",
+    "label": "FIFA Women's World Cup",
+    "tags": [
+      "Women's World Cup",
+      "football"
+    ],
+    "route": "/competitions/fifa-womens-world-cup"
+  },
+  {
+    "id": "uefa-champions-league",
+    "type": "competition",
+    "label": "UEFA Champions League",
+    "tags": [
+      "Champions League",
+      "football"
+    ],
+    "route": "/competitions/uefa-champions-league"
+  },
+  {
+    "id": "uefa-european-championship",
+    "type": "competition",
+    "label": "UEFA European Championship",
+    "tags": [
+      "Euros",
+      "football"
+    ],
+    "route": "/competitions/uefa-european-championship"
+  },
+  {
+    "id": "english-premier-league",
+    "type": "competition",
+    "label": "English Premier League",
+    "tags": [
+      "Premier League",
+      "football"
+    ],
+    "route": "/competitions/english-premier-league"
+  },
+  {
+    "id": "indian-super-league",
+    "type": "competition",
+    "label": "Indian Super League",
+    "tags": [
+      "ISL",
+      "football"
+    ],
+    "route": "/competitions/indian-super-league"
+  },
+  {
+    "id": "icc-cricket-world-cup",
+    "type": "competition",
+    "label": "ICC Cricket World Cup",
+    "tags": [
+      "Cricket World Cup",
+      "cricket"
+    ],
+    "route": "/competitions/icc-cricket-world-cup"
+  },
+  {
+    "id": "icc-t20-world-cup",
+    "type": "competition",
+    "label": "ICC Men's T20 World Cup",
+    "tags": [
+      "T20 World Cup",
+      "cricket"
+    ],
+    "route": "/competitions/icc-t20-world-cup"
+  },
+  {
+    "id": "icc-world-test-championship",
+    "type": "competition",
+    "label": "ICC World Test Championship",
+    "tags": [
+      "WTC",
+      "cricket"
+    ],
+    "route": "/competitions/icc-world-test-championship"
+  },
+  {
+    "id": "icc-womens-cricket-world-cup",
+    "type": "competition",
+    "label": "ICC Women's Cricket World Cup",
+    "tags": [
+      "Women's Cricket World Cup",
+      "cricket"
+    ],
+    "route": "/competitions/icc-womens-cricket-world-cup"
+  },
+  {
+    "id": "indian-premier-league",
+    "type": "competition",
+    "label": "Indian Premier League",
+    "tags": [
+      "IPL",
+      "cricket"
+    ],
+    "route": "/competitions/indian-premier-league"
+  },
+  {
+    "id": "womens-premier-league",
+    "type": "competition",
+    "label": "Women's Premier League",
+    "tags": [
+      "WPL",
+      "cricket"
+    ],
+    "route": "/competitions/womens-premier-league"
+  },
+  {
+    "id": "ranji-trophy",
+    "type": "competition",
+    "label": "Ranji Trophy",
+    "tags": [
+      null,
+      "cricket"
+    ],
+    "route": "/competitions/ranji-trophy"
+  },
+  {
+    "id": "wimbledon",
+    "type": "competition",
+    "label": "Wimbledon (The Championships)",
+    "tags": [
+      "Wimbledon",
+      "tennis"
+    ],
+    "route": "/competitions/wimbledon"
+  },
+  {
+    "id": "australian-open",
+    "type": "competition",
+    "label": "Australian Open",
+    "tags": [
+      "AO",
+      "tennis"
+    ],
+    "route": "/competitions/australian-open"
+  },
+  {
+    "id": "french-open",
+    "type": "competition",
+    "label": "French Open (Roland Garros)",
+    "tags": [
+      "Roland Garros",
+      "tennis"
+    ],
+    "route": "/competitions/french-open"
+  },
+  {
+    "id": "us-open",
+    "type": "competition",
+    "label": "US Open",
+    "tags": [
+      "US Open",
+      "tennis"
+    ],
+    "route": "/competitions/us-open"
+  },
+  {
+    "id": "nba",
+    "type": "competition",
+    "label": "National Basketball Association",
+    "tags": [
+      "NBA",
+      "basketball"
+    ],
+    "route": "/competitions/nba"
+  },
+  {
+    "id": "wnba",
+    "type": "competition",
+    "label": "Women's National Basketball Association",
+    "tags": [
+      "WNBA",
+      "basketball"
+    ],
+    "route": "/competitions/wnba"
+  },
+  {
+    "id": "formula-1-world-championship",
+    "type": "competition",
+    "label": "Formula 1 World Championship",
+    "tags": [
+      "Formula 1",
+      "formula-1"
+    ],
+    "route": "/competitions/formula-1-world-championship"
+  },
+  {
+    "id": "olympic-games",
+    "type": "competition",
+    "label": "Olympic Games",
+    "tags": [
+      "Olympics",
+      null
+    ],
+    "route": "/competitions/olympic-games"
+  },
+  {
+    "id": "paralympic-games",
+    "type": "competition",
+    "label": "Paralympic Games",
+    "tags": [
+      "Paralympics",
+      null
+    ],
+    "route": "/competitions/paralympic-games"
+  },
+  {
+    "id": "asian-games",
+    "type": "competition",
+    "label": "Asian Games",
+    "tags": [
+      "Asian Games",
+      null
+    ],
+    "route": "/competitions/asian-games"
+  },
+  {
+    "id": "commonwealth-games",
+    "type": "competition",
+    "label": "Commonwealth Games",
+    "tags": [
+      "Commonwealth Games",
+      null
+    ],
+    "route": "/competitions/commonwealth-games"
+  },
+  {
+    "id": "pan-american-games",
+    "type": "competition",
+    "label": "Pan American Games",
+    "tags": [
+      "Pan Am Games",
+      null
+    ],
+    "route": "/competitions/pan-american-games"
+  },
+  {
+    "id": "world-athletics-championships",
+    "type": "competition",
+    "label": "World Athletics Championships",
+    "tags": [
+      "Worlds (Athletics)",
+      "athletics"
+    ],
+    "route": "/competitions/world-athletics-championships"
+  },
+  {
+    "id": "bwf-world-championships",
+    "type": "competition",
+    "label": "BWF World Championships",
+    "tags": [
+      "BWF Worlds",
+      "badminton"
+    ],
+    "route": "/competitions/bwf-world-championships"
+  },
+  {
+    "id": "fih-hockey-world-cup",
+    "type": "competition",
+    "label": "FIH Hockey World Cup",
+    "tags": [
+      "Hockey World Cup",
+      "field-hockey"
+    ],
+    "route": "/competitions/fih-hockey-world-cup"
+  },
+  {
+    "id": "pro-kabaddi-league",
+    "type": "competition",
+    "label": "Pro Kabaddi League",
+    "tags": [
+      "PKL",
+      "kabaddi"
+    ],
+    "route": "/competitions/pro-kabaddi-league"
+  },
+  {
+    "id": "fide-world-chess-championship",
+    "type": "competition",
+    "label": "FIDE World Chess Championship",
+    "tags": [
+      "World Chess Championship",
+      "chess"
+    ],
+    "route": "/competitions/fide-world-chess-championship"
+  },
+  {
+    "id": "chess-olympiad",
+    "type": "competition",
+    "label": "Chess Olympiad",
+    "tags": [
+      "Chess Olympiad",
+      "chess"
+    ],
+    "route": "/competitions/chess-olympiad"
+  },
+  {
+    "id": "narendra-modi-stadium",
+    "type": "venue",
+    "label": "Narendra Modi Stadium",
+    "tags": [
+      "Ahmedabad",
+      "india"
+    ],
+    "route": "/venues/narendra-modi-stadium"
+  },
+  {
+    "id": "lusail-stadium",
+    "type": "venue",
+    "label": "Lusail Stadium",
+    "tags": [
+      "Lusail",
+      "qatar"
+    ],
+    "route": "/venues/lusail-stadium"
+  },
+  {
+    "id": "lords",
+    "type": "venue",
+    "label": "Lord's Cricket Ground",
+    "tags": [
+      "London",
+      "england"
+    ],
+    "route": "/venues/lords"
+  },
+  {
+    "id": "mcg",
+    "type": "venue",
+    "label": "Melbourne Cricket Ground",
+    "tags": [
+      "Melbourne",
+      "australia"
+    ],
+    "route": "/venues/mcg"
+  },
+  {
+    "id": "eden-gardens",
+    "type": "venue",
+    "label": "Eden Gardens",
+    "tags": [
+      "Kolkata",
+      "india"
+    ],
+    "route": "/venues/eden-gardens"
+  },
+  {
+    "id": "wankhede-stadium",
+    "type": "venue",
+    "label": "Wankhede Stadium",
+    "tags": [
+      "Mumbai",
+      "india"
+    ],
+    "route": "/venues/wankhede-stadium"
+  },
+  {
+    "id": "chepauk",
+    "type": "venue",
+    "label": "M. A. Chidambaram Stadium (Chepauk)",
+    "tags": [
+      "Chennai",
+      "india"
+    ],
+    "route": "/venues/chepauk"
+  },
+  {
+    "id": "kensington-oval",
+    "type": "venue",
+    "label": "Kensington Oval",
+    "tags": [
+      "Bridgetown",
+      "west-indies"
+    ],
+    "route": "/venues/kensington-oval"
+  },
+  {
+    "id": "wembley-stadium",
+    "type": "venue",
+    "label": "Wembley Stadium",
+    "tags": [
+      "London",
+      "england"
+    ],
+    "route": "/venues/wembley-stadium"
+  },
+  {
+    "id": "old-trafford",
+    "type": "venue",
+    "label": "Old Trafford",
+    "tags": [
+      "Manchester",
+      "england"
+    ],
+    "route": "/venues/old-trafford"
+  },
+  {
+    "id": "anfield",
+    "type": "venue",
+    "label": "Anfield",
+    "tags": [
+      "Liverpool",
+      "england"
+    ],
+    "route": "/venues/anfield"
+  },
+  {
+    "id": "emirates-stadium",
+    "type": "venue",
+    "label": "Emirates Stadium",
+    "tags": [
+      "London",
+      "england"
+    ],
+    "route": "/venues/emirates-stadium"
+  },
+  {
+    "id": "santiago-bernabeu",
+    "type": "venue",
+    "label": "Santiago Bernabéu",
+    "tags": [
+      "Madrid",
+      "spain"
+    ],
+    "route": "/venues/santiago-bernabeu"
+  },
+  {
+    "id": "camp-nou",
+    "type": "venue",
+    "label": "Camp Nou",
+    "tags": [
+      "Barcelona",
+      "spain"
+    ],
+    "route": "/venues/camp-nou"
+  },
+  {
+    "id": "salt-lake-stadium",
+    "type": "venue",
+    "label": "Vivekananda Yuba Bharati Krirangan (Salt Lake Stadium)",
+    "tags": [
+      "Kolkata",
+      "india"
+    ],
+    "route": "/venues/salt-lake-stadium"
+  },
+  {
+    "id": "wimbledon-centre-court",
+    "type": "venue",
+    "label": "Centre Court, Wimbledon",
+    "tags": [
+      "London",
+      "england"
+    ],
+    "route": "/venues/wimbledon-centre-court"
+  },
+  {
+    "id": "silverstone",
+    "type": "venue",
+    "label": "Silverstone Circuit",
+    "tags": [
+      "Silverstone",
+      "england"
+    ],
+    "route": "/venues/silverstone"
+  },
+  {
+    "id": "crypto-com-arena",
+    "type": "venue",
+    "label": "Crypto.com Arena",
+    "tags": [
+      "Los Angeles",
+      "united-states"
+    ],
+    "route": "/venues/crypto-com-arena"
+  },
+  {
+    "id": "td-garden",
+    "type": "venue",
+    "label": "TD Garden",
+    "tags": [
+      "Boston",
+      "united-states"
+    ],
+    "route": "/venues/td-garden"
+  }
+]

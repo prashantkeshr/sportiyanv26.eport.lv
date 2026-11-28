@@ -1,0 +1,71 @@
+{
+  "id": "field-hockey",
+  "name": "Hockey (Field)",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Sword",
+  "tagline": "Skill, speed and short corners on an artificial pitch.",
+  "description": "Field hockey is a stick-and-ball team sport of eleven a side played on a synthetic pitch. India, the Netherlands, Australia, Germany and Argentina are among its leading nations.",
+  "rules": [
+    "Goals may only be scored from inside the shooting circle.",
+    "Players may not use their feet or raised stick to play the ball dangerously.",
+    "Matches consist of four 15-minute quarters.",
+    "Penalty corners are awarded for defensive fouls inside the circle."
+  ],
+  "format": "Round-robin pools and knockouts in World Cups and Olympics; domestic leagues in many countries.",
+  "governingBody": {
+    "name": "International Hockey Federation (FIH)",
+    "url": "https://www.fih.hockey"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "hockey",
+    "field hockey",
+    "hockey-field"
+  ],
+  "hue": 155,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "ice-hockey",
+    "football",
+    "handball"
+  ],
+  "glossary": [
+    {
+      "term": "Penalty corner",
+      "definition": "A set play awarded for fouls in the circle, taken from the goal line."
+    },
+    {
+      "term": "Circle",
+      "definition": "The semi-circular shooting area in front of each goal."
+    },
+    {
+      "term": "Green card",
+      "definition": "A warning resulting in a two-minute suspension."
+    },
+    {
+      "term": "Drag flick",
+      "definition": "A powerful sweeping shot used in penalty corners."
+    },
+    {
+      "term": "Shootout",
+      "definition": "A one-on-one against the goalkeeper to settle ties."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1928,
+      "text": "India win their first Olympic hockey gold in Amsterdam."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fih.hockey"
+    }
+  ],
+  "lastVerified": null
+}

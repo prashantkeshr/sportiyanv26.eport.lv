@@ -1,0 +1,43 @@
+import { HashRouter, Routes, Route } from 'react-router-dom';
+import Layout from '../components/layout/Layout';
+import HomePage from '../pages/HomePage';
+import SportsPage from '../pages/SportsPage';
+import SportDetailPage from '../pages/SportDetailPage';
+import AthletesPage from '../pages/AthletesPage';
+import AthleteDetailPage from '../pages/AthleteDetailPage';
+import TeamsPage from '../pages/TeamsPage';
+import TeamDetailPage from '../pages/TeamDetailPage';
+import CompetitionsPage from '../pages/CompetitionsPage';
+import CompetitionDetailPage from '../pages/CompetitionDetailPage';
+import CountriesPage from '../pages/CountriesPage';
+import CountryDetailPage from '../pages/CountryDetailPage';
+import RankingsPage from '../pages/RankingsPage';
+import RecordsPage from '../pages/RecordsPage';
+import SearchPage from '../pages/SearchPage';
+import NotFoundPage from '../pages/NotFoundPage';
+
+export default function App() {
+  return (
+    <HashRouter>
+      <Layout>
+        <Routes>
+          <Route path="/"                          element={<HomePage />} />
+          <Route path="/sports"                    element={<SportsPage />} />
+          <Route path="/sports/:id"                element={<SportDetailPage />} />
+          <Route path="/athletes"                  element={<AthletesPage />} />
+          <Route path="/athletes/:id"              element={<AthleteDetailPage />} />
+          <Route path="/teams"                     element={<TeamsPage />} />
+          <Route path="/teams/:id"                 element={<TeamDetailPage />} />
+          <Route path="/competitions"              element={<CompetitionsPage />} />
+          <Route path="/competitions/:id"          element={<CompetitionDetailPage />} />
+          <Route path="/countries"                 element={<CountriesPage />} />
+          <Route path="/countries/:id"             element={<CountryDetailPage />} />
+          <Route path="/rankings"                  element={<RankingsPage />} />
+          <Route path="/records"                   element={<RecordsPage />} />
+          <Route path="/search"                    element={<SearchPage />} />
+          <Route path="*"                          element={<NotFoundPage />} />
+        </Routes>
+      </Layout>
+    </HashRouter>
+  );
+}

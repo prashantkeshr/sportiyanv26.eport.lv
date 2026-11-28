@@ -1,0 +1,39 @@
+{
+  "id": "taekwondo",
+  "name": "Taekwondo",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "Dynamic kicking with scoring electronics.",
+  "description": "Taekwondo is a Korean martial art in which Olympic competition emphasises kicks and punches scored via electronic protectors.",
+  "rules": [
+    "Points are awarded for valid strikes to the trunk and head.",
+    "Bouts are three two-minute rounds.",
+    "Athletes compete by weight category.",
+    "Video replay can review scoring decisions."
+  ],
+  "format": "Knockout draws.",
+  "governingBody": {
+    "name": "World Taekwondo",
+    "url": "https://www.worldtaekwondo.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "taekwondo"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.worldtaekwondo.org"
+    }
+  ],
+  "lastVerified": null
+}

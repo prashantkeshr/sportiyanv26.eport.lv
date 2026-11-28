@@ -1,0 +1,19 @@
+{
+  "id": "indonesia",
+  "name": "Indonesia",
+  "code": "INA",
+  "region": "Asia",
+  "hue": 355,
+  "sportsOverview": "Indonesia is passionate about badminton, with a record of world and Olympic champions.",
+  "associations": [],
+  "majorSportIds": [
+    "badminton"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

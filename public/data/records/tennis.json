@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tennis-mens-most-gs",
+    "sportId": "tennis",
+    "category": "Grand Slams",
+    "title": "Men's Grand Slam Singles Titles",
+    "holder": {
+      "name": "Novak Djokovic",
+      "countryId": "serbia"
+    },
+    "value": 24,
+    "unit": "titles",
+    "context": "2008-2023 (Australian Open, French Open, Wimbledon, US Open)",
+    "date": "2023-09-10",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "tennis-womens-most-gs",
+    "sportId": "tennis",
+    "category": "Grand Slams",
+    "title": "Women's Grand Slam Singles Titles",
+    "holder": {
+      "name": "Serena Williams",
+      "countryId": "united-states"
+    },
+    "value": 23,
+    "unit": "titles",
+    "context": "1999-2017",
+    "date": "2017-01-28",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

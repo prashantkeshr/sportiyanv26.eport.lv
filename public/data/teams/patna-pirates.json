@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "kind": "franchise",
+  "gender": "men",
+  "city": "Patna",
+  "founded": 2014,
+  "venueId": null,
+  "description": "Patna Pirates are a Pro Kabaddi League franchise from Patna.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "pro-kabaddi-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Pro Kabaddi League",
+      "url": "https://www.prokabaddi.com"
+    }
+  ],
+  "id": "patna-pirates",
+  "name": "Patna Pirates",
+  "shortName": "PAT",
+  "sportId": "kabaddi",
+  "countryId": "india"
+}

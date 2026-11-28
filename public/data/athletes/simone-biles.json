@@ -1,0 +1,46 @@
+{
+  "id": "simone-biles",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Columbus, Ohio, United States",
+  "status": "active",
+  "role": "Artistic gymnast",
+  "bio": "Simone Biles is the most decorated gymnast in world championship history and added three golds at Paris 2024.",
+  "playingStyle": null,
+  "achievements": [
+    "Seven Olympic gold medals (through Paris 2024)"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 7,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIG",
+      "url": "https://www.gymnastics.sport"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Simone Biles",
+  "sportId": "gymnastics",
+  "countryId": "united-states",
+  "birthDate": "1997-03-14"
+}

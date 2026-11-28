@@ -1,0 +1,31 @@
+{
+  "id": "australia",
+  "name": "Australia",
+  "code": "AUS",
+  "region": "Oceania",
+  "hue": 48,
+  "sportsOverview": "Australia punches above its size in cricket, swimming, rugby, tennis, cycling and Australian rules football, and hosts the Australian Open and the Melbourne Cricket Ground.",
+  "associations": [
+    {
+      "name": "Cricket Australia",
+      "sportId": "cricket"
+    },
+    {
+      "name": "Football Australia",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "cricket",
+    "swimming",
+    "rugby",
+    "tennis"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

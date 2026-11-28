@@ -1,0 +1,65 @@
+{
+  "id": "badminton",
+  "name": "Badminton",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Feather",
+  "tagline": "The fastest racket sport, measured in shuttle speed and court craft.",
+  "description": "Badminton is played with a feathered shuttlecock over a high net, in singles and doubles. It is hugely popular in Indonesia, China, Denmark, Malaysia, India and Japan.",
+  "rules": [
+    "Rallies are won by landing the shuttle in the opponent's court or forcing a fault.",
+    "Matches are best of three games to 21 points, with a two-point lead needed up to a cap of 30.",
+    "A point is scored on every rally (rally scoring).",
+    "Service must be hit below the waist."
+  ],
+  "format": "BWF World Tour events, team championships and multi-sport competitions.",
+  "governingBody": {
+    "name": "Badminton World Federation (BWF)",
+    "url": "https://bwfbadminton.com"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "shuttle",
+    "badminton"
+  ],
+  "hue": 188,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "tennis",
+    "table-tennis",
+    "para-badminton"
+  ],
+  "glossary": [
+    {
+      "term": "Smash",
+      "definition": "A powerful downward overhead shot."
+    },
+    {
+      "term": "Drop shot",
+      "definition": "A soft shot that falls close to the net."
+    },
+    {
+      "term": "Let",
+      "definition": "A replay of a rally due to an unforeseen disturbance."
+    },
+    {
+      "term": "Clear",
+      "definition": "A high shot sending the shuttle to the back of the court."
+    },
+    {
+      "term": "Rally scoring",
+      "definition": "A system in which every rally awards a point regardless of who served."
+    }
+  ],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://bwfbadminton.com"
+    }
+  ],
+  "lastVerified": null
+}

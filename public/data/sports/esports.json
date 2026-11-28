@@ -1,0 +1,39 @@
+{
+  "id": "esports",
+  "name": "Esports",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Gamepad2",
+  "tagline": "Organised competitive video gaming.",
+  "description": "Esports covers organised competitions in video games across genres, with publisher-run leagues and international tournaments.",
+  "rules": [
+    "Rules are set by the game publisher or event organiser.",
+    "Matches are best-of series.",
+    "Tournaments often use group and bracket stages.",
+    "Patches change competitive balance."
+  ],
+  "format": "League seasons and international events.",
+  "governingBody": {
+    "name": "Publishers and event organisers (no single governing body)",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "gaming",
+    "esports"
+  ],
+  "hue": 38,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

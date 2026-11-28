@@ -1,0 +1,88 @@
+[
+  {
+    "id": "fide-chess-classical",
+    "sportId": "chess",
+    "governingBody": "FIDE",
+    "rankingType": "Classical Chess",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Magnus Carlsen",
+        "teamId": null,
+        "points": 2831,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "D. Gukesh",
+        "teamId": null,
+        "points": 2794,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Hikaru Nakamura",
+        "teamId": null,
+        "points": 2794,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Fabiano Caruana",
+        "teamId": null,
+        "points": 2793,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Arjun Erigaisi",
+        "teamId": null,
+        "points": 2778,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Ian Nepomniachtchi",
+        "teamId": null,
+        "points": 2766,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Alireza Firouzja",
+        "teamId": null,
+        "points": 2760,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Wei Yi",
+        "teamId": null,
+        "points": 2756,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Praggnanandhaa R",
+        "teamId": null,
+        "points": 2747,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Nodirbek Abdusattorov",
+        "teamId": null,
+        "points": 2742,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

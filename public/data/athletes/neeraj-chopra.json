@@ -1,0 +1,47 @@
+{
+  "id": "neeraj-chopra",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Khandra, Haryana, India",
+  "status": "active",
+  "role": "Javelin thrower",
+  "bio": "Neeraj Chopra won India's first Olympic gold in athletics at Tokyo 2020 with a throw of 87.58 m and added a silver medal at Paris 2024.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, Tokyo 2020 (87.58 m)",
+    "Olympic silver, Paris 2024"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 1,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "World Athletics",
+      "url": "https://worldathletics.org"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Neeraj Chopra",
+  "sportId": "athletics",
+  "countryId": "india",
+  "birthDate": "1997-12-24"
+}

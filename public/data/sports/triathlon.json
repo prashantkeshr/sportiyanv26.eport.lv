@@ -1,0 +1,39 @@
+{
+  "id": "triathlon",
+  "name": "Triathlon",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Timer",
+  "tagline": "Swim, bike, run.",
+  "description": "Triathlon combines swimming, cycling and running in a single continuous race, with distances from sprint to Ironman.",
+  "rules": [
+    "Athletes swim, cycle and run in that order.",
+    "Transitions count towards total time.",
+    "Drafting rules differ by format.",
+    "Olympic distance: 1.5 km swim, 40 km bike, 10 km run."
+  ],
+  "format": "Single races and series.",
+  "governingBody": {
+    "name": "World Triathlon",
+    "url": "https://www.triathlon.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "triathlon"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.triathlon.org"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": "snowboarding",
+  "name": "Snowboarding",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Snowflake",
+  "tagline": "Halfpipe, slopestyle and boardercross.",
+  "description": "Snowboarding includes freestyle events judged on tricks and race events such as boardercross.",
+  "rules": [
+    "Freestyle runs are scored by judges.",
+    "Boardercross is raced head to head.",
+    "Qualification precedes finals.",
+    "Parallel events are timed."
+  ],
+  "format": "World Cup and Olympic formats.",
+  "governingBody": {
+    "name": "FIS",
+    "url": "https://www.fis-ski.com"
+  },
+  "olympic": "winter",
+  "paralympic": true,
+  "aliases": [
+    "snowboarding"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fis-ski.com"
+    }
+  ],
+  "lastVerified": null
+}

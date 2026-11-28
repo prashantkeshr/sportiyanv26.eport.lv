@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "United States Tennis Association",
+  "format": "Knockout draws on hard courts in New York.",
+  "frequency": "Annual",
+  "firstEdition": 1881,
+  "officialSite": "https://www.usopen.org",
+  "description": "The final Grand Slam of the tennis season, played in New York.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": "Winner rolls are not yet loaded.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ITF",
+      "url": "https://www.itftennis.com"
+    }
+  ],
+  "id": "us-open",
+  "name": "US Open",
+  "shortName": "US Open",
+  "sportId": "tennis"
+}

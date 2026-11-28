@@ -1,0 +1,26 @@
+{
+  "id": "south-africa",
+  "name": "South Africa",
+  "code": "RSA",
+  "region": "Africa",
+  "hue": 145,
+  "sportsOverview": "South Africa is a leading rugby and cricket nation and hosted the 2010 FIFA World Cup.",
+  "associations": [
+    {
+      "name": "Cricket South Africa",
+      "sportId": "cricket"
+    }
+  ],
+  "majorSportIds": [
+    "rugby",
+    "cricket",
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

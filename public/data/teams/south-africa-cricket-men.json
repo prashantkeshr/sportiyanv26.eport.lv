@@ -1,0 +1,43 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "South Africa men have competed in World Cup finals and won the 2025 ICC World Test Championship.",
+  "honours": [
+    {
+      "title": "ICC World Test Championship",
+      "years": [
+        2025
+      ],
+      "count": 1
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "icc-cricket-world-cup",
+    "icc-world-test-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    }
+  ],
+  "id": "south-africa-cricket-men",
+  "name": "South Africa (Men's Cricket)",
+  "shortName": "RSA",
+  "sportId": "cricket",
+  "countryId": "south-africa"
+}

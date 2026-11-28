@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "multisport",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": "Americas",
+  "organizer": "Panam Sports",
+  "format": "A multi-sport event for the Americas.",
+  "frequency": "Every four years",
+  "firstEdition": 1951,
+  "officialSite": "https://www.panamsports.org",
+  "description": "The Pan American Games are the continental multi-sport event of the Americas, first held in Buenos Aires in 1951.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": "pan-american-games",
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Panam Sports",
+      "url": "https://www.panamsports.org"
+    }
+  ],
+  "id": "pan-american-games",
+  "name": "Pan American Games",
+  "shortName": "Pan Am Games",
+  "sportId": null
+}

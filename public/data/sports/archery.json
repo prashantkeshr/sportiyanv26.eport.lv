@@ -1,0 +1,39 @@
+{
+  "id": "archery",
+  "name": "Archery",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Crosshair",
+  "tagline": "Precision at 70 metres.",
+  "description": "Archery tests precision with a recurve or compound bow. Olympic competition uses recurve at 70 m.",
+  "rules": [
+    "Rankings round seeds the bracket.",
+    "Matches are set-based in recurve and cumulative in compound.",
+    "Each arrow scores up to 10 points.",
+    "Team and mixed team events exist."
+  ],
+  "format": "Ranking round then elimination.",
+  "governingBody": {
+    "name": "World Archery",
+    "url": "https://worldarchery.sport"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "archery"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://worldarchery.sport"
+    }
+  ],
+  "lastVerified": null
+}

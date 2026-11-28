@@ -1,0 +1,24 @@
+[
+  {
+    "id": "kabaddi-pkls-most-titles",
+    "sportId": "kabaddi",
+    "category": "Team Titles",
+    "title": "Most PKL Titles",
+    "holder": {
+      "name": "Patna Pirates",
+      "teamId": "patna-pirates",
+      "countryId": "india"
+    },
+    "value": 4,
+    "unit": "titles",
+    "context": "Seasons 4, 5, 6, 10",
+    "date": "2024-01-19",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

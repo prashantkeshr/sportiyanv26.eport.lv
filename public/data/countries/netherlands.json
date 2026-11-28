@@ -1,0 +1,26 @@
+{
+  "id": "netherlands",
+  "name": "Netherlands",
+  "code": "NED",
+  "region": "Europe",
+  "hue": 25,
+  "sportsOverview": "The Netherlands is strong in football, field hockey, speed skating and cycling.",
+  "associations": [
+    {
+      "name": "Royal Dutch Football Association (KNVB)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "field-hockey",
+    "cycling"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

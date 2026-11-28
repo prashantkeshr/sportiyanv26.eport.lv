@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "multisport",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": "Commonwealth",
+  "organizer": "Commonwealth Sport",
+  "format": "A multi-sport event for members of the Commonwealth.",
+  "frequency": "Every four years",
+  "firstEdition": 1930,
+  "officialSite": "https://thecgf.com",
+  "description": "The Commonwealth Games bring together athletes from Commonwealth nations, first held in Hamilton, Canada in 1930.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": "commonwealth-games",
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Commonwealth Sport",
+      "url": "https://thecgf.com"
+    }
+  ],
+  "id": "commonwealth-games",
+  "name": "Commonwealth Games",
+  "shortName": "Commonwealth Games",
+  "sportId": null
+}

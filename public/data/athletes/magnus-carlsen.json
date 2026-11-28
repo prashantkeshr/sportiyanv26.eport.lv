@@ -1,0 +1,43 @@
+{
+  "id": "magnus-carlsen",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Tønsberg, Norway",
+  "status": "active",
+  "role": "Grandmaster",
+  "bio": "Magnus Carlsen became World Chess Champion in 2013 and held the title until he declined to defend it in 2023. His peak classical rating of 2882 is the highest ever recorded.",
+  "playingStyle": null,
+  "achievements": [
+    "World Chess Champion 2013–2023",
+    "Peak rating 2882 (2014)"
+  ],
+  "statistics": [
+    {
+      "id": "chess.wc.titles",
+      "label": "World Championship titles",
+      "value": 5,
+      "scope": "Classical World Championship",
+      "asOf": "Matches won 2013, 2014, 2016, 2018, 2021"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIDE",
+      "url": "https://www.fide.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Magnus Carlsen",
+  "sportId": "chess",
+  "countryId": "norway",
+  "birthDate": "1990-11-30"
+}

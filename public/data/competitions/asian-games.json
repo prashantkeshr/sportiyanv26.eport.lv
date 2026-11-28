@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "multisport",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": "Asia",
+  "organizer": "Olympic Council of Asia",
+  "format": "A multi-sport event with Olympic and non-Olympic sports.",
+  "frequency": "Every four years",
+  "firstEdition": 1951,
+  "officialSite": "https://www.ocasia.org",
+  "description": "The Asian Games are the continental multi-sport event of Asia, first held in New Delhi in 1951.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": "asian-games",
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Olympic Council of Asia",
+      "url": "https://www.ocasia.org"
+    }
+  ],
+  "id": "asian-games",
+  "name": "Asian Games",
+  "shortName": "Asian Games",
+  "sportId": null
+}

@@ -1,0 +1,38 @@
+{
+  "id": "boccia",
+  "name": "Boccia",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Circle",
+  "tagline": "Precision ball placement from a seated position.",
+  "description": "Boccia is a Paralympic precision sport in which players throw or propel balls to land close to a target ball.",
+  "rules": [
+    "Balls are thrown, kicked or propelled via ramp.",
+    "Closest balls score.",
+    "Played over ends.",
+    "Open to athletes with severe impairments."
+  ],
+  "format": "Pool play and knockouts.",
+  "governingBody": {
+    "name": "Boccia International Sports Federation (BISFed)",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "boccia"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

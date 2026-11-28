@@ -1,0 +1,50 @@
+{
+  "id": "miroslav-klose",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Opole, Poland",
+  "status": "retired",
+  "role": "Striker",
+  "bio": "Miroslav Klose scored 16 goals at four World Cups for Germany, the most in the tournament's history, and won the 2014 FIFA World Cup.",
+  "playingStyle": null,
+  "achievements": [
+    "16 FIFA World Cup goals",
+    "2014 FIFA World Cup winner"
+  ],
+  "statistics": [
+    {
+      "id": "wc.appearances",
+      "label": "World Cup appearances",
+      "value": 24,
+      "scope": "FIFA World Cup",
+      "asOf": "Career total"
+    },
+    {
+      "id": "wc.goals",
+      "label": "World Cup goals",
+      "value": 16,
+      "scope": "FIFA World Cup",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Miroslav Klose",
+  "sportId": "football",
+  "countryId": "germany",
+  "birthDate": "1978-06-09"
+}

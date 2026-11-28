@@ -1,0 +1,249 @@
+{
+  "fifa-world-cup": {
+    "id": "fifa-world-cup",
+    "name": "FIFA World Cup",
+    "shortName": "World Cup",
+    "sportId": "football",
+    "format": "Qualifying competitions worldwide feed a finals tournament with a group stage followed by knockout rounds. The 2026 edition expanded the finals field.",
+    "winnersCount": 0
+  },
+  "fifa-womens-world-cup": {
+    "id": "fifa-womens-world-cup",
+    "name": "FIFA Women's World Cup",
+    "shortName": "Women's World Cup",
+    "sportId": "football",
+    "format": "Group stage followed by knockout rounds.",
+    "winnersCount": 0
+  },
+  "uefa-champions-league": {
+    "id": "uefa-champions-league",
+    "name": "UEFA Champions League",
+    "shortName": "Champions League",
+    "sportId": "football",
+    "format": "League phase followed by knockout rounds; the competition was known as the European Cup until the 1992–93 rebrand.",
+    "winnersCount": 0
+  },
+  "uefa-european-championship": {
+    "id": "uefa-european-championship",
+    "name": "UEFA European Championship",
+    "shortName": "Euros",
+    "sportId": "football",
+    "format": "Qualifying followed by a group stage and knockout rounds.",
+    "winnersCount": 0
+  },
+  "english-premier-league": {
+    "id": "english-premier-league",
+    "name": "English Premier League",
+    "shortName": "Premier League",
+    "sportId": "football",
+    "format": "Twenty clubs play each other home and away; points decide the title.",
+    "winnersCount": 0
+  },
+  "indian-super-league": {
+    "id": "indian-super-league",
+    "name": "Indian Super League",
+    "shortName": "ISL",
+    "sportId": "football",
+    "format": "League phase followed by playoffs; the ISL Cup winner is decided by playoffs and a final.",
+    "winnersCount": 0
+  },
+  "icc-cricket-world-cup": {
+    "id": "icc-cricket-world-cup",
+    "name": "ICC Cricket World Cup",
+    "shortName": "Cricket World Cup",
+    "sportId": "cricket",
+    "format": "One Day International tournament with a league stage followed by semi-finals and a final.",
+    "winnersCount": 0
+  },
+  "icc-t20-world-cup": {
+    "id": "icc-t20-world-cup",
+    "name": "ICC Men's T20 World Cup",
+    "shortName": "T20 World Cup",
+    "sportId": "cricket",
+    "format": "Group stage followed by Super stage or knockout rounds, depending on edition.",
+    "winnersCount": 0
+  },
+  "icc-world-test-championship": {
+    "id": "icc-world-test-championship",
+    "name": "ICC World Test Championship",
+    "shortName": "WTC",
+    "sportId": "cricket",
+    "format": "Test series count towards a points table; the top two sides contest a final.",
+    "winnersCount": 0
+  },
+  "icc-womens-cricket-world-cup": {
+    "id": "icc-womens-cricket-world-cup",
+    "name": "ICC Women's Cricket World Cup",
+    "shortName": "Women's Cricket World Cup",
+    "sportId": "cricket",
+    "format": "Round-robin league followed by knockouts.",
+    "winnersCount": 0
+  },
+  "indian-premier-league": {
+    "id": "indian-premier-league",
+    "name": "Indian Premier League",
+    "shortName": "IPL",
+    "sportId": "cricket",
+    "format": "Franchise T20 league with a league stage followed by playoffs.",
+    "winnersCount": 0
+  },
+  "womens-premier-league": {
+    "id": "womens-premier-league",
+    "name": "Women's Premier League",
+    "shortName": "WPL",
+    "sportId": "cricket",
+    "format": "Franchise T20 league.",
+    "winnersCount": 0
+  },
+  "ranji-trophy": {
+    "id": "ranji-trophy",
+    "name": "Ranji Trophy",
+    "sportId": "cricket",
+    "format": "First-class (multi-day) competition between state and regional teams.",
+    "winnersCount": 0
+  },
+  "wimbledon": {
+    "id": "wimbledon",
+    "name": "Wimbledon (The Championships)",
+    "shortName": "Wimbledon",
+    "sportId": "tennis",
+    "format": "Knockout draws on grass; men's best of five sets, women's best of three.",
+    "winnersCount": 0
+  },
+  "australian-open": {
+    "id": "australian-open",
+    "name": "Australian Open",
+    "shortName": "AO",
+    "sportId": "tennis",
+    "format": "Knockout draws on hard courts in Melbourne.",
+    "winnersCount": 0
+  },
+  "french-open": {
+    "id": "french-open",
+    "name": "French Open (Roland Garros)",
+    "shortName": "Roland Garros",
+    "sportId": "tennis",
+    "format": "Knockout draws on clay in Paris.",
+    "winnersCount": 0
+  },
+  "us-open": {
+    "id": "us-open",
+    "name": "US Open",
+    "shortName": "US Open",
+    "sportId": "tennis",
+    "format": "Knockout draws on hard courts in New York.",
+    "winnersCount": 0
+  },
+  "nba": {
+    "id": "nba",
+    "name": "National Basketball Association",
+    "shortName": "NBA",
+    "sportId": "basketball",
+    "format": "Regular season followed by playoffs and a best-of-seven Finals.",
+    "winnersCount": 0
+  },
+  "wnba": {
+    "id": "wnba",
+    "name": "Women's National Basketball Association",
+    "shortName": "WNBA",
+    "sportId": "basketball",
+    "format": "Regular season and playoffs.",
+    "winnersCount": 0
+  },
+  "formula-1-world-championship": {
+    "id": "formula-1-world-championship",
+    "name": "Formula 1 World Championship",
+    "shortName": "Formula 1",
+    "sportId": "formula-1",
+    "format": "A season of Grands Prix; Drivers' and Constructors' titles are decided on points.",
+    "winnersCount": 0
+  },
+  "olympic-games": {
+    "id": "olympic-games",
+    "name": "Olympic Games",
+    "shortName": "Olympics",
+    "sportId": null,
+    "format": "A multi-sport event with medal competitions across summer sports; the Winter Games are held separately.",
+    "winnersCount": 0
+  },
+  "paralympic-games": {
+    "id": "paralympic-games",
+    "name": "Paralympic Games",
+    "shortName": "Paralympics",
+    "sportId": null,
+    "format": "A multi-sport event for athletes with impairments, with classification determining fair competition.",
+    "winnersCount": 0
+  },
+  "asian-games": {
+    "id": "asian-games",
+    "name": "Asian Games",
+    "shortName": "Asian Games",
+    "sportId": null,
+    "format": "A multi-sport event with Olympic and non-Olympic sports.",
+    "winnersCount": 0
+  },
+  "commonwealth-games": {
+    "id": "commonwealth-games",
+    "name": "Commonwealth Games",
+    "shortName": "Commonwealth Games",
+    "sportId": null,
+    "format": "A multi-sport event for members of the Commonwealth.",
+    "winnersCount": 0
+  },
+  "pan-american-games": {
+    "id": "pan-american-games",
+    "name": "Pan American Games",
+    "shortName": "Pan Am Games",
+    "sportId": null,
+    "format": "A multi-sport event for the Americas.",
+    "winnersCount": 0
+  },
+  "world-athletics-championships": {
+    "id": "world-athletics-championships",
+    "name": "World Athletics Championships",
+    "shortName": "Worlds (Athletics)",
+    "sportId": "athletics",
+    "format": "Heats, semi-finals and finals across track, field and road events.",
+    "winnersCount": 0
+  },
+  "bwf-world-championships": {
+    "id": "bwf-world-championships",
+    "name": "BWF World Championships",
+    "shortName": "BWF Worlds",
+    "sportId": "badminton",
+    "format": "Knockout draws in singles, doubles and mixed doubles.",
+    "winnersCount": 0
+  },
+  "fih-hockey-world-cup": {
+    "id": "fih-hockey-world-cup",
+    "name": "FIH Hockey World Cup",
+    "shortName": "Hockey World Cup",
+    "sportId": "field-hockey",
+    "format": "Pool stage followed by crossovers and knockouts.",
+    "winnersCount": 0
+  },
+  "pro-kabaddi-league": {
+    "id": "pro-kabaddi-league",
+    "name": "Pro Kabaddi League",
+    "shortName": "PKL",
+    "sportId": "kabaddi",
+    "format": "Franchise league with playoffs.",
+    "winnersCount": 0
+  },
+  "fide-world-chess-championship": {
+    "id": "fide-world-chess-championship",
+    "name": "FIDE World Chess Championship",
+    "shortName": "World Chess Championship",
+    "sportId": "chess",
+    "format": "A match between the reigning champion and a challenger.",
+    "winnersCount": 0
+  },
+  "chess-olympiad": {
+    "id": "chess-olympiad",
+    "name": "Chess Olympiad",
+    "shortName": "Chess Olympiad",
+    "sportId": "chess",
+    "format": "Team Swiss-system event with Open and Women's sections.",
+    "winnersCount": 0
+  }
+}

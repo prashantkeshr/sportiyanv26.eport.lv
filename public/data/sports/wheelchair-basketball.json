@@ -1,0 +1,38 @@
+{
+  "id": "wheelchair-basketball",
+  "name": "Wheelchair Basketball",
+  "category": "adaptive",
+  "layout": "basketball",
+  "icon": "CircleDot",
+  "tagline": "Basketball at wheelchair speed.",
+  "description": "Wheelchair basketball follows standard basketball rules with adaptations, including a classification point system for team balance.",
+  "rules": [
+    "Players dribble and push the chair alternately.",
+    "Teams respect a classification point limit.",
+    "Standard hoop height and court size apply.",
+    "Contact rules are chair-specific."
+  ],
+  "format": "Round-robin and knockouts.",
+  "governingBody": {
+    "name": "International Wheelchair Basketball Federation (IWBF)",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "wheelchair-basketball"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

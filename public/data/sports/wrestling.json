@@ -1,0 +1,40 @@
+{
+  "id": "wrestling",
+  "name": "Wrestling",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "Freestyle and Greco-Roman on the mat.",
+  "description": "Olympic wrestling consists of freestyle and Greco-Roman styles, with women competing in freestyle. India has a strong tradition, especially in freestyle.",
+  "rules": [
+    "Points are scored by takedowns, exposures and reversals.",
+    "A fall (pin) ends the bout immediately.",
+    "Bouts are two periods of three minutes.",
+    "Competitors are grouped by weight classes."
+  ],
+  "format": "Knockout brackets with repechage.",
+  "governingBody": {
+    "name": "United World Wrestling (UWW)",
+    "url": "https://uww.org"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "kushti",
+    "wrestling"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://uww.org"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,53 @@
+{
+  "id": "rafael-nadal",
+  "aliases": [
+    "Rafa"
+  ],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Manacor, Spain",
+  "status": "retired",
+  "role": "Singles",
+  "bio": "Rafael Nadal won 22 Grand Slam singles titles, including a record 14 French Open titles, and retired in November 2024.",
+  "playingStyle": null,
+  "achievements": [
+    "22 Grand Slam singles titles",
+    "14 French Open singles titles",
+    "Olympic singles gold (2008)"
+  ],
+  "statistics": [
+    {
+      "id": "gs.singles",
+      "label": "Grand Slam singles titles",
+      "value": 22,
+      "scope": "Grand Slam",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ATP Tour",
+      "url": "https://www.atptour.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Rafael Nadal",
+  "sportId": "tennis",
+  "countryId": "spain",
+  "birthDate": "1986-06-03"
+}

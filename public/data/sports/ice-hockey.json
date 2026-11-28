@@ -1,0 +1,40 @@
+{
+  "id": "ice-hockey",
+  "name": "Hockey (Ice)",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Snowflake",
+  "tagline": "Collision speed on a sheet of ice.",
+  "description": "Ice hockey is a fast contact sport played on skates between teams of six. The NHL, KHL and the Olympic Winter Games are its leading stages.",
+  "rules": [
+    "Three 20-minute periods are played; overtime rules vary by competition.",
+    "Players are sent to the penalty box for infractions, leaving their team short-handed.",
+    "Icing and offside are stoppages that keep play from stalling.",
+    "The puck must cross the goal line fully to count."
+  ],
+  "format": "Regular seasons and playoffs; Olympic and IIHF world tournaments.",
+  "governingBody": {
+    "name": "International Ice Hockey Federation (IIHF)",
+    "url": "https://www.iihf.com"
+  },
+  "olympic": "winter",
+  "paralympic": true,
+  "aliases": [
+    "nhl",
+    "hockey-ice"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.iihf.com"
+    }
+  ],
+  "lastVerified": null
+}

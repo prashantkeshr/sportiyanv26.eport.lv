@@ -1,0 +1,39 @@
+{
+  "id": "para-badminton",
+  "name": "Para Badminton",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Feather",
+  "tagline": "Badminton in standing and wheelchair classes.",
+  "description": "Para badminton made its Paralympic debut at Tokyo 2020, with standing and wheelchair classes.",
+  "rules": [
+    "Classes determine court size.",
+    "Rally scoring to 21.",
+    "Wheelchair events use half court.",
+    "Doubles and mixed are played."
+  ],
+  "format": "Knockout draws.",
+  "governingBody": {
+    "name": "BWF",
+    "url": "https://bwfbadminton.com"
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "para-badminton"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://bwfbadminton.com"
+    }
+  ],
+  "lastVerified": null
+}

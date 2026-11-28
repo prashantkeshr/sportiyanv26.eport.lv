@@ -1,0 +1,41 @@
+{
+  "id": "united-states",
+  "name": "United States",
+  "code": "USA",
+  "region": "North America",
+  "hue": 215,
+  "sportsOverview": "The United States leads the Olympic medal tables in many editions and hosts the NBA, NFL, MLB and NHL. Swimming, athletics and gymnastics are traditional strengths.",
+  "associations": [
+    {
+      "name": "USA Basketball",
+      "sportId": "basketball"
+    },
+    {
+      "name": "U.S. Soccer",
+      "sportId": "football"
+    },
+    {
+      "name": "USA Track & Field",
+      "sportId": "athletics"
+    },
+    {
+      "name": "USA Swimming",
+      "sportId": "swimming"
+    }
+  ],
+  "majorSportIds": [
+    "basketball",
+    "athletics",
+    "swimming",
+    "baseball",
+    "gymnastics",
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

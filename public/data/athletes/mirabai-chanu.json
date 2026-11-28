@@ -1,0 +1,34 @@
+{
+  "id": "mirabai-chanu",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Nongpok Kakching, Manipur, India",
+  "status": "active",
+  "role": "Weightlifter",
+  "bio": "Mirabai Chanu won Olympic silver in Tokyo 2020, opening India's medal tally at those Games.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic silver, Tokyo 2020"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Mirabai Chanu",
+  "sportId": "weightlifting",
+  "countryId": "india",
+  "birthDate": "1994-08-08"
+}

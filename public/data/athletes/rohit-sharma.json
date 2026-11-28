@@ -1,0 +1,42 @@
+{
+  "id": "rohit-sharma",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-men",
+    "mumbai-indians"
+  ],
+  "gender": "men",
+  "birthPlace": "Nagpur, India",
+  "status": "active",
+  "role": "Opening batter",
+  "bio": "Rohit Sharma holds the highest individual score in One Day Internationals, 264 against Sri Lanka at Kolkata's Eden Gardens in 2014, and captained India to the 2024 T20 World Cup title.",
+  "playingStyle": null,
+  "achievements": [
+    "Highest ODI score: 264 (2014)",
+    "Captain of India's 2024 T20 World Cup-winning team"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Rohit Sharma",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1987-04-30"
+}

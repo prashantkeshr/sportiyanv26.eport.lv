@@ -1,0 +1,48 @@
+{
+  "id": "usain-bolt",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Sherwood Content, Jamaica",
+  "status": "retired",
+  "role": "Sprinter",
+  "bio": "Usain Bolt holds the world records for the 100 metres (9.58 s) and 200 metres (19.19 s), both set at the 2009 World Championships in Berlin.",
+  "playingStyle": null,
+  "achievements": [
+    "100 m world record: 9.58 s (2009)",
+    "200 m world record: 19.19 s (2009)",
+    "Eight Olympic gold medals"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 8,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "World Athletics",
+      "url": "https://worldathletics.org"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Usain Bolt",
+  "sportId": "athletics",
+  "countryId": "jamaica",
+  "birthDate": "1986-08-21"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "sportiya",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Sportiya — a static global sports intelligence, discovery and statistics platform.",
+  "scripts": {
+    "data:seed": "node scripts/seed/index.mjs",
+    "data:validate": "node scripts/validate-data/index.mjs",
+    "data:indexes": "node scripts/generate-indexes/index.mjs",
+    "data:search": "node scripts/generate-search-index/index.mjs",
+    "data:sitemap": "node scripts/generate-sitemaps/index.mjs",
+    "data": "npm run data:seed && npm run data:validate && npm run data:sitemap",
+    "predev": "npm run data:search",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build:app": "vite build",
+    "build": "npm run data && npm run typecheck && npm run build:app",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/manrope": "^5.3.0",
+    "lucide-react": "^1.82.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

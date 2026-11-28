@@ -1,0 +1,54 @@
+{
+  "aliases": [
+    "Les Bleus"
+  ],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "France men won the FIFA World Cup in 1998 and 2018, and reached the 2022 final.",
+  "honours": [
+    {
+      "title": "FIFA World Cup",
+      "years": [
+        1998,
+        2018
+      ],
+      "count": 2
+    },
+    {
+      "title": "UEFA European Championship",
+      "years": [
+        1984,
+        2000
+      ],
+      "count": 2
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "fifa-world-cup",
+    "uefa-european-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "france-football-men",
+  "name": "France (Men's Football)",
+  "shortName": "FRA",
+  "sportId": "football",
+  "countryId": "france"
+}

@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "London",
+  "founded": 1886,
+  "venueId": "emirates-stadium",
+  "description": "Arsenal are a London club founded in 1886 and play at the Emirates Stadium.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "english-premier-league",
+    "uefa-champions-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com"
+    }
+  ],
+  "id": "arsenal-fc",
+  "name": "Arsenal FC",
+  "shortName": "ARS",
+  "sportId": "football",
+  "countryId": "england"
+}

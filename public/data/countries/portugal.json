@@ -1,0 +1,24 @@
+{
+  "id": "portugal",
+  "name": "Portugal",
+  "code": "POR",
+  "region": "Europe",
+  "hue": 135,
+  "sportsOverview": "Portugal has produced several global football stars and won UEFA Euro 2016.",
+  "associations": [
+    {
+      "name": "Portuguese Football Federation",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

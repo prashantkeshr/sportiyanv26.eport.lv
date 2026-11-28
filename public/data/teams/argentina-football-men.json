@@ -1,0 +1,44 @@
+{
+  "aliases": [
+    "La Albiceleste"
+  ],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "Argentina men have won the FIFA World Cup three times: 1978, 1986 and 2022.",
+  "honours": [
+    {
+      "title": "FIFA World Cup",
+      "years": [
+        1978,
+        1986,
+        2022
+      ],
+      "count": 3
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "brazil-football-men"
+  ],
+  "competitionIds": [
+    "fifa-world-cup"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "argentina-football-men",
+  "name": "Argentina (Men's Football)",
+  "shortName": "ARG",
+  "sportId": "football",
+  "countryId": "argentina"
+}

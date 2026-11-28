@@ -1,0 +1,28 @@
+{
+  "id": "japan",
+  "name": "Japan",
+  "code": "JPN",
+  "region": "Asia",
+  "hue": 350,
+  "sportsOverview": "Japan hosts a rich ecosystem across baseball, judo, football, gymnastics, badminton and table tennis, and hosted the Olympics in 1964, 2020 and the Winter Games in 1972 and 1998.",
+  "associations": [
+    {
+      "name": "Japan Football Association (JFA)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "baseball",
+    "judo",
+    "football",
+    "gymnastics",
+    "table-tennis"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

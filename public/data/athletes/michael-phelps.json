@@ -1,0 +1,47 @@
+{
+  "id": "michael-phelps",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Baltimore, United States",
+  "status": "retired",
+  "role": "Swimmer",
+  "bio": "Michael Phelps is the most decorated Olympian in history, with 23 gold and 28 total medals across five Games.",
+  "playingStyle": null,
+  "achievements": [
+    "23 Olympic gold medals",
+    "28 Olympic medals in total"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 23,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Olympics.com",
+      "url": "https://olympics.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Michael Phelps",
+  "sportId": "swimming",
+  "countryId": "united-states",
+  "birthDate": "1985-06-30"
+}

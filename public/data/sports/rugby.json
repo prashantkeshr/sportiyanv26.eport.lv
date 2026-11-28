@@ -1,0 +1,63 @@
+{
+  "id": "rugby",
+  "name": "Rugby",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Shield",
+  "tagline": "Territory, contact and continuity — in union, league and sevens.",
+  "description": "Rugby covers rugby union, rugby league and rugby sevens. Union is the oldest of the international forms, with the Rugby World Cup, the Six Nations and The Rugby Championship at the top of the calendar.",
+  "rules": [
+    "The ball may be passed only sideways or backwards; it may be kicked forwards.",
+    "A try is worth five points in union, with a conversion adding two.",
+    "Union is played in two 40-minute halves between teams of fifteen.",
+    "Tackled players must release the ball and the tackler must release them."
+  ],
+  "format": "Round-robin and knockout tournaments; club leagues.",
+  "governingBody": {
+    "name": "World Rugby",
+    "url": "https://www.world.rugby"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "rugby union",
+    "rugby league",
+    "sevens",
+    "rugby"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [
+    {
+      "term": "Try",
+      "definition": "Grounding the ball in the in-goal area; five points in union."
+    },
+    {
+      "term": "Scrum",
+      "definition": "A set piece restart involving packs of forwards."
+    },
+    {
+      "term": "Ruck",
+      "definition": "A phase of play over a tackled player on the ground."
+    },
+    {
+      "term": "Lineout",
+      "definition": "A restart after the ball goes into touch."
+    },
+    {
+      "term": "Conversion",
+      "definition": "A kick at goal after a try, worth two points."
+    }
+  ],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.world.rugby"
+    }
+  ],
+  "lastVerified": null
+}

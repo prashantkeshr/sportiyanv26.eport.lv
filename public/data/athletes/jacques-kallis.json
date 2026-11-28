@@ -1,0 +1,98 @@
+{
+  "id": "jacques-kallis",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "south-africa-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Cape Town, South Africa",
+  "status": "retired",
+  "role": "All-rounder",
+  "bio": "Jacques Kallis is widely regarded as one of the greatest all-round cricketers, combining a Test batting average above 55 with a long career as a fast-medium bowler.",
+  "playingStyle": null,
+  "achievements": [
+    "Over 13,000 Test runs",
+    "One of the few players to score over 10,000 runs and take 250 wickets in both Tests and ODIs"
+  ],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 166,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 13289,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 55.37,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 45,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 328,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 11579,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 44.36,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 17,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Jacques Kallis",
+  "sportId": "cricket",
+  "countryId": "south-africa",
+  "birthDate": "1975-10-16"
+}

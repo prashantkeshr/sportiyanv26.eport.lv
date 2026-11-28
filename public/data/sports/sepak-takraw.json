@@ -1,0 +1,38 @@
+{
+  "id": "sepak-takraw",
+  "name": "Sepak Takraw",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Users",
+  "tagline": "Kick volleyball with acrobatic finishes.",
+  "description": "Sepak takraw is a Southeast Asian sport similar to volleyball in which players use their feet, knees, chest and head to send a rattan ball over a net.",
+  "rules": [
+    "Teams of three, called regus.",
+    "Hands and arms may not be used.",
+    "Sets are played to 21 points.",
+    "Contested at the Asian Games."
+  ],
+  "format": "Group and knockout stages.",
+  "governingBody": {
+    "name": "International Sepaktakraw Federation (ISTAF)",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "sepak-takraw"
+  ],
+  "hue": 38,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

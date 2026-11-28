@@ -1,0 +1,20 @@
+{
+  "id": "kenya",
+  "name": "Kenya",
+  "code": "KEN",
+  "region": "Africa",
+  "hue": 5,
+  "sportsOverview": "Kenya is a global leader in middle- and long-distance running, particularly the marathon.",
+  "associations": [],
+  "majorSportIds": [
+    "athletics",
+    "marathon"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

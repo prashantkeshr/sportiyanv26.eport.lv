@@ -1,0 +1,2819 @@
+{
+  "cricket": {
+    "id": "cricket",
+    "name": "Cricket",
+    "category": "major",
+    "layout": "cricket",
+    "icon": "Target",
+    "tagline": "A bat-and-ball game of patience, power and pace.",
+    "description": "Cricket is played between two teams of eleven, alternating between batting and fielding. It is contested in Test, One Day International and Twenty20 formats and is followed most intensely across South Asia, Australia, England, the Caribbean and Southern Africa.",
+    "rules": [
+      "A batting side tries to score runs while the fielding side tries to take ten wickets or bowl out the innings.",
+      "An over is six legal deliveries bowled from one end by a single bowler.",
+      "Test matches allow two innings per side over up to five days; limited-overs formats restrict each innings to a fixed number of overs.",
+      "The side with more runs, once all innings are complete, wins the match."
+    ],
+    "format": "Test (up to 5 days), ODI (50 overs a side), T20 (20 overs a side), plus domestic and franchise formats.",
+    "governingBody": {
+      "name": "International Cricket Council (ICC)",
+      "url": "https://www.icc-cricket.com"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "cric",
+      "test cricket",
+      "t20",
+      "odi",
+      "cricket"
+    ],
+    "hue": 158,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "football",
+      "baseball",
+      "softball"
+    ],
+    "glossary": [
+      {
+        "term": "Wicket",
+        "definition": "Both the set of three stumps and bails and the dismissal of a batter; \"taking a wicket\" means getting a batter out."
+      },
+      {
+        "term": "Over",
+        "definition": "A sequence of six legal deliveries bowled by one bowler from one end."
+      },
+      {
+        "term": "Maiden",
+        "definition": "An over in which the batting side scores no runs off the bat."
+      },
+      {
+        "term": "LBW",
+        "definition": "Leg before wicket: a dismissal when the ball would have hit the stumps but strikes the batter's pad or body first, subject to conditions."
+      },
+      {
+        "term": "Powerplay",
+        "definition": "A limited-overs phase in which fielding restrictions apply to encourage scoring."
+      },
+      {
+        "term": "Net run rate",
+        "definition": "A tie-breaker in tournaments: the average runs per over scored minus the average conceded across the competition."
+      },
+      {
+        "term": "Strike rate",
+        "definition": "Runs scored per 100 balls faced by a batter; or balls bowled per wicket for a bowler."
+      },
+      {
+        "term": "Economy rate",
+        "definition": "Average runs conceded per over by a bowler."
+      },
+      {
+        "term": "DLS method",
+        "definition": "Duckworth–Lewis–Stern: a mathematical method for setting revised targets when rain shortens a limited-overs match."
+      },
+      {
+        "term": "Declaration",
+        "definition": "In multi-day cricket, a captain ends their side's innings voluntarily."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1877,
+        "text": "The first officially recognised Test match is played in Melbourne between Australia and England."
+      },
+      {
+        "year": 1971,
+        "text": "The first One Day International is played in Melbourne after a Test match was abandoned."
+      },
+      {
+        "year": 1975,
+        "text": "The first Cricket World Cup is held in England and won by the West Indies."
+      },
+      {
+        "year": 1983,
+        "text": "India win the Cricket World Cup at Lord's, beating the West Indies by 43 runs."
+      },
+      {
+        "year": 2008,
+        "text": "The Indian Premier League begins, popularising franchise T20 cricket."
+      },
+      {
+        "year": 2011,
+        "text": "India win the Cricket World Cup at home, beating Sri Lanka in Mumbai."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.icc-cricket.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "football": {
+    "id": "football",
+    "name": "Football",
+    "category": "major",
+    "layout": "football",
+    "icon": "Goal",
+    "tagline": "The world game, played in more countries than any other.",
+    "description": "Association football (soccer) is contested by two teams of eleven who try to put a ball into the opposing goal without using their hands or arms. It has the largest global audience of any sport, from the FIFA World Cup to community leagues.",
+    "rules": [
+      "Two teams of eleven play two 45-minute halves plus stoppage time.",
+      "Only the goalkeeper may handle the ball inside their own penalty area.",
+      "A player is in an offside position if nearer to the opponents' goal line than both the ball and the second-last opponent, when involved in active play.",
+      "Knockout matches level after extra time are settled by a penalty shootout."
+    ],
+    "format": "League seasons, cup knockouts, group-plus-knockout tournaments and two-leg ties.",
+    "governingBody": {
+      "name": "FIFA",
+      "url": "https://www.fifa.com"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "soccer",
+      "association football",
+      "football"
+    ],
+    "hue": 148,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "cricket",
+      "basketball",
+      "rugby"
+    ],
+    "glossary": [
+      {
+        "term": "Offside",
+        "definition": "An attacking player is offside if nearer to the goal line than the ball and the second-last opponent when the ball is played to them, unless in their own half or level."
+      },
+      {
+        "term": "VAR",
+        "definition": "Video Assistant Referee: officials who review goals, penalties, direct red cards and mistaken identity."
+      },
+      {
+        "term": "Clean sheet",
+        "definition": "A match in which a team concedes no goals."
+      },
+      {
+        "term": "Expected goals (xG)",
+        "definition": "A probability-based measure of shot quality; data-provider dependent."
+      },
+      {
+        "term": "Set piece",
+        "definition": "A planned restart such as a corner, free kick or throw-in."
+      },
+      {
+        "term": "Away goals",
+        "definition": "A former tiebreak in two-leg ties, abolished in UEFA club competitions from 2021–22."
+      },
+      {
+        "term": "Hat-trick",
+        "definition": "Three goals by one player in a match."
+      },
+      {
+        "term": "Formation",
+        "definition": "The tactical arrangement of outfield players, e.g. 4-3-3."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1930,
+        "text": "The first FIFA World Cup is held in Uruguay, won by the hosts."
+      },
+      {
+        "year": 1991,
+        "text": "The first FIFA Women's World Cup is held in China."
+      },
+      {
+        "year": 1992,
+        "text": "The UEFA Champions League is rebranded in the format later adopted widely."
+      },
+      {
+        "year": 2022,
+        "text": "Argentina win the World Cup in Qatar, beating France on penalties after a 3–3 draw."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fifa.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "basketball": {
+    "id": "basketball",
+    "name": "Basketball",
+    "category": "major",
+    "layout": "basketball",
+    "icon": "CircleDot",
+    "tagline": "Fast, vertical and decided by possessions.",
+    "description": "Basketball pits two teams of five against each other on a rectangular court, scoring by shooting a ball through a raised hoop. It spans the NBA, EuroLeague, national leagues and FIBA international tournaments, plus the 3x3 variant.",
+    "rules": [
+      "Field goals count two points, or three from beyond the arc; free throws count one.",
+      "Players must dribble while moving with the ball.",
+      "Matches are divided into four quarters (10 minutes in FIBA play, 12 in the NBA).",
+      "Tied games continue in five-minute overtime periods."
+    ],
+    "format": "Four quarters, regular season plus playoffs in leagues; group and knockout stages in FIBA events.",
+    "governingBody": {
+      "name": "FIBA",
+      "url": "https://www.fiba.basketball"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "hoops",
+      "nba",
+      "basketball"
+    ],
+    "hue": 24,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "wheelchair-basketball",
+      "handball",
+      "volleyball"
+    ],
+    "glossary": [
+      {
+        "term": "Triple-double",
+        "definition": "Double figures in three statistical categories in a single game, e.g. points, rebounds and assists."
+      },
+      {
+        "term": "Pick and roll",
+        "definition": "An offensive play where a player sets a screen and then moves towards the basket."
+      },
+      {
+        "term": "Shot clock",
+        "definition": "The time limit within which a team must attempt a shot."
+      },
+      {
+        "term": "Field goal percentage",
+        "definition": "Made field goals divided by attempts."
+      },
+      {
+        "term": "Zone defence",
+        "definition": "A defence in which players guard areas rather than specific opponents."
+      },
+      {
+        "term": "Alley-oop",
+        "definition": "A pass near the rim that a teammate catches and finishes in one motion."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1891,
+        "text": "James Naismith invents basketball in Springfield, Massachusetts."
+      },
+      {
+        "year": 1946,
+        "text": "The Basketball Association of America is founded; it later merges into the NBA."
+      },
+      {
+        "year": 1962,
+        "text": "Wilt Chamberlain scores 100 points in a single NBA game."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fiba.basketball"
+      }
+    ],
+    "lastVerified": null
+  },
+  "tennis": {
+    "id": "tennis",
+    "name": "Tennis",
+    "category": "major",
+    "layout": "tennis",
+    "icon": "Circle",
+    "tagline": "One-on-one endurance on grass, clay and hard court.",
+    "description": "Tennis is played singly or in doubles across a net. Its year is organised around the four Grand Slams, the ATP and WTA tours and team events such as the Davis Cup and Billie Jean King Cup.",
+    "rules": [
+      "A game is won by the first player to four points with a two-point margin (0, 15, 30, 40, game).",
+      "A set is typically first to six games with a two-game margin, with a tiebreak at six-all in most events.",
+      "Men's Grand Slam matches are best of five sets; most other matches are best of three.",
+      "The ball must land inside the lines of the opponent's court after crossing the net."
+    ],
+    "format": "Knockout draws of 32, 64 or 128 players; round-robin stages in some tour finals.",
+    "governingBody": {
+      "name": "International Tennis Federation (ITF)",
+      "url": "https://www.itftennis.com"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "lawn tennis",
+      "tennis"
+    ],
+    "hue": 78,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "badminton",
+      "table-tennis",
+      "wheelchair-tennis"
+    ],
+    "glossary": [
+      {
+        "term": "Ace",
+        "definition": "A serve that the receiver fails to touch."
+      },
+      {
+        "term": "Break point",
+        "definition": "A point which, if won by the receiver, wins the game on the server's serve."
+      },
+      {
+        "term": "Deuce",
+        "definition": "A tied game at 40–40 requiring two consecutive points to win."
+      },
+      {
+        "term": "Tiebreak",
+        "definition": "A special game played when a set reaches six games all."
+      },
+      {
+        "term": "Double fault",
+        "definition": "Two consecutive service faults, giving the point to the receiver."
+      },
+      {
+        "term": "Grand Slam",
+        "definition": "One of the four major tournaments: Australian Open, French Open, Wimbledon and US Open."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1877,
+        "text": "The first Wimbledon Championships are played."
+      },
+      {
+        "year": 1968,
+        "text": "The Open Era begins, allowing professionals at the Grand Slams."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.itftennis.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "badminton": {
+    "id": "badminton",
+    "name": "Badminton",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Feather",
+    "tagline": "The fastest racket sport, measured in shuttle speed and court craft.",
+    "description": "Badminton is played with a feathered shuttlecock over a high net, in singles and doubles. It is hugely popular in Indonesia, China, Denmark, Malaysia, India and Japan.",
+    "rules": [
+      "Rallies are won by landing the shuttle in the opponent's court or forcing a fault.",
+      "Matches are best of three games to 21 points, with a two-point lead needed up to a cap of 30.",
+      "A point is scored on every rally (rally scoring).",
+      "Service must be hit below the waist."
+    ],
+    "format": "BWF World Tour events, team championships and multi-sport competitions.",
+    "governingBody": {
+      "name": "Badminton World Federation (BWF)",
+      "url": "https://bwfbadminton.com"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "shuttle",
+      "badminton"
+    ],
+    "hue": 188,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "tennis",
+      "table-tennis",
+      "para-badminton"
+    ],
+    "glossary": [
+      {
+        "term": "Smash",
+        "definition": "A powerful downward overhead shot."
+      },
+      {
+        "term": "Drop shot",
+        "definition": "A soft shot that falls close to the net."
+      },
+      {
+        "term": "Let",
+        "definition": "A replay of a rally due to an unforeseen disturbance."
+      },
+      {
+        "term": "Clear",
+        "definition": "A high shot sending the shuttle to the back of the court."
+      },
+      {
+        "term": "Rally scoring",
+        "definition": "A system in which every rally awards a point regardless of who served."
+      }
+    ],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://bwfbadminton.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "field-hockey": {
+    "id": "field-hockey",
+    "name": "Hockey (Field)",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Sword",
+    "tagline": "Skill, speed and short corners on an artificial pitch.",
+    "description": "Field hockey is a stick-and-ball team sport of eleven a side played on a synthetic pitch. India, the Netherlands, Australia, Germany and Argentina are among its leading nations.",
+    "rules": [
+      "Goals may only be scored from inside the shooting circle.",
+      "Players may not use their feet or raised stick to play the ball dangerously.",
+      "Matches consist of four 15-minute quarters.",
+      "Penalty corners are awarded for defensive fouls inside the circle."
+    ],
+    "format": "Round-robin pools and knockouts in World Cups and Olympics; domestic leagues in many countries.",
+    "governingBody": {
+      "name": "International Hockey Federation (FIH)",
+      "url": "https://www.fih.hockey"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "hockey",
+      "field hockey",
+      "hockey-field"
+    ],
+    "hue": 155,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "ice-hockey",
+      "football",
+      "handball"
+    ],
+    "glossary": [
+      {
+        "term": "Penalty corner",
+        "definition": "A set play awarded for fouls in the circle, taken from the goal line."
+      },
+      {
+        "term": "Circle",
+        "definition": "The semi-circular shooting area in front of each goal."
+      },
+      {
+        "term": "Green card",
+        "definition": "A warning resulting in a two-minute suspension."
+      },
+      {
+        "term": "Drag flick",
+        "definition": "A powerful sweeping shot used in penalty corners."
+      },
+      {
+        "term": "Shootout",
+        "definition": "A one-on-one against the goalkeeper to settle ties."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1928,
+        "text": "India win their first Olympic hockey gold in Amsterdam."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fih.hockey"
+      }
+    ],
+    "lastVerified": null
+  },
+  "ice-hockey": {
+    "id": "ice-hockey",
+    "name": "Hockey (Ice)",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Snowflake",
+    "tagline": "Collision speed on a sheet of ice.",
+    "description": "Ice hockey is a fast contact sport played on skates between teams of six. The NHL, KHL and the Olympic Winter Games are its leading stages.",
+    "rules": [
+      "Three 20-minute periods are played; overtime rules vary by competition.",
+      "Players are sent to the penalty box for infractions, leaving their team short-handed.",
+      "Icing and offside are stoppages that keep play from stalling.",
+      "The puck must cross the goal line fully to count."
+    ],
+    "format": "Regular seasons and playoffs; Olympic and IIHF world tournaments.",
+    "governingBody": {
+      "name": "International Ice Hockey Federation (IIHF)",
+      "url": "https://www.iihf.com"
+    },
+    "olympic": "winter",
+    "paralympic": true,
+    "aliases": [
+      "nhl",
+      "hockey-ice"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.iihf.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "volleyball": {
+    "id": "volleyball",
+    "name": "Volleyball",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Volleyball",
+    "tagline": "Rally-point drama at the net.",
+    "description": "Volleyball is played by two teams of six separated by a high net, with beach volleyball played in pairs. Brazil, Italy, Poland, the USA, Japan and Serbia are traditional powers.",
+    "rules": [
+      "A team may touch the ball up to three times before returning it.",
+      "Matches are best of five sets; sets are played to 25 points (the fifth to 15) with a two-point margin.",
+      "A rally point is awarded on every ball.",
+      "Players rotate positions each time their team wins serve."
+    ],
+    "format": "Pool play plus knockouts; league seasons such as the Volleyball Nations League.",
+    "governingBody": {
+      "name": "FIVB / Volleyball World",
+      "url": "https://www.volleyballworld.com"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "beach volleyball",
+      "volleyball"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [
+      {
+        "term": "Spike",
+        "definition": "An attacking hit driven downward."
+      },
+      {
+        "term": "Libero",
+        "definition": "A defensive specialist in a contrasting jersey."
+      },
+      {
+        "term": "Block",
+        "definition": "A defensive action at the net."
+      },
+      {
+        "term": "Dig",
+        "definition": "A defensive pass of an attack."
+      }
+    ],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.volleyballworld.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "rugby": {
+    "id": "rugby",
+    "name": "Rugby",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Shield",
+    "tagline": "Territory, contact and continuity — in union, league and sevens.",
+    "description": "Rugby covers rugby union, rugby league and rugby sevens. Union is the oldest of the international forms, with the Rugby World Cup, the Six Nations and The Rugby Championship at the top of the calendar.",
+    "rules": [
+      "The ball may be passed only sideways or backwards; it may be kicked forwards.",
+      "A try is worth five points in union, with a conversion adding two.",
+      "Union is played in two 40-minute halves between teams of fifteen.",
+      "Tackled players must release the ball and the tackler must release them."
+    ],
+    "format": "Round-robin and knockout tournaments; club leagues.",
+    "governingBody": {
+      "name": "World Rugby",
+      "url": "https://www.world.rugby"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "rugby union",
+      "rugby league",
+      "sevens",
+      "rugby"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [
+      {
+        "term": "Try",
+        "definition": "Grounding the ball in the in-goal area; five points in union."
+      },
+      {
+        "term": "Scrum",
+        "definition": "A set piece restart involving packs of forwards."
+      },
+      {
+        "term": "Ruck",
+        "definition": "A phase of play over a tackled player on the ground."
+      },
+      {
+        "term": "Lineout",
+        "definition": "A restart after the ball goes into touch."
+      },
+      {
+        "term": "Conversion",
+        "definition": "A kick at goal after a try, worth two points."
+      }
+    ],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.world.rugby"
+      }
+    ],
+    "lastVerified": null
+  },
+  "baseball": {
+    "id": "baseball",
+    "name": "Baseball",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Dumbbell",
+    "tagline": "A game of duels, strategy and long seasons.",
+    "description": "Baseball is played between two nine-player teams across nine innings. Major League Baseball, Nippon Professional Baseball and the World Baseball Classic are central to the sport.",
+    "rules": [
+      "The batting team tries to hit and run the bases; the fielding team tries to record three outs per half-inning.",
+      "A strike is recorded for a swing and miss or a pitch in the strike zone that is not swung at.",
+      "Nine innings decide the game, with extra innings if tied.",
+      "A run scores when a runner touches all four bases."
+    ],
+    "format": "162-game MLB seasons plus postseason; international tournaments.",
+    "governingBody": {
+      "name": "World Baseball Softball Confederation (WBSC)",
+      "url": "https://www.wbsc.org"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "mlb",
+      "baseball"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.wbsc.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "softball": {
+    "id": "softball",
+    "name": "Softball",
+    "category": "major",
+    "layout": "generic",
+    "icon": "CircleDashed",
+    "tagline": "Baseball's faster-paced cousin with underhand pitching.",
+    "description": "Softball uses a larger ball and a smaller diamond than baseball, with underhand pitching. It features at the Olympics and in leagues across Japan, the USA and Australia.",
+    "rules": [
+      "Pitches are delivered underhand.",
+      "Games are typically seven innings.",
+      "Fast-pitch is the Olympic form.",
+      "A tiebreaker rule places a runner on second base in extra innings."
+    ],
+    "format": "Pool play and knockouts at world championships.",
+    "governingBody": {
+      "name": "World Baseball Softball Confederation (WBSC)",
+      "url": "https://www.wbsc.org"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "softball"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.wbsc.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "golf": {
+    "id": "golf",
+    "name": "Golf",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Flag",
+    "tagline": "Lowest score wins over 72 holes of strategy.",
+    "description": "Golf is played on courses of 18 holes, with the aim of completing each in the fewest strokes. Professional golf is organised around the four men's majors, four women's majors, the Ryder and Solheim Cups and global tours.",
+    "rules": [
+      "Players count the strokes taken to put the ball in each hole.",
+      "Stroke-play events add scores across typically four rounds; match play is decided hole by hole.",
+      "Par is the expected number of strokes for a hole.",
+      "Penalty strokes are added for rule breaches."
+    ],
+    "format": "Four-round stroke play with cuts after two rounds; team match-play formats such as the Ryder Cup.",
+    "governingBody": {
+      "name": "The R&A / USGA (rules); tours govern competitions",
+      "url": "https://www.randa.org"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "pga",
+      "golf"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [
+      {
+        "term": "Par",
+        "definition": "The standard number of strokes expected for a hole or course."
+      },
+      {
+        "term": "Birdie",
+        "definition": "One stroke under par on a hole."
+      },
+      {
+        "term": "Eagle",
+        "definition": "Two strokes under par on a hole."
+      },
+      {
+        "term": "Bogey",
+        "definition": "One stroke over par on a hole."
+      },
+      {
+        "term": "Cut",
+        "definition": "The score threshold after which players continue to the final rounds."
+      }
+    ],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.randa.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "table-tennis": {
+    "id": "table-tennis",
+    "name": "Table Tennis",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Ping",
+    "tagline": "Millisecond reactions and spin at the table.",
+    "description": "Table tennis is a racket sport played across a small table at extreme speed. China has dominated the modern era, with Japan, Germany, Korea and India among other strong nations.",
+    "rules": [
+      "Games are played to 11 points with a two-point margin.",
+      "Matches are usually best of five or seven games.",
+      "Service must be tossed at least 16 cm and struck behind the end line.",
+      "Players alternate two serves each."
+    ],
+    "format": "Knockout draws; team events with singles and doubles rubbers.",
+    "governingBody": {
+      "name": "International Table Tennis Federation (ITTF)",
+      "url": "https://www.ittf.com"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "ping pong",
+      "tt",
+      "table-tennis"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.ittf.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "handball": {
+    "id": "handball",
+    "name": "Handball",
+    "category": "major",
+    "layout": "generic",
+    "icon": "Hand",
+    "tagline": "Seven-a-side speed, throws and aerial finishes.",
+    "description": "Handball is a high-scoring indoor team sport in which players pass and throw a ball into a goal. It is especially strong in Europe, with Denmark, France, Spain, Germany and Sweden among the leaders.",
+    "rules": [
+      "Teams have six court players and a goalkeeper.",
+      "Players may hold the ball for three seconds and take three steps before passing, shooting or dribbling.",
+      "Matches are two 30-minute halves.",
+      "Entering the goal area is only allowed to the goalkeeper."
+    ],
+    "format": "Group stages followed by knockouts.",
+    "governingBody": {
+      "name": "International Handball Federation (IHF)",
+      "url": "https://www.ihf.info"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "handball"
+    ],
+    "hue": 155,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.ihf.info"
+      }
+    ],
+    "lastVerified": null
+  },
+  "formula-1": {
+    "id": "formula-1",
+    "name": "Formula 1",
+    "category": "motorsport",
+    "layout": "motorsport",
+    "icon": "Gauge",
+    "tagline": "The pinnacle of single-seater racing.",
+    "description": "Formula 1 is the FIA Formula One World Championship, contested by constructors and drivers across a global calendar of Grands Prix. The first world championship season ran in 1950.",
+    "rules": [
+      "Points are awarded to finishers in the top positions of each Grand Prix according to the current regulations.",
+      "Two championships are decided each year: Drivers' and Constructors'.",
+      "Race weekends include practice, qualifying and a race; some weekends add a sprint.",
+      "Tyre, fuel and technical regulations evolve; always consult the FIA for the current rules."
+    ],
+    "format": "A season of Grands Prix; drivers' and constructors' titles.",
+    "governingBody": {
+      "name": "FIA",
+      "url": "https://www.fia.com"
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "f1",
+      "grand prix",
+      "formula one",
+      "formula-1"
+    ],
+    "hue": 8,
+    "featured": true,
+    "hasWomen": false,
+    "related": [
+      "motogp",
+      "rally",
+      "endurance-racing"
+    ],
+    "glossary": [
+      {
+        "term": "Pole position",
+        "definition": "The first starting position on the grid, earned by the fastest qualifying lap."
+      },
+      {
+        "term": "DRS",
+        "definition": "Drag Reduction System: a driver-controlled rear-wing opening used to aid overtaking in designated zones."
+      },
+      {
+        "term": "Undercut",
+        "definition": "Pitting earlier than a rival to benefit from fresh tyres and gain position."
+      },
+      {
+        "term": "Parc fermé",
+        "definition": "Restricted conditions governing changes to cars between qualifying and the race."
+      },
+      {
+        "term": "Safety car",
+        "definition": "A pace car deployed to slow the field during hazards."
+      },
+      {
+        "term": "Constructors' championship",
+        "definition": "The team title, summing points from both of a team's drivers."
+      },
+      {
+        "term": "Slipstream",
+        "definition": "The reduced air resistance behind a leading car."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1950,
+        "text": "The first Formula One World Championship season begins at Silverstone."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fia.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "motogp": {
+    "id": "motogp",
+    "name": "MotoGP",
+    "category": "motorsport",
+    "layout": "motorsport",
+    "icon": "Bike",
+    "tagline": "Prototype motorcycles at the limits of grip.",
+    "description": "MotoGP is the premier class of motorcycle road racing, organised under the FIM, with Moto2 and Moto3 as feeder classes.",
+    "rules": [
+      "Races are run to a fixed number of laps.",
+      "Points are awarded to top finishers; riders' and teams' titles are decided.",
+      "Sprint races are run on Saturdays in recent seasons.",
+      "Rules evolve; consult the organiser for the current season."
+    ],
+    "format": "Annual world championship of Grands Prix.",
+    "governingBody": {
+      "name": "FIM",
+      "url": "https://www.fim-moto.com"
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "moto gp",
+      "motogp"
+    ],
+    "hue": 12,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fim-moto.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "rally": {
+    "id": "rally",
+    "name": "Rally",
+    "category": "motorsport",
+    "layout": "motorsport",
+    "icon": "Route",
+    "tagline": "Time trials on gravel, tarmac and snow.",
+    "description": "Rallying is staged on closed special stages on public or private roads, with crews timed individually. The World Rally Championship is its leading series.",
+    "rules": [
+      "A driver and co-driver complete timed special stages against the clock.",
+      "Cumulative stage time decides the order.",
+      "Road sections link the stages and must be completed within time controls.",
+      "Notes read by the co-driver guide the crew through unseen corners."
+    ],
+    "format": "Multi-day events combining many stages.",
+    "governingBody": {
+      "name": "FIA",
+      "url": "https://www.fia.com"
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "wrc",
+      "rally"
+    ],
+    "hue": 12,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fia.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "endurance-racing": {
+    "id": "endurance-racing",
+    "name": "Endurance Racing",
+    "category": "motorsport",
+    "layout": "motorsport",
+    "icon": "Timer",
+    "tagline": "Teams, shared drivers and races measured in hours.",
+    "description": "Endurance racing includes the 24 Hours of Le Mans and the FIA World Endurance Championship, where drivers share cars across long races.",
+    "rules": [
+      "Teams of drivers share a car over fixed durations such as 6, 12 or 24 hours.",
+      "The car completing the most distance in the time wins.",
+      "Multiple classes race simultaneously.",
+      "Pit stops cover fuel, tyres and driver changes."
+    ],
+    "format": "Fixed-duration races.",
+    "governingBody": {
+      "name": "FIA / ACO",
+      "url": "https://www.fia.com"
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "le mans",
+      "wec",
+      "endurance-racing"
+    ],
+    "hue": 12,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fia.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "nascar": {
+    "id": "nascar",
+    "name": "NASCAR",
+    "category": "motorsport",
+    "layout": "motorsport",
+    "icon": "Flag",
+    "tagline": "Stock-car racing, mostly on ovals.",
+    "description": "NASCAR is a US stock-car racing organisation whose top series runs a season of races across oval, road and street circuits.",
+    "rules": [
+      "Races are run to a set number of laps or distance.",
+      "Stage points reward positions mid-race.",
+      "A playoff format determines the champion.",
+      "Cautions bunch the field and can reshape races."
+    ],
+    "format": "Season plus playoffs.",
+    "governingBody": {
+      "name": "NASCAR",
+      "url": "https://www.nascar.com"
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "nascar"
+    ],
+    "hue": 12,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.nascar.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "boxing": {
+    "id": "boxing",
+    "name": "Boxing",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "The sweet science, judged round by round.",
+    "description": "Boxing is a combat sport of punching governed by weight classes. Professional titles are sanctioned by several organisations, while amateur boxing features at the Olympics.",
+    "rules": [
+      "Bouts are fought in rounds; professionals typically fight up to 12.",
+      "A bout ends by knockout, technical stoppage, disqualification or decision.",
+      "Judges score each round using the 10-point must system.",
+      "Fighters compete within weight classes."
+    ],
+    "format": "Weight-class championships and tournaments.",
+    "governingBody": {
+      "name": "Multiple sanctioning bodies (WBC, WBA, IBF, WBO) and World Boxing",
+      "url": null
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "boxing"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "mma": {
+    "id": "mma",
+    "name": "Mixed Martial Arts",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "Striking, grappling and the ground game combined.",
+    "description": "MMA blends striking and grappling disciplines. Promotions such as the UFC, ONE and PFL run weight-class divisions and championships.",
+    "rules": [
+      "Bouts are fought in rounds of five minutes; title fights usually run five rounds.",
+      "Wins come by knockout, submission, stoppage or decision.",
+      "Fouls such as eye pokes and groin strikes are prohibited.",
+      "Unified rules are widely adopted."
+    ],
+    "format": "Promotion-based cards and rankings.",
+    "governingBody": {
+      "name": "Promotion-based (no single global federation)",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "ufc",
+      "cage fighting",
+      "mixed-martial-arts"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "wrestling": {
+    "id": "wrestling",
+    "name": "Wrestling",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "Freestyle and Greco-Roman on the mat.",
+    "description": "Olympic wrestling consists of freestyle and Greco-Roman styles, with women competing in freestyle. India has a strong tradition, especially in freestyle.",
+    "rules": [
+      "Points are scored by takedowns, exposures and reversals.",
+      "A fall (pin) ends the bout immediately.",
+      "Bouts are two periods of three minutes.",
+      "Competitors are grouped by weight classes."
+    ],
+    "format": "Knockout brackets with repechage.",
+    "governingBody": {
+      "name": "United World Wrestling (UWW)",
+      "url": "https://uww.org"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "kushti",
+      "wrestling"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://uww.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "judo": {
+    "id": "judo",
+    "name": "Judo",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "Throws, holds and control.",
+    "description": "Judo is a Japanese grappling sport whose goal is to throw an opponent to the ground, immobilise them or force submission.",
+    "rules": [
+      "An ippon wins the contest outright.",
+      "Scores come from throws, hold-downs, chokes and armlocks.",
+      "Contests are four minutes for seniors with a golden score period if tied.",
+      "Athletes compete in weight categories."
+    ],
+    "format": "Knockout brackets with repechage.",
+    "governingBody": {
+      "name": "International Judo Federation (IJF)",
+      "url": "https://www.ijf.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "judo"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.ijf.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "taekwondo": {
+    "id": "taekwondo",
+    "name": "Taekwondo",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "Dynamic kicking with scoring electronics.",
+    "description": "Taekwondo is a Korean martial art in which Olympic competition emphasises kicks and punches scored via electronic protectors.",
+    "rules": [
+      "Points are awarded for valid strikes to the trunk and head.",
+      "Bouts are three two-minute rounds.",
+      "Athletes compete by weight category.",
+      "Video replay can review scoring decisions."
+    ],
+    "format": "Knockout draws.",
+    "governingBody": {
+      "name": "World Taekwondo",
+      "url": "https://www.worldtaekwondo.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "taekwondo"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.worldtaekwondo.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "karate": {
+    "id": "karate",
+    "name": "Karate",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "Kata and kumite.",
+    "description": "Karate competition has two forms: kata (judged solo forms) and kumite (sparring). It made its Olympic debut in Tokyo 2020.",
+    "rules": [
+      "Kata is scored on technical and athletic performance.",
+      "Kumite points are awarded for controlled strikes to valid targets.",
+      "Bouts have set durations.",
+      "Weight categories apply to kumite."
+    ],
+    "format": "Pool and knockout structures.",
+    "governingBody": {
+      "name": "World Karate Federation (WKF)",
+      "url": "https://www.wkf.net"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "karate"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.wkf.net"
+      }
+    ],
+    "lastVerified": null
+  },
+  "fencing": {
+    "id": "fencing",
+    "name": "Fencing",
+    "category": "combat",
+    "layout": "generic",
+    "icon": "Swords",
+    "tagline": "Three weapons, precise touches.",
+    "description": "Fencing is contested with the foil, épée and sabre, each with different target areas and priority rules.",
+    "rules": [
+      "A touch is scored when the weapon hits a valid target area.",
+      "Bouts are first to 15 touches in direct elimination.",
+      "Foil and sabre use right-of-way rules.",
+      "Épée has no priority rule."
+    ],
+    "format": "Pool stage then direct elimination.",
+    "governingBody": {
+      "name": "International Fencing Federation (FIE)",
+      "url": "https://fie.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "fencing"
+    ],
+    "hue": 350,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://fie.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "athletics": {
+    "id": "athletics",
+    "name": "Athletics",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Footprints",
+    "tagline": "Track, field and road: running, jumping and throwing.",
+    "description": "Athletics is the foundation sport of the Olympic Games, covering sprints, middle and long-distance running, hurdles, jumps, throws, relays and combined events.",
+    "rules": [
+      "Track events are won by the fastest time.",
+      "Field events are won by the greatest distance or height.",
+      "Combined events (decathlon, heptathlon) award points across disciplines.",
+      "Records are ratified only under defined conditions."
+    ],
+    "format": "Heats, semi-finals and finals; field events with qualification.",
+    "governingBody": {
+      "name": "World Athletics",
+      "url": "https://worldathletics.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "track and field",
+      "track & field",
+      "athletics"
+    ],
+    "hue": 215,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "marathon",
+      "para-athletics",
+      "cycling"
+    ],
+    "glossary": [
+      {
+        "term": "Personal best (PB)",
+        "definition": "An athlete's fastest time or best performance."
+      },
+      {
+        "term": "Wind-assisted",
+        "definition": "A sprint or jump aided by a tailwind exceeding the legal limit, so not eligible for records."
+      },
+      {
+        "term": "Heptathlon",
+        "definition": "A seven-event combined competition for women."
+      },
+      {
+        "term": "Decathlon",
+        "definition": "A ten-event combined competition for men."
+      },
+      {
+        "term": "Photo finish",
+        "definition": "Use of imaging to determine close finishes."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 1954,
+        "text": "Roger Bannister runs the first sub-four-minute mile."
+      },
+      {
+        "year": 2009,
+        "text": "Usain Bolt sets the 100 m world record of 9.58 seconds in Berlin."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://worldathletics.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "marathon": {
+    "id": "marathon",
+    "name": "Marathon",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Footprints",
+    "tagline": "The 42.195 km test of endurance.",
+    "description": "The marathon is a road race of 42.195 kilometres. The World Marathon Majors in Tokyo, Boston, London, Berlin, Chicago, New York and Sydney anchor the calendar.",
+    "rules": [
+      "The distance is exactly 42.195 km.",
+      "The first to cross the line wins; times are chip-recorded.",
+      "Course certification governs record eligibility.",
+      "Pacemaker rules vary by event."
+    ],
+    "format": "Mass-participation road races with an elite field.",
+    "governingBody": {
+      "name": "World Athletics",
+      "url": "https://worldathletics.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "42k",
+      "marathon"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://worldathletics.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "swimming": {
+    "id": "swimming",
+    "name": "Swimming",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Waves",
+    "tagline": "Strokes measured in hundredths of a second.",
+    "description": "Competitive swimming covers freestyle, backstroke, breaststroke, butterfly and individual medley, with relays and open water events.",
+    "rules": [
+      "Races are timed by touchpads.",
+      "Each stroke has defined technique rules.",
+      "Heats, semi-finals and finals determine medallists.",
+      "Pools are 25 m (short course) or 50 m (long course)."
+    ],
+    "format": "Heats to finals.",
+    "governingBody": {
+      "name": "World Aquatics",
+      "url": "https://www.worldaquatics.com"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "swimming"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.worldaquatics.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "gymnastics": {
+    "id": "gymnastics",
+    "name": "Gymnastics",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Medal",
+    "tagline": "Artistic, rhythmic and trampoline disciplines.",
+    "description": "Gymnastics encompasses artistic, rhythmic, trampoline, acrobatic and aerobic disciplines. Artistic gymnastics events include vault, floor, beam and bars.",
+    "rules": [
+      "Scores combine difficulty and execution.",
+      "Apparatus events are judged by panels.",
+      "All-around titles sum scores across apparatus.",
+      "Penalties apply for deviations."
+    ],
+    "format": "Qualification, finals and team events.",
+    "governingBody": {
+      "name": "International Gymnastics Federation (FIG)",
+      "url": "https://www.gymnastics.sport"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "gymnastics"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.gymnastics.sport"
+      }
+    ],
+    "lastVerified": null
+  },
+  "weightlifting": {
+    "id": "weightlifting",
+    "name": "Weightlifting",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Dumbbell",
+    "tagline": "Snatch and clean & jerk.",
+    "description": "Olympic weightlifting contests the snatch and the clean and jerk; the best successful lift in each is added to give a total.",
+    "rules": [
+      "Three attempts are allowed in each lift.",
+      "The total is the sum of the best snatch and best clean and jerk.",
+      "Athletes compete in bodyweight categories.",
+      "Lifts need three referee lights for validity."
+    ],
+    "format": "Single-session events per category.",
+    "governingBody": {
+      "name": "International Weightlifting Federation (IWF)",
+      "url": "https://iwf.sport"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "weightlifting"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://iwf.sport"
+      }
+    ],
+    "lastVerified": null
+  },
+  "cycling": {
+    "id": "cycling",
+    "name": "Cycling",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Bike",
+    "tagline": "Road, track, mountain bike and BMX.",
+    "description": "Cycling spans road racing, track, BMX and mountain biking. The Grand Tours — Tour de France, Giro d'Italia and Vuelta a España — are the best-known road events.",
+    "rules": [
+      "Road races are won by the first rider across the line.",
+      "Stage races combine times across stages.",
+      "Track events use velodromes and points systems.",
+      "Equipment regulation is managed by the UCI."
+    ],
+    "format": "One-day classics, stage races, track championships.",
+    "governingBody": {
+      "name": "Union Cycliste Internationale (UCI)",
+      "url": "https://www.uci.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "cycling"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.uci.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "triathlon": {
+    "id": "triathlon",
+    "name": "Triathlon",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Timer",
+    "tagline": "Swim, bike, run.",
+    "description": "Triathlon combines swimming, cycling and running in a single continuous race, with distances from sprint to Ironman.",
+    "rules": [
+      "Athletes swim, cycle and run in that order.",
+      "Transitions count towards total time.",
+      "Drafting rules differ by format.",
+      "Olympic distance: 1.5 km swim, 40 km bike, 10 km run."
+    ],
+    "format": "Single races and series.",
+    "governingBody": {
+      "name": "World Triathlon",
+      "url": "https://www.triathlon.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "triathlon"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.triathlon.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "rowing": {
+    "id": "rowing",
+    "name": "Rowing",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Waves",
+    "tagline": "Boats, rhythm and relentless power.",
+    "description": "Rowing is contested over a 2,000 m course in sculls (two oars each) and sweep boats (one oar each).",
+    "rules": [
+      "Boats race to the line over 2,000 m.",
+      "Heats feed repechage, semi-finals and finals.",
+      "Crews may include a coxswain.",
+      "Lightweight events exist in some championships."
+    ],
+    "format": "Heats and finals.",
+    "governingBody": {
+      "name": "World Rowing",
+      "url": "https://worldrowing.com"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "rowing"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://worldrowing.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "archery": {
+    "id": "archery",
+    "name": "Archery",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Crosshair",
+    "tagline": "Precision at 70 metres.",
+    "description": "Archery tests precision with a recurve or compound bow. Olympic competition uses recurve at 70 m.",
+    "rules": [
+      "Rankings round seeds the bracket.",
+      "Matches are set-based in recurve and cumulative in compound.",
+      "Each arrow scores up to 10 points.",
+      "Team and mixed team events exist."
+    ],
+    "format": "Ranking round then elimination.",
+    "governingBody": {
+      "name": "World Archery",
+      "url": "https://worldarchery.sport"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "archery"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://worldarchery.sport"
+      }
+    ],
+    "lastVerified": null
+  },
+  "shooting": {
+    "id": "shooting",
+    "name": "Shooting",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Crosshair",
+    "tagline": "Rifle, pistol and shotgun disciplines.",
+    "description": "Shooting sports test accuracy using rifles, pistols and shotguns. Decimal scoring decides finals in rifle and pistol events.",
+    "rules": [
+      "Qualification cuts the field to a final.",
+      "Final shots are scored in tenths.",
+      "Shotgun events score clay hits.",
+      "Equipment is regulated by ISSF rules."
+    ],
+    "format": "Qualification and final rounds.",
+    "governingBody": {
+      "name": "ISSF",
+      "url": "https://www.issf-sports.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "shooting"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": true,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.issf-sports.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "diving": {
+    "id": "diving",
+    "name": "Diving",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Waves",
+    "tagline": "Springboard and platform artistry.",
+    "description": "Diving events include springboard and platform, individual and synchronised, scored by judges for execution multiplied by difficulty.",
+    "rules": [
+      "Each dive has a degree of difficulty.",
+      "Judges score execution out of ten.",
+      "Scores are totalled across dives.",
+      "Synchronised events judge both divers."
+    ],
+    "format": "Preliminary, semi-final and final.",
+    "governingBody": {
+      "name": "World Aquatics",
+      "url": "https://www.worldaquatics.com"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "diving"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.worldaquatics.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "equestrian": {
+    "id": "equestrian",
+    "name": "Equestrian",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Trophy",
+    "tagline": "Dressage, eventing and jumping.",
+    "description": "Equestrian sport involves horse and rider pairs across dressage, eventing and show jumping.",
+    "rules": [
+      "Dressage is scored by judges.",
+      "Jumping penalises knockdowns and time faults.",
+      "Eventing combines three phases.",
+      "Men and women compete together."
+    ],
+    "format": "Qualifying, team and individual finals.",
+    "governingBody": {
+      "name": "FEI",
+      "url": "https://www.fei.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "equestrian"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fei.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "sailing": {
+    "id": "sailing",
+    "name": "Sailing",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Sailboat",
+    "tagline": "Wind, tactics and boat speed.",
+    "description": "Sailing regattas are decided over multiple races by low-point scoring, in dinghy, windsurfing and foiling classes.",
+    "rules": [
+      "Points equal finishing position; lowest total wins.",
+      "A medal race can carry double points.",
+      "Courses are laid relative to the wind.",
+      "Right-of-way rules govern encounters."
+    ],
+    "format": "Fleet racing series.",
+    "governingBody": {
+      "name": "World Sailing",
+      "url": "https://www.sailing.org"
+    },
+    "olympic": "summer",
+    "paralympic": true,
+    "aliases": [
+      "sailing"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.sailing.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "skateboarding": {
+    "id": "skateboarding",
+    "name": "Skateboarding",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Zap",
+    "tagline": "Street and park, judged on style and difficulty.",
+    "description": "Skateboarding made its Olympic debut in Tokyo 2020 in street and park disciplines.",
+    "rules": [
+      "Runs and tricks are scored by judges.",
+      "Street uses stairs and rails; park uses bowls.",
+      "Best-trick formats reward risk.",
+      "Qualification precedes finals."
+    ],
+    "format": "Runs and best-trick finals.",
+    "governingBody": {
+      "name": "World Skate",
+      "url": "https://www.worldskate.org"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "skateboarding"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.worldskate.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "surfing": {
+    "id": "surfing",
+    "name": "Surfing",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Waves",
+    "tagline": "Waves ridden and judged.",
+    "description": "Surfing competition scores the best waves in a heat on commitment, difficulty, variety and speed.",
+    "rules": [
+      "Surfers catch waves within a heat window.",
+      "The best two scored waves are summed.",
+      "Priority governs wave selection.",
+      "Conditions determine schedule."
+    ],
+    "format": "Heat-based elimination.",
+    "governingBody": {
+      "name": "International Surfing Association (ISA) and professional tours",
+      "url": "https://isasurf.org"
+    },
+    "olympic": "summer",
+    "paralympic": false,
+    "aliases": [
+      "surfing"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://isasurf.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "skiing": {
+    "id": "skiing",
+    "name": "Skiing",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Snowflake",
+    "tagline": "Alpine, Nordic and freestyle.",
+    "description": "Skiing competitions include alpine downhill, slalom, cross-country, ski jumping and freestyle.",
+    "rules": [
+      "Alpine events are timed through gates.",
+      "Cross-country races are timed over distance.",
+      "Ski jumping combines distance and style.",
+      "Freestyle events are judged."
+    ],
+    "format": "World Cup circuits and championships.",
+    "governingBody": {
+      "name": "International Ski and Snowboard Federation (FIS)",
+      "url": "https://www.fis-ski.com"
+    },
+    "olympic": "winter",
+    "paralympic": true,
+    "aliases": [
+      "skiing"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fis-ski.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "snowboarding": {
+    "id": "snowboarding",
+    "name": "Snowboarding",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Snowflake",
+    "tagline": "Halfpipe, slopestyle and boardercross.",
+    "description": "Snowboarding includes freestyle events judged on tricks and race events such as boardercross.",
+    "rules": [
+      "Freestyle runs are scored by judges.",
+      "Boardercross is raced head to head.",
+      "Qualification precedes finals.",
+      "Parallel events are timed."
+    ],
+    "format": "World Cup and Olympic formats.",
+    "governingBody": {
+      "name": "FIS",
+      "url": "https://www.fis-ski.com"
+    },
+    "olympic": "winter",
+    "paralympic": true,
+    "aliases": [
+      "snowboarding"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fis-ski.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "figure-skating": {
+    "id": "figure-skating",
+    "name": "Figure Skating",
+    "category": "individual",
+    "layout": "generic",
+    "icon": "Snowflake",
+    "tagline": "Jumps, spins and choreography on ice.",
+    "description": "Figure skating disciplines are singles, pairs, ice dance and team events, scored on technical and component elements.",
+    "rules": [
+      "A technical panel assigns base values to elements.",
+      "Judges score execution.",
+      "Components assess skating skills and presentation.",
+      "Short and free programs combine for the total."
+    ],
+    "format": "Short program and free skate.",
+    "governingBody": {
+      "name": "International Skating Union (ISU)",
+      "url": "https://www.isu.org"
+    },
+    "olympic": "winter",
+    "paralympic": true,
+    "aliases": [
+      "figure-skating"
+    ],
+    "hue": 205,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.isu.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "kabaddi": {
+    "id": "kabaddi",
+    "name": "Kabaddi",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Users",
+    "tagline": "A South Asian contact sport of raids and tackles.",
+    "description": "Kabaddi is a team contact sport originating in South Asia. A raider enters the opposing half, tags defenders and returns to their own half in a single breath while chanting. The Pro Kabaddi League has driven its modern popularity.",
+    "rules": [
+      "A raider scores points by touching defenders and returning safely.",
+      "Defenders score by stopping the raider.",
+      "Matches are two 20-minute halves.",
+      "Players tackled are out until teammates score."
+    ],
+    "format": "League and playoff formats; Asian Games and world championships.",
+    "governingBody": {
+      "name": "International Kabaddi Federation (IKF)",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "pro kabaddi",
+      "kabaddi"
+    ],
+    "hue": 38,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "kho-kho",
+      "mallakhamb",
+      "wrestling"
+    ],
+    "glossary": [
+      {
+        "term": "Raid",
+        "definition": "An attacking turn in which a raider enters the opponents' half."
+      },
+      {
+        "term": "Tackle",
+        "definition": "A defensive action that stops a raider."
+      },
+      {
+        "term": "Bonus point",
+        "definition": "A point for crossing the bonus line under conditions."
+      },
+      {
+        "term": "All-out",
+        "definition": "When a side loses all its players, conceding bonus points."
+      },
+      {
+        "term": "Super raid",
+        "definition": "A raid that outs three or more defenders."
+      },
+      {
+        "term": "Do-or-die raid",
+        "definition": "A raid after two empty raids, where the raider must score."
+      }
+    ],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "kho-kho": {
+    "id": "kho-kho",
+    "name": "Kho-Kho",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Users",
+    "tagline": "A tag game of chasers and runners.",
+    "description": "Kho-kho is a traditional Indian tag sport in which chasers pursue runners across a rectangular field. Ultimate Kho Kho and national championships have raised its profile.",
+    "rules": [
+      "A chasing team tries to tag runners within a time limit.",
+      "Chasers sit in alternating directions and must obey rules about turns.",
+      "Matches consist of two turns each of chasing and defending.",
+      "Points are awarded per dismissal."
+    ],
+    "format": "Turn-based innings.",
+    "governingBody": {
+      "name": "Kho Kho Federation of India",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "kho-kho"
+    ],
+    "hue": 38,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "esports": {
+    "id": "esports",
+    "name": "Esports",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Gamepad2",
+    "tagline": "Organised competitive video gaming.",
+    "description": "Esports covers organised competitions in video games across genres, with publisher-run leagues and international tournaments.",
+    "rules": [
+      "Rules are set by the game publisher or event organiser.",
+      "Matches are best-of series.",
+      "Tournaments often use group and bracket stages.",
+      "Patches change competitive balance."
+    ],
+    "format": "League seasons and international events.",
+    "governingBody": {
+      "name": "Publishers and event organisers (no single governing body)",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "gaming",
+      "esports"
+    ],
+    "hue": 38,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "chess": {
+    "id": "chess",
+    "name": "Chess",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Crown",
+    "tagline": "Sixty-four squares, endless depth.",
+    "description": "Chess is a two-player strategy game with a deep competitive circuit, from the World Championship to Olympiads and elite tournaments. India has produced a wave of world-class players.",
+    "rules": [
+      "Players alternate moves; White moves first.",
+      "Checkmate wins; draws arise by stalemate, repetition, agreement and other rules.",
+      "Time controls include classical, rapid and blitz.",
+      "Elo-style ratings measure strength."
+    ],
+    "format": "Round-robin, Swiss and knockout events.",
+    "governingBody": {
+      "name": "FIDE",
+      "url": "https://www.fide.com"
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "shatranj",
+      "chess"
+    ],
+    "hue": 275,
+    "featured": true,
+    "hasWomen": true,
+    "related": [
+      "esports",
+      "carrom"
+    ],
+    "glossary": [
+      {
+        "term": "Castling",
+        "definition": "A king and rook move together as a special move."
+      },
+      {
+        "term": "En passant",
+        "definition": "A special pawn capture available immediately after a two-square advance."
+      },
+      {
+        "term": "Zugzwang",
+        "definition": "A position where any move worsens the player's situation."
+      },
+      {
+        "term": "Elo rating",
+        "definition": "A numerical measure of playing strength."
+      },
+      {
+        "term": "Blitz",
+        "definition": "A fast time control, typically up to 10 minutes per player."
+      },
+      {
+        "term": "Gambit",
+        "definition": "An opening in which a pawn is sacrificed for initiative."
+      }
+    ],
+    "milestones": [
+      {
+        "year": 2024,
+        "text": "D. Gukesh becomes the youngest undisputed World Chess Champion at 18."
+      }
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.fide.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "sepak-takraw": {
+    "id": "sepak-takraw",
+    "name": "Sepak Takraw",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Users",
+    "tagline": "Kick volleyball with acrobatic finishes.",
+    "description": "Sepak takraw is a Southeast Asian sport similar to volleyball in which players use their feet, knees, chest and head to send a rattan ball over a net.",
+    "rules": [
+      "Teams of three, called regus.",
+      "Hands and arms may not be used.",
+      "Sets are played to 21 points.",
+      "Contested at the Asian Games."
+    ],
+    "format": "Group and knockout stages.",
+    "governingBody": {
+      "name": "International Sepaktakraw Federation (ISTAF)",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "sepak-takraw"
+    ],
+    "hue": 38,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "mallakhamb": {
+    "id": "mallakhamb",
+    "name": "Mallakhamb",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Users",
+    "tagline": "Gymnastics on a vertical pole or rope.",
+    "description": "Mallakhamb is a traditional Indian sport in which athletes perform aerial yoga and gymnastics on a vertical wooden pole, hanging rope or cane.",
+    "rules": [
+      "Athletes perform poses, holds and dismounts.",
+      "Scoring rewards difficulty and execution.",
+      "Pole, rope and hanging forms exist.",
+      "It is a state sport of Madhya Pradesh."
+    ],
+    "format": "Judged competitions.",
+    "governingBody": {
+      "name": "Mallakhamb Federation of India",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "mallakhamb"
+    ],
+    "hue": 38,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "carrom": {
+    "id": "carrom",
+    "name": "Carrom",
+    "category": "regional",
+    "layout": "generic",
+    "icon": "Disc3",
+    "tagline": "A tabletop flicking game popular across South Asia.",
+    "description": "Carrom is played on a square board where players flick a striker to pocket their coloured discs.",
+    "rules": [
+      "Players pocket their discs, then the queen, covered.",
+      "Fouls cost a disc.",
+      "Boards are decided by points.",
+      "Singles and doubles are played."
+    ],
+    "format": "Knockout events.",
+    "governingBody": {
+      "name": "International Carrom Federation",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": false,
+    "aliases": [
+      "carrom"
+    ],
+    "hue": 38,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "para-athletics": {
+    "id": "para-athletics",
+    "name": "Para Athletics",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Footprints",
+    "tagline": "Track and field with classification-based fairness.",
+    "description": "Para athletics provides track and field events for athletes with physical, vision or intellectual impairments, organised by classification.",
+    "rules": [
+      "Athletes compete within classes by impairment.",
+      "Events mirror athletics disciplines.",
+      "Prosthetics, wheelchairs and guides are regulated.",
+      "Results are tallied within class."
+    ],
+    "format": "Heats and finals by class.",
+    "governingBody": {
+      "name": "World Para Athletics (IPC)",
+      "url": "https://www.paralympic.org"
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "para-athletics"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.paralympic.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "para-swimming": {
+    "id": "para-swimming",
+    "name": "Para Swimming",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Waves",
+    "tagline": "Swimming with class-based categories.",
+    "description": "Para swimming offers freestyle, backstroke, breaststroke, butterfly and medley events organised by sport class.",
+    "rules": [
+      "Classes are numbered by impairment type.",
+      "Rules are adapted to each class.",
+      "Starts may be from the water or platform.",
+      "Heats and finals decide medals."
+    ],
+    "format": "Heats and finals.",
+    "governingBody": {
+      "name": "World Para Swimming (IPC)",
+      "url": "https://www.paralympic.org"
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "para-swimming"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.paralympic.org"
+      }
+    ],
+    "lastVerified": null
+  },
+  "wheelchair-basketball": {
+    "id": "wheelchair-basketball",
+    "name": "Wheelchair Basketball",
+    "category": "adaptive",
+    "layout": "basketball",
+    "icon": "CircleDot",
+    "tagline": "Basketball at wheelchair speed.",
+    "description": "Wheelchair basketball follows standard basketball rules with adaptations, including a classification point system for team balance.",
+    "rules": [
+      "Players dribble and push the chair alternately.",
+      "Teams respect a classification point limit.",
+      "Standard hoop height and court size apply.",
+      "Contact rules are chair-specific."
+    ],
+    "format": "Round-robin and knockouts.",
+    "governingBody": {
+      "name": "International Wheelchair Basketball Federation (IWBF)",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "wheelchair-basketball"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "wheelchair-tennis": {
+    "id": "wheelchair-tennis",
+    "name": "Wheelchair Tennis",
+    "category": "adaptive",
+    "layout": "tennis",
+    "icon": "Circle",
+    "tagline": "Tennis with a two-bounce rule.",
+    "description": "Wheelchair tennis follows standard tennis rules with the ball allowed two bounces, and is part of the Grand Slams.",
+    "rules": [
+      "The ball may bounce twice.",
+      "Standard court and scoring apply.",
+      "Quad and open divisions exist.",
+      "Doubles are played."
+    ],
+    "format": "Knockout draws.",
+    "governingBody": {
+      "name": "ITF",
+      "url": "https://www.itftennis.com"
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "wheelchair-tennis"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.itftennis.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "goalball": {
+    "id": "goalball",
+    "name": "Goalball",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Volume2",
+    "tagline": "A team sport played by sound.",
+    "description": "Goalball is played by athletes with a vision impairment, who wear eyeshades and track a bell-containing ball by sound.",
+    "rules": [
+      "Three players per team defend and attack.",
+      "The ball is rolled along the floor.",
+      "Silence is required during play.",
+      "Matches are two halves."
+    ],
+    "format": "Pool play and knockouts.",
+    "governingBody": {
+      "name": "IBSA",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "goalball"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "boccia": {
+    "id": "boccia",
+    "name": "Boccia",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Circle",
+    "tagline": "Precision ball placement from a seated position.",
+    "description": "Boccia is a Paralympic precision sport in which players throw or propel balls to land close to a target ball.",
+    "rules": [
+      "Balls are thrown, kicked or propelled via ramp.",
+      "Closest balls score.",
+      "Played over ends.",
+      "Open to athletes with severe impairments."
+    ],
+    "format": "Pool play and knockouts.",
+    "governingBody": {
+      "name": "Boccia International Sports Federation (BISFed)",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "boccia"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "sitting-volleyball": {
+    "id": "sitting-volleyball",
+    "name": "Sitting Volleyball",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Volleyball",
+    "tagline": "Volleyball played from the floor.",
+    "description": "In sitting volleyball players must keep a part of their body in contact with the floor when playing the ball.",
+    "rules": [
+      "Six players per team.",
+      "A lower net and smaller court are used.",
+      "Rally scoring applies.",
+      "Blocking serves is allowed."
+    ],
+    "format": "Pool and knockouts.",
+    "governingBody": {
+      "name": "World ParaVolley",
+      "url": null
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "sitting-volleyball"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      }
+    ],
+    "lastVerified": null
+  },
+  "para-badminton": {
+    "id": "para-badminton",
+    "name": "Para Badminton",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Feather",
+    "tagline": "Badminton in standing and wheelchair classes.",
+    "description": "Para badminton made its Paralympic debut at Tokyo 2020, with standing and wheelchair classes.",
+    "rules": [
+      "Classes determine court size.",
+      "Rally scoring to 21.",
+      "Wheelchair events use half court.",
+      "Doubles and mixed are played."
+    ],
+    "format": "Knockout draws.",
+    "governingBody": {
+      "name": "BWF",
+      "url": "https://bwfbadminton.com"
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "para-badminton"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://bwfbadminton.com"
+      }
+    ],
+    "lastVerified": null
+  },
+  "para-powerlifting": {
+    "id": "para-powerlifting",
+    "name": "Para Powerlifting",
+    "category": "adaptive",
+    "layout": "generic",
+    "icon": "Dumbbell",
+    "tagline": "The bench press, judged by weight lifted.",
+    "description": "Para powerlifting is a bench-press competition for athletes with lower-limb impairments.",
+    "rules": [
+      "Three attempts to lift the greatest weight.",
+      "Weight classes apply.",
+      "Lifts must be paused on the chest.",
+      "Officials call the lift."
+    ],
+    "format": "Single-session competition.",
+    "governingBody": {
+      "name": "World Para Powerlifting (IPC)",
+      "url": "https://www.paralympic.org"
+    },
+    "olympic": null,
+    "paralympic": true,
+    "aliases": [
+      "para-powerlifting"
+    ],
+    "hue": 270,
+    "featured": false,
+    "hasWomen": false,
+    "related": [],
+    "glossary": [],
+    "milestones": [],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "url": "https://www.paralympic.org"
+      }
+    ],
+    "lastVerified": null
+  }
+}

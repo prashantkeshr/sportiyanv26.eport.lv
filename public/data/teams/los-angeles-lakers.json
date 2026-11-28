@@ -1,0 +1,39 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Los Angeles",
+  "founded": 1947,
+  "venueId": "crypto-com-arena",
+  "description": "The Lakers began in Minneapolis and moved to Los Angeles in 1960.",
+  "honours": [
+    {
+      "title": "NBA Championship",
+      "years": [],
+      "count": 17,
+      "note": "Count through the 2020 title."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "boston-celtics"
+  ],
+  "competitionIds": [
+    "nba"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    }
+  ],
+  "id": "los-angeles-lakers",
+  "name": "Los Angeles Lakers",
+  "shortName": "LAL",
+  "sportId": "basketball",
+  "countryId": "united-states"
+}

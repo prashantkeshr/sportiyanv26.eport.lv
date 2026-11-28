@@ -1,0 +1,39 @@
+{
+  "id": "swimming",
+  "name": "Swimming",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Waves",
+  "tagline": "Strokes measured in hundredths of a second.",
+  "description": "Competitive swimming covers freestyle, backstroke, breaststroke, butterfly and individual medley, with relays and open water events.",
+  "rules": [
+    "Races are timed by touchpads.",
+    "Each stroke has defined technique rules.",
+    "Heats, semi-finals and finals determine medallists.",
+    "Pools are 25 m (short course) or 50 m (long course)."
+  ],
+  "format": "Heats to finals.",
+  "governingBody": {
+    "name": "World Aquatics",
+    "url": "https://www.worldaquatics.com"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "swimming"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.worldaquatics.com"
+    }
+  ],
+  "lastVerified": null
+}

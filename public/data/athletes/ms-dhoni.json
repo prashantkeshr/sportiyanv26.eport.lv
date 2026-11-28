@@ -1,0 +1,45 @@
+{
+  "id": "ms-dhoni",
+  "aliases": [
+    "Mahendra Singh Dhoni",
+    "Dhoni",
+    "Mahi"
+  ],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-men",
+    "chennai-super-kings"
+  ],
+  "gender": "men",
+  "birthPlace": "Ranchi, India",
+  "status": "retired",
+  "role": "Wicketkeeper-batter / captain",
+  "bio": "MS Dhoni captained India to the inaugural 2007 T20 World Cup, the 2011 ODI World Cup and the 2013 Champions Trophy, and led Chennai Super Kings in the IPL.",
+  "playingStyle": null,
+  "achievements": [
+    "Captain: 2007 T20 World Cup, 2011 ODI World Cup, 2013 Champions Trophy"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "MS Dhoni",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1981-07-07"
+}

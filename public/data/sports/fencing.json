@@ -1,0 +1,39 @@
+{
+  "id": "fencing",
+  "name": "Fencing",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "Three weapons, precise touches.",
+  "description": "Fencing is contested with the foil, épée and sabre, each with different target areas and priority rules.",
+  "rules": [
+    "A touch is scored when the weapon hits a valid target area.",
+    "Bouts are first to 15 touches in direct elimination.",
+    "Foil and sabre use right-of-way rules.",
+    "Épée has no priority rule."
+  ],
+  "format": "Pool stage then direct elimination.",
+  "governingBody": {
+    "name": "International Fencing Federation (FIE)",
+    "url": "https://fie.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "fencing"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://fie.org"
+    }
+  ],
+  "lastVerified": null
+}

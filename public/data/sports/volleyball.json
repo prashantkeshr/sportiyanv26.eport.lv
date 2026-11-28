@@ -1,0 +1,57 @@
+{
+  "id": "volleyball",
+  "name": "Volleyball",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Volleyball",
+  "tagline": "Rally-point drama at the net.",
+  "description": "Volleyball is played by two teams of six separated by a high net, with beach volleyball played in pairs. Brazil, Italy, Poland, the USA, Japan and Serbia are traditional powers.",
+  "rules": [
+    "A team may touch the ball up to three times before returning it.",
+    "Matches are best of five sets; sets are played to 25 points (the fifth to 15) with a two-point margin.",
+    "A rally point is awarded on every ball.",
+    "Players rotate positions each time their team wins serve."
+  ],
+  "format": "Pool play plus knockouts; league seasons such as the Volleyball Nations League.",
+  "governingBody": {
+    "name": "FIVB / Volleyball World",
+    "url": "https://www.volleyballworld.com"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "beach volleyball",
+    "volleyball"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [
+    {
+      "term": "Spike",
+      "definition": "An attacking hit driven downward."
+    },
+    {
+      "term": "Libero",
+      "definition": "A defensive specialist in a contrasting jersey."
+    },
+    {
+      "term": "Block",
+      "definition": "A defensive action at the net."
+    },
+    {
+      "term": "Dig",
+      "definition": "A defensive pass of an attack."
+    }
+  ],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.volleyballworld.com"
+    }
+  ],
+  "lastVerified": null
+}

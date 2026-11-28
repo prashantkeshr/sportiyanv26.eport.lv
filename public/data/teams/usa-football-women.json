@@ -1,0 +1,53 @@
+{
+  "aliases": [
+    "USWNT"
+  ],
+  "kind": "national",
+  "gender": "women",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "The US women have won the FIFA Women's World Cup four times.",
+  "honours": [
+    {
+      "title": "FIFA Women's World Cup",
+      "years": [
+        1991,
+        1999,
+        2015,
+        2019
+      ],
+      "count": 4
+    },
+    {
+      "title": "Olympic gold medal",
+      "years": [
+        1996,
+        2004,
+        2008,
+        2012
+      ],
+      "count": 4
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "fifa-womens-world-cup"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    }
+  ],
+  "id": "usa-football-women",
+  "name": "United States (Women's Football)",
+  "shortName": "USA-W",
+  "sportId": "football",
+  "countryId": "united-states"
+}

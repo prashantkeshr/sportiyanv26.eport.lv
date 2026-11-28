@@ -1,0 +1,45 @@
+{
+  "aliases": [
+    "Black Caps"
+  ],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "New Zealand men reached Cricket World Cup finals in 2015 and 2019 and won the inaugural World Test Championship in 2021.",
+  "honours": [
+    {
+      "title": "ICC World Test Championship",
+      "years": [
+        2021
+      ],
+      "count": 1
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "icc-cricket-world-cup",
+    "icc-world-test-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    }
+  ],
+  "id": "new-zealand-cricket-men",
+  "name": "New Zealand (Men's Cricket)",
+  "shortName": "NZ",
+  "sportId": "cricket",
+  "countryId": "new-zealand"
+}

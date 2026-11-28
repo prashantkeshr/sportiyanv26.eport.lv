@@ -1,0 +1,65 @@
+[
+  {
+    "id": "f1-most-wdc",
+    "sportId": "formula-1",
+    "category": "Championships",
+    "title": "Most Drivers World Championships",
+    "holder": {
+      "name": "Lewis Hamilton / Michael Schumacher",
+      "countryId": null
+    },
+    "value": 7,
+    "unit": "titles",
+    "context": "Hamilton: 2008, 2014-15, 2017-20; Schumacher: 1994-95, 2000-04",
+    "date": "2020-11-15",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-most-wins-career",
+    "sportId": "formula-1",
+    "category": "Race Wins",
+    "title": "Most Career Race Wins",
+    "holder": {
+      "name": "Lewis Hamilton",
+      "countryId": "united-kingdom"
+    },
+    "value": 104,
+    "unit": "wins",
+    "context": "As of end-2024",
+    "date": "2024-12-08",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-most-poles-career",
+    "sportId": "formula-1",
+    "category": "Pole Positions",
+    "title": "Most Career Pole Positions",
+    "holder": {
+      "name": "Lewis Hamilton",
+      "countryId": "united-kingdom"
+    },
+    "value": 104,
+    "unit": "pole positions",
+    "context": "As of end-2024",
+    "date": "2024-12-08",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

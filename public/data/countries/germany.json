@@ -1,0 +1,26 @@
+{
+  "id": "germany",
+  "name": "Germany",
+  "code": "GER",
+  "region": "Europe",
+  "hue": 55,
+  "sportsOverview": "Germany has won four men's World Cups and two women's, with strengths in handball, athletics, equestrian and winter sports.",
+  "associations": [
+    {
+      "name": "German Football Association (DFB)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "handball",
+    "equestrian"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,73 @@
+{
+  "id": "chess",
+  "name": "Chess",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Crown",
+  "tagline": "Sixty-four squares, endless depth.",
+  "description": "Chess is a two-player strategy game with a deep competitive circuit, from the World Championship to Olympiads and elite tournaments. India has produced a wave of world-class players.",
+  "rules": [
+    "Players alternate moves; White moves first.",
+    "Checkmate wins; draws arise by stalemate, repetition, agreement and other rules.",
+    "Time controls include classical, rapid and blitz.",
+    "Elo-style ratings measure strength."
+  ],
+  "format": "Round-robin, Swiss and knockout events.",
+  "governingBody": {
+    "name": "FIDE",
+    "url": "https://www.fide.com"
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "shatranj",
+    "chess"
+  ],
+  "hue": 275,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "esports",
+    "carrom"
+  ],
+  "glossary": [
+    {
+      "term": "Castling",
+      "definition": "A king and rook move together as a special move."
+    },
+    {
+      "term": "En passant",
+      "definition": "A special pawn capture available immediately after a two-square advance."
+    },
+    {
+      "term": "Zugzwang",
+      "definition": "A position where any move worsens the player's situation."
+    },
+    {
+      "term": "Elo rating",
+      "definition": "A numerical measure of playing strength."
+    },
+    {
+      "term": "Blitz",
+      "definition": "A fast time control, typically up to 10 minutes per player."
+    },
+    {
+      "term": "Gambit",
+      "definition": "An opening in which a pawn is sacrificed for initiative."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 2024,
+      "text": "D. Gukesh becomes the youngest undisputed World Chess Champion at 18."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fide.com"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "Mercedes"
+  ],
+  "kind": "club",
+  "gender": "men",
+  "city": "Brackley",
+  "founded": 2010,
+  "venueId": null,
+  "description": "Mercedes returned to Formula 1 as a works team in 2010 and won eight consecutive Constructors' Championships from 2014 to 2021.",
+  "honours": [
+    {
+      "title": "Constructors' Championship",
+      "years": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "count": 8
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "formula-1-world-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Formula 1",
+      "url": "https://www.formula1.com"
+    }
+  ],
+  "id": "mercedes-f1",
+  "name": "Mercedes-AMG Petronas",
+  "shortName": "MER",
+  "sportId": "formula-1",
+  "countryId": "germany"
+}

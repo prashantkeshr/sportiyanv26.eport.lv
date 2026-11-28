@@ -1,0 +1,25 @@
+{
+  "id": "pakistan",
+  "name": "Pakistan",
+  "code": "PAK",
+  "region": "Asia",
+  "hue": 140,
+  "sportsOverview": "Pakistan is a major cricket nation with a World Cup win in 1992, a T20 World Cup win in 2009 and a strong squash and hockey history.",
+  "associations": [
+    {
+      "name": "Pakistan Cricket Board",
+      "sportId": "cricket"
+    }
+  ],
+  "majorSportIds": [
+    "cricket",
+    "field-hockey"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

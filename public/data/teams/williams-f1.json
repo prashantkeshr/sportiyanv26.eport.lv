@@ -1,0 +1,46 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Grove",
+  "founded": 1977,
+  "venueId": null,
+  "description": "Williams is a British Formula 1 constructor with nine Constructors' Championships.",
+  "honours": [
+    {
+      "title": "Constructors' Championship",
+      "years": [
+        1980,
+        1981,
+        1986,
+        1987,
+        1992,
+        1993,
+        1994,
+        1996,
+        1997
+      ],
+      "count": 9
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "formula-1-world-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Formula 1",
+      "url": "https://www.formula1.com"
+    }
+  ],
+  "id": "williams-f1",
+  "name": "Williams Racing",
+  "shortName": "WIL",
+  "sportId": "formula-1",
+  "countryId": "united-kingdom"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hungary",
+  "name": "Hungary",
+  "code": "HUN",
+  "region": "Europe",
+  "hue": 140,
+  "sportsOverview": "Hungary reached World Cup finals in 1938 and 1954 and has a strong Olympic record in water polo, fencing and swimming.",
+  "associations": [],
+  "majorSportIds": [
+    "football",
+    "fencing",
+    "swimming"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,80 @@
+{
+  "id": "formula-1",
+  "name": "Formula 1",
+  "category": "motorsport",
+  "layout": "motorsport",
+  "icon": "Gauge",
+  "tagline": "The pinnacle of single-seater racing.",
+  "description": "Formula 1 is the FIA Formula One World Championship, contested by constructors and drivers across a global calendar of Grands Prix. The first world championship season ran in 1950.",
+  "rules": [
+    "Points are awarded to finishers in the top positions of each Grand Prix according to the current regulations.",
+    "Two championships are decided each year: Drivers' and Constructors'.",
+    "Race weekends include practice, qualifying and a race; some weekends add a sprint.",
+    "Tyre, fuel and technical regulations evolve; always consult the FIA for the current rules."
+  ],
+  "format": "A season of Grands Prix; drivers' and constructors' titles.",
+  "governingBody": {
+    "name": "FIA",
+    "url": "https://www.fia.com"
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "f1",
+    "grand prix",
+    "formula one",
+    "formula-1"
+  ],
+  "hue": 8,
+  "featured": true,
+  "hasWomen": false,
+  "related": [
+    "motogp",
+    "rally",
+    "endurance-racing"
+  ],
+  "glossary": [
+    {
+      "term": "Pole position",
+      "definition": "The first starting position on the grid, earned by the fastest qualifying lap."
+    },
+    {
+      "term": "DRS",
+      "definition": "Drag Reduction System: a driver-controlled rear-wing opening used to aid overtaking in designated zones."
+    },
+    {
+      "term": "Undercut",
+      "definition": "Pitting earlier than a rival to benefit from fresh tyres and gain position."
+    },
+    {
+      "term": "Parc fermé",
+      "definition": "Restricted conditions governing changes to cars between qualifying and the race."
+    },
+    {
+      "term": "Safety car",
+      "definition": "A pace car deployed to slow the field during hazards."
+    },
+    {
+      "term": "Constructors' championship",
+      "definition": "The team title, summing points from both of a team's drivers."
+    },
+    {
+      "term": "Slipstream",
+      "definition": "The reduced air resistance behind a leading car."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1950,
+      "text": "The first Formula One World Championship season begins at Silverstone."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fia.com"
+    }
+  ],
+  "lastVerified": null
+}

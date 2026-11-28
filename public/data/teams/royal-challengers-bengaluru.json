@@ -1,0 +1,32 @@
+{
+  "aliases": [
+    "Royal Challengers Bangalore"
+  ],
+  "kind": "franchise",
+  "gender": "men",
+  "city": "Bengaluru",
+  "founded": 2008,
+  "venueId": null,
+  "description": "Royal Challengers Bengaluru are an Indian Premier League franchise based in Bengaluru, renamed from Royal Challengers Bangalore in 2024.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "indian-premier-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "IPL",
+      "url": "https://www.iplt20.com"
+    }
+  ],
+  "id": "royal-challengers-bengaluru",
+  "name": "Royal Challengers Bengaluru",
+  "shortName": "RCB",
+  "sportId": "cricket",
+  "countryId": "india"
+}

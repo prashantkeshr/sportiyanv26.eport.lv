@@ -1,0 +1,174 @@
+[
+  {
+    "id": "f1-2024-drivers",
+    "sportId": "formula-1",
+    "governingBody": "FIA",
+    "rankingType": "Drivers Championship 2024",
+    "asOf": "2024-12-08",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Max Verstappen",
+        "teamId": null,
+        "points": 437,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Lando Norris",
+        "teamId": null,
+        "points": 374,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Charles Leclerc",
+        "teamId": null,
+        "points": 356,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Oscar Piastri",
+        "teamId": null,
+        "points": 292,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Carlos Sainz",
+        "teamId": null,
+        "points": 290,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "George Russell",
+        "teamId": null,
+        "points": 245,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Lewis Hamilton",
+        "teamId": null,
+        "points": 221,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Fernando Alonso",
+        "teamId": null,
+        "points": 162,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Nico Hülkenberg",
+        "teamId": null,
+        "points": 31,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Lance Stroll",
+        "teamId": null,
+        "points": 24,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-2024-constructors",
+    "sportId": "formula-1",
+    "governingBody": "FIA",
+    "rankingType": "Constructors Championship 2024",
+    "asOf": "2024-12-08",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "McLaren",
+        "teamId": "mclaren",
+        "points": 666,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Ferrari",
+        "teamId": "ferrari",
+        "points": 652,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Red Bull Racing",
+        "teamId": "red-bull-racing",
+        "points": 589,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Mercedes",
+        "teamId": "mercedes-amg-petronas",
+        "points": 468,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Aston Martin",
+        "teamId": null,
+        "points": 86,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Alpine",
+        "teamId": null,
+        "points": 65,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Haas",
+        "teamId": null,
+        "points": 58,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "RB",
+        "teamId": null,
+        "points": 46,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Williams",
+        "teamId": null,
+        "points": 17,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Kick Sauber",
+        "teamId": null,
+        "points": 4,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "id": "alexia-putellas",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "spain-football-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Mollet del Vallès, Spain",
+  "status": "active",
+  "role": "Midfielder",
+  "bio": "Alexia Putellas won the Ballon d'Or Féminin in 2021 and 2022 and has been central to FC Barcelona Femení and Spain.",
+  "playingStyle": null,
+  "achievements": [
+    "Ballon d'Or Féminin 2021 and 2022"
+  ],
+  "statistics": [
+    {
+      "id": "ballondor.wins",
+      "label": "Ballon d'Or wins",
+      "value": 2,
+      "scope": "Individual award (women)",
+      "asOf": "Through 2022 award"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Alexia Putellas",
+  "sportId": "football",
+  "countryId": "spain",
+  "birthDate": "1994-02-04"
+}

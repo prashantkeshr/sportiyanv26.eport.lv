@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Mumbai",
+  "founded": 2014,
+  "venueId": null,
+  "description": "Mumbai City FC are an Indian Super League club founded in 2014.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "indian-super-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Indian Super League",
+      "url": "https://www.indiansuperleague.com"
+    }
+  ],
+  "id": "mumbai-city-fc",
+  "name": "Mumbai City FC",
+  "shortName": "MCFC",
+  "sportId": "football",
+  "countryId": "india"
+}

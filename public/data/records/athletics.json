@@ -1,0 +1,150 @@
+[
+  {
+    "id": "athletics-mens-100m-wr",
+    "sportId": "athletics",
+    "category": "Track - 100m",
+    "title": "Men's 100m World Record",
+    "holder": {
+      "name": "Usain Bolt",
+      "countryId": "jamaica"
+    },
+    "value": 9.58,
+    "unit": "seconds",
+    "context": "Berlin World Championships, 2009",
+    "date": "2009-08-16",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "athletics-womens-100m-wr",
+    "sportId": "athletics",
+    "category": "Track - 100m",
+    "title": "Women's 100m World Record",
+    "holder": {
+      "name": "Florence Griffith-Joyner",
+      "countryId": "united-states"
+    },
+    "value": 10.49,
+    "unit": "seconds",
+    "context": "Indianapolis, 1988",
+    "date": "1988-07-16",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "athletics-mens-marathon-wr",
+    "sportId": "athletics",
+    "category": "Road - Marathon",
+    "title": "Men's Marathon World Record",
+    "holder": {
+      "name": "Kelvin Kiptum",
+      "countryId": "kenya"
+    },
+    "value": 2.0035,
+    "unit": "hours",
+    "context": "Chicago Marathon, 2023 (2:00:35)",
+    "date": "2023-10-08",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "athletics-womens-marathon-wr",
+    "sportId": "athletics",
+    "category": "Road - Marathon",
+    "title": "Women's Marathon World Record",
+    "holder": {
+      "name": "Ruth Chepngetich",
+      "countryId": "kenya"
+    },
+    "value": 2.0956,
+    "unit": "hours",
+    "context": "Chicago Marathon, 2024 (2:09:56)",
+    "date": "2024-10-13",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "athletics-mens-javelin-wr",
+    "sportId": "athletics",
+    "category": "Field - Javelin",
+    "title": "Men's Javelin World Record",
+    "holder": {
+      "name": "Jan Zelezny",
+      "countryId": "czech-republic"
+    },
+    "value": 98.48,
+    "unit": "metres",
+    "context": "Jena, Germany, 1996",
+    "date": "1996-05-25",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "athletics-mens-javelin-olympic",
+    "sportId": "athletics",
+    "category": "Field - Javelin",
+    "title": "Men's Javelin Olympic Record",
+    "holder": {
+      "name": "Arshad Nadeem",
+      "countryId": "pakistan"
+    },
+    "value": 92.97,
+    "unit": "metres",
+    "context": "Paris 2024 Olympics",
+    "date": "2024-08-08",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "athletics-india-mens-javelin-nr",
+    "sportId": "athletics",
+    "category": "Field - Javelin",
+    "title": "India Men's Javelin National Record",
+    "holder": {
+      "name": "Neeraj Chopra",
+      "athleteId": "neeraj-chopra",
+      "countryId": "india"
+    },
+    "value": 89.94,
+    "unit": "metres",
+    "context": "Stockholm Diamond League, 2022",
+    "date": "2022-06-30",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "mallakhamb",
+  "name": "Mallakhamb",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Users",
+  "tagline": "Gymnastics on a vertical pole or rope.",
+  "description": "Mallakhamb is a traditional Indian sport in which athletes perform aerial yoga and gymnastics on a vertical wooden pole, hanging rope or cane.",
+  "rules": [
+    "Athletes perform poses, holds and dismounts.",
+    "Scoring rewards difficulty and execution.",
+    "Pole, rope and hanging forms exist.",
+    "It is a state sport of Madhya Pradesh."
+  ],
+  "format": "Judged competitions.",
+  "governingBody": {
+    "name": "Mallakhamb Federation of India",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "mallakhamb"
+  ],
+  "hue": 38,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

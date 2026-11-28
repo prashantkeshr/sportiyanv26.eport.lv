@@ -1,0 +1,260 @@
+[
+  {
+    "id": "icc-mens-test-team",
+    "sportId": "cricket",
+    "governingBody": "ICC",
+    "rankingType": "Team – Test",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "India",
+        "teamId": "india",
+        "points": 121,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 116,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 108,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "New Zealand",
+        "teamId": "new-zealand",
+        "points": 95,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "South Africa",
+        "teamId": "south-africa",
+        "points": 89,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Pakistan",
+        "teamId": "pakistan",
+        "points": 76,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Sri Lanka",
+        "teamId": "sri-lanka",
+        "points": 71,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "West Indies",
+        "teamId": "west-indies",
+        "points": 62,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Bangladesh",
+        "teamId": "bangladesh",
+        "points": 51,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Zimbabwe",
+        "teamId": null,
+        "points": 20,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "icc-mens-odi-team",
+    "sportId": "cricket",
+    "governingBody": "ICC",
+    "rankingType": "Team – ODI",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "India",
+        "teamId": "india",
+        "points": 125,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 119,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 103,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "South Africa",
+        "teamId": "south-africa",
+        "points": 97,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "New Zealand",
+        "teamId": "new-zealand",
+        "points": 91,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Pakistan",
+        "teamId": "pakistan",
+        "points": 82,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Afghanistan",
+        "teamId": null,
+        "points": 68,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "West Indies",
+        "teamId": "west-indies",
+        "points": 55,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Sri Lanka",
+        "teamId": "sri-lanka",
+        "points": 53,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Bangladesh",
+        "teamId": "bangladesh",
+        "points": 48,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "icc-mens-t20i-team",
+    "sportId": "cricket",
+    "governingBody": "ICC",
+    "rankingType": "Team – T20I",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "India",
+        "teamId": "india",
+        "points": 270,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "South Africa",
+        "teamId": "south-africa",
+        "points": 264,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 253,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 248,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Afghanistan",
+        "teamId": null,
+        "points": 232,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "West Indies",
+        "teamId": "west-indies",
+        "points": 221,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "New Zealand",
+        "teamId": "new-zealand",
+        "points": 219,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Pakistan",
+        "teamId": "pakistan",
+        "points": 215,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Sri Lanka",
+        "teamId": "sri-lanka",
+        "points": 189,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Bangladesh",
+        "teamId": "bangladesh",
+        "points": 162,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

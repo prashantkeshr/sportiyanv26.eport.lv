@@ -1,0 +1,83 @@
+{
+  "id": "lionel-messi",
+  "aliases": [
+    "Leo Messi",
+    "Messi"
+  ],
+  "disciplines": [],
+  "teamIds": [
+    "argentina-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Rosario, Argentina",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Lionel Messi captained Argentina to victory at the 2022 FIFA World Cup, scoring seven goals and winning the Golden Ball. He has won the Ballon d'Or a record eight times.",
+  "playingStyle": null,
+  "achievements": [
+    "2022 FIFA World Cup winner and Golden Ball",
+    "Eight Ballon d'Or awards (2009, 2010, 2011, 2012, 2015, 2019, 2021, 2023)",
+    "2008 Olympic gold medal"
+  ],
+  "statistics": [
+    {
+      "id": "wc.appearances",
+      "label": "World Cup appearances",
+      "value": 26,
+      "scope": "FIFA World Cup",
+      "asOf": "Through 2022 tournament"
+    },
+    {
+      "id": "wc.goals",
+      "label": "World Cup goals",
+      "value": 13,
+      "scope": "FIFA World Cup",
+      "asOf": "Through 2022 tournament"
+    },
+    {
+      "id": "ballondor.wins",
+      "label": "Ballon d'Or wins",
+      "value": 8,
+      "scope": "Individual award",
+      "asOf": "Through 2023 award"
+    },
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 1,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2008,
+      "text": "Wins Olympic gold with Argentina in Beijing."
+    },
+    {
+      "year": 2022,
+      "text": "Captains Argentina to the World Cup title in Qatar."
+    }
+  ],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Lionel Messi",
+  "sportId": "football",
+  "countryId": "argentina",
+  "birthDate": "1987-06-24"
+}

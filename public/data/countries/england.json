@@ -1,0 +1,31 @@
+{
+  "id": "england",
+  "name": "England",
+  "code": "ENG",
+  "region": "Europe",
+  "hue": 355,
+  "sportsOverview": "England is the birthplace of modern football, cricket and rugby codes, with a deeply developed club and county structure.",
+  "associations": [
+    {
+      "name": "England and Wales Cricket Board (ECB)",
+      "sportId": "cricket"
+    },
+    {
+      "name": "The Football Association",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "cricket",
+    "rugby",
+    "tennis"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

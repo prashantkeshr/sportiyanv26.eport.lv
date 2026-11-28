@@ -1,0 +1,27 @@
+{
+  "id": "brazil",
+  "name": "Brazil",
+  "code": "BRA",
+  "region": "South America",
+  "hue": 130,
+  "sportsOverview": "Brazil is the only nation to have played in every FIFA World Cup and holds five titles. Volleyball, judo and surfing are also prominent.",
+  "associations": [
+    {
+      "name": "Brazilian Football Confederation (CBF)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "volleyball",
+    "judo",
+    "surfing"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

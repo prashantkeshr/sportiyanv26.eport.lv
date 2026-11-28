@@ -1,0 +1,84 @@
+{
+  "aliases": [
+    "Euros",
+    "Euro"
+  ],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": "Europe",
+  "organizer": "UEFA",
+  "format": "Qualifying followed by a group stage and knockout rounds.",
+  "frequency": "Every four years",
+  "firstEdition": 1960,
+  "officialSite": "https://www.uefa.com",
+  "description": "The championship of European men's national teams.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2000",
+      "winner": "France",
+      "runnerUp": "Italy",
+      "host": "Belgium / Netherlands",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2004",
+      "winner": "Greece",
+      "runnerUp": "Portugal",
+      "host": "Portugal",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Spain",
+      "runnerUp": "Germany",
+      "host": "Austria / Switzerland",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Spain",
+      "runnerUp": "Italy",
+      "host": "Poland / Ukraine",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Portugal",
+      "runnerUp": "France",
+      "host": "France",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Italy",
+      "runnerUp": "England",
+      "host": "Europe (played 2021)",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Spain",
+      "runnerUp": "England",
+      "host": "Germany",
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Listed from 2000 onward.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "uefa-european-championship",
+  "name": "UEFA European Championship",
+  "shortName": "Euros",
+  "sportId": "football"
+}

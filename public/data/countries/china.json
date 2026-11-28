@@ -1,0 +1,22 @@
+{
+  "id": "china",
+  "name": "China",
+  "code": "CHN",
+  "region": "Asia",
+  "hue": 2,
+  "sportsOverview": "China dominates table tennis, badminton, diving and gymnastics, and hosted the Olympic Games in 2008 and the Winter Games in 2022.",
+  "associations": [],
+  "majorSportIds": [
+    "table-tennis",
+    "badminton",
+    "diving",
+    "gymnastics"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

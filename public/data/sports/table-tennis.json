@@ -1,0 +1,41 @@
+{
+  "id": "table-tennis",
+  "name": "Table Tennis",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Ping",
+  "tagline": "Millisecond reactions and spin at the table.",
+  "description": "Table tennis is a racket sport played across a small table at extreme speed. China has dominated the modern era, with Japan, Germany, Korea and India among other strong nations.",
+  "rules": [
+    "Games are played to 11 points with a two-point margin.",
+    "Matches are usually best of five or seven games.",
+    "Service must be tossed at least 16 cm and struck behind the end line.",
+    "Players alternate two serves each."
+  ],
+  "format": "Knockout draws; team events with singles and doubles rubbers.",
+  "governingBody": {
+    "name": "International Table Tennis Federation (ITTF)",
+    "url": "https://www.ittf.com"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "ping pong",
+    "tt",
+    "table-tennis"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.ittf.com"
+    }
+  ],
+  "lastVerified": null
+}

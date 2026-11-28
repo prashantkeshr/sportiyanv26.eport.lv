@@ -1,0 +1,20 @@
+{
+  "id": "serbia",
+  "name": "Serbia",
+  "code": "SRB",
+  "region": "Europe",
+  "hue": 355,
+  "sportsOverview": "Serbia is a tennis, basketball and water-polo power.",
+  "associations": [],
+  "majorSportIds": [
+    "tennis",
+    "basketball"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

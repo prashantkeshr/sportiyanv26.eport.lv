@@ -1,0 +1,41 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "The US men have won the Olympic basketball gold medal 17 times through 2024.",
+  "honours": [
+    {
+      "title": "Olympic gold medal",
+      "years": [],
+      "count": 17,
+      "note": "Count through Paris 2024."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "olympic-games"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIBA",
+      "url": "https://www.fiba.basketball"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    }
+  ],
+  "id": "usa-basketball-men",
+  "name": "United States (Men's Basketball)",
+  "shortName": "USA",
+  "sportId": "basketball",
+  "countryId": "united-states"
+}

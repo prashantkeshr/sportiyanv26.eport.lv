@@ -1,0 +1,31 @@
+{
+  "aliases": [],
+  "level": "domestic",
+  "gender": "women",
+  "countryId": "united-states",
+  "regionLabel": null,
+  "organizer": "WNBA",
+  "format": "Regular season and playoffs.",
+  "frequency": "Annual",
+  "firstEdition": 1997,
+  "officialSite": "https://www.wnba.com",
+  "description": "The top professional women's basketball league in the United States, founded in 1996 and first played in 1997.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": null,
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    }
+  ],
+  "id": "wnba",
+  "name": "Women's National Basketball Association",
+  "shortName": "WNBA",
+  "sportId": "basketball"
+}

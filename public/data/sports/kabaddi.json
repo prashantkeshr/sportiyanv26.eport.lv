@@ -1,0 +1,68 @@
+{
+  "id": "kabaddi",
+  "name": "Kabaddi",
+  "category": "regional",
+  "layout": "generic",
+  "icon": "Users",
+  "tagline": "A South Asian contact sport of raids and tackles.",
+  "description": "Kabaddi is a team contact sport originating in South Asia. A raider enters the opposing half, tags defenders and returns to their own half in a single breath while chanting. The Pro Kabaddi League has driven its modern popularity.",
+  "rules": [
+    "A raider scores points by touching defenders and returning safely.",
+    "Defenders score by stopping the raider.",
+    "Matches are two 20-minute halves.",
+    "Players tackled are out until teammates score."
+  ],
+  "format": "League and playoff formats; Asian Games and world championships.",
+  "governingBody": {
+    "name": "International Kabaddi Federation (IKF)",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "pro kabaddi",
+    "kabaddi"
+  ],
+  "hue": 38,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "kho-kho",
+    "mallakhamb",
+    "wrestling"
+  ],
+  "glossary": [
+    {
+      "term": "Raid",
+      "definition": "An attacking turn in which a raider enters the opponents' half."
+    },
+    {
+      "term": "Tackle",
+      "definition": "A defensive action that stops a raider."
+    },
+    {
+      "term": "Bonus point",
+      "definition": "A point for crossing the bonus line under conditions."
+    },
+    {
+      "term": "All-out",
+      "definition": "When a side loses all its players, conceding bonus points."
+    },
+    {
+      "term": "Super raid",
+      "definition": "A raid that outs three or more defenders."
+    },
+    {
+      "term": "Do-or-die raid",
+      "definition": "A raid after two empty raids, where the raider must score."
+    }
+  ],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

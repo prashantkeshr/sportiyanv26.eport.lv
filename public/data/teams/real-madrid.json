@@ -1,0 +1,54 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Madrid",
+  "founded": 1902,
+  "venueId": "santiago-bernabeu",
+  "description": "Real Madrid are a Spanish club from Madrid and the most successful team in European Cup / Champions League history.",
+  "honours": [
+    {
+      "title": "European Cup / UEFA Champions League",
+      "years": [
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1966,
+        1998,
+        2000,
+        2002,
+        2014,
+        2016,
+        2017,
+        2018,
+        2022,
+        2024
+      ],
+      "count": 15
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "fc-barcelona"
+  ],
+  "competitionIds": [
+    "uefa-champions-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "real-madrid",
+  "name": "Real Madrid",
+  "shortName": "RMA",
+  "sportId": "football",
+  "countryId": "spain"
+}

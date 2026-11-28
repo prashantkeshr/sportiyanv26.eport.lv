@@ -1,0 +1,42 @@
+{
+  "id": "abhinav-bindra",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Dehradun, India",
+  "status": "retired",
+  "role": "Rifle shooter",
+  "bio": "Abhinav Bindra won India's first individual Olympic gold medal in the 10 m air rifle at Beijing 2008.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, Beijing 2008"
+  ],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 1,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Abhinav Bindra",
+  "sportId": "shooting",
+  "countryId": "india",
+  "birthDate": "1982-09-28"
+}

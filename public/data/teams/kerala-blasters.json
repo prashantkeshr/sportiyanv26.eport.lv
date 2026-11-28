@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Kochi",
+  "founded": 2014,
+  "venueId": null,
+  "description": "Kerala Blasters are an Indian Super League club founded in 2014.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "indian-super-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Indian Super League",
+      "url": "https://www.indiansuperleague.com"
+    }
+  ],
+  "id": "kerala-blasters",
+  "name": "Kerala Blasters FC",
+  "shortName": "KBFC",
+  "sportId": "football",
+  "countryId": "india"
+}

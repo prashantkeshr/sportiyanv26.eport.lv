@@ -1,0 +1,39 @@
+{
+  "id": "karate",
+  "name": "Karate",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "Kata and kumite.",
+  "description": "Karate competition has two forms: kata (judged solo forms) and kumite (sparring). It made its Olympic debut in Tokyo 2020.",
+  "rules": [
+    "Kata is scored on technical and athletic performance.",
+    "Kumite points are awarded for controlled strikes to valid targets.",
+    "Bouts have set durations.",
+    "Weight categories apply to kumite."
+  ],
+  "format": "Pool and knockout structures.",
+  "governingBody": {
+    "name": "World Karate Federation (WKF)",
+    "url": "https://www.wkf.net"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "karate"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.wkf.net"
+    }
+  ],
+  "lastVerified": null
+}

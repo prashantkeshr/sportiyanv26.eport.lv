@@ -1,0 +1,40 @@
+{
+  "id": "mma",
+  "name": "Mixed Martial Arts",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "Striking, grappling and the ground game combined.",
+  "description": "MMA blends striking and grappling disciplines. Promotions such as the UFC, ONE and PFL run weight-class divisions and championships.",
+  "rules": [
+    "Bouts are fought in rounds of five minutes; title fights usually run five rounds.",
+    "Wins come by knockout, submission, stoppage or decision.",
+    "Fouls such as eye pokes and groin strikes are prohibited.",
+    "Unified rules are widely adopted."
+  ],
+  "format": "Promotion-based cards and rankings.",
+  "governingBody": {
+    "name": "Promotion-based (no single global federation)",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "ufc",
+    "cage fighting",
+    "mixed-martial-arts"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": "para-powerlifting",
+  "name": "Para Powerlifting",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Dumbbell",
+  "tagline": "The bench press, judged by weight lifted.",
+  "description": "Para powerlifting is a bench-press competition for athletes with lower-limb impairments.",
+  "rules": [
+    "Three attempts to lift the greatest weight.",
+    "Weight classes apply.",
+    "Lifts must be paused on the chest.",
+    "Officials call the lift."
+  ],
+  "format": "Single-session competition.",
+  "governingBody": {
+    "name": "World Para Powerlifting (IPC)",
+    "url": "https://www.paralympic.org"
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "para-powerlifting"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.paralympic.org"
+    }
+  ],
+  "lastVerified": null
+}

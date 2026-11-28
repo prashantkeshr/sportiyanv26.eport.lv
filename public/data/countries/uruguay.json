@@ -1,0 +1,19 @@
+{
+  "id": "uruguay",
+  "name": "Uruguay",
+  "code": "URU",
+  "region": "South America",
+  "hue": 205,
+  "sportsOverview": "Uruguay hosted and won the first World Cup in 1930 and won again in 1950.",
+  "associations": [],
+  "majorSportIds": [
+    "football"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

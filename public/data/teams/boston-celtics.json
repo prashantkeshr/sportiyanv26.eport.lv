@@ -1,0 +1,39 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Boston",
+  "founded": 1946,
+  "venueId": "td-garden",
+  "description": "The Celtics are among the NBA's founding franchises.",
+  "honours": [
+    {
+      "title": "NBA Championship",
+      "years": [],
+      "count": 18,
+      "note": "Count through the 2024 title."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "los-angeles-lakers"
+  ],
+  "competitionIds": [
+    "nba"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    }
+  ],
+  "id": "boston-celtics",
+  "name": "Boston Celtics",
+  "shortName": "BOS",
+  "sportId": "basketball",
+  "countryId": "united-states"
+}

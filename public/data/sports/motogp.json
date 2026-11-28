@@ -1,0 +1,40 @@
+{
+  "id": "motogp",
+  "name": "MotoGP",
+  "category": "motorsport",
+  "layout": "motorsport",
+  "icon": "Bike",
+  "tagline": "Prototype motorcycles at the limits of grip.",
+  "description": "MotoGP is the premier class of motorcycle road racing, organised under the FIM, with Moto2 and Moto3 as feeder classes.",
+  "rules": [
+    "Races are run to a fixed number of laps.",
+    "Points are awarded to top finishers; riders' and teams' titles are decided.",
+    "Sprint races are run on Saturdays in recent seasons.",
+    "Rules evolve; consult the organiser for the current season."
+  ],
+  "format": "Annual world championship of Grands Prix.",
+  "governingBody": {
+    "name": "FIM",
+    "url": "https://www.fim-moto.com"
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "moto gp",
+    "motogp"
+  ],
+  "hue": 12,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fim-moto.com"
+    }
+  ],
+  "lastVerified": null
+}

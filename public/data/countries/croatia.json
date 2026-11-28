@@ -1,0 +1,25 @@
+{
+  "id": "croatia",
+  "name": "Croatia",
+  "code": "CRO",
+  "region": "Europe",
+  "hue": 215,
+  "sportsOverview": "Croatia reached the World Cup final in 2018 and finished third in 2022, and is strong in handball and water polo.",
+  "associations": [
+    {
+      "name": "Croatian Football Federation",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "handball"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

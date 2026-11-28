@@ -1,0 +1,39 @@
+{
+  "id": "skateboarding",
+  "name": "Skateboarding",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Zap",
+  "tagline": "Street and park, judged on style and difficulty.",
+  "description": "Skateboarding made its Olympic debut in Tokyo 2020 in street and park disciplines.",
+  "rules": [
+    "Runs and tricks are scored by judges.",
+    "Street uses stairs and rails; park uses bowls.",
+    "Best-trick formats reward risk.",
+    "Qualification precedes finals."
+  ],
+  "format": "Runs and best-trick finals.",
+  "governingBody": {
+    "name": "World Skate",
+    "url": "https://www.worldskate.org"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "skateboarding"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.worldskate.org"
+    }
+  ],
+  "lastVerified": null
+}

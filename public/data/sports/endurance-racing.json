@@ -1,0 +1,41 @@
+{
+  "id": "endurance-racing",
+  "name": "Endurance Racing",
+  "category": "motorsport",
+  "layout": "motorsport",
+  "icon": "Timer",
+  "tagline": "Teams, shared drivers and races measured in hours.",
+  "description": "Endurance racing includes the 24 Hours of Le Mans and the FIA World Endurance Championship, where drivers share cars across long races.",
+  "rules": [
+    "Teams of drivers share a car over fixed durations such as 6, 12 or 24 hours.",
+    "The car completing the most distance in the time wins.",
+    "Multiple classes race simultaneously.",
+    "Pit stops cover fuel, tyres and driver changes."
+  ],
+  "format": "Fixed-duration races.",
+  "governingBody": {
+    "name": "FIA / ACO",
+    "url": "https://www.fia.com"
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "le mans",
+    "wec",
+    "endurance-racing"
+  ],
+  "hue": 12,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fia.com"
+    }
+  ],
+  "lastVerified": null
+}

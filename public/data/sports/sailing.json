@@ -1,0 +1,39 @@
+{
+  "id": "sailing",
+  "name": "Sailing",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Sailboat",
+  "tagline": "Wind, tactics and boat speed.",
+  "description": "Sailing regattas are decided over multiple races by low-point scoring, in dinghy, windsurfing and foiling classes.",
+  "rules": [
+    "Points equal finishing position; lowest total wins.",
+    "A medal race can carry double points.",
+    "Courses are laid relative to the wind.",
+    "Right-of-way rules govern encounters."
+  ],
+  "format": "Fleet racing series.",
+  "governingBody": {
+    "name": "World Sailing",
+    "url": "https://www.sailing.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "sailing"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.sailing.org"
+    }
+  ],
+  "lastVerified": null
+}

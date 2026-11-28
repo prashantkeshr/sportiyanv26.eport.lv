@@ -1,0 +1,43 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Chicago",
+  "founded": 1966,
+  "venueId": null,
+  "description": "The Bulls won six NBA championships in the 1990s.",
+  "honours": [
+    {
+      "title": "NBA Championship",
+      "years": [
+        1991,
+        1992,
+        1993,
+        1996,
+        1997,
+        1998
+      ],
+      "count": 6
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "nba"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    }
+  ],
+  "id": "chicago-bulls",
+  "name": "Chicago Bulls",
+  "shortName": "CHI",
+  "sportId": "basketball",
+  "countryId": "united-states"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "kylian-mbappe",
+  "aliases": [
+    "Mbappe",
+    "Kylian Mbappe"
+  ],
+  "disciplines": [],
+  "teamIds": [
+    "france-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Paris, France",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Kylian Mbappé won the 2018 FIFA World Cup as a teenager and scored a hat-trick in the 2022 final, taking the Golden Boot with eight goals.",
+  "playingStyle": null,
+  "achievements": [
+    "2018 FIFA World Cup winner",
+    "2022 World Cup Golden Boot (8 goals)",
+    "Hat-trick in the 2022 final"
+  ],
+  "statistics": [
+    {
+      "id": "wc.appearances",
+      "label": "World Cup appearances",
+      "value": 14,
+      "scope": "FIFA World Cup",
+      "asOf": "Through 2022 tournament"
+    },
+    {
+      "id": "wc.goals",
+      "label": "World Cup goals",
+      "value": 12,
+      "scope": "FIFA World Cup",
+      "asOf": "Through 2022 tournament"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Kylian Mbappé",
+  "sportId": "football",
+  "countryId": "france",
+  "birthDate": "1998-12-20"
+}

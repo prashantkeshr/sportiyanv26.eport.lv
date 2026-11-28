@@ -1,0 +1,41 @@
+{
+  "id": "jasprit-bumrah",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-men",
+    "mumbai-indians"
+  ],
+  "gender": "men",
+  "birthPlace": "Ahmedabad, India",
+  "status": "active",
+  "role": "Fast bowler",
+  "bio": "Jasprit Bumrah is a fast bowler known for his unorthodox action and was named Player of the Tournament at the 2024 T20 World Cup.",
+  "playingStyle": null,
+  "achievements": [
+    "Player of the Tournament, 2024 T20 World Cup"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Jasprit Bumrah",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1993-12-06"
+}

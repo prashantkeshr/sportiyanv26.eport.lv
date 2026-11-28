@@ -1,0 +1,39 @@
+{
+  "id": "weightlifting",
+  "name": "Weightlifting",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Dumbbell",
+  "tagline": "Snatch and clean & jerk.",
+  "description": "Olympic weightlifting contests the snatch and the clean and jerk; the best successful lift in each is added to give a total.",
+  "rules": [
+    "Three attempts are allowed in each lift.",
+    "The total is the sum of the best snatch and best clean and jerk.",
+    "Athletes compete in bodyweight categories.",
+    "Lifts need three referee lights for validity."
+  ],
+  "format": "Single-session events per category.",
+  "governingBody": {
+    "name": "International Weightlifting Federation (IWF)",
+    "url": "https://iwf.sport"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "weightlifting"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://iwf.sport"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,39 @@
+{
+  "id": "surfing",
+  "name": "Surfing",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Waves",
+  "tagline": "Waves ridden and judged.",
+  "description": "Surfing competition scores the best waves in a heat on commitment, difficulty, variety and speed.",
+  "rules": [
+    "Surfers catch waves within a heat window.",
+    "The best two scored waves are summed.",
+    "Priority governs wave selection.",
+    "Conditions determine schedule."
+  ],
+  "format": "Heat-based elimination.",
+  "governingBody": {
+    "name": "International Surfing Association (ISA) and professional tours",
+    "url": "https://isasurf.org"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "surfing"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://isasurf.org"
+    }
+  ],
+  "lastVerified": null
+}

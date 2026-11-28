@@ -1,0 +1,19 @@
+{
+  "id": "jamaica",
+  "name": "Jamaica",
+  "code": "JAM",
+  "region": "North America",
+  "hue": 100,
+  "sportsOverview": "Jamaica is known worldwide for sprinting, producing multiple Olympic and world champions.",
+  "associations": [],
+  "majorSportIds": [
+    "athletics"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

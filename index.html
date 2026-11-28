@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#070b14" />
+    <title>Sportiya — The connected global sports encyclopedia</title>
+    <meta name="description" content="Sportiya connects sports, countries, competitions, teams, athletes, matches, rankings, records and history in one static, source-attributed sports encyclopedia." />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%icons/favicon.svg" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('sportiya:theme') || 'system';
+          var r = t === 'system' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : t;
+          document.documentElement.setAttribute('data-theme', r);
+          document.documentElement.setAttribute('data-theme-pref', t);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

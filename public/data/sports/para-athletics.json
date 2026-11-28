@@ -1,0 +1,39 @@
+{
+  "id": "para-athletics",
+  "name": "Para Athletics",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Footprints",
+  "tagline": "Track and field with classification-based fairness.",
+  "description": "Para athletics provides track and field events for athletes with physical, vision or intellectual impairments, organised by classification.",
+  "rules": [
+    "Athletes compete within classes by impairment.",
+    "Events mirror athletics disciplines.",
+    "Prosthetics, wheelchairs and guides are regulated.",
+    "Results are tallied within class."
+  ],
+  "format": "Heats and finals by class.",
+  "governingBody": {
+    "name": "World Para Athletics (IPC)",
+    "url": "https://www.paralympic.org"
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "para-athletics"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.paralympic.org"
+    }
+  ],
+  "lastVerified": null
+}

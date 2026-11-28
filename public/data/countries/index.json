@@ -1,0 +1,945 @@
+{
+  "india": {
+    "id": "india",
+    "name": "India",
+    "code": "IND",
+    "region": "Asia",
+    "hue": 28,
+    "sportsOverview": "India is cricket's largest market and home to the Indian Premier League. Field hockey, wrestling, badminton, kabaddi, chess and athletics are significant, with javelin and shooting delivering Olympic breakthroughs. The country is a rising force in chess and an emerging football and kabaddi market.",
+    "associations": [
+      {
+        "name": "Board of Control for Cricket in India (BCCI)",
+        "sportId": "cricket"
+      },
+      {
+        "name": "All India Football Federation (AIFF)",
+        "sportId": "football"
+      },
+      {
+        "name": "Hockey India",
+        "sportId": "field-hockey"
+      },
+      {
+        "name": "Badminton Association of India (BAI)",
+        "sportId": "badminton"
+      },
+      {
+        "name": "Athletics Federation of India (AFI)",
+        "sportId": "athletics"
+      },
+      {
+        "name": "Wrestling Federation of India",
+        "sportId": "wrestling"
+      },
+      {
+        "name": "All India Chess Federation (AICF)",
+        "sportId": "chess"
+      },
+      {
+        "name": "Amateur Kabaddi Federation of India",
+        "sportId": "kabaddi"
+      },
+      {
+        "name": "Kho Kho Federation of India",
+        "sportId": "kho-kho"
+      },
+      {
+        "name": "Indian Olympic Association (IOA)",
+        "sportId": null
+      },
+      {
+        "name": "Paralympic Committee of India",
+        "sportId": null
+      }
+    ],
+    "majorSportIds": [
+      "cricket",
+      "field-hockey",
+      "badminton",
+      "kabaddi",
+      "chess",
+      "athletics",
+      "wrestling",
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "united-states": {
+    "id": "united-states",
+    "name": "United States",
+    "code": "USA",
+    "region": "North America",
+    "hue": 215,
+    "sportsOverview": "The United States leads the Olympic medal tables in many editions and hosts the NBA, NFL, MLB and NHL. Swimming, athletics and gymnastics are traditional strengths.",
+    "associations": [
+      {
+        "name": "USA Basketball",
+        "sportId": "basketball"
+      },
+      {
+        "name": "U.S. Soccer",
+        "sportId": "football"
+      },
+      {
+        "name": "USA Track & Field",
+        "sportId": "athletics"
+      },
+      {
+        "name": "USA Swimming",
+        "sportId": "swimming"
+      }
+    ],
+    "majorSportIds": [
+      "basketball",
+      "athletics",
+      "swimming",
+      "baseball",
+      "gymnastics",
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "england": {
+    "id": "england",
+    "name": "England",
+    "code": "ENG",
+    "region": "Europe",
+    "hue": 355,
+    "sportsOverview": "England is the birthplace of modern football, cricket and rugby codes, with a deeply developed club and county structure.",
+    "associations": [
+      {
+        "name": "England and Wales Cricket Board (ECB)",
+        "sportId": "cricket"
+      },
+      {
+        "name": "The Football Association",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "cricket",
+      "rugby",
+      "tennis"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "united-kingdom": {
+    "id": "united-kingdom",
+    "name": "Great Britain & Northern Ireland",
+    "code": "GBR",
+    "region": "Europe",
+    "hue": 225,
+    "sportsOverview": "Great Britain competes as a single team at the Olympic and Paralympic Games, performing strongly in cycling, rowing, athletics and sailing.",
+    "associations": [
+      {
+        "name": "British Olympic Association",
+        "sportId": null
+      }
+    ],
+    "majorSportIds": [
+      "cycling",
+      "rowing",
+      "athletics",
+      "sailing",
+      "tennis"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "australia": {
+    "id": "australia",
+    "name": "Australia",
+    "code": "AUS",
+    "region": "Oceania",
+    "hue": 48,
+    "sportsOverview": "Australia punches above its size in cricket, swimming, rugby, tennis, cycling and Australian rules football, and hosts the Australian Open and the Melbourne Cricket Ground.",
+    "associations": [
+      {
+        "name": "Cricket Australia",
+        "sportId": "cricket"
+      },
+      {
+        "name": "Football Australia",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "cricket",
+      "swimming",
+      "rugby",
+      "tennis"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "argentina": {
+    "id": "argentina",
+    "name": "Argentina",
+    "code": "ARG",
+    "region": "South America",
+    "hue": 200,
+    "sportsOverview": "Argentina is a football powerhouse with three World Cup titles and also excels in rugby, hockey, basketball and tennis.",
+    "associations": [
+      {
+        "name": "Argentine Football Association (AFA)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "rugby",
+      "field-hockey",
+      "basketball"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "france": {
+    "id": "france",
+    "name": "France",
+    "code": "FRA",
+    "region": "Europe",
+    "hue": 222,
+    "sportsOverview": "France hosts the Tour de France, Roland Garros and Le Mans, and has won the FIFA World Cup twice (1998, 2018). Handball, rugby and fencing are other strengths.",
+    "associations": [
+      {
+        "name": "French Football Federation (FFF)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "handball",
+      "rugby",
+      "tennis",
+      "cycling"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "brazil": {
+    "id": "brazil",
+    "name": "Brazil",
+    "code": "BRA",
+    "region": "South America",
+    "hue": 130,
+    "sportsOverview": "Brazil is the only nation to have played in every FIFA World Cup and holds five titles. Volleyball, judo and surfing are also prominent.",
+    "associations": [
+      {
+        "name": "Brazilian Football Confederation (CBF)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "volleyball",
+      "judo",
+      "surfing"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "germany": {
+    "id": "germany",
+    "name": "Germany",
+    "code": "GER",
+    "region": "Europe",
+    "hue": 55,
+    "sportsOverview": "Germany has won four men's World Cups and two women's, with strengths in handball, athletics, equestrian and winter sports.",
+    "associations": [
+      {
+        "name": "German Football Association (DFB)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "handball",
+      "equestrian"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "spain": {
+    "id": "spain",
+    "name": "Spain",
+    "code": "ESP",
+    "region": "Europe",
+    "hue": 12,
+    "sportsOverview": "Spain won the men's World Cup in 2010 and the women's in 2023, and is strong in tennis, basketball, handball and cycling.",
+    "associations": [
+      {
+        "name": "Royal Spanish Football Federation (RFEF)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "tennis",
+      "basketball",
+      "handball"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "italy": {
+    "id": "italy",
+    "name": "Italy",
+    "code": "ITA",
+    "region": "Europe",
+    "hue": 150,
+    "sportsOverview": "Italy has four World Cup titles and a tradition in volleyball, fencing, cycling, motorsport and tennis.",
+    "associations": [
+      {
+        "name": "Italian Football Federation (FIGC)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "volleyball",
+      "fencing",
+      "cycling"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "jamaica": {
+    "id": "jamaica",
+    "name": "Jamaica",
+    "code": "JAM",
+    "region": "North America",
+    "hue": 100,
+    "sportsOverview": "Jamaica is known worldwide for sprinting, producing multiple Olympic and world champions.",
+    "associations": [],
+    "majorSportIds": [
+      "athletics"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "kenya": {
+    "id": "kenya",
+    "name": "Kenya",
+    "code": "KEN",
+    "region": "Africa",
+    "hue": 5,
+    "sportsOverview": "Kenya is a global leader in middle- and long-distance running, particularly the marathon.",
+    "associations": [],
+    "majorSportIds": [
+      "athletics",
+      "marathon"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "ethiopia": {
+    "id": "ethiopia",
+    "name": "Ethiopia",
+    "code": "ETH",
+    "region": "Africa",
+    "hue": 120,
+    "sportsOverview": "Ethiopia has a legendary distance-running tradition from track to marathon.",
+    "associations": [],
+    "majorSportIds": [
+      "athletics",
+      "marathon"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "japan": {
+    "id": "japan",
+    "name": "Japan",
+    "code": "JPN",
+    "region": "Asia",
+    "hue": 350,
+    "sportsOverview": "Japan hosts a rich ecosystem across baseball, judo, football, gymnastics, badminton and table tennis, and hosted the Olympics in 1964, 2020 and the Winter Games in 1972 and 1998.",
+    "associations": [
+      {
+        "name": "Japan Football Association (JFA)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "baseball",
+      "judo",
+      "football",
+      "gymnastics",
+      "table-tennis"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "china": {
+    "id": "china",
+    "name": "China",
+    "code": "CHN",
+    "region": "Asia",
+    "hue": 2,
+    "sportsOverview": "China dominates table tennis, badminton, diving and gymnastics, and hosted the Olympic Games in 2008 and the Winter Games in 2022.",
+    "associations": [],
+    "majorSportIds": [
+      "table-tennis",
+      "badminton",
+      "diving",
+      "gymnastics"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "south-africa": {
+    "id": "south-africa",
+    "name": "South Africa",
+    "code": "RSA",
+    "region": "Africa",
+    "hue": 145,
+    "sportsOverview": "South Africa is a leading rugby and cricket nation and hosted the 2010 FIFA World Cup.",
+    "associations": [
+      {
+        "name": "Cricket South Africa",
+        "sportId": "cricket"
+      }
+    ],
+    "majorSportIds": [
+      "rugby",
+      "cricket",
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "new-zealand": {
+    "id": "new-zealand",
+    "name": "New Zealand",
+    "code": "NZL",
+    "region": "Oceania",
+    "hue": 195,
+    "sportsOverview": "New Zealand is synonymous with rugby (the All Blacks) and also strong in cricket, rowing and sailing.",
+    "associations": [
+      {
+        "name": "New Zealand Cricket",
+        "sportId": "cricket"
+      }
+    ],
+    "majorSportIds": [
+      "rugby",
+      "cricket",
+      "rowing",
+      "sailing"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "pakistan": {
+    "id": "pakistan",
+    "name": "Pakistan",
+    "code": "PAK",
+    "region": "Asia",
+    "hue": 140,
+    "sportsOverview": "Pakistan is a major cricket nation with a World Cup win in 1992, a T20 World Cup win in 2009 and a strong squash and hockey history.",
+    "associations": [
+      {
+        "name": "Pakistan Cricket Board",
+        "sportId": "cricket"
+      }
+    ],
+    "majorSportIds": [
+      "cricket",
+      "field-hockey"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "sri-lanka": {
+    "id": "sri-lanka",
+    "name": "Sri Lanka",
+    "code": "SRI",
+    "region": "Asia",
+    "hue": 175,
+    "sportsOverview": "Sri Lanka won the Cricket World Cup in 1996 and produced Muttiah Muralitharan, the leading Test wicket-taker.",
+    "associations": [
+      {
+        "name": "Sri Lanka Cricket",
+        "sportId": "cricket"
+      }
+    ],
+    "majorSportIds": [
+      "cricket"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "bangladesh": {
+    "id": "bangladesh",
+    "name": "Bangladesh",
+    "code": "BAN",
+    "region": "Asia",
+    "hue": 160,
+    "sportsOverview": "Bangladesh has grown into a full cricket nation with a passionate fan base and has seen football and kabaddi grow.",
+    "associations": [
+      {
+        "name": "Bangladesh Cricket Board",
+        "sportId": "cricket"
+      }
+    ],
+    "majorSportIds": [
+      "cricket",
+      "kabaddi"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "west-indies": {
+    "id": "west-indies",
+    "name": "West Indies",
+    "code": "WIN",
+    "region": "North America",
+    "hue": 340,
+    "sportsOverview": "The West Indies is a multinational cricket team representing English-speaking Caribbean territories; it won the first two Cricket World Cups and two T20 World Cups.",
+    "associations": [
+      {
+        "name": "Cricket West Indies",
+        "sportId": "cricket"
+      }
+    ],
+    "majorSportIds": [
+      "cricket"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "netherlands": {
+    "id": "netherlands",
+    "name": "Netherlands",
+    "code": "NED",
+    "region": "Europe",
+    "hue": 25,
+    "sportsOverview": "The Netherlands is strong in football, field hockey, speed skating and cycling.",
+    "associations": [
+      {
+        "name": "Royal Dutch Football Association (KNVB)",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "field-hockey",
+      "cycling"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "portugal": {
+    "id": "portugal",
+    "name": "Portugal",
+    "code": "POR",
+    "region": "Europe",
+    "hue": 135,
+    "sportsOverview": "Portugal has produced several global football stars and won UEFA Euro 2016.",
+    "associations": [
+      {
+        "name": "Portuguese Football Federation",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "norway": {
+    "id": "norway",
+    "name": "Norway",
+    "code": "NOR",
+    "region": "Europe",
+    "hue": 5,
+    "sportsOverview": "Norway excels in winter sports and women's football and handball.",
+    "associations": [],
+    "majorSportIds": [
+      "skiing",
+      "handball"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "canada": {
+    "id": "canada",
+    "name": "Canada",
+    "code": "CAN",
+    "region": "North America",
+    "hue": 355,
+    "sportsOverview": "Canada is a leading ice hockey nation and has a growing profile in basketball and football.",
+    "associations": [
+      {
+        "name": "Hockey Canada",
+        "sportId": "ice-hockey"
+      }
+    ],
+    "majorSportIds": [
+      "ice-hockey",
+      "basketball"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "croatia": {
+    "id": "croatia",
+    "name": "Croatia",
+    "code": "CRO",
+    "region": "Europe",
+    "hue": 215,
+    "sportsOverview": "Croatia reached the World Cup final in 2018 and finished third in 2022, and is strong in handball and water polo.",
+    "associations": [
+      {
+        "name": "Croatian Football Federation",
+        "sportId": "football"
+      }
+    ],
+    "majorSportIds": [
+      "football",
+      "handball"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "morocco": {
+    "id": "morocco",
+    "name": "Morocco",
+    "code": "MAR",
+    "region": "Africa",
+    "hue": 10,
+    "sportsOverview": "Morocco became the first African nation to reach a World Cup semi-final in 2022.",
+    "associations": [],
+    "majorSportIds": [
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "qatar": {
+    "id": "qatar",
+    "name": "Qatar",
+    "code": "QAT",
+    "region": "Asia",
+    "hue": 340,
+    "sportsOverview": "Qatar hosted the 2022 FIFA World Cup and has invested heavily in sports infrastructure.",
+    "associations": [],
+    "majorSportIds": [
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "serbia": {
+    "id": "serbia",
+    "name": "Serbia",
+    "code": "SRB",
+    "region": "Europe",
+    "hue": 355,
+    "sportsOverview": "Serbia is a tennis, basketball and water-polo power.",
+    "associations": [],
+    "majorSportIds": [
+      "tennis",
+      "basketball"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "denmark": {
+    "id": "denmark",
+    "name": "Denmark",
+    "code": "DEN",
+    "region": "Europe",
+    "hue": 355,
+    "sportsOverview": "Denmark has world-class badminton and handball programs and a strong football tradition.",
+    "associations": [],
+    "majorSportIds": [
+      "badminton",
+      "handball",
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "indonesia": {
+    "id": "indonesia",
+    "name": "Indonesia",
+    "code": "INA",
+    "region": "Asia",
+    "hue": 355,
+    "sportsOverview": "Indonesia is passionate about badminton, with a record of world and Olympic champions.",
+    "associations": [],
+    "majorSportIds": [
+      "badminton"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "switzerland": {
+    "id": "switzerland",
+    "name": "Switzerland",
+    "code": "SUI",
+    "region": "Europe",
+    "hue": 355,
+    "sportsOverview": "Switzerland is known for tennis, skiing and the Tour de Suisse, and is home to many international federations.",
+    "associations": [],
+    "majorSportIds": [
+      "tennis",
+      "skiing"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "south-korea": {
+    "id": "south-korea",
+    "name": "South Korea",
+    "code": "KOR",
+    "region": "Asia",
+    "hue": 225,
+    "sportsOverview": "South Korea is a leader in archery, taekwondo, short-track speed skating and football.",
+    "associations": [],
+    "majorSportIds": [
+      "archery",
+      "taekwondo",
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "uruguay": {
+    "id": "uruguay",
+    "name": "Uruguay",
+    "code": "URU",
+    "region": "South America",
+    "hue": 205,
+    "sportsOverview": "Uruguay hosted and won the first World Cup in 1930 and won again in 1950.",
+    "associations": [],
+    "majorSportIds": [
+      "football"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "hungary": {
+    "id": "hungary",
+    "name": "Hungary",
+    "code": "HUN",
+    "region": "Europe",
+    "hue": 140,
+    "sportsOverview": "Hungary reached World Cup finals in 1938 and 1954 and has a strong Olympic record in water polo, fencing and swimming.",
+    "associations": [],
+    "majorSportIds": [
+      "football",
+      "fencing",
+      "swimming"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  },
+  "mexico": {
+    "id": "mexico",
+    "name": "Mexico",
+    "code": "MEX",
+    "region": "North America",
+    "hue": 140,
+    "sportsOverview": "Mexico has hosted two men's World Cups (1970, 1986) co-hosted the 2026 World Cup with Canada and the USA, and is known for boxing and football.",
+    "associations": [],
+    "majorSportIds": [
+      "football",
+      "boxing"
+    ],
+    "dataStatus": "reference",
+    "sources": [
+      {
+        "label": "Sportiya editorial overview (pending source verification)"
+      }
+    ],
+    "lastVerified": null
+  }
+}

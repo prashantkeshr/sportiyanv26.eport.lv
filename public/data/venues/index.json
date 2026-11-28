@@ -1,0 +1,384 @@
+{
+  "narendra-modi-stadium": {
+    "id": "narendra-modi-stadium",
+    "name": "Narendra Modi Stadium",
+    "city": "Ahmedabad",
+    "countryId": "india",
+    "sportIds": [
+      "cricket"
+    ],
+    "capacity": 132000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1982,
+    "description": "A cricket stadium in Ahmedabad, rebuilt and reopened in 2020, widely reported as the world's largest cricket ground by capacity. Hosted the 2023 Cricket World Cup final.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "lusail-stadium": {
+    "id": "lusail-stadium",
+    "name": "Lusail Stadium",
+    "city": "Lusail",
+    "countryId": "qatar",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 88966,
+    "capacityNote": "FIFA World Cup 2022 listed capacity.",
+    "opened": 2021,
+    "description": "The 2022 FIFA World Cup final venue near Doha.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "lords": {
+    "id": "lords",
+    "name": "Lord's Cricket Ground",
+    "city": "London",
+    "countryId": "england",
+    "sportIds": [
+      "cricket"
+    ],
+    "capacity": 31100,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1814,
+    "description": "The home of Marylebone Cricket Club and venue of the 1983 Cricket World Cup final, where India beat the West Indies. The ground's current site dates from 1814.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "mcg": {
+    "id": "mcg",
+    "name": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "countryId": "australia",
+    "sportIds": [
+      "cricket",
+      "football"
+    ],
+    "capacity": 100024,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1853,
+    "description": "Australia's largest stadium, venue of the first Test match in 1877 and the first ODI in 1971.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "eden-gardens": {
+    "id": "eden-gardens",
+    "name": "Eden Gardens",
+    "city": "Kolkata",
+    "countryId": "india",
+    "sportIds": [
+      "cricket"
+    ],
+    "capacity": 66000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1864,
+    "description": "One of India's most storied cricket grounds, home to Kolkata Knight Riders.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "wankhede-stadium": {
+    "id": "wankhede-stadium",
+    "name": "Wankhede Stadium",
+    "city": "Mumbai",
+    "countryId": "india",
+    "sportIds": [
+      "cricket"
+    ],
+    "capacity": 33000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1975,
+    "description": "A Mumbai cricket ground and venue of India's 2011 Cricket World Cup final win.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "chepauk": {
+    "id": "chepauk",
+    "name": "M. A. Chidambaram Stadium (Chepauk)",
+    "city": "Chennai",
+    "countryId": "india",
+    "sportIds": [
+      "cricket"
+    ],
+    "capacity": 50000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1916,
+    "description": "A historic cricket ground in Chennai, home to Chennai Super Kings.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "kensington-oval": {
+    "id": "kensington-oval",
+    "name": "Kensington Oval",
+    "city": "Bridgetown",
+    "countryId": "west-indies",
+    "sportIds": [
+      "cricket"
+    ],
+    "capacity": 11000,
+    "capacityNote": "Approximate current capacity.",
+    "opened": null,
+    "description": "A Barbados ground; venue of the 2024 T20 World Cup final.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "wembley-stadium": {
+    "id": "wembley-stadium",
+    "name": "Wembley Stadium",
+    "city": "London",
+    "countryId": "england",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 90000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 2007,
+    "description": "England's national football stadium.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "old-trafford": {
+    "id": "old-trafford",
+    "name": "Old Trafford",
+    "city": "Manchester",
+    "countryId": "england",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 74000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1910,
+    "description": "Home of Manchester United.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "anfield": {
+    "id": "anfield",
+    "name": "Anfield",
+    "city": "Liverpool",
+    "countryId": "england",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 61000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1884,
+    "description": "Home of Liverpool FC.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "emirates-stadium": {
+    "id": "emirates-stadium",
+    "name": "Emirates Stadium",
+    "city": "London",
+    "countryId": "england",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 60700,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 2006,
+    "description": "Home of Arsenal FC.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "santiago-bernabeu": {
+    "id": "santiago-bernabeu",
+    "name": "Santiago Bernabéu",
+    "city": "Madrid",
+    "countryId": "spain",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 80000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1947,
+    "description": "Home of Real Madrid.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "camp-nou": {
+    "id": "camp-nou",
+    "name": "Camp Nou",
+    "city": "Barcelona",
+    "countryId": "spain",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": null,
+    "capacityNote": "Capacity varies with redevelopment phases.",
+    "opened": 1957,
+    "description": "Home of FC Barcelona, undergoing phased redevelopment.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "salt-lake-stadium": {
+    "id": "salt-lake-stadium",
+    "name": "Vivekananda Yuba Bharati Krirangan (Salt Lake Stadium)",
+    "city": "Kolkata",
+    "countryId": "india",
+    "sportIds": [
+      "football"
+    ],
+    "capacity": 68000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1984,
+    "description": "A major football stadium in Kolkata used by Mohun Bagan Super Giant.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "wimbledon-centre-court": {
+    "id": "wimbledon-centre-court",
+    "name": "Centre Court, Wimbledon",
+    "city": "London",
+    "countryId": "england",
+    "sportIds": [
+      "tennis"
+    ],
+    "capacity": 15000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1922,
+    "description": "The principal court of The Championships, Wimbledon.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "silverstone": {
+    "id": "silverstone",
+    "name": "Silverstone Circuit",
+    "city": "Silverstone",
+    "countryId": "england",
+    "sportIds": [
+      "formula-1"
+    ],
+    "capacity": null,
+    "capacityNote": "Capacity varies by event.",
+    "opened": 1948,
+    "description": "Host of the first Formula One World Championship race in 1950.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "crypto-com-arena": {
+    "id": "crypto-com-arena",
+    "name": "Crypto.com Arena",
+    "city": "Los Angeles",
+    "countryId": "united-states",
+    "sportIds": [
+      "basketball"
+    ],
+    "capacity": 19000,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1999,
+    "description": "Home arena of the Los Angeles Lakers.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  "td-garden": {
+    "id": "td-garden",
+    "name": "TD Garden",
+    "city": "Boston",
+    "countryId": "united-states",
+    "sportIds": [
+      "basketball",
+      "ice-hockey"
+    ],
+    "capacity": 19156,
+    "capacityNote": "Approximate; capacities change with renovation and event configuration.",
+    "opened": 1995,
+    "description": "Home arena of the Boston Celtics.",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+}

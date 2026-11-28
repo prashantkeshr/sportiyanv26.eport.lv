@@ -1,0 +1,38 @@
+{
+  "id": "boxing",
+  "name": "Boxing",
+  "category": "combat",
+  "layout": "generic",
+  "icon": "Swords",
+  "tagline": "The sweet science, judged round by round.",
+  "description": "Boxing is a combat sport of punching governed by weight classes. Professional titles are sanctioned by several organisations, while amateur boxing features at the Olympics.",
+  "rules": [
+    "Bouts are fought in rounds; professionals typically fight up to 12.",
+    "A bout ends by knockout, technical stoppage, disqualification or decision.",
+    "Judges score each round using the 10-point must system.",
+    "Fighters compete within weight classes."
+  ],
+  "format": "Weight-class championships and tournaments.",
+  "governingBody": {
+    "name": "Multiple sanctioning bodies (WBC, WBA, IBF, WBO) and World Boxing",
+    "url": null
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "boxing"
+  ],
+  "hue": 350,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

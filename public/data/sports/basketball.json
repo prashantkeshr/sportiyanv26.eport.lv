@@ -1,0 +1,83 @@
+{
+  "id": "basketball",
+  "name": "Basketball",
+  "category": "major",
+  "layout": "basketball",
+  "icon": "CircleDot",
+  "tagline": "Fast, vertical and decided by possessions.",
+  "description": "Basketball pits two teams of five against each other on a rectangular court, scoring by shooting a ball through a raised hoop. It spans the NBA, EuroLeague, national leagues and FIBA international tournaments, plus the 3x3 variant.",
+  "rules": [
+    "Field goals count two points, or three from beyond the arc; free throws count one.",
+    "Players must dribble while moving with the ball.",
+    "Matches are divided into four quarters (10 minutes in FIBA play, 12 in the NBA).",
+    "Tied games continue in five-minute overtime periods."
+  ],
+  "format": "Four quarters, regular season plus playoffs in leagues; group and knockout stages in FIBA events.",
+  "governingBody": {
+    "name": "FIBA",
+    "url": "https://www.fiba.basketball"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "hoops",
+    "nba",
+    "basketball"
+  ],
+  "hue": 24,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "wheelchair-basketball",
+    "handball",
+    "volleyball"
+  ],
+  "glossary": [
+    {
+      "term": "Triple-double",
+      "definition": "Double figures in three statistical categories in a single game, e.g. points, rebounds and assists."
+    },
+    {
+      "term": "Pick and roll",
+      "definition": "An offensive play where a player sets a screen and then moves towards the basket."
+    },
+    {
+      "term": "Shot clock",
+      "definition": "The time limit within which a team must attempt a shot."
+    },
+    {
+      "term": "Field goal percentage",
+      "definition": "Made field goals divided by attempts."
+    },
+    {
+      "term": "Zone defence",
+      "definition": "A defence in which players guard areas rather than specific opponents."
+    },
+    {
+      "term": "Alley-oop",
+      "definition": "A pass near the rim that a teammate catches and finishes in one motion."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1891,
+      "text": "James Naismith invents basketball in Springfield, Massachusetts."
+    },
+    {
+      "year": 1946,
+      "text": "The Basketball Association of America is founded; it later merges into the NBA."
+    },
+    {
+      "year": 1962,
+      "text": "Wilt Chamberlain scores 100 points in a single NBA game."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fiba.basketball"
+    }
+  ],
+  "lastVerified": null
+}

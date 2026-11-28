@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "ISL"
+  ],
+  "level": "domestic",
+  "gender": "men",
+  "countryId": "india",
+  "regionLabel": null,
+  "organizer": "Football Sports Development Limited (FSDL) / AIFF",
+  "format": "League phase followed by playoffs; the ISL Cup winner is decided by playoffs and a final.",
+  "frequency": "Annual",
+  "firstEdition": 2014,
+  "officialSite": "https://www.indiansuperleague.com",
+  "description": "India's top-tier franchise football league, first played in 2014.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2014",
+      "winner": "ATK",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Chennaiyin FC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "ATK",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017–18",
+      "winner": "Chennaiyin FC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018–19",
+      "winner": "Bengaluru FC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019–20",
+      "winner": "ATK",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020–21",
+      "winner": "Mumbai City FC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "mumbai-city-fc"
+    },
+    {
+      "year": "2021–22",
+      "winner": "Hyderabad FC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022–23",
+      "winner": "ATK Mohun Bagan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "mohun-bagan-sg"
+    },
+    {
+      "year": "2023–24",
+      "winner": "Mumbai City FC",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "mumbai-city-fc"
+    }
+  ],
+  "previousWinnersNote": "ISL Cup winners listed through 2023–24.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Indian Super League",
+      "url": "https://www.indiansuperleague.com"
+    }
+  ],
+  "id": "indian-super-league",
+  "name": "Indian Super League",
+  "shortName": "ISL",
+  "sportId": "football"
+}

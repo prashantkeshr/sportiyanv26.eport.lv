@@ -1,0 +1,38 @@
+{
+  "id": "goalball",
+  "name": "Goalball",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Volume2",
+  "tagline": "A team sport played by sound.",
+  "description": "Goalball is played by athletes with a vision impairment, who wear eyeshades and track a bell-containing ball by sound.",
+  "rules": [
+    "Three players per team defend and attack.",
+    "The ball is rolled along the floor.",
+    "Silence is required during play.",
+    "Matches are two halves."
+  ],
+  "format": "Pool play and knockouts.",
+  "governingBody": {
+    "name": "IBSA",
+    "url": null
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "goalball"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+    }
+  ],
+  "lastVerified": null
+}

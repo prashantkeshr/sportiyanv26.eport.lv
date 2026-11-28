@@ -1,0 +1,35 @@
+{
+  "id": "mary-kom",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Kangathei, Manipur, India",
+  "status": "retired",
+  "role": "Flyweight boxer",
+  "bio": "Mary Kom won six World Amateur Boxing Championships and an Olympic bronze medal at London 2012.",
+  "playingStyle": null,
+  "achievements": [
+    "Six-time world champion",
+    "Olympic bronze, London 2012"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Mary Kom",
+  "sportId": "boxing",
+  "countryId": "india",
+  "birthDate": "1983-03-01"
+}

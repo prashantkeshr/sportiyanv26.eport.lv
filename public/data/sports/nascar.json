@@ -1,0 +1,39 @@
+{
+  "id": "nascar",
+  "name": "NASCAR",
+  "category": "motorsport",
+  "layout": "motorsport",
+  "icon": "Flag",
+  "tagline": "Stock-car racing, mostly on ovals.",
+  "description": "NASCAR is a US stock-car racing organisation whose top series runs a season of races across oval, road and street circuits.",
+  "rules": [
+    "Races are run to a set number of laps or distance.",
+    "Stage points reward positions mid-race.",
+    "A playoff format determines the champion.",
+    "Cautions bunch the field and can reshape races."
+  ],
+  "format": "Season plus playoffs.",
+  "governingBody": {
+    "name": "NASCAR",
+    "url": "https://www.nascar.com"
+  },
+  "olympic": null,
+  "paralympic": false,
+  "aliases": [
+    "nascar"
+  ],
+  "hue": 12,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.nascar.com"
+    }
+  ],
+  "lastVerified": null
+}

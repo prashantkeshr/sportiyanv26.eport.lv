@@ -1,0 +1,47 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Manchester",
+  "founded": 1878,
+  "venueId": "old-trafford",
+  "description": "Manchester United were founded as Newton Heath LYR in 1878 and play at Old Trafford.",
+  "honours": [
+    {
+      "title": "European Cup / UEFA Champions League",
+      "years": [
+        1968,
+        1999,
+        2008
+      ],
+      "count": 3
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [
+    "liverpool-fc"
+  ],
+  "competitionIds": [
+    "english-premier-league",
+    "uefa-champions-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com"
+    }
+  ],
+  "id": "manchester-united",
+  "name": "Manchester United",
+  "shortName": "MUN",
+  "sportId": "football",
+  "countryId": "england"
+}

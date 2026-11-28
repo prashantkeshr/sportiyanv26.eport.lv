@@ -1,0 +1,39 @@
+{
+  "id": "equestrian",
+  "name": "Equestrian",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Trophy",
+  "tagline": "Dressage, eventing and jumping.",
+  "description": "Equestrian sport involves horse and rider pairs across dressage, eventing and show jumping.",
+  "rules": [
+    "Dressage is scored by judges.",
+    "Jumping penalises knockdowns and time faults.",
+    "Eventing combines three phases.",
+    "Men and women compete together."
+  ],
+  "format": "Qualifying, team and individual finals.",
+  "governingBody": {
+    "name": "FEI",
+    "url": "https://www.fei.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "equestrian"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.fei.org"
+    }
+  ],
+  "lastVerified": null
+}

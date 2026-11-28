@@ -1,0 +1,57 @@
+{
+  "id": "michael-jordan",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "chicago-bulls"
+  ],
+  "gender": "men",
+  "birthPlace": "Brooklyn, New York, United States",
+  "status": "retired",
+  "role": "Shooting guard",
+  "bio": "Michael Jordan won six NBA championships with the Chicago Bulls and two Olympic gold medals.",
+  "playingStyle": null,
+  "achievements": [
+    "Six NBA championships",
+    "Five NBA MVP awards",
+    "Olympic gold 1984 and 1992"
+  ],
+  "statistics": [
+    {
+      "id": "nba.titles",
+      "label": "NBA championships (player)",
+      "value": 6,
+      "scope": "NBA",
+      "asOf": "Career total"
+    },
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    },
+    {
+      "label": "Olympedia",
+      "url": "https://www.olympedia.org"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Michael Jordan",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1963-02-17"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "italy",
+  "name": "Italy",
+  "code": "ITA",
+  "region": "Europe",
+  "hue": 150,
+  "sportsOverview": "Italy has four World Cup titles and a tradition in volleyball, fencing, cycling, motorsport and tennis.",
+  "associations": [
+    {
+      "name": "Italian Football Federation (FIGC)",
+      "sportId": "football"
+    }
+  ],
+  "majorSportIds": [
+    "football",
+    "volleyball",
+    "fencing",
+    "cycling"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

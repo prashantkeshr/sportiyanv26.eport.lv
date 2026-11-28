@@ -1,0 +1,39 @@
+{
+  "id": "diving",
+  "name": "Diving",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Waves",
+  "tagline": "Springboard and platform artistry.",
+  "description": "Diving events include springboard and platform, individual and synchronised, scored by judges for execution multiplied by difficulty.",
+  "rules": [
+    "Each dive has a degree of difficulty.",
+    "Judges score execution out of ten.",
+    "Scores are totalled across dives.",
+    "Synchronised events judge both divers."
+  ],
+  "format": "Preliminary, semi-final and final.",
+  "governingBody": {
+    "name": "World Aquatics",
+    "url": "https://www.worldaquatics.com"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "diving"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.worldaquatics.com"
+    }
+  ],
+  "lastVerified": null
+}

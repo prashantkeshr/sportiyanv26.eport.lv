@@ -1,0 +1,39 @@
+{
+  "id": "softball",
+  "name": "Softball",
+  "category": "major",
+  "layout": "generic",
+  "icon": "CircleDashed",
+  "tagline": "Baseball's faster-paced cousin with underhand pitching.",
+  "description": "Softball uses a larger ball and a smaller diamond than baseball, with underhand pitching. It features at the Olympics and in leagues across Japan, the USA and Australia.",
+  "rules": [
+    "Pitches are delivered underhand.",
+    "Games are typically seven innings.",
+    "Fast-pitch is the Olympic form.",
+    "A tiebreaker rule places a runner on second base in extra innings."
+  ],
+  "format": "Pool play and knockouts at world championships.",
+  "governingBody": {
+    "name": "World Baseball Softball Confederation (WBSC)",
+    "url": "https://www.wbsc.org"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "softball"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.wbsc.org"
+    }
+  ],
+  "lastVerified": null
+}

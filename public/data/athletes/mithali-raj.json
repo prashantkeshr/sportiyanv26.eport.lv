@@ -1,0 +1,41 @@
+{
+  "id": "mithali-raj",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Jodhpur, India",
+  "status": "retired",
+  "role": "Batter / captain",
+  "bio": "Mithali Raj captained India women to the final of the 2017 ICC Women's Cricket World Cup and finished her international career in 2022 as one of the leading run-scorers in women's cricket.",
+  "playingStyle": null,
+  "achievements": [
+    "Captained India to the 2017 Women's Cricket World Cup final",
+    "Led India women across many series"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Mithali Raj",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1982-12-03"
+}

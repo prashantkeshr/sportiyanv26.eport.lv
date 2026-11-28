@@ -1,0 +1,39 @@
+{
+  "id": "figure-skating",
+  "name": "Figure Skating",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Snowflake",
+  "tagline": "Jumps, spins and choreography on ice.",
+  "description": "Figure skating disciplines are singles, pairs, ice dance and team events, scored on technical and component elements.",
+  "rules": [
+    "A technical panel assigns base values to elements.",
+    "Judges score execution.",
+    "Components assess skating skills and presentation.",
+    "Short and free programs combine for the total."
+  ],
+  "format": "Short program and free skate.",
+  "governingBody": {
+    "name": "International Skating Union (ISU)",
+    "url": "https://www.isu.org"
+  },
+  "olympic": "winter",
+  "paralympic": true,
+  "aliases": [
+    "figure-skating"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.isu.org"
+    }
+  ],
+  "lastVerified": null
+}

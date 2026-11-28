@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "icc-mens-test-team",
+    "sportId": "cricket",
+    "governingBody": "ICC",
+    "rankingType": "Team – Test",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "India",
+        "teamId": "india",
+        "points": 121,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 116,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 108,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "New Zealand",
+        "teamId": "new-zealand",
+        "points": 95,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "South Africa",
+        "teamId": "south-africa",
+        "points": 89,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Pakistan",
+        "teamId": "pakistan",
+        "points": 76,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Sri Lanka",
+        "teamId": "sri-lanka",
+        "points": 71,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "West Indies",
+        "teamId": "west-indies",
+        "points": 62,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Bangladesh",
+        "teamId": "bangladesh",
+        "points": 51,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Zimbabwe",
+        "teamId": null,
+        "points": 20,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "icc-mens-odi-team",
+    "sportId": "cricket",
+    "governingBody": "ICC",
+    "rankingType": "Team – ODI",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "India",
+        "teamId": "india",
+        "points": 125,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 119,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 103,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "South Africa",
+        "teamId": "south-africa",
+        "points": 97,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "New Zealand",
+        "teamId": "new-zealand",
+        "points": 91,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Pakistan",
+        "teamId": "pakistan",
+        "points": 82,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Afghanistan",
+        "teamId": null,
+        "points": 68,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "West Indies",
+        "teamId": "west-indies",
+        "points": 55,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Sri Lanka",
+        "teamId": "sri-lanka",
+        "points": 53,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Bangladesh",
+        "teamId": "bangladesh",
+        "points": 48,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "icc-mens-t20i-team",
+    "sportId": "cricket",
+    "governingBody": "ICC",
+    "rankingType": "Team – T20I",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "India",
+        "teamId": "india",
+        "points": 270,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "South Africa",
+        "teamId": "south-africa",
+        "points": 264,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 253,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 248,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Afghanistan",
+        "teamId": null,
+        "points": 232,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "West Indies",
+        "teamId": "west-indies",
+        "points": 221,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "New Zealand",
+        "teamId": "new-zealand",
+        "points": 219,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Pakistan",
+        "teamId": "pakistan",
+        "points": 215,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Sri Lanka",
+        "teamId": "sri-lanka",
+        "points": 189,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Bangladesh",
+        "teamId": "bangladesh",
+        "points": 162,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "fifa-mens-world",
+    "sportId": "football",
+    "governingBody": "FIFA",
+    "rankingType": "Men's World Ranking",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Argentina",
+        "teamId": "argentina",
+        "points": 1890.68,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "France",
+        "teamId": "france",
+        "points": 1856.67,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 1818.09,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Spain",
+        "teamId": "spain",
+        "points": 1816.76,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Brazil",
+        "teamId": "brazil",
+        "points": 1812.56,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Portugal",
+        "teamId": "portugal",
+        "points": 1796.08,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Netherlands",
+        "teamId": "netherlands",
+        "points": 1795.86,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Belgium",
+        "teamId": null,
+        "points": 1783.49,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Italy",
+        "teamId": "italy",
+        "points": 1769.71,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Germany",
+        "teamId": "germany",
+        "points": 1753.9,
+        "change": 0
+      },
+      {
+        "rank": 67,
+        "label": "India",
+        "teamId": "india",
+        "points": 1215.98,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "fifa-womens-world",
+    "sportId": "football",
+    "governingBody": "FIFA",
+    "rankingType": "Women's World Ranking",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Spain",
+        "teamId": "spain",
+        "points": 2104.67,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "USA",
+        "teamId": "united-states",
+        "points": 2074.99,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "England",
+        "teamId": "england",
+        "points": 2057.43,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Germany",
+        "teamId": "germany",
+        "points": 2043.21,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "France",
+        "teamId": "france",
+        "points": 2039.55,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Australia",
+        "teamId": "australia",
+        "points": 2024.11,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Canada",
+        "teamId": "canada",
+        "points": 2016.8,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Netherlands",
+        "teamId": "netherlands",
+        "points": 2008.45,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Sweden",
+        "teamId": null,
+        "points": 2003.9,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Japan",
+        "teamId": "japan",
+        "points": 1996.32,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "atp-mens-singles",
+    "sportId": "tennis",
+    "governingBody": "ATP",
+    "rankingType": "Men's Singles",
+    "asOf": "2024-11-04",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Jannik Sinner",
+        "teamId": null,
+        "points": 11780,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Carlos Alcaraz",
+        "teamId": null,
+        "points": 9255,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Novak Djokovic",
+        "teamId": null,
+        "points": 7110,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Alexander Zverev",
+        "teamId": null,
+        "points": 6940,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Daniil Medvedev",
+        "teamId": null,
+        "points": 5765,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Andrey Rublev",
+        "teamId": null,
+        "points": 4305,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Grigor Dimitrov",
+        "teamId": null,
+        "points": 4300,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Casper Ruud",
+        "teamId": null,
+        "points": 4050,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Alex de Minaur",
+        "teamId": null,
+        "points": 3625,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Taylor Fritz",
+        "teamId": null,
+        "points": 3600,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "wta-womens-singles",
+    "sportId": "tennis",
+    "governingBody": "WTA",
+    "rankingType": "Women's Singles",
+    "asOf": "2024-11-04",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Aryna Sabalenka",
+        "teamId": null,
+        "points": 11185,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Iga Swiatek",
+        "teamId": null,
+        "points": 10750,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Coco Gauff",
+        "teamId": null,
+        "points": 7355,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Elena Rybakina",
+        "teamId": null,
+        "points": 6730,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Jasmine Paolini",
+        "teamId": null,
+        "points": 5950,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Mirra Andreeva",
+        "teamId": null,
+        "points": 4720,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Daria Kasatkina",
+        "teamId": null,
+        "points": 4680,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Barbora Krejcikova",
+        "teamId": null,
+        "points": 4310,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Emma Navarro",
+        "teamId": null,
+        "points": 4225,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Liudmila Samsonova",
+        "teamId": null,
+        "points": 3990,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "bwf-mens-singles",
+    "sportId": "badminton",
+    "governingBody": "BWF",
+    "rankingType": "Men's Singles",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Viktor Axelsen",
+        "teamId": null,
+        "points": 112485,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Shi Yuqi",
+        "teamId": null,
+        "points": 95720,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Anders Antonsen",
+        "teamId": null,
+        "points": 93860,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Lee Zii Jia",
+        "teamId": null,
+        "points": 87420,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Jonatan Christie",
+        "teamId": null,
+        "points": 83750,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Lakshya Sen",
+        "teamId": null,
+        "points": 76430,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "H. S. Prannoy",
+        "teamId": null,
+        "points": 73110,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Kidambi Srikanth",
+        "teamId": null,
+        "points": 61240,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Wang Tzu-wei",
+        "teamId": null,
+        "points": 58970,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Zhao Jun Peng",
+        "teamId": null,
+        "points": 55620,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "bwf-womens-singles",
+    "sportId": "badminton",
+    "governingBody": "BWF",
+    "rankingType": "Women's Singles",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "An Se-young",
+        "teamId": null,
+        "points": 115230,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "He Bing Jiao",
+        "teamId": null,
+        "points": 98740,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Akane Yamaguchi",
+        "teamId": null,
+        "points": 93520,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Chen Yu Fei",
+        "teamId": null,
+        "points": 88140,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "PV Sindhu",
+        "teamId": null,
+        "points": 72350,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Han Yue",
+        "teamId": null,
+        "points": 69870,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Pornpawee Chochuwong",
+        "teamId": null,
+        "points": 64520,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Gregoria Mariska",
+        "teamId": null,
+        "points": 59890,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Wang Zhi Yi",
+        "teamId": null,
+        "points": 57230,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Busanan Ongbamrungphan",
+        "teamId": null,
+        "points": 53410,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "fide-chess-classical",
+    "sportId": "chess",
+    "governingBody": "FIDE",
+    "rankingType": "Classical Chess",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Magnus Carlsen",
+        "teamId": null,
+        "points": 2831,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "D. Gukesh",
+        "teamId": null,
+        "points": 2794,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Hikaru Nakamura",
+        "teamId": null,
+        "points": 2794,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Fabiano Caruana",
+        "teamId": null,
+        "points": 2793,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Arjun Erigaisi",
+        "teamId": null,
+        "points": 2778,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Ian Nepomniachtchi",
+        "teamId": null,
+        "points": 2766,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Alireza Firouzja",
+        "teamId": null,
+        "points": 2760,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Wei Yi",
+        "teamId": null,
+        "points": 2756,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Praggnanandhaa R",
+        "teamId": null,
+        "points": 2747,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Nodirbek Abdusattorov",
+        "teamId": null,
+        "points": 2742,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-2024-drivers",
+    "sportId": "formula-1",
+    "governingBody": "FIA",
+    "rankingType": "Drivers Championship 2024",
+    "asOf": "2024-12-08",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Max Verstappen",
+        "teamId": null,
+        "points": 437,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Lando Norris",
+        "teamId": null,
+        "points": 374,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Charles Leclerc",
+        "teamId": null,
+        "points": 356,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Oscar Piastri",
+        "teamId": null,
+        "points": 292,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Carlos Sainz",
+        "teamId": null,
+        "points": 290,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "George Russell",
+        "teamId": null,
+        "points": 245,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Lewis Hamilton",
+        "teamId": null,
+        "points": 221,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Fernando Alonso",
+        "teamId": null,
+        "points": 162,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Nico Hülkenberg",
+        "teamId": null,
+        "points": 31,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Lance Stroll",
+        "teamId": null,
+        "points": 24,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-2024-constructors",
+    "sportId": "formula-1",
+    "governingBody": "FIA",
+    "rankingType": "Constructors Championship 2024",
+    "asOf": "2024-12-08",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "McLaren",
+        "teamId": "mclaren",
+        "points": 666,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Ferrari",
+        "teamId": "ferrari",
+        "points": 652,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Red Bull Racing",
+        "teamId": "red-bull-racing",
+        "points": 589,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Mercedes",
+        "teamId": "mercedes-amg-petronas",
+        "points": 468,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Aston Martin",
+        "teamId": null,
+        "points": 86,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Alpine",
+        "teamId": null,
+        "points": 65,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Haas",
+        "teamId": null,
+        "points": 58,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "RB",
+        "teamId": null,
+        "points": 46,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Williams",
+        "teamId": null,
+        "points": 17,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Kick Sauber",
+        "teamId": null,
+        "points": 4,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "wa-mens-100m-alltime",
+    "sportId": "athletics",
+    "governingBody": "World Athletics",
+    "rankingType": "Men's 100m All-Time",
+    "asOf": "2024-11-01",
+    "entries": [
+      {
+        "rank": 1,
+        "label": "Usain Bolt (JAM) – 9.58s, Berlin 2009",
+        "teamId": null,
+        "points": 9.58,
+        "change": 0
+      },
+      {
+        "rank": 2,
+        "label": "Tyson Gay (USA) – 9.69s, Shanghai 2009",
+        "teamId": null,
+        "points": 9.69,
+        "change": 0
+      },
+      {
+        "rank": 3,
+        "label": "Yohan Blake (JAM) – 9.69s, Lausanne 2012",
+        "teamId": null,
+        "points": 9.69,
+        "change": 0
+      },
+      {
+        "rank": 4,
+        "label": "Asafa Powell (JAM) – 9.72s, Lausanne 2008",
+        "teamId": null,
+        "points": 9.72,
+        "change": 0
+      },
+      {
+        "rank": 5,
+        "label": "Nesta Carter (JAM) – 9.78s, Rieti 2010",
+        "teamId": null,
+        "points": 9.78,
+        "change": 0
+      },
+      {
+        "rank": 6,
+        "label": "Mo Greene (USA) – 9.79s, Athens 1999",
+        "teamId": null,
+        "points": 9.79,
+        "change": 0
+      },
+      {
+        "rank": 7,
+        "label": "Steve Mullings (JAM) – 9.80s, Eugene 2011",
+        "teamId": null,
+        "points": 9.8,
+        "change": 0
+      },
+      {
+        "rank": 8,
+        "label": "Trayvon Bromell (USA) – 9.80s, Eugene 2021",
+        "teamId": null,
+        "points": 9.8,
+        "change": 0
+      },
+      {
+        "rank": 9,
+        "label": "Noah Lyles (USA) – 9.79s, Paris 2024",
+        "teamId": null,
+        "points": 9.79,
+        "change": 0
+      },
+      {
+        "rank": 10,
+        "label": "Kishane Thompson (JAM) – 9.79s, Paris 2024",
+        "teamId": null,
+        "points": 9.79,
+        "change": 0
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

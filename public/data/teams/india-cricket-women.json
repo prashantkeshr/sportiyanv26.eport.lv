@@ -1,0 +1,42 @@
+{
+  "aliases": [
+    "India women",
+    "Women in Blue"
+  ],
+  "kind": "national",
+  "gender": "women",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "The India women's national cricket team plays Test, ODI and T20 International cricket and competes in the ICC Women's Cricket World Cup. It reached the 2017 World Cup final.",
+  "honours": [],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "icc-womens-cricket-world-cup",
+    "womens-premier-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "BCCI",
+      "url": "https://www.bcci.tv"
+    },
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    },
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    }
+  ],
+  "id": "india-cricket-women",
+  "name": "India (Women's Cricket)",
+  "shortName": "IND-W",
+  "sportId": "cricket",
+  "countryId": "india"
+}

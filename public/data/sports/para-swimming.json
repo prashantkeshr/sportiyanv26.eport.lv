@@ -1,0 +1,39 @@
+{
+  "id": "para-swimming",
+  "name": "Para Swimming",
+  "category": "adaptive",
+  "layout": "generic",
+  "icon": "Waves",
+  "tagline": "Swimming with class-based categories.",
+  "description": "Para swimming offers freestyle, backstroke, breaststroke, butterfly and medley events organised by sport class.",
+  "rules": [
+    "Classes are numbered by impairment type.",
+    "Rules are adapted to each class.",
+    "Starts may be from the water or platform.",
+    "Heats and finals decide medals."
+  ],
+  "format": "Heats and finals.",
+  "governingBody": {
+    "name": "World Para Swimming (IPC)",
+    "url": "https://www.paralympic.org"
+  },
+  "olympic": null,
+  "paralympic": true,
+  "aliases": [
+    "para-swimming"
+  ],
+  "hue": 270,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.paralympic.org"
+    }
+  ],
+  "lastVerified": null
+}

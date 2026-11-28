@@ -1,0 +1,116 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "ICC",
+  "format": "Round-robin league followed by knockouts.",
+  "frequency": "Every four years",
+  "firstEdition": 1973,
+  "officialSite": "https://www.icc-cricket.com",
+  "description": "The global championship of women's One Day International cricket, first held in 1973.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1973",
+      "winner": "England",
+      "runnerUp": "Australia",
+      "host": "England",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1978",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": "New Zealand",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1988",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": "Australia",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1993",
+      "winner": "England",
+      "runnerUp": "New Zealand",
+      "host": "England",
+      "winnerTeamId": null
+    },
+    {
+      "year": "1997",
+      "winner": "Australia",
+      "runnerUp": "New Zealand",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2000",
+      "winner": "New Zealand",
+      "runnerUp": "Australia",
+      "host": "New Zealand",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Australia",
+      "runnerUp": "India",
+      "host": "South Africa",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "England",
+      "runnerUp": "New Zealand",
+      "host": "Australia",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Australia",
+      "runnerUp": "West Indies",
+      "host": "India",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "England",
+      "runnerUp": "India",
+      "host": "England",
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": "New Zealand",
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winners listed through the 2022 edition.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ICC",
+      "url": "https://www.icc-cricket.com"
+    }
+  ],
+  "id": "icc-womens-cricket-world-cup",
+  "name": "ICC Women's Cricket World Cup",
+  "shortName": "Women's Cricket World Cup",
+  "sportId": "cricket"
+}

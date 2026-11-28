@@ -1,0 +1,39 @@
+{
+  "id": "shooting",
+  "name": "Shooting",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Crosshair",
+  "tagline": "Rifle, pistol and shotgun disciplines.",
+  "description": "Shooting sports test accuracy using rifles, pistols and shotguns. Decimal scoring decides finals in rifle and pistol events.",
+  "rules": [
+    "Qualification cuts the field to a final.",
+    "Final shots are scored in tenths.",
+    "Shotgun events score clay hits.",
+    "Equipment is regulated by ISSF rules."
+  ],
+  "format": "Qualification and final rounds.",
+  "governingBody": {
+    "name": "ISSF",
+    "url": "https://www.issf-sports.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "shooting"
+  ],
+  "hue": 205,
+  "featured": false,
+  "hasWomen": true,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.issf-sports.org"
+    }
+  ],
+  "lastVerified": null
+}

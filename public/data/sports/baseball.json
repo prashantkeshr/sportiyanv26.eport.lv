@@ -1,0 +1,40 @@
+{
+  "id": "baseball",
+  "name": "Baseball",
+  "category": "major",
+  "layout": "generic",
+  "icon": "Dumbbell",
+  "tagline": "A game of duels, strategy and long seasons.",
+  "description": "Baseball is played between two nine-player teams across nine innings. Major League Baseball, Nippon Professional Baseball and the World Baseball Classic are central to the sport.",
+  "rules": [
+    "The batting team tries to hit and run the bases; the fielding team tries to record three outs per half-inning.",
+    "A strike is recorded for a swing and miss or a pitch in the strike zone that is not swung at.",
+    "Nine innings decide the game, with extra innings if tied.",
+    "A run scores when a runner touches all four bases."
+  ],
+  "format": "162-game MLB seasons plus postseason; international tournaments.",
+  "governingBody": {
+    "name": "World Baseball Softball Confederation (WBSC)",
+    "url": "https://www.wbsc.org"
+  },
+  "olympic": "summer",
+  "paralympic": false,
+  "aliases": [
+    "mlb",
+    "baseball"
+  ],
+  "hue": 155,
+  "featured": false,
+  "hasWomen": false,
+  "related": [],
+  "glossary": [],
+  "milestones": [],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://www.wbsc.org"
+    }
+  ],
+  "lastVerified": null
+}

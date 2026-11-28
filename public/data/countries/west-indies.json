@@ -1,0 +1,24 @@
+{
+  "id": "west-indies",
+  "name": "West Indies",
+  "code": "WIN",
+  "region": "North America",
+  "hue": 340,
+  "sportsOverview": "The West Indies is a multinational cricket team representing English-speaking Caribbean territories; it won the first two Cricket World Cups and two T20 World Cups.",
+  "associations": [
+    {
+      "name": "Cricket West Indies",
+      "sportId": "cricket"
+    }
+  ],
+  "majorSportIds": [
+    "cricket"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

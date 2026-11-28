@@ -1,0 +1,33 @@
+{
+  "aliases": [
+    "NBA"
+  ],
+  "level": "domestic",
+  "gender": "men",
+  "countryId": "united-states",
+  "regionLabel": null,
+  "organizer": "NBA",
+  "format": "Regular season followed by playoffs and a best-of-seven Finals.",
+  "frequency": "Annual",
+  "firstEdition": 1946,
+  "officialSite": "https://www.nba.com",
+  "description": "North America's professional men's basketball league, formed in 1946 as the Basketball Association of America.",
+  "qualification": null,
+  "previousWinners": [],
+  "previousWinnersNote": "See the Rankings section for NBA titles by franchise.",
+  "seasonIds": [],
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "NBA",
+      "url": "https://www.nba.com"
+    }
+  ],
+  "id": "nba",
+  "name": "National Basketball Association",
+  "shortName": "NBA",
+  "sportId": "basketball"
+}

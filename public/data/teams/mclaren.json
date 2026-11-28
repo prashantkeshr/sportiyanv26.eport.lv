@@ -1,0 +1,37 @@
+{
+  "aliases": [],
+  "kind": "club",
+  "gender": "men",
+  "city": "Woking",
+  "founded": 1963,
+  "venueId": null,
+  "description": "McLaren are a British Formula 1 constructor founded by Bruce McLaren in 1963.",
+  "honours": [
+    {
+      "title": "Constructors' Championship",
+      "years": [],
+      "count": 9,
+      "note": "Count through 2024."
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "formula-1-world-championship"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Formula 1",
+      "url": "https://www.formula1.com"
+    }
+  ],
+  "id": "mclaren",
+  "name": "McLaren",
+  "shortName": "MCL",
+  "sportId": "formula-1",
+  "countryId": "united-kingdom"
+}

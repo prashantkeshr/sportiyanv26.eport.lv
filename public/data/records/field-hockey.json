@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hockey-india-most-olympic-golds",
+    "sportId": "field-hockey",
+    "category": "Olympic Gold",
+    "title": "India Men's Hockey Olympic Golds",
+    "holder": {
+      "name": "India",
+      "teamId": "india-hockey",
+      "countryId": "india"
+    },
+    "value": 8,
+    "unit": "gold medals",
+    "context": "1928, 1932, 1936, 1948, 1952, 1956, 1964, 1980",
+    "date": "1980-07-26",
+    "dataStatus": "reference",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  }
+]

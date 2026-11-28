@@ -1,0 +1,25 @@
+{
+  "id": "canada",
+  "name": "Canada",
+  "code": "CAN",
+  "region": "North America",
+  "hue": 355,
+  "sportsOverview": "Canada is a leading ice hockey nation and has a growing profile in basketball and football.",
+  "associations": [
+    {
+      "name": "Hockey Canada",
+      "sportId": "ice-hockey"
+    }
+  ],
+  "majorSportIds": [
+    "ice-hockey",
+    "basketball"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

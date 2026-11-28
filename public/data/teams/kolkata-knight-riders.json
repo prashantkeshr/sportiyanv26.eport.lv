@@ -1,0 +1,40 @@
+{
+  "aliases": [],
+  "kind": "franchise",
+  "gender": "men",
+  "city": "Kolkata",
+  "founded": 2008,
+  "venueId": "eden-gardens",
+  "description": "Kolkata Knight Riders are an Indian Premier League franchise based in Kolkata.",
+  "honours": [
+    {
+      "title": "Indian Premier League",
+      "years": [
+        2012,
+        2014,
+        2024
+      ],
+      "count": 3
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "indian-premier-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "IPL",
+      "url": "https://www.iplt20.com"
+    }
+  ],
+  "id": "kolkata-knight-riders",
+  "name": "Kolkata Knight Riders",
+  "shortName": "KKR",
+  "sportId": "cricket",
+  "countryId": "india"
+}

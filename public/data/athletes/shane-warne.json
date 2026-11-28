@@ -1,0 +1,66 @@
+{
+  "id": "shane-warne",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "australia-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "legend",
+  "role": "Leg-spin bowler",
+  "bio": "Shane Warne revived leg-spin bowling and took 708 Test wickets. He died on 4 March 2022.",
+  "playingStyle": null,
+  "achievements": [
+    "708 Test wickets",
+    "Member of Australia's 1999 World Cup-winning squad"
+  ],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 145,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.wickets",
+      "label": "Test wickets",
+      "value": 708,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 194,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.wickets",
+      "label": "ODI wickets",
+      "value": 293,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Shane Warne",
+  "sportId": "cricket",
+  "countryId": "australia",
+  "birthDate": "1969-09-13"
+}

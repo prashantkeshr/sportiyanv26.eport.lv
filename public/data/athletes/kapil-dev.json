@@ -1,0 +1,72 @@
+{
+  "id": "kapil-dev",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Chandigarh, India",
+  "status": "retired",
+  "role": "All-rounder / captain",
+  "bio": "Kapil Dev captained India to victory in the 1983 Cricket World Cup at Lord's and retired as Test cricket's leading wicket-taker.",
+  "playingStyle": null,
+  "achievements": [
+    "Captain of India's 1983 Cricket World Cup-winning team"
+  ],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 131,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 5248,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.wickets",
+      "label": "Test wickets",
+      "value": 434,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 225,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.wickets",
+      "label": "ODI wickets",
+      "value": 253,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Kapil Dev",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1959-01-06"
+}

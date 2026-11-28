@@ -1,0 +1,48 @@
+{
+  "id": "max-verstappen",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "red-bull-racing"
+  ],
+  "gender": "men",
+  "birthPlace": "Hasselt, Belgium",
+  "status": "active",
+  "role": "Driver",
+  "bio": "Max Verstappen won four consecutive Formula 1 World Drivers' Championships from 2021 to 2024 with Red Bull Racing.",
+  "playingStyle": null,
+  "achievements": [
+    "World Drivers' Champion 2021, 2022, 2023, 2024"
+  ],
+  "statistics": [
+    {
+      "id": "f1.titles",
+      "label": "F1 World Drivers' titles",
+      "value": 4,
+      "scope": "Formula 1",
+      "asOf": "Through 2024 season"
+    }
+  ],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Formula 1",
+      "url": "https://www.formula1.com"
+    },
+    {
+      "label": "FIA",
+      "url": "https://www.fia.com"
+    },
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "name": "Max Verstappen",
+  "sportId": "formula-1",
+  "countryId": "netherlands",
+  "birthDate": "1997-09-30"
+}

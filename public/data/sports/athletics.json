@@ -1,0 +1,75 @@
+{
+  "id": "athletics",
+  "name": "Athletics",
+  "category": "individual",
+  "layout": "generic",
+  "icon": "Footprints",
+  "tagline": "Track, field and road: running, jumping and throwing.",
+  "description": "Athletics is the foundation sport of the Olympic Games, covering sprints, middle and long-distance running, hurdles, jumps, throws, relays and combined events.",
+  "rules": [
+    "Track events are won by the fastest time.",
+    "Field events are won by the greatest distance or height.",
+    "Combined events (decathlon, heptathlon) award points across disciplines.",
+    "Records are ratified only under defined conditions."
+  ],
+  "format": "Heats, semi-finals and finals; field events with qualification.",
+  "governingBody": {
+    "name": "World Athletics",
+    "url": "https://worldathletics.org"
+  },
+  "olympic": "summer",
+  "paralympic": true,
+  "aliases": [
+    "track and field",
+    "track & field",
+    "athletics"
+  ],
+  "hue": 215,
+  "featured": true,
+  "hasWomen": true,
+  "related": [
+    "marathon",
+    "para-athletics",
+    "cycling"
+  ],
+  "glossary": [
+    {
+      "term": "Personal best (PB)",
+      "definition": "An athlete's fastest time or best performance."
+    },
+    {
+      "term": "Wind-assisted",
+      "definition": "A sprint or jump aided by a tailwind exceeding the legal limit, so not eligible for records."
+    },
+    {
+      "term": "Heptathlon",
+      "definition": "A seven-event combined competition for women."
+    },
+    {
+      "term": "Decathlon",
+      "definition": "A ten-event combined competition for men."
+    },
+    {
+      "term": "Photo finish",
+      "definition": "Use of imaging to determine close finishes."
+    }
+  ],
+  "milestones": [
+    {
+      "year": 1954,
+      "text": "Roger Bannister runs the first sub-four-minute mile."
+    },
+    {
+      "year": 2009,
+      "text": "Usain Bolt sets the 100 m world record of 9.58 seconds in Berlin."
+    }
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "url": "https://worldathletics.org"
+    }
+  ],
+  "lastVerified": null
+}

@@ -1,0 +1,20 @@
+{
+  "id": "switzerland",
+  "name": "Switzerland",
+  "code": "SUI",
+  "region": "Europe",
+  "hue": 355,
+  "sportsOverview": "Switzerland is known for tennis, skiing and the Tour de Suisse, and is home to many international federations.",
+  "associations": [],
+  "majorSportIds": [
+    "tennis",
+    "skiing"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

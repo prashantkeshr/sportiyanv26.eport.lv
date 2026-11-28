@@ -1,0 +1,20 @@
+{
+  "id": "ethiopia",
+  "name": "Ethiopia",
+  "code": "ETH",
+  "region": "Africa",
+  "hue": 120,
+  "sportsOverview": "Ethiopia has a legendary distance-running tradition from track to marathon.",
+  "associations": [],
+  "majorSportIds": [
+    "athletics",
+    "marathon"
+  ],
+  "dataStatus": "reference",
+  "sources": [
+    {
+      "label": "Sportiya editorial overview (pending source verification)"
+    }
+  ],
+  "lastVerified": null
+}

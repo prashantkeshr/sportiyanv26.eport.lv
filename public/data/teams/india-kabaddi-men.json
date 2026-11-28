@@ -1,0 +1,39 @@
+{
+  "aliases": [],
+  "kind": "national",
+  "gender": "men",
+  "city": null,
+  "founded": null,
+  "venueId": null,
+  "description": "India men have won the standard-style Kabaddi World Cup on each occasion it was held (2004, 2007, 2016).",
+  "honours": [
+    {
+      "title": "Kabaddi World Cup (standard style)",
+      "years": [
+        2004,
+        2007,
+        2016
+      ],
+      "count": 3
+    }
+  ],
+  "squad": [],
+  "coach": null,
+  "captain": null,
+  "rivalries": [],
+  "competitionIds": [
+    "pro-kabaddi-league"
+  ],
+  "dataStatus": "reference",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ],
+  "id": "india-kabaddi-men",
+  "name": "India (Men's Kabaddi)",
+  "shortName": "IND",
+  "sportId": "kabaddi",
+  "countryId": "india"
+}
