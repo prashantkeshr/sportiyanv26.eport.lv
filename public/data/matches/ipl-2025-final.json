@@ -1,0 +1,32 @@
+{
+  "id": "ipl-2025-final",
+  "sportId": "cricket",
+  "competitionId": "indian-premier-league",
+  "matchType": "T20 Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Mumbai Indians"
+    },
+    {
+      "teamId": null,
+      "label": "Royal Challengers Bengaluru"
+    }
+  ],
+  "venueId": "narendra-modi-stadium",
+  "date": "2025-06-01",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Mumbai Indians",
+    "summary": "Mumbai Indians won their sixth IPL title by 15 runs."
+  },
+  "season": "2025",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

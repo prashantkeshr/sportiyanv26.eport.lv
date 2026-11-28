@@ -1,0 +1,32 @@
+{
+  "id": "wimbledon-2025-mens-final",
+  "sportId": "tennis",
+  "competitionId": null,
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Carlos Alcaraz"
+    },
+    {
+      "teamId": null,
+      "label": "Jannik Sinner"
+    }
+  ],
+  "venueId": "wimbledon-centre-court",
+  "date": "2025-07-13",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Carlos Alcaraz",
+    "summary": "Alcaraz won his third consecutive Wimbledon title, defeating Sinner in four sets."
+  },
+  "season": "2025",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

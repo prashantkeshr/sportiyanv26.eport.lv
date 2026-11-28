@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { NavLink, Link, useNavigate } from 'react-router-dom';
-import { Search, Menu, X, Sun, Moon, Trophy, Star } from 'lucide-react';
+import { Search, Menu, X, Sun, Moon, Trophy, Star, CalendarDays, GitCompareArrows } from 'lucide-react';
 import { useTheme } from '../../hooks/useTheme';
 import { useFavorites } from '../../hooks/useFavorites';
 import styles from './Nav.module.css';
@@ -13,6 +13,8 @@ const NAV_LINKS = [
   { label: 'Countries',    to: '/countries' },
   { label: 'Rankings',     to: '/rankings' },
   { label: 'Records',      to: '/records' },
+  { label: 'Calendar',     to: '/calendar' },
+  { label: 'Compare',      to: '/compare' },
 ];
 
 export default function Nav() {
@@ -72,6 +74,24 @@ export default function Nav() {
           </form>
 
           <NavLink
+            to="/calendar"
+            className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
+            aria-label="Calendar"
+            title="Calendar"
+          >
+            <CalendarDays size={18} aria-hidden />
+          </NavLink>
+
+          <NavLink
+            to="/compare"
+            className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
+            aria-label="Compare"
+            title="Compare athletes & teams"
+          >
+            <GitCompareArrows size={18} aria-hidden />
+          </NavLink>
+
+          <NavLink
             to="/favorites"
             className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
             aria-label={`Favorites${favorites.length > 0 ? ` (${favorites.length})` : ''}`}
@@ -116,6 +136,20 @@ export default function Nav() {
               </NavLink>
             ))}
           </nav>
+          <NavLink
+            to="/calendar"
+            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
+            onClick={() => setMenuOpen(false)}
+          >
+            📅 Calendar
+          </NavLink>
+          <NavLink
+            to="/compare"
+            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
+            onClick={() => setMenuOpen(false)}
+          >
+            ⚖️ Compare
+          </NavLink>
           <NavLink
             to="/favorites"
             className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}

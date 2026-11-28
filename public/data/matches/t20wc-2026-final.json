@@ -1,0 +1,32 @@
+{
+  "id": "t20wc-2026-final",
+  "sportId": "cricket",
+  "competitionId": "icc-t20-world-cup",
+  "matchType": "T20I Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Australia"
+    },
+    {
+      "teamId": null,
+      "label": "England"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-06-28",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Australia",
+    "summary": "Australia won the ICC T20 World Cup 2026 by 22 runs."
+  },
+  "season": "2026",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

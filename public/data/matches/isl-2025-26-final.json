@@ -1,0 +1,31 @@
+{
+  "id": "isl-2025-26-final",
+  "sportId": "football",
+  "competitionId": "indian-super-league",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": "mohun-bagan-sg",
+      "label": "Mohun Bagan SG"
+    },
+    {
+      "teamId": null,
+      "label": "FC Goa"
+    }
+  ],
+  "venueId": "salt-lake-stadium",
+  "date": "2026-05-10",
+  "status": "completed",
+  "result": {
+    "winner": "mohun-bagan-sg",
+    "summary": "Mohun Bagan SG won their third ISL title with a 2-0 victory."
+  },
+  "season": "2025-26",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

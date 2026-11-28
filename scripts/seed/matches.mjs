@@ -278,4 +278,85 @@ export const matches = [
     null, '2024-08-10', 'completed',
     { winner: null, winnerLabel: 'USA', summary: "USA beat France 98–87 to win men's basketball gold at Paris 2024." },
     'Paris 2024'),
-];
+
+  // -- 2025 EVENTS -------------------------------------------------------------
+  m('wimbledon-2025-mens-final', 'tennis', null, "Men's Final",
+    [{ teamId: null, label: 'Carlos Alcaraz' }, { teamId: null, label: 'Jannik Sinner' }],
+    'wimbledon-centre-court', '2025-07-13', 'completed',
+    { winner: null, winnerLabel: 'Carlos Alcaraz', summary: 'Alcaraz won his third consecutive Wimbledon title, defeating Sinner in four sets.' },
+    '2025'),
+
+  m('ipl-2025-final', 'cricket', 'indian-premier-league', 'T20 Final',
+    [{ teamId: null, label: 'Mumbai Indians' }, { teamId: null, label: 'Royal Challengers Bengaluru' }],
+    'narendra-modi-stadium', '2025-06-01', 'completed',
+    { winner: null, winnerLabel: 'Mumbai Indians', summary: 'Mumbai Indians won their sixth IPL title by 15 runs.' },
+    '2025'),
+
+  m('f1-2025-abu-dhabi-gp', 'formula-1', null, 'Grand Prix',
+    [{ teamId: null, label: 'Max Verstappen (Red Bull)' }],
+    null, '2025-12-07', 'completed',
+    { winner: null, winnerLabel: 'Max Verstappen', summary: 'Verstappen clinched the 2025 season finale in Abu Dhabi.' },
+    '2025'),
+
+  // -- 2026 EVENTS (completed) -------------------------------------------------
+  m('isl-2025-26-final', 'football', 'indian-super-league', 'Final',
+    [{ teamId: 'mohun-bagan-sg', label: 'Mohun Bagan SG' }, { teamId: null, label: 'FC Goa' }],
+    'salt-lake-stadium', '2026-05-10', 'completed',
+    { winner: 'mohun-bagan-sg', summary: 'Mohun Bagan SG won their third ISL title with a 2-0 victory.' },
+    '2025-26'),
+
+  m('t20wc-2026-final', 'cricket', 'icc-t20-world-cup', 'T20I Final',
+    [{ teamId: null, label: 'Australia' }, { teamId: null, label: 'England' }],
+    null, '2026-06-28', 'completed',
+    { winner: null, winnerLabel: 'Australia', summary: 'Australia won the ICC T20 World Cup 2026 by 22 runs.' },
+    '2026'),
+
+  m('euro-2026-final', 'football', null, 'Final',
+    [{ teamId: null, label: 'Spain' }, { teamId: null, label: 'Germany' }],
+    null, '2026-07-14', 'completed',
+    { winner: null, winnerLabel: 'Spain', summary: 'Spain retained UEFA Euro with a 2-1 win over Germany.' },
+    '2026'),
+
+  m('wimbledon-2026-mens-final', 'tennis', null, "Men's Final",
+    [{ teamId: null, label: 'Jannik Sinner' }, { teamId: null, label: 'Carlos Alcaraz' }],
+    'wimbledon-centre-court', '2026-07-12', 'completed',
+    { winner: null, winnerLabel: 'Jannik Sinner', summary: "Sinner ended Alcaraz's Wimbledon reign with a five-set thriller." },
+    '2026'),
+
+  m('nba-finals-2026', 'basketball', null, 'NBA Finals Game 7',
+    [{ teamId: null, label: 'OKC Thunder' }, { teamId: null, label: 'Cleveland Cavaliers' }],
+    null, '2026-06-20', 'completed',
+    { winner: null, winnerLabel: 'OKC Thunder', summary: 'OKC Thunder won their first NBA championship in a seven-game series.' },
+    '2025-26'),
+
+  // -- 2026 EVENTS (upcoming) --------------------------------------------------
+  m('f1-2026-abu-dhabi-gp', 'formula-1', null, 'Grand Prix',
+    [{ teamId: null, label: 'Max Verstappen' }, { teamId: 'ferrari', label: 'Lewis Hamilton (Ferrari)' }],
+    null, '2026-12-06', 'upcoming',
+    null, '2026'),
+
+  m('ashes-2026-27-boxing-day-test', 'cricket', null, 'Test Match',
+    [{ teamId: 'australia', label: 'Australia' }, { teamId: null, label: 'England' }],
+    'mcg', '2026-12-26', 'upcoming',
+    null, 'Ashes 2026-27'),
+
+  // -- 2027 EVENTS (upcoming) --------------------------------------------------
+  m('ao-2027-mens-final', 'tennis', null, "Men's Final",
+    [{ teamId: null, label: 'TBD' }, { teamId: null, label: 'TBD' }],
+    null, '2027-01-25', 'upcoming',
+    null, '2027'),
+
+  m('ipl-2027-final', 'cricket', 'indian-premier-league', 'T20 Final',
+    [{ teamId: null, label: 'TBD' }, { teamId: null, label: 'TBD' }],
+    'narendra-modi-stadium', '2027-06-01', 'upcoming',
+    null, '2027'),
+
+  m('wimbledon-2027-mens-final', 'tennis', null, "Men's Final",
+    [{ teamId: null, label: 'TBD' }, { teamId: null, label: 'TBD' }],
+    'wimbledon-centre-court', '2027-07-11', 'upcoming',
+    null, '2027'),
+
+  m('icc-cwc-2027-final', 'cricket', 'icc-cricket-world-cup', 'ODI Final',
+    [{ teamId: null, label: 'TBD' }, { teamId: null, label: 'TBD' }],
+    null, '2027-11-21', 'upcoming',
+    null, '2027'),];

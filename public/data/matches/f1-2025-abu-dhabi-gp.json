@@ -1,0 +1,28 @@
+{
+  "id": "f1-2025-abu-dhabi-gp",
+  "sportId": "formula-1",
+  "competitionId": null,
+  "matchType": "Grand Prix",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Max Verstappen (Red Bull)"
+    }
+  ],
+  "venueId": null,
+  "date": "2025-12-07",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Max Verstappen",
+    "summary": "Verstappen clinched the 2025 season finale in Abu Dhabi."
+  },
+  "season": "2025",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

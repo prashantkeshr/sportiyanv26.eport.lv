@@ -16,6 +16,8 @@ import RecordsPage from '../pages/RecordsPage';
 import SearchPage from '../pages/SearchPage';
 import MatchDetailPage from '../pages/MatchDetailPage';
 import FavoritesPage from '../pages/FavoritesPage';
+import ComparePage from '../pages/ComparePage';
+import CalendarPage from '../pages/CalendarPage';
 import NotFoundPage from '../pages/NotFoundPage';
 
 export default function App() {
@@ -38,6 +40,8 @@ export default function App() {
           <Route path="/records"                   element={<RecordsPage />} />
           <Route path="/matches/:id"               element={<MatchDetailPage />} />
           <Route path="/favorites"                 element={<FavoritesPage />} />
+          <Route path="/compare"                   element={<ComparePage />} />
+          <Route path="/calendar"                  element={<CalendarPage />} />
           <Route path="/search"                    element={<SearchPage />} />
           <Route path="*"                          element={<NotFoundPage />} />
         </Routes>

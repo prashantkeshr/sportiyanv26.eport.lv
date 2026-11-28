@@ -1,0 +1,32 @@
+{
+  "id": "nba-finals-2026",
+  "sportId": "basketball",
+  "competitionId": null,
+  "matchType": "NBA Finals Game 7",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "OKC Thunder"
+    },
+    {
+      "teamId": null,
+      "label": "Cleveland Cavaliers"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-06-20",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "OKC Thunder",
+    "summary": "OKC Thunder won their first NBA championship in a seven-game series."
+  },
+  "season": "2025-26",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

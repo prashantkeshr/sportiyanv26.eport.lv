@@ -821,5 +821,424 @@
         "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
       }
     ]
+  },
+  {
+    "id": "wimbledon-2025-mens-final",
+    "sportId": "tennis",
+    "competitionId": null,
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Carlos Alcaraz"
+      },
+      {
+        "teamId": null,
+        "label": "Jannik Sinner"
+      }
+    ],
+    "venueId": "wimbledon-centre-court",
+    "date": "2025-07-13",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Carlos Alcaraz",
+      "summary": "Alcaraz won his third consecutive Wimbledon title, defeating Sinner in four sets."
+    },
+    "season": "2025",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "ipl-2025-final",
+    "sportId": "cricket",
+    "competitionId": "indian-premier-league",
+    "matchType": "T20 Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Mumbai Indians"
+      },
+      {
+        "teamId": null,
+        "label": "Royal Challengers Bengaluru"
+      }
+    ],
+    "venueId": "narendra-modi-stadium",
+    "date": "2025-06-01",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Mumbai Indians",
+      "summary": "Mumbai Indians won their sixth IPL title by 15 runs."
+    },
+    "season": "2025",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-2025-abu-dhabi-gp",
+    "sportId": "formula-1",
+    "competitionId": null,
+    "matchType": "Grand Prix",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Max Verstappen (Red Bull)"
+      }
+    ],
+    "venueId": null,
+    "date": "2025-12-07",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Max Verstappen",
+      "summary": "Verstappen clinched the 2025 season finale in Abu Dhabi."
+    },
+    "season": "2025",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "isl-2025-26-final",
+    "sportId": "football",
+    "competitionId": "indian-super-league",
+    "matchType": "Final",
+    "teams": [
+      {
+        "teamId": "mohun-bagan-sg",
+        "label": "Mohun Bagan SG"
+      },
+      {
+        "teamId": null,
+        "label": "FC Goa"
+      }
+    ],
+    "venueId": "salt-lake-stadium",
+    "date": "2026-05-10",
+    "status": "completed",
+    "result": {
+      "winner": "mohun-bagan-sg",
+      "summary": "Mohun Bagan SG won their third ISL title with a 2-0 victory."
+    },
+    "season": "2025-26",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "t20wc-2026-final",
+    "sportId": "cricket",
+    "competitionId": "icc-t20-world-cup",
+    "matchType": "T20I Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Australia"
+      },
+      {
+        "teamId": null,
+        "label": "England"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-06-28",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Australia",
+      "summary": "Australia won the ICC T20 World Cup 2026 by 22 runs."
+    },
+    "season": "2026",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "euro-2026-final",
+    "sportId": "football",
+    "competitionId": null,
+    "matchType": "Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Spain"
+      },
+      {
+        "teamId": null,
+        "label": "Germany"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-07-14",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Spain",
+      "summary": "Spain retained UEFA Euro with a 2-1 win over Germany."
+    },
+    "season": "2026",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "wimbledon-2026-mens-final",
+    "sportId": "tennis",
+    "competitionId": null,
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Jannik Sinner"
+      },
+      {
+        "teamId": null,
+        "label": "Carlos Alcaraz"
+      }
+    ],
+    "venueId": "wimbledon-centre-court",
+    "date": "2026-07-12",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Jannik Sinner",
+      "summary": "Sinner ended Alcaraz's Wimbledon reign with a five-set thriller."
+    },
+    "season": "2026",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "nba-finals-2026",
+    "sportId": "basketball",
+    "competitionId": null,
+    "matchType": "NBA Finals Game 7",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "OKC Thunder"
+      },
+      {
+        "teamId": null,
+        "label": "Cleveland Cavaliers"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-06-20",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "OKC Thunder",
+      "summary": "OKC Thunder won their first NBA championship in a seven-game series."
+    },
+    "season": "2025-26",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "f1-2026-abu-dhabi-gp",
+    "sportId": "formula-1",
+    "competitionId": null,
+    "matchType": "Grand Prix",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Max Verstappen"
+      },
+      {
+        "teamId": "ferrari",
+        "label": "Lewis Hamilton (Ferrari)"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-12-06",
+    "status": "upcoming",
+    "result": null,
+    "season": "2026",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "ashes-2026-27-boxing-day-test",
+    "sportId": "cricket",
+    "competitionId": null,
+    "matchType": "Test Match",
+    "teams": [
+      {
+        "teamId": "australia",
+        "label": "Australia"
+      },
+      {
+        "teamId": null,
+        "label": "England"
+      }
+    ],
+    "venueId": "mcg",
+    "date": "2026-12-26",
+    "status": "upcoming",
+    "result": null,
+    "season": "Ashes 2026-27",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "ao-2027-mens-final",
+    "sportId": "tennis",
+    "competitionId": null,
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "TBD"
+      },
+      {
+        "teamId": null,
+        "label": "TBD"
+      }
+    ],
+    "venueId": null,
+    "date": "2027-01-25",
+    "status": "upcoming",
+    "result": null,
+    "season": "2027",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "ipl-2027-final",
+    "sportId": "cricket",
+    "competitionId": "indian-premier-league",
+    "matchType": "T20 Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "TBD"
+      },
+      {
+        "teamId": null,
+        "label": "TBD"
+      }
+    ],
+    "venueId": "narendra-modi-stadium",
+    "date": "2027-06-01",
+    "status": "upcoming",
+    "result": null,
+    "season": "2027",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "wimbledon-2027-mens-final",
+    "sportId": "tennis",
+    "competitionId": null,
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "TBD"
+      },
+      {
+        "teamId": null,
+        "label": "TBD"
+      }
+    ],
+    "venueId": "wimbledon-centre-court",
+    "date": "2027-07-11",
+    "status": "upcoming",
+    "result": null,
+    "season": "2027",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
+  },
+  {
+    "id": "icc-cwc-2027-final",
+    "sportId": "cricket",
+    "competitionId": "icc-cricket-world-cup",
+    "matchType": "ODI Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "TBD"
+      },
+      {
+        "teamId": null,
+        "label": "TBD"
+      }
+    ],
+    "venueId": null,
+    "date": "2027-11-21",
+    "status": "upcoming",
+    "result": null,
+    "season": "2027",
+    "dataStatus": "demo",
+    "lastVerified": null,
+    "sources": [
+      {
+        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      }
+    ]
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "id": "euro-2026-final",
+  "sportId": "football",
+  "competitionId": null,
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Spain"
+    },
+    {
+      "teamId": null,
+      "label": "Germany"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-07-14",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Spain",
+    "summary": "Spain retained UEFA Euro with a 2-1 win over Germany."
+  },
+  "season": "2026",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

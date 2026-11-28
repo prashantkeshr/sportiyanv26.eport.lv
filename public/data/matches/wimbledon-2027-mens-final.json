@@ -1,0 +1,28 @@
+{
+  "id": "wimbledon-2027-mens-final",
+  "sportId": "tennis",
+  "competitionId": null,
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "TBD"
+    },
+    {
+      "teamId": null,
+      "label": "TBD"
+    }
+  ],
+  "venueId": "wimbledon-centre-court",
+  "date": "2027-07-11",
+  "status": "upcoming",
+  "result": null,
+  "season": "2027",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

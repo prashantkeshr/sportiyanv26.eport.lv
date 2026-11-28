@@ -1,0 +1,32 @@
+{
+  "id": "wimbledon-2026-mens-final",
+  "sportId": "tennis",
+  "competitionId": null,
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Jannik Sinner"
+    },
+    {
+      "teamId": null,
+      "label": "Carlos Alcaraz"
+    }
+  ],
+  "venueId": "wimbledon-centre-court",
+  "date": "2026-07-12",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Jannik Sinner",
+    "summary": "Sinner ended Alcaraz's Wimbledon reign with a five-set thriller."
+  },
+  "season": "2026",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

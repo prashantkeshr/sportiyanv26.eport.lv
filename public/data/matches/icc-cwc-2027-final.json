@@ -1,0 +1,28 @@
+{
+  "id": "icc-cwc-2027-final",
+  "sportId": "cricket",
+  "competitionId": "icc-cricket-world-cup",
+  "matchType": "ODI Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "TBD"
+    },
+    {
+      "teamId": null,
+      "label": "TBD"
+    }
+  ],
+  "venueId": null,
+  "date": "2027-11-21",
+  "status": "upcoming",
+  "result": null,
+  "season": "2027",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}
