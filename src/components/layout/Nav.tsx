@@ -1,7 +1,8 @@
 import { useState, useCallback } from 'react';
 import { NavLink, Link, useNavigate } from 'react-router-dom';
-import { Search, Menu, X, Sun, Moon, Trophy } from 'lucide-react';
+import { Search, Menu, X, Sun, Moon, Trophy, Star } from 'lucide-react';
 import { useTheme } from '../../hooks/useTheme';
+import { useFavorites } from '../../hooks/useFavorites';
 import styles from './Nav.module.css';
 
 const NAV_LINKS = [
@@ -16,6 +17,7 @@ const NAV_LINKS = [
 
 export default function Nav() {
   const { pref, setTheme } = useTheme();
+  const { favorites } = useFavorites();
   const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
@@ -69,6 +71,16 @@ export default function Nav() {
             />
           </form>
 
+          <NavLink
+            to="/favorites"
+            className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
+            aria-label={`Favorites${favorites.length > 0 ? ` (${favorites.length})` : ''}`}
+            title="My Favorites"
+          >
+            <Star size={18} aria-hidden />
+            {favorites.length > 0 && <span className={styles.favBadge}>{favorites.length}</span>}
+          </NavLink>
+
           <button
             onClick={toggleTheme}
             className={styles.iconBtn}
@@ -104,6 +116,13 @@ export default function Nav() {
               </NavLink>
             ))}
           </nav>
+          <NavLink
+            to="/favorites"
+            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
+            onClick={() => setMenuOpen(false)}
+          >
+            ★ Favorites{favorites.length > 0 ? ` (${favorites.length})` : ''}
+          </NavLink>
           <form onSubmit={handleSearch} className={styles.mobileSearch} role="search">
             <label htmlFor="mobile-search" className="sr-only">Search Sportiya</label>
             <Search size={15} className={styles.searchIcon} aria-hidden />

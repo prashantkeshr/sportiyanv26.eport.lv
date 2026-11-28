@@ -1,0 +1,32 @@
+{
+  "id": "paris-2024-mens-100m-final",
+  "sportId": "athletics",
+  "competitionId": null,
+  "matchType": "Men's 100m Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Noah Lyles"
+    },
+    {
+      "teamId": null,
+      "label": "Kishane Thompson"
+    }
+  ],
+  "venueId": null,
+  "date": "2024-08-04",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Noah Lyles",
+    "summary": "Noah Lyles won gold in 9.79s at Paris 2024, the closest 100m finish in Olympic history."
+  },
+  "season": "Paris 2024",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
+import { usePageMeta } from '../hooks/usePageMeta';
+import FavoriteButton from '../components/FavoriteButton';
 import type { Competition } from '../data/loader';
 import styles from './DetailPage.module.css';
 
@@ -9,6 +11,8 @@ interface FullComp extends Competition { winners?: Winner[]; seasons?: unknown[]
 export default function CompetitionDetailPage() {
   const { id } = useParams<{ id: string }>();
   const { data: comp, loading, error } = useFetch<FullComp>(`competitions/${id}.json`);
+
+  usePageMeta(comp?.name ?? 'Competition');
 
   if (loading) return <div className="container"><p className={styles.loading}>Loading…</p></div>;
   if (error || !comp) return <div className="container"><p className={styles.error}>Competition not found.</p></div>;
@@ -23,6 +27,7 @@ export default function CompetitionDetailPage() {
             <span className="badge badge--reference">{comp.sportId}</span>
             <span className="badge badge--demo">{comp.tier}</span>
             <span className="badge badge--demo">{comp.region}</span>
+            <FavoriteButton item={{ id: comp.id, type: 'competition', label: comp.name, route: `/competitions/${comp.id}` }} />
           </div>
           <h1 className={styles.heroTitle}>{comp.name}</h1>
           <p className={styles.heroTagline}>

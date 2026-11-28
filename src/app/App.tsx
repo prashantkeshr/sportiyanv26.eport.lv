@@ -14,6 +14,8 @@ import CountryDetailPage from '../pages/CountryDetailPage';
 import RankingsPage from '../pages/RankingsPage';
 import RecordsPage from '../pages/RecordsPage';
 import SearchPage from '../pages/SearchPage';
+import MatchDetailPage from '../pages/MatchDetailPage';
+import FavoritesPage from '../pages/FavoritesPage';
 import NotFoundPage from '../pages/NotFoundPage';
 
 export default function App() {
@@ -34,6 +36,8 @@ export default function App() {
           <Route path="/countries/:id"             element={<CountryDetailPage />} />
           <Route path="/rankings"                  element={<RankingsPage />} />
           <Route path="/records"                   element={<RecordsPage />} />
+          <Route path="/matches/:id"               element={<MatchDetailPage />} />
+          <Route path="/favorites"                 element={<FavoritesPage />} />
           <Route path="/search"                    element={<SearchPage />} />
           <Route path="*"                          element={<NotFoundPage />} />
         </Routes>

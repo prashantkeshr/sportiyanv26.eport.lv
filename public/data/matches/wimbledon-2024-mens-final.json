@@ -1,0 +1,32 @@
+{
+  "id": "wimbledon-2024-mens-final",
+  "sportId": "tennis",
+  "competitionId": null,
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Carlos Alcaraz"
+    },
+    {
+      "teamId": null,
+      "label": "Novak Djokovic"
+    }
+  ],
+  "venueId": "wimbledon-centre-court",
+  "date": "2024-07-14",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Carlos Alcaraz",
+    "summary": "Alcaraz beat Djokovic 6–2, 6–2, 7–6 to retain his Wimbledon title."
+  },
+  "season": "2024",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

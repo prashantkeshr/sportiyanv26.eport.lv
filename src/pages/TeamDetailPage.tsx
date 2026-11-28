@@ -1,5 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
+import { usePageMeta } from '../hooks/usePageMeta';
+import FavoriteButton from '../components/FavoriteButton';
 import type { Team } from '../data/loader';
 import styles from './DetailPage.module.css';
 
@@ -9,6 +11,8 @@ interface FullTeam extends Team { honours?: Honour[]; rivalries?: string[]; comp
 export default function TeamDetailPage() {
   const { id } = useParams<{ id: string }>();
   const { data: team, loading, error } = useFetch<FullTeam>(`teams/${id}.json`);
+
+  usePageMeta(team?.name ?? 'Team', team?.description?.slice(0, 160));
 
   if (loading) return <div className="container"><p className={styles.loading}>Loading…</p></div>;
   if (error || !team) return <div className="container"><p className={styles.error}>Team not found.</p></div>;
@@ -21,6 +25,7 @@ export default function TeamDetailPage() {
             <span className="badge badge--reference">{team.sportId}</span>
             <span className="badge badge--demo">{team.kind}</span>
             <span className="badge badge--demo">{team.countryId}</span>
+            <FavoriteButton item={{ id: team.id, type: 'team', label: team.name, route: `/teams/${team.id}` }} />
           </div>
           <h1 className={styles.heroTitle}>{team.name}</h1>
           <p className={styles.heroTagline}>

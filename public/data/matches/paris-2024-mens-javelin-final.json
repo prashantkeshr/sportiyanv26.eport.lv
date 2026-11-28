@@ -1,0 +1,32 @@
+{
+  "id": "paris-2024-mens-javelin-final",
+  "sportId": "athletics",
+  "competitionId": null,
+  "matchType": "Men's Javelin Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Neeraj Chopra"
+    },
+    {
+      "teamId": null,
+      "label": "Anderson Peters"
+    }
+  ],
+  "venueId": null,
+  "date": "2024-08-08",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Arshad Nadeem",
+    "summary": "Pakistan's Arshad Nadeem won gold with an Olympic-record 92.97m; Neeraj Chopra won silver."
+  },
+  "season": "Paris 2024",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "f1-2025-bahrain-gp",
+  "sportId": "formula-1",
+  "competitionId": null,
+  "matchType": "Grand Prix",
+  "teams": [
+    {
+      "teamId": "ferrari",
+      "label": "Charles Leclerc (Ferrari)"
+    }
+  ],
+  "venueId": null,
+  "date": "2025-03-02",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Max Verstappen",
+    "summary": "Verstappen won the 2025 season opener in Bahrain."
+  },
+  "season": "2025",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

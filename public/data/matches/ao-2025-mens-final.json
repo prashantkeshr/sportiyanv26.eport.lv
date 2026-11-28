@@ -1,0 +1,32 @@
+{
+  "id": "ao-2025-mens-final",
+  "sportId": "tennis",
+  "competitionId": null,
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Jannik Sinner"
+    },
+    {
+      "teamId": null,
+      "label": "Alexander Zverev"
+    }
+  ],
+  "venueId": null,
+  "date": "2025-01-26",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Jannik Sinner",
+    "summary": "Sinner defeated Zverev in four sets to win his second Australian Open."
+  },
+  "season": "2025",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

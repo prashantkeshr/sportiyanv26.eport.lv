@@ -1,0 +1,11 @@
+{
+  "name": "Sportiya",
+  "tagline": "The connected global sports encyclopedia",
+  "siteUrl": "https://sportiya.eport.live",
+  "language": "en",
+  "twitterHandle": null,
+  "contactEmail": "support@dhurta.org",
+  "parent": { "name": "eport", "url": "https://eport.live" },
+  "monetization": { "enabled": false, "adSlots": false, "affiliateLinks": false },
+  "liveData": { "provider": null }
+}

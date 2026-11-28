@@ -1,0 +1,31 @@
+{
+  "id": "pkl-s10-final",
+  "sportId": "kabaddi",
+  "competitionId": "pro-kabaddi-league",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": "patna-pirates",
+      "label": "Patna Pirates"
+    },
+    {
+      "teamId": null,
+      "label": "Haryana Steelers"
+    }
+  ],
+  "venueId": null,
+  "date": "2024-01-19",
+  "status": "completed",
+  "result": {
+    "winner": "patna-pirates",
+    "summary": "Patna Pirates won their fourth PKL title in Season 10."
+  },
+  "season": "10",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

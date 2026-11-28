@@ -1,0 +1,100 @@
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-10) var(--space-6);
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: clamp(var(--text-2xl), 5vw, var(--text-4xl));
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.clearBtn {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-1) var(--space-3);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition);
+}
+.clearBtn:hover { color: var(--color-live); border-color: var(--color-live); }
+
+/* Empty state */
+.empty {
+  text-align: center;
+  padding-block: var(--space-20);
+  color: var(--color-text-muted);
+}
+
+.emptyIcon { font-size: 3rem; margin-bottom: var(--space-4); }
+
+.emptyHint {
+  font-size: var(--text-sm);
+  margin-top: var(--space-2);
+  max-width: 36ch;
+  margin-inline: auto;
+}
+
+.exploreLink {
+  display: inline-block;
+  margin-top: var(--space-6);
+  padding: var(--space-3) var(--space-6);
+  background: var(--color-accent);
+  color: #000;
+  font-weight: 700;
+  border-radius: var(--radius-full);
+}
+
+/* Groups */
+.group { margin-bottom: var(--space-10); }
+
+.groupTitle {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-3);
+}
+@media (min-width: 480px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 768px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+}
+
+.cardIcon { font-size: 1.25rem; flex-shrink: 0; }
+
+.cardLabel {
+  flex: 1;
+  font-weight: 600;
+  color: var(--color-text);
+  transition: color var(--transition);
+}
+.cardLabel:hover { color: var(--color-accent); }
+
+.removeBtn {
+  background: none;
+  border: none;
+  font-size: var(--text-xs);
+  color: var(--color-text-faint);
+  cursor: pointer;
+  padding: var(--space-1);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition), background var(--transition);
+  flex-shrink: 0;
+}
+.removeBtn:hover { color: var(--color-live); background: var(--color-bg-hover); }

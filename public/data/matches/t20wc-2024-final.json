@@ -1,0 +1,99 @@
+{
+  "id": "t20wc-2024-final",
+  "sportId": "cricket",
+  "competitionId": "icc-t20-world-cup",
+  "matchType": "T20I Final",
+  "teams": [
+    {
+      "teamId": "india",
+      "label": "India"
+    },
+    {
+      "teamId": "south-africa",
+      "label": "South Africa"
+    }
+  ],
+  "venueId": "kensington-oval",
+  "date": "2024-06-29",
+  "status": "completed",
+  "result": {
+    "winner": "india",
+    "summary": "India beat South Africa by 7 runs to win their second T20 World Cup.",
+    "score": "176/4 – 169/8"
+  },
+  "season": "2024",
+  "venueLabel": "Kensington Oval, Bridgetown, Barbados",
+  "innings": [
+    {
+      "team": "India",
+      "runs": 176,
+      "wickets": 4,
+      "overs": 20,
+      "topScorers": [
+        {
+          "name": "Virat Kohli",
+          "runs": 76,
+          "balls": 59
+        },
+        {
+          "name": "Axar Patel",
+          "runs": 47,
+          "balls": 31
+        }
+      ],
+      "topBowlers": [
+        {
+          "name": "Kagiso Rabada",
+          "wickets": 2,
+          "runs": 27,
+          "overs": 4
+        }
+      ]
+    },
+    {
+      "team": "South Africa",
+      "runs": 169,
+      "wickets": 8,
+      "overs": 20,
+      "topScorers": [
+        {
+          "name": "Heinrich Klaasen",
+          "runs": 52,
+          "balls": 27
+        },
+        {
+          "name": "David Miller",
+          "runs": 21,
+          "balls": 19
+        }
+      ],
+      "topBowlers": [
+        {
+          "name": "Jasprit Bumrah",
+          "wickets": 2,
+          "runs": 18,
+          "overs": 4
+        },
+        {
+          "name": "Hardik Pandya",
+          "wickets": 3,
+          "runs": 20,
+          "overs": 4
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    "Virat Kohli ended his T20I drought with a crucial 76 to set up the total.",
+    "Hardik Pandya dismissed Klaasen in the 19th over to turn the match.",
+    "India defended 7 runs in the last over to claim a historic victory.",
+    "India became the first unbeaten team to win a T20 World Cup."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

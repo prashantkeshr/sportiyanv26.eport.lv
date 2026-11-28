@@ -1,5 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
+import { usePageMeta } from '../hooks/usePageMeta';
+import FavoriteButton from '../components/FavoriteButton';
 import type { Athlete } from '../data/loader';
 import styles from './DetailPage.module.css';
 
@@ -14,6 +16,8 @@ export default function AthleteDetailPage() {
   const { id } = useParams<{ id: string }>();
   const { data: athlete, loading, error } = useFetch<FullAthlete>(`athletes/${id}.json`);
 
+  usePageMeta(athlete?.name ?? 'Athlete', athlete?.bio?.slice(0, 160));
+
   if (loading) return <div className="container"><p className={styles.loading}>Loading…</p></div>;
   if (error || !athlete) return <div className="container"><p className={styles.error}>Athlete not found.</p></div>;
 
@@ -27,6 +31,7 @@ export default function AthleteDetailPage() {
             {athlete.status === 'active' && <span className="badge badge--live">Active</span>}
             {athlete.status === 'retired' && <span className="badge badge--completed">Retired</span>}
             {athlete.status === 'legend'  && <span className="badge badge--reference">Legend</span>}
+            <FavoriteButton item={{ id: athlete.id, type: 'athlete', label: athlete.name, route: `/athletes/${athlete.id}` }} />
           </div>
           <h1 className={styles.heroTitle}>{athlete.name}</h1>
           <p className={styles.heroTagline}>{athlete.role}</p>

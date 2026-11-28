@@ -1,0 +1,86 @@
+{
+  "id": "ipl-2024-final",
+  "sportId": "cricket",
+  "competitionId": "indian-premier-league",
+  "matchType": "T20 Final",
+  "teams": [
+    {
+      "teamId": "kolkata-knight-riders",
+      "label": "KKR"
+    },
+    {
+      "teamId": "sunrisers-hyderabad",
+      "label": "SRH"
+    }
+  ],
+  "venueId": "narendra-modi-stadium",
+  "date": "2024-05-26",
+  "status": "completed",
+  "result": {
+    "winner": "kolkata-knight-riders",
+    "summary": "KKR beat SRH by 8 wickets to win their 3rd IPL title.",
+    "score": "113 – 114/2"
+  },
+  "season": "2024",
+  "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+  "innings": [
+    {
+      "team": "SRH",
+      "runs": 113,
+      "wickets": 10,
+      "overs": 18.3,
+      "topScorers": [
+        {
+          "name": "Heinrich Klaasen",
+          "runs": 52,
+          "balls": 39
+        }
+      ],
+      "topBowlers": [
+        {
+          "name": "Mitchell Starc",
+          "wickets": 3,
+          "runs": 14,
+          "overs": 3
+        },
+        {
+          "name": "Harshit Rana",
+          "wickets": 3,
+          "runs": 24,
+          "overs": 3.3
+        }
+      ]
+    },
+    {
+      "team": "KKR",
+      "runs": 114,
+      "wickets": 2,
+      "overs": 10.3,
+      "topScorers": [
+        {
+          "name": "Venkatesh Iyer",
+          "runs": 58,
+          "balls": 26
+        },
+        {
+          "name": "Ramandeep Singh",
+          "runs": 35,
+          "balls": 15
+        }
+      ],
+      "topBowlers": []
+    }
+  ],
+  "highlights": [
+    "Mitchell Starc bowled a spell of 3/14 to restrict SRH to 113.",
+    "Venkatesh Iyer blazed 58 off 26 balls to seal the chase with 57 balls to spare.",
+    "KKR won their 3rd IPL title under Pat Cummins."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

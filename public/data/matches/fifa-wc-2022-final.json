@@ -1,0 +1,77 @@
+{
+  "id": "fifa-wc-2022-final",
+  "sportId": "football",
+  "competitionId": "fifa-world-cup",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": "argentina-football-men",
+      "label": "Argentina"
+    },
+    {
+      "teamId": "france-football-men",
+      "label": "France"
+    }
+  ],
+  "venueId": "lusail-stadium",
+  "date": "2022-12-18",
+  "status": "completed",
+  "result": {
+    "winner": "argentina-football-men",
+    "summary": "Argentina beat France 4–2 on penalties after a 3–3 draw. Messi won his first World Cup.",
+    "score": "3–3 (AET)"
+  },
+  "season": "2022",
+  "venueLabel": "Lusail Iconic Stadium, Qatar",
+  "goals": [
+    {
+      "minute": 23,
+      "scorer": "Lionel Messi",
+      "team": "Argentina",
+      "type": "penalty"
+    },
+    {
+      "minute": 36,
+      "scorer": "Ángel Di María",
+      "team": "Argentina",
+      "type": "goal"
+    },
+    {
+      "minute": 80,
+      "scorer": "Kylian Mbappé",
+      "team": "France",
+      "type": "penalty"
+    },
+    {
+      "minute": 81,
+      "scorer": "Kylian Mbappé",
+      "team": "France",
+      "type": "goal"
+    },
+    {
+      "minute": 108,
+      "scorer": "Lionel Messi",
+      "team": "Argentina",
+      "type": "goal"
+    },
+    {
+      "minute": 118,
+      "scorer": "Kylian Mbappé",
+      "team": "France",
+      "type": "penalty"
+    }
+  ],
+  "highlights": [
+    "Argentina led 2–0 with 10 minutes remaining before Mbappé scored twice in 97 seconds.",
+    "Messi scored in extra time to restore the lead, but Mbappé completed his hat-trick from the spot.",
+    "Argentina won the penalty shoot-out 4–2; Messi finally claimed the World Cup.",
+    "Mbappé scored a hat-trick in the final, the second player ever to do so."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

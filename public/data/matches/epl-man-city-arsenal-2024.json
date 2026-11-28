@@ -1,0 +1,45 @@
+{
+  "id": "epl-man-city-arsenal-2024",
+  "sportId": "football",
+  "competitionId": "english-premier-league",
+  "matchType": "League Match",
+  "teams": [
+    {
+      "teamId": "arsenal-fc",
+      "label": "Arsenal"
+    },
+    {
+      "teamId": "manchester-city",
+      "label": "Manchester City"
+    }
+  ],
+  "venueId": null,
+  "date": "2024-03-31",
+  "status": "completed",
+  "result": {
+    "winner": "manchester-city",
+    "summary": "Manchester City won 0–1 at Emirates Stadium.",
+    "score": "0–1"
+  },
+  "season": "2023-24",
+  "venueLabel": "Emirates Stadium, London",
+  "goals": [
+    {
+      "minute": 76,
+      "scorer": "Leandro Trossard",
+      "team": "Arsenal",
+      "type": "own goal"
+    }
+  ],
+  "highlights": [
+    "An own goal from Trossard handed City a vital win in the title race.",
+    "City's win put them level on points with Arsenal at the top of the table."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

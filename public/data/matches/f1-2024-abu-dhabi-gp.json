@@ -1,0 +1,28 @@
+{
+  "id": "f1-2024-abu-dhabi-gp",
+  "sportId": "formula-1",
+  "competitionId": null,
+  "matchType": "Grand Prix",
+  "teams": [
+    {
+      "teamId": "red-bull-racing",
+      "label": "Max Verstappen (Red Bull)"
+    }
+  ],
+  "venueId": null,
+  "date": "2024-12-08",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Carlos Sainz",
+    "summary": "Carlos Sainz won the Abu Dhabi GP, the final race of the 2024 season."
+  },
+  "season": "2024",
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

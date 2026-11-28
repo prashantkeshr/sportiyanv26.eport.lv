@@ -1,5 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
+import { usePageMeta } from '../hooks/usePageMeta';
+import FavoriteButton from '../components/FavoriteButton';
 import type { Sport, Athlete, Team, Competition, Ranking, Record } from '../data/loader';
 import styles from './DetailPage.module.css';
 
@@ -11,6 +13,8 @@ export default function SportDetailPage() {
   const { data: comps }      = useFetch<string[]>(`sports/${id}/competitions.json`);
   const { data: rankings }   = useFetch<Ranking[]>(`rankings/${id}.json`);
   const { data: records }    = useFetch<Record[]>(`records/${id}.json`);
+
+  usePageMeta(sport?.name ?? 'Sport', sport?.tagline);
 
   if (loading) return <div className="container"><p className={styles.loading}>Loading…</p></div>;
   if (error || !sport) return <div className="container"><p className={styles.error}>Sport not found.</p></div>;
@@ -24,6 +28,7 @@ export default function SportDetailPage() {
             <span className="badge badge--reference">{sport.category}</span>
             {sport.olympic && <span className="badge badge--demo">Olympic</span>}
             <span className="badge badge--demo">{sport.dataStatus}</span>
+            <FavoriteButton item={{ id: sport.id, type: 'sport', label: sport.name, route: `/sports/${sport.id}`, icon: sport.icon }} />
           </div>
           <h1 className={styles.heroTitle}>{sport.name}</h1>
           <p className={styles.heroTagline}>{sport.tagline}</p>

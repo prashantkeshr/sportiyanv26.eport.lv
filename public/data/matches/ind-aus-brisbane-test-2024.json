@@ -1,0 +1,38 @@
+{
+  "id": "ind-aus-brisbane-test-2024",
+  "sportId": "cricket",
+  "competitionId": null,
+  "matchType": "Test Match",
+  "teams": [
+    {
+      "teamId": "india",
+      "label": "India"
+    },
+    {
+      "teamId": "australia",
+      "label": "Australia"
+    }
+  ],
+  "venueId": "mcg",
+  "date": "2024-12-26",
+  "status": "completed",
+  "result": {
+    "winner": "australia",
+    "summary": "Australia won by 184 runs in the Boxing Day Test."
+  },
+  "season": "BGT 2024-25",
+  "venueLabel": "Melbourne Cricket Ground",
+  "highlights": [
+    "Australia posted 474 in their first innings, anchored by Steve Smith.",
+    "India were bowled out for 369, with Yashasvi Jaiswal top-scoring with 82.",
+    "Jasprit Bumrah took 4/61 but Australia set a target of 340.",
+    "India were dismissed for 155 as Nathan Lyon took 5 wickets."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

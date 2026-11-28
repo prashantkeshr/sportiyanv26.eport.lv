@@ -1,0 +1,109 @@
+{
+  "id": "icc-cwc-2023-final",
+  "sportId": "cricket",
+  "competitionId": "icc-cricket-world-cup",
+  "matchType": "ODI Final",
+  "teams": [
+    {
+      "teamId": "india",
+      "label": "India"
+    },
+    {
+      "teamId": "australia",
+      "label": "Australia"
+    }
+  ],
+  "venueId": "narendra-modi-stadium",
+  "date": "2023-11-19",
+  "status": "completed",
+  "result": {
+    "winner": "australia",
+    "summary": "Australia beat India by 6 wickets to win their 6th ODI World Cup title.",
+    "score": "240 – 241/4"
+  },
+  "season": "2023",
+  "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+  "innings": [
+    {
+      "team": "India",
+      "runs": 240,
+      "wickets": 10,
+      "overs": 50,
+      "topScorers": [
+        {
+          "name": "KL Rahul",
+          "runs": 66,
+          "balls": 107
+        },
+        {
+          "name": "Virat Kohli",
+          "runs": 54,
+          "balls": 63
+        },
+        {
+          "name": "Shreyas Iyer",
+          "runs": 4,
+          "balls": 7
+        }
+      ],
+      "topBowlers": [
+        {
+          "name": "Mitchell Starc",
+          "wickets": 3,
+          "runs": 55,
+          "overs": 10
+        },
+        {
+          "name": "Pat Cummins",
+          "wickets": 2,
+          "runs": 34,
+          "overs": 10
+        }
+      ]
+    },
+    {
+      "team": "Australia",
+      "runs": 241,
+      "wickets": 4,
+      "overs": 43,
+      "topScorers": [
+        {
+          "name": "Travis Head",
+          "runs": 137,
+          "balls": 120
+        },
+        {
+          "name": "Marnus Labuschagne",
+          "runs": 58,
+          "balls": 110
+        }
+      ],
+      "topBowlers": [
+        {
+          "name": "Jasprit Bumrah",
+          "wickets": 2,
+          "runs": 43,
+          "overs": 9
+        },
+        {
+          "name": "Mohammed Siraj",
+          "wickets": 1,
+          "runs": 57,
+          "overs": 10
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    "Travis Head scored a sensational 137 off 120 balls to anchor the chase.",
+    "India were on track for a historic win but Australia turned the game in the 42nd over.",
+    "Pat Cummins led Australia to their record-equalling 6th ODI World Cup title."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

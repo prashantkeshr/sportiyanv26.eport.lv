@@ -1,0 +1,46 @@
+{
+  "id": "ucl-2024-25-final",
+  "sportId": "football",
+  "competitionId": "uefa-champions-league",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": "paris-saint-germain",
+      "label": "PSG"
+    },
+    {
+      "teamId": "inter-milan",
+      "label": "Inter Milan"
+    }
+  ],
+  "venueId": null,
+  "date": "2025-05-31",
+  "status": "completed",
+  "result": {
+    "winner": "paris-saint-germain",
+    "summary": "PSG defeated Inter 1–0 to win their first Champions League title.",
+    "score": "1–0"
+  },
+  "season": "2024-25",
+  "venueLabel": "Allianz Arena, Munich",
+  "goals": [
+    {
+      "minute": 70,
+      "scorer": "Ousmane Dembélé",
+      "team": "PSG",
+      "type": "goal"
+    }
+  ],
+  "highlights": [
+    "PSG's first ever Champions League title in their 50th anniversary season.",
+    "Gianluigi Donnarumma made two crucial saves in the second half.",
+    "Ousmane Dembélé scored the winner with a clinical finish from the edge of the box."
+  ],
+  "dataStatus": "demo",
+  "lastVerified": null,
+  "sources": [
+    {
+      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+    }
+  ]
+}

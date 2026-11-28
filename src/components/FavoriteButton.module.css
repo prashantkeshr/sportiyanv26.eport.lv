@@ -1,0 +1,22 @@
+.btn {
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--text-base);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition), background var(--transition);
+  line-height: 1;
+}
+
+.btn:hover {
+  color: #f5c518;
+  border-color: #f5c518;
+  background: rgba(245, 197, 24, 0.08);
+}
+
+.active {
+  color: #f5c518;
+  border-color: #f5c518;
+}

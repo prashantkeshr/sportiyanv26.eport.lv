@@ -136,6 +136,10 @@ for (const [sportId, list] of Object.entries(competitionsBySport)) {
 write('matches/all.json', matches);
 writeIndex('matches/index.json', matches);
 
+for (const match of matches) {
+  write(`matches/${match.id}.json`, match);
+}
+
 const matchesBySport = groupBy(matches, (m) => m.sportId);
 for (const [sportId, list] of Object.entries(matchesBySport)) {
   write(`sports/${sportId}/matches.json`, list.map((m) => m.id));
