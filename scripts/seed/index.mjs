@@ -92,6 +92,11 @@ for (const [countryId, list] of Object.entries(athletesByCountry)) {
   write(`countries/${countryId}/athletes.json`, list.map((a) => a.id));
 }
 
+const teamsByCountry = groupBy(teams, (t) => t.countryId);
+for (const [countryId, list] of Object.entries(teamsByCountry)) {
+  write(`countries/${countryId}/teams.json`, list.map((t) => t.id));
+}
+
 // ── Teams ────────────────────────────────────────────────────────────────────
 const teamSummaries = teams.map(({ id, name, shortName, sportId, countryId, kind, city, founded, description }) => ({
   id, name, shortName, sportId, countryId, kind, city, founded,

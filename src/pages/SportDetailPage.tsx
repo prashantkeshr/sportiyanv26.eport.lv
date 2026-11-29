@@ -1,3 +1,4 @@
+import { useMemo } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
@@ -5,14 +6,40 @@ import FavoriteButton from '../components/FavoriteButton';
 import type { Sport, Athlete, Team, Competition, Ranking, Record } from '../data/loader';
 import styles from './DetailPage.module.css';
 
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function fmtDate(iso: string) {
+  const d = new Date(iso + 'T00:00:00');
+  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+}
+
+interface MatchSummary {
+  id: string; matchType: string; date: string; status: string;
+  teams: { label: string }[];
+  result?: { score?: string; winnerLabel?: string } | null;
+}
+
 export default function SportDetailPage() {
   const { id } = useParams<{ id: string }>();
   const { data: sport, loading, error } = useFetch<Sport>(`sports/${id}.json`);
   const { data: athletes }   = useFetch<string[]>(`sports/${id}/athletes.json`);
   const { data: teams }      = useFetch<string[]>(`sports/${id}/teams.json`);
   const { data: comps }      = useFetch<string[]>(`sports/${id}/competitions.json`);
+  const { data: matchIds }   = useFetch<string[]>(`sports/${id}/matches.json`);
   const { data: rankings }   = useFetch<Ranking[]>(`rankings/${id}.json`);
   const { data: records }    = useFetch<Record[]>(`records/${id}.json`);
+  const { data: allMatches } = useFetch<MatchSummary[]>('matches/all.json');
+
+  const sportMatches = useMemo(() => {
+    if (!allMatches || !matchIds) return [];
+    const idSet = new Set(matchIds);
+    return allMatches
+      .filter(m => idSet.has(m.id))
+      .sort((a, b) => {
+        if (a.status === 'upcoming' && b.status !== 'upcoming') return -1;
+        if (b.status === 'upcoming' && a.status !== 'upcoming') return 1;
+        return b.date.localeCompare(a.date);
+      });
+  }, [allMatches, matchIds]);
 
   usePageMeta(sport?.name ?? 'Sport', sport?.tagline);
 
@@ -93,6 +120,36 @@ export default function SportDetailPage() {
           </section>
         )}
 
+        {/* Matches */}
+        {sportMatches.length > 0 && (
+          <section className={styles.section}>
+            <h2 className={styles.sectionTitle}>
+              Matches ({sportMatches.length})
+            </h2>
+            <div className={styles.matchMiniList}>
+              {sportMatches.slice(0, 8).map(m => (
+                <Link key={m.id} to={`/matches/${m.id}`} className={styles.matchMiniRow}>
+                  <span className={styles.matchMiniDate}>{fmtDate(m.date)}</span>
+                  <span className={styles.matchMiniTeams}>
+                    {m.teams.map(t => t.label).join(' vs ')}
+                  </span>
+                  <span className={`badge badge--${m.status === 'upcoming' ? 'reference' : m.status === 'live' ? 'live' : 'completed'}`}>
+                    {m.status}
+                  </span>
+                  {m.result?.score && (
+                    <span className={styles.matchMiniScore}>{m.result.score}</span>
+                  )}
+                </Link>
+              ))}
+            </div>
+            {sportMatches.length > 8 && (
+              <Link to="/matches" className={styles.quickLink} style={{ marginTop: 'var(--space-3)', display: 'inline-block' }}>
+                See all {sportMatches.length} matches →
+              </Link>
+            )}
+          </section>
+        )}
+
         {/* Quick links */}
         <div className={styles.quickLinks}>
           {athletes && athletes.length > 0 && (
@@ -110,6 +167,7 @@ export default function SportDetailPage() {
               {comps.length} competition{comps.length !== 1 ? 's' : ''} →
             </Link>
           )}
+          <Link to="/matches" className={styles.quickLink}>All matches →</Link>
         </div>
       </div>
     </div>

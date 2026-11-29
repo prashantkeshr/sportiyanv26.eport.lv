@@ -14,6 +14,7 @@ import CountryDetailPage from '../pages/CountryDetailPage';
 import RankingsPage from '../pages/RankingsPage';
 import RecordsPage from '../pages/RecordsPage';
 import SearchPage from '../pages/SearchPage';
+import MatchesPage from '../pages/MatchesPage';
 import MatchDetailPage from '../pages/MatchDetailPage';
 import FavoritesPage from '../pages/FavoritesPage';
 import ComparePage from '../pages/ComparePage';
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="/countries/:id"             element={<CountryDetailPage />} />
           <Route path="/rankings"                  element={<RankingsPage />} />
           <Route path="/records"                   element={<RecordsPage />} />
+          <Route path="/matches"                   element={<MatchesPage />} />
           <Route path="/matches/:id"               element={<MatchDetailPage />} />
           <Route path="/favorites"                 element={<FavoritesPage />} />
           <Route path="/compare"                   element={<ComparePage />} />

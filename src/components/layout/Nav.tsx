@@ -13,6 +13,7 @@ const NAV_LINKS = [
   { label: 'Countries',    to: '/countries' },
   { label: 'Rankings',     to: '/rankings' },
   { label: 'Records',      to: '/records' },
+  { label: 'Matches',      to: '/matches' },
   { label: 'Calendar',     to: '/calendar' },
   { label: 'Compare',      to: '/compare' },
 ];
@@ -136,6 +137,13 @@ export default function Nav() {
               </NavLink>
             ))}
           </nav>
+          <NavLink
+            to="/matches"
+            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
+            onClick={() => setMenuOpen(false)}
+          >
+            🏆 Matches
+          </NavLink>
           <NavLink
             to="/calendar"
             className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
