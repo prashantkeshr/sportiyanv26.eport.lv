@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import { useFetch } from '../hooks/useFetch';
+import SportIcon, { sportColor } from '../components/ui/SportIcon';
 import type { Sport } from '../data/loader';
 import styles from './ListPage.module.css';
 
@@ -58,8 +59,11 @@ export default function SportsPage() {
 
       <div className={styles.grid}>
         {filtered.map(sport => (
-          <Link key={sport.id} to={`/sports/${sport.id}`} className={`card ${styles.card}`}>
-            <div className={styles.cardIcon}>{sport.icon}</div>
+          <Link key={sport.id} to={`/sports/${sport.id}`} className={`card ${styles.card}`}
+            style={{ '--sport-col': sportColor(sport.id) } as React.CSSProperties}>
+            <div className={styles.cardIcon}>
+              <SportIcon id={sport.id} size={28} />
+            </div>
             <div className={styles.cardBody}>
               <h2 className={styles.cardTitle}>{sport.name}</h2>
               <p className={styles.cardSub}>{sport.tagline}</p>

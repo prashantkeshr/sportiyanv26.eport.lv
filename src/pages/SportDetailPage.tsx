@@ -3,6 +3,8 @@ import { useParams, Link } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
 import FavoriteButton from '../components/FavoriteButton';
+import SportIllustration from '../components/ui/SportIllustration';
+import { sportColor } from '../components/ui/SportIcon';
 import type { Sport, Athlete, Team, Competition, Ranking, Record } from '../data/loader';
 import styles from './DetailPage.module.css';
 
@@ -47,7 +49,15 @@ export default function SportDetailPage() {
   if (error || !sport) return <div className="container"><p className={styles.error}>Sport not found.</p></div>;
 
   return (
-    <div className="container">
+    <div>
+      {/* Illustration banner */}
+      <div className={styles.illustrationBanner}
+        style={{ '--sport-col': sportColor(sport.id) } as React.CSSProperties}>
+        <SportIllustration sportId={sport.id} className={styles.illustrationSvg} />
+        <div className={styles.illustrationOverlay} aria-hidden />
+      </div>
+
+      <div className="container">
       <div className={styles.hero}>
         <div className={styles.heroIcon}>{sport.icon}</div>
         <div>
@@ -169,6 +179,7 @@ export default function SportDetailPage() {
           )}
           <Link to="/matches" className={styles.quickLink}>All matches →</Link>
         </div>
+      </div>
       </div>
     </div>
   );

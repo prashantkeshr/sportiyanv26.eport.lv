@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useFavorites } from '../hooks/useFavorites';
 import { usePageMeta } from '../hooks/usePageMeta';
+import EmptyState from '../components/ui/EmptyState';
 import s from './FavoritesPage.module.css';
 
 const TYPE_LABEL: Record<string, string> = {
@@ -27,12 +28,11 @@ export default function FavoritesPage() {
       </div>
 
       {favorites.length === 0 ? (
-        <div className={s.empty}>
-          <div className={s.emptyIcon}>⭐</div>
-          <p>No favorites yet.</p>
-          <p className={s.emptyHint}>Tap the star on any sport, athlete, team or competition to save it here.</p>
-          <Link to="/sports" className={s.exploreLink}>Explore sports</Link>
-        </div>
+        <EmptyState
+          variant="favorites"
+          ctaLabel="Explore sports"
+          ctaHref="/sports"
+        />
       ) : (
         Object.entries(grouped).map(([type, items]) => (
           <div key={type} className={s.group}>

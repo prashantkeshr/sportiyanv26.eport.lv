@@ -82,6 +82,67 @@
   /* Transitions */
   --transition: 150ms ease;
   --transition-slow: 300ms ease;
+
+  /* Glass morphism */
+  --glass-bg:           rgba(26, 34, 53, 0.65);
+  --glass-border:       rgba(255, 255, 255, 0.07);
+  --glass-blur:         20px;
+  --glass-shadow:       0 8px 32px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05);
+  --glass-shadow-hover: 0 16px 48px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.08);
+
+  /* Sport-specific gradients (card backgrounds) */
+  --grad-cricket:      linear-gradient(135deg, hsl(100 70% 18%) 0%, hsl(100 60% 10%) 100%);
+  --grad-football:     linear-gradient(135deg, hsl(220 85% 22%) 0%, hsl(220 80% 12%) 100%);
+  --grad-basketball:   linear-gradient(135deg, hsl(28 90% 22%)  0%, hsl(28 80% 12%)  100%);
+  --grad-tennis:       linear-gradient(135deg, hsl(55 85% 20%)  0%, hsl(55 75% 11%)  100%);
+  --grad-motorsport:   linear-gradient(135deg, hsl(355 80% 20%) 0%, hsl(355 70% 11%) 100%);
+  --grad-badminton:    linear-gradient(135deg, hsl(190 70% 20%) 0%, hsl(190 60% 11%) 100%);
+  --grad-chess:        linear-gradient(135deg, hsl(270 50% 22%) 0%, hsl(270 40% 12%) 100%);
+  --grad-kabaddi:      linear-gradient(135deg, hsl(15 80% 20%)  0%, hsl(15 70% 11%)  100%);
+  --grad-hockey:       linear-gradient(135deg, hsl(200 80% 20%) 0%, hsl(200 70% 11%) 100%);
+  --grad-swimming:     linear-gradient(135deg, hsl(200 85% 20%) 0%, hsl(200 75% 11%) 100%);
+  --grad-athletics:    linear-gradient(135deg, hsl(40 90% 22%)  0%, hsl(40 80% 12%)  100%);
+  --grad-volleyball:   linear-gradient(135deg, hsl(240 70% 22%) 0%, hsl(240 60% 12%) 100%);
+  --grad-boxing:       linear-gradient(135deg, hsl(0 70% 20%)   0%, hsl(0 60% 11%)   100%);
+  --grad-cycling:      linear-gradient(135deg, hsl(160 70% 18%) 0%, hsl(160 60% 10%) 100%);
+  --grad-wrestling:    linear-gradient(135deg, hsl(20 70% 20%)  0%, hsl(20 60% 11%)  100%);
+  --grad-golf:         linear-gradient(135deg, hsl(130 60% 18%) 0%, hsl(130 50% 10%) 100%);
+  --grad-rugby:        linear-gradient(135deg, hsl(30 85% 20%)  0%, hsl(30 75% 11%)  100%);
+  --grad-gymnastics:   linear-gradient(135deg, hsl(300 60% 22%) 0%, hsl(300 50% 12%) 100%);
+  --grad-archery:      linear-gradient(135deg, hsl(50 80% 20%)  0%, hsl(50 70% 11%)  100%);
+  --grad-default:      linear-gradient(135deg, hsl(220 30% 22%) 0%, hsl(220 20% 12%) 100%);
+
+  /* Extended sport colours */
+  --color-badminton:    hsl(190 70% 50%);
+  --color-chess:        hsl(270 50% 60%);
+  --color-kabaddi:      hsl(15 80% 55%);
+  --color-hockey:       hsl(200 80% 55%);
+  --color-swimming:     hsl(200 85% 50%);
+  --color-athletics:    hsl(40 90% 55%);
+  --color-volleyball:   hsl(240 70% 60%);
+  --color-boxing:       hsl(0 70% 55%);
+  --color-cycling:      hsl(160 70% 45%);
+  --color-wrestling:    hsl(20 70% 50%);
+  --color-golf:         hsl(130 60% 40%);
+  --color-rugby:        hsl(30 85% 50%);
+  --color-gymnastics:   hsl(300 60% 60%);
+  --color-archery:      hsl(50 80% 55%);
+  --color-weightlifting:hsl(260 60% 55%);
+  --color-rowing:       hsl(195 75% 50%);
+  --color-squash:       hsl(80 65% 45%);
+  --color-table-tennis: hsl(0 80% 55%);
+
+  /* Neon glow helpers */
+  --shadow-glow:        0 0 20px rgba(0, 230, 118, 0.25);
+  --shadow-glow-strong: 0 0 32px rgba(0, 230, 118, 0.4);
+  --shadow-card-glass:  0 4px 24px rgba(0,0,0,0.5), 0 1px 0 rgba(255,255,255,0.05);
+
+  /* Hero mesh gradient */
+  --hero-gradient:
+    radial-gradient(ellipse 70% 60% at 80% 50%, rgba(0,230,118,0.07) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 15% 40%, rgba(59,130,246,0.06) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 40% at 50% 90%, rgba(0,230,118,0.03) 0%, transparent 60%),
+    linear-gradient(170deg, #0d1428 0%, var(--color-bg) 60%);
 }
 
 /* Light theme override */

@@ -93,7 +93,21 @@
 }
 .card:hover { transform: translateY(-2px); }
 
-.cardIcon { font-size: 1.75rem; flex-shrink: 0; }
+.cardIcon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--sport-col, var(--color-brand)) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sport-col, var(--color-brand)) 20%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition);
+}
+.card:hover .cardIcon {
+  background: color-mix(in srgb, var(--sport-col, var(--color-brand)) 22%, transparent);
+}
 
 .cardBody {
   display: flex;
