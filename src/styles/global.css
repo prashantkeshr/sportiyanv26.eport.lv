@@ -150,7 +150,36 @@ h1, h2, h3, h4, h5, h6 {
 .text-accent{ color: var(--color-accent); }
 .text-brand { color: var(--color-brand); }
 
-/* Scrollbar styling */
+/* ── Scroll-reveal system ──────────────────────────── */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.65s var(--ease-out-expo, cubic-bezier(0.19,1,0.22,1)),
+    transform 0.65s var(--ease-out-expo, cubic-bezier(0.19,1,0.22,1));
+}
+[data-reveal][data-revealed] {
+  opacity: 1;
+  transform: none;
+}
+[data-reveal][data-delay="1"] { transition-delay: 100ms; }
+[data-reveal][data-delay="2"] { transition-delay: 200ms; }
+[data-reveal][data-delay="3"] { transition-delay: 300ms; }
+[data-reveal][data-delay="4"] { transition-delay: 400ms; }
+[data-reveal][data-delay="5"] { transition-delay: 500ms; }
+[data-reveal][data-delay="6"] { transition-delay: 600ms; }
+[data-reveal][data-delay="7"] { transition-delay: 700ms; }
+[data-reveal][data-delay="8"] { transition-delay: 800ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] { opacity: 1; transform: none; transition: none; }
+}
+
+/* ── Badge extras ──────────────────────────────────── */
+.badge--fire  { background: var(--color-fire-dim);  color: var(--color-fire);  border: 1px solid color-mix(in srgb, var(--color-fire) 30%, transparent); }
+.badge--electric { background: var(--color-brand-dim); color: var(--color-brand); border: 1px solid color-mix(in srgb, var(--color-brand) 30%, transparent); }
+
+/* ── Scrollbar styling ─────────────────────────────── */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
 ::-webkit-scrollbar-track { background: transparent; }
 ::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }

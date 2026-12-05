@@ -2,23 +2,29 @@
 
 :root {
   /* Brand palette */
-  --color-bg:           #0a0f1e;
-  --color-bg-elevated:  #111827;
-  --color-bg-card:      #1a2235;
-  --color-bg-hover:     #1f2d47;
-  --color-border:       #2a3a5c;
-  --color-border-subtle:#1e2d4a;
+  --color-bg:           #070c1a;
+  --color-bg-elevated:  #0d1427;
+  --color-bg-card:      #111d35;
+  --color-bg-hover:     #162240;
+  --color-border:       #1e3058;
+  --color-border-subtle:#152848;
 
-  --color-text:         #e8ecf4;
-  --color-text-muted:   #8b9bb8;
-  --color-text-faint:   #4a5a7a;
+  --color-text:         #eaf0fb;
+  --color-text-muted:   #8b9abb;
+  --color-text-faint:   #3d5070;
 
-  --color-accent:       #00e676;
-  --color-accent-dim:   rgba(0, 230, 118, 0.15);
+  /* Primary accent — electric neon green */
+  --color-accent:       #00f07a;
+  --color-accent-dim:   rgba(0, 240, 122, 0.12);
   --color-accent-hover: #00ff85;
 
-  --color-brand:        #3b82f6;
-  --color-brand-dim:    rgba(59, 130, 246, 0.15);
+  /* Secondary accent — electric sky blue */
+  --color-brand:        #38bdf8;
+  --color-brand-dim:    rgba(56, 189, 248, 0.12);
+
+  /* Tertiary accent — fire orange */
+  --color-fire:         #fb923c;
+  --color-fire-dim:     rgba(251, 146, 60, 0.1);
 
   /* Sport accent hues — mapped by sport layout */
   --color-cricket:      hsl(100 70% 50%);
@@ -80,8 +86,12 @@
   --shadow-popup:0 8px 32px rgba(0,0,0,0.6);
 
   /* Transitions */
+  --transition-fast: 80ms ease;
   --transition: 150ms ease;
   --transition-slow: 300ms ease;
+  --transition-xslow: 600ms ease;
+  --ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-bounce:   cubic-bezier(0.34, 1.56, 0.64, 1);
 
   /* Glass morphism */
   --glass-bg:           rgba(26, 34, 53, 0.65);
@@ -133,16 +143,20 @@
   --color-table-tennis: hsl(0 80% 55%);
 
   /* Neon glow helpers */
-  --shadow-glow:        0 0 20px rgba(0, 230, 118, 0.25);
-  --shadow-glow-strong: 0 0 32px rgba(0, 230, 118, 0.4);
+  --shadow-glow:        0 0 20px rgba(0, 240, 122, 0.3), 0 0 40px rgba(0, 240, 122, 0.12);
+  --shadow-glow-strong: 0 0 32px rgba(0, 240, 122, 0.45), 0 0 64px rgba(0, 240, 122, 0.2);
+  --shadow-glow-blue:   0 0 20px rgba(56, 189, 248, 0.3), 0 0 40px rgba(56, 189, 248, 0.12);
   --shadow-card-glass:  0 4px 24px rgba(0,0,0,0.5), 0 1px 0 rgba(255,255,255,0.05);
+  --shadow-elevated:    0 20px 60px rgba(0,0,0,0.5), 0 4px 16px rgba(0,0,0,0.3);
+  --shadow-card-hover:  0 12px 40px rgba(0,0,0,0.5), 0 4px 16px rgba(0,0,0,0.3);
 
-  /* Hero mesh gradient */
+  /* Hero mesh gradient — more dramatic */
   --hero-gradient:
-    radial-gradient(ellipse 70% 60% at 80% 50%, rgba(0,230,118,0.07) 0%, transparent 65%),
-    radial-gradient(ellipse 60% 50% at 15% 40%, rgba(59,130,246,0.06) 0%, transparent 65%),
-    radial-gradient(ellipse 40% 40% at 50% 90%, rgba(0,230,118,0.03) 0%, transparent 60%),
-    linear-gradient(170deg, #0d1428 0%, var(--color-bg) 60%);
+    radial-gradient(ellipse 80% 80% at 90% 20%,  rgba(0,240,122,0.09) 0%, transparent 55%),
+    radial-gradient(ellipse 60% 60% at 5%  60%,  rgba(56,189,248,0.07) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 50% at 50% 100%, rgba(0,240,122,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 70% 70%,  rgba(251,146,60,0.03)  0%, transparent 50%),
+    linear-gradient(165deg, #0a1020 0%, var(--color-bg) 55%);
 }
 
 /* Light theme override */
