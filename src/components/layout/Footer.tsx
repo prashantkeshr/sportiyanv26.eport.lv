@@ -38,6 +38,7 @@ export default function Footer() {
             <h3 className={styles.colHead}>Network</h3>
             <a href="https://eport.live" rel="noopener noreferrer">eport.live</a>
             <a href="https://dhurta.org"  rel="noopener noreferrer">Dhurta.org</a>
+            <a href="https://senses.dhurta.org" rel="noopener" title="Free photos, videos, music and 3D models">Senses</a>
             <a href="mailto:support@dhurta.org">Contact</a>
           </div>
         </nav>
