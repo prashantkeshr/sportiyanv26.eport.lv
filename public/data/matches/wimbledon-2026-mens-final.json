@@ -1,7 +1,7 @@
 {
   "id": "wimbledon-2026-mens-final",
   "sportId": "tennis",
-  "competitionId": null,
+  "competitionId": "wimbledon",
   "matchType": "Men's Final",
   "teams": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "teamId": null,
-      "label": "Carlos Alcaraz"
+      "label": "Alexander Zverev"
     }
   ],
   "venueId": "wimbledon-centre-court",
@@ -19,14 +19,15 @@
   "result": {
     "winner": null,
     "winnerLabel": "Jannik Sinner",
-    "summary": "Sinner ended Alcaraz's Wimbledon reign with a five-set thriller."
+    "summary": "Sinner beat Zverev 6–7, 7–6, 6–3, 6–4 to retain his Wimbledon title."
   },
   "season": "2026",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2026 Wimbledon Championships – Men's singles",
+      "url": "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships_%E2%80%93_Men's_singles"
     }
   ]
 }

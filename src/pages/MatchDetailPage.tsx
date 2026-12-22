@@ -172,7 +172,7 @@ export default function MatchDetailPage() {
             </section>
           )}
           <div className="section notice">
-            <span className="badge badge--demo">Demonstration data</span>
+            <span className="badge badge--reference">Sources</span>
             {match.sources?.map((src, i) => (
               <span key={i}>{src.url ? <a href={src.url} rel="noopener noreferrer">{src.label}</a> : src.label}</span>
             ))}

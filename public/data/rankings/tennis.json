@@ -4,84 +4,85 @@
     "sportId": "tennis",
     "governingBody": "ATP",
     "rankingType": "Men's Singles",
-    "asOf": "2024-11-04",
+    "asOf": "2026-12-07",
     "entries": [
       {
         "rank": 1,
-        "label": "Jannik Sinner",
+        "label": "Alexander Zverev",
         "teamId": null,
-        "points": 11780,
+        "points": 10350,
         "change": 0
       },
       {
         "rank": 2,
-        "label": "Carlos Alcaraz",
+        "label": "Jannik Sinner",
         "teamId": null,
-        "points": 9255,
+        "points": 7950,
         "change": 0
       },
       {
         "rank": 3,
-        "label": "Novak Djokovic",
+        "label": "Carlos Alcaraz",
         "teamId": null,
-        "points": 7110,
+        "points": 7600,
         "change": 0
       },
       {
         "rank": 4,
-        "label": "Alexander Zverev",
+        "label": "Ben Shelton",
         "teamId": null,
-        "points": 6940,
+        "points": 5570,
         "change": 0
       },
       {
         "rank": 5,
         "label": "Daniil Medvedev",
         "teamId": null,
-        "points": 5765,
+        "points": 4220,
         "change": 0
       },
       {
         "rank": 6,
-        "label": "Andrey Rublev",
+        "label": "Arthur Fils",
         "teamId": null,
-        "points": 4305,
+        "points": 3825,
         "change": 0
       },
       {
         "rank": 7,
-        "label": "Grigor Dimitrov",
+        "label": "Flavio Cobolli",
         "teamId": null,
-        "points": 4300,
+        "points": 3680,
         "change": 0
       },
       {
         "rank": 8,
-        "label": "Casper Ruud",
+        "label": "Frances Tiafoe",
         "teamId": null,
-        "points": 4050,
+        "points": 3590,
         "change": 0
       },
       {
         "rank": 9,
-        "label": "Alex de Minaur",
+        "label": "Taylor Fritz",
         "teamId": null,
-        "points": 3625,
+        "points": 3300,
         "change": 0
       },
       {
         "rank": 10,
-        "label": "Taylor Fritz",
+        "label": "Rafael Jódar",
         "teamId": null,
-        "points": 3600,
+        "points": 3234,
         "change": 0
       }
     ],
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Current tennis rankings",
+        "url": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
       }
     ]
   },
@@ -90,84 +91,85 @@
     "sportId": "tennis",
     "governingBody": "WTA",
     "rankingType": "Women's Singles",
-    "asOf": "2024-11-04",
+    "asOf": "2026-12-07",
     "entries": [
       {
         "rank": 1,
-        "label": "Aryna Sabalenka",
+        "label": "Elena Rybakina",
         "teamId": null,
-        "points": 11185,
+        "points": 8099,
         "change": 0
       },
       {
         "rank": 2,
-        "label": "Iga Swiatek",
+        "label": "Mirra Andreeva",
         "teamId": null,
-        "points": 10750,
+        "points": 7806,
         "change": 0
       },
       {
         "rank": 3,
-        "label": "Coco Gauff",
+        "label": "Aryna Sabalenka",
         "teamId": null,
-        "points": 7355,
+        "points": 6685,
         "change": 0
       },
       {
         "rank": 4,
-        "label": "Elena Rybakina",
+        "label": "Coco Gauff",
         "teamId": null,
-        "points": 6730,
+        "points": 6163,
         "change": 0
       },
       {
         "rank": 5,
-        "label": "Jasmine Paolini",
+        "label": "Jessica Pegula",
         "teamId": null,
-        "points": 5950,
+        "points": 6160,
         "change": 0
       },
       {
         "rank": 6,
-        "label": "Mirra Andreeva",
+        "label": "Elina Svitolina",
         "teamId": null,
-        "points": 4720,
+        "points": 5921,
         "change": 0
       },
       {
         "rank": 7,
-        "label": "Daria Kasatkina",
+        "label": "Linda Nosková",
         "teamId": null,
-        "points": 4680,
+        "points": 4743,
         "change": 0
       },
       {
         "rank": 8,
-        "label": "Barbora Krejcikova",
+        "label": "Karolína Muchová",
         "teamId": null,
-        "points": 4310,
+        "points": 4665,
         "change": 0
       },
       {
         "rank": 9,
-        "label": "Emma Navarro",
+        "label": "Iga Świątek",
         "teamId": null,
-        "points": 4225,
+        "points": 4188,
         "change": 0
       },
       {
         "rank": 10,
-        "label": "Liudmila Samsonova",
+        "label": "Marta Kostyuk",
         "teamId": null,
-        "points": 3990,
+        "points": 3910,
         "change": 0
       }
     ],
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Current tennis rankings",
+        "url": "https://en.wikipedia.org/wiki/Current_tennis_rankings"
       }
     ]
   }

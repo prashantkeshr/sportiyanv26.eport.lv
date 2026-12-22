@@ -6,7 +6,7 @@
     "title": "India Men's Hockey Olympic Golds",
     "holder": {
       "name": "India",
-      "teamId": "india-hockey",
+      "teamId": "india-hockey-men",
       "countryId": "india"
     },
     "value": 8,
@@ -14,10 +14,11 @@
     "context": "1928, 1932, 1936, 1948, 1952, 1956, 1964, 1980",
     "date": "1980-07-26",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: India men's national field hockey team",
+        "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team"
       }
     ]
   }

@@ -5,28 +5,47 @@
   "matchType": "T20 Final",
   "teams": [
     {
-      "teamId": null,
-      "label": "Mumbai Indians"
+      "teamId": "royal-challengers-bengaluru",
+      "label": "Royal Challengers Bengaluru"
     },
     {
       "teamId": null,
-      "label": "Royal Challengers Bengaluru"
+      "label": "Punjab Kings"
     }
   ],
   "venueId": "narendra-modi-stadium",
-  "date": "2025-06-01",
+  "date": "2025-06-03",
   "status": "completed",
   "result": {
-    "winner": null,
-    "winnerLabel": "Mumbai Indians",
-    "summary": "Mumbai Indians won their sixth IPL title by 15 runs."
+    "winner": "royal-challengers-bengaluru",
+    "summary": "Royal Challengers Bengaluru beat Punjab Kings by 6 runs to win their first IPL title.",
+    "score": "190/9 – 184/7"
   },
   "season": "2025",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+  "innings": [
+    {
+      "team": "Royal Challengers Bengaluru",
+      "runs": 190,
+      "wickets": 9,
+      "overs": 20
+    },
+    {
+      "team": "Punjab Kings",
+      "runs": 184,
+      "wickets": 7,
+      "overs": 20
+    }
+  ],
+  "highlights": [
+    "Krunal Pandya was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2025 Indian Premier League final",
+      "url": "https://en.wikipedia.org/wiki/2025_Indian_Premier_League_final"
     }
   ]
 }

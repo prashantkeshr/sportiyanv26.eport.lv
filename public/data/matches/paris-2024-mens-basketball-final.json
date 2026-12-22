@@ -1,7 +1,7 @@
 {
   "id": "paris-2024-mens-basketball-final",
   "sportId": "basketball",
-  "competitionId": null,
+  "competitionId": "olympic-games",
   "matchType": "Men's Final",
   "teams": [
     {
@@ -19,14 +19,17 @@
   "result": {
     "winner": null,
     "winnerLabel": "USA",
-    "summary": "USA beat France 98–87 to win men's basketball gold at Paris 2024."
+    "summary": "USA beat France 98–87 to win men's basketball gold.",
+    "score": "98–87"
   },
   "season": "Paris 2024",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Accor Arena, Paris",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Basketball at the 2024 Summer Olympics – Men's tournament",
+      "url": "https://en.wikipedia.org/wiki/Basketball_at_the_2024_Summer_Olympics_%E2%80%93_Men's_tournament"
     }
   ]
 }

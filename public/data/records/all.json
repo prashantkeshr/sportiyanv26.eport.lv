@@ -11,13 +11,14 @@
     },
     "value": 15921,
     "unit": "runs",
-    "context": "200 Tests, 1989-2013",
+    "context": "1989-2013",
     "date": "2013-11-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Test cricket records",
+        "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_records"
       }
     ]
   },
@@ -35,10 +36,11 @@
     "context": "133 Tests, 1992-2010",
     "date": "2010-07-22",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Test cricket records",
+        "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_records"
       }
     ]
   },
@@ -54,13 +56,14 @@
     },
     "value": 18426,
     "unit": "runs",
-    "context": "463 ODIs, 1989-2012",
+    "context": "1989-2012",
     "date": "2012-03-18",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of One Day International cricket records",
+        "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
       }
     ]
   },
@@ -79,10 +82,11 @@
     "context": "vs Sri Lanka at Eden Gardens, 2014",
     "date": "2014-11-13",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of One Day International cricket records",
+        "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
       }
     ]
   },
@@ -92,18 +96,19 @@
     "category": "Batting - T20I",
     "title": "Fastest T20I Fifty (Men)",
     "holder": {
-      "name": "Yuvraj Singh",
-      "countryId": "india"
+      "name": "Dipendra Singh Airee",
+      "countryId": null
     },
-    "value": 12,
+    "value": 9,
     "unit": "balls",
-    "context": "vs England at Durban, 2007 T20 World Cup",
-    "date": "2007-09-19",
+    "context": "Nepal vs Mongolia at the Asian Games, 2023",
+    "date": "2023-09-27",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Twenty20 International records",
+        "url": "https://en.wikipedia.org/wiki/List_of_Twenty20_International_records"
       }
     ]
   },
@@ -114,7 +119,7 @@
     "title": "Highest Team Total (Test)",
     "holder": {
       "name": "Sri Lanka",
-      "teamId": "sri-lanka",
+      "teamId": "sri-lanka-cricket-men",
       "countryId": "sri-lanka"
     },
     "value": 952,
@@ -122,10 +127,11 @@
     "context": "Sri Lanka 952/6 d vs India at Colombo, 1997",
     "date": "1997-08-04",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Test cricket records",
+        "url": "https://en.wikipedia.org/wiki/List_of_Test_cricket_records"
       }
     ]
   },
@@ -136,7 +142,7 @@
     "title": "Highest Team Total (ODI)",
     "holder": {
       "name": "England",
-      "teamId": "england",
+      "teamId": "england-cricket-men",
       "countryId": "england"
     },
     "value": 498,
@@ -144,10 +150,11 @@
     "context": "England 498/4 vs Netherlands at Amstelveen, 2022",
     "date": "2022-06-17",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of One Day International cricket records",
+        "url": "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_records"
       }
     ]
   },
@@ -157,18 +164,20 @@
     "category": "Goals - World Cup",
     "title": "All-Time World Cup Top Scorer",
     "holder": {
-      "name": "Miroslav Klose",
-      "countryId": "germany"
+      "name": "Kylian Mbappé",
+      "athleteId": "kylian-mbappe",
+      "countryId": "france"
     },
-    "value": 16,
+    "value": 22,
     "unit": "goals",
-    "context": "4 World Cups (2002-2014)",
-    "date": "2014-07-13",
+    "context": "3 World Cups (2018-2026)",
+    "date": "2026-07-19",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of FIFA World Cup top goalscorers",
+        "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
       }
     ]
   },
@@ -183,13 +192,14 @@
     },
     "value": 140,
     "unit": "goals",
-    "context": "1998/99 - 2022/23 (various clubs)",
-    "date": "2023-05-01",
+    "context": "Career total in the competition proper",
+    "date": null,
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of UEFA Champions League top scorers",
+        "url": "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_top_scorers"
       }
     ]
   },
@@ -202,15 +212,16 @@
       "name": "Cristiano Ronaldo",
       "countryId": "portugal"
     },
-    "value": 135,
+    "value": 146,
     "unit": "goals",
-    "context": "2003-present (as of late 2024)",
-    "date": "2024-11-01",
+    "context": "2003-2026 (as of December 2026)",
+    "date": null,
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of men's footballers with 50 or more international goals",
+        "url": "https://en.wikipedia.org/wiki/List_of_men's_footballers_with_50_or_more_international_goals"
       }
     ]
   },
@@ -228,10 +239,11 @@
     "context": "Berlin World Championships, 2009",
     "date": "2009-08-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 100 metres",
+        "url": "https://en.wikipedia.org/wiki/100_metres"
       }
     ]
   },
@@ -249,10 +261,11 @@
     "context": "Indianapolis, 1988",
     "date": "1988-07-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 100 metres",
+        "url": "https://en.wikipedia.org/wiki/100_metres"
       }
     ]
   },
@@ -262,18 +275,19 @@
     "category": "Road - Marathon",
     "title": "Men's Marathon World Record",
     "holder": {
-      "name": "Kelvin Kiptum",
+      "name": "Sabastian Sawe",
       "countryId": "kenya"
     },
-    "value": 2.0035,
-    "unit": "hours",
-    "context": "Chicago Marathon, 2023 (2:00:35)",
-    "date": "2023-10-08",
+    "value": "1:59:30",
+    "unit": "h:mm:ss",
+    "context": "London Marathon, 2026",
+    "date": "2026-04-26",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Marathon world record progression",
+        "url": "https://en.wikipedia.org/wiki/Marathon_world_record_progression"
       }
     ]
   },
@@ -286,15 +300,16 @@
       "name": "Ruth Chepngetich",
       "countryId": "kenya"
     },
-    "value": 2.0956,
-    "unit": "hours",
-    "context": "Chicago Marathon, 2024 (2:09:56)",
+    "value": "2:09:56",
+    "unit": "h:mm:ss",
+    "context": "Mixed race; Chicago Marathon, 2024",
     "date": "2024-10-13",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Marathon world record progression",
+        "url": "https://en.wikipedia.org/wiki/Marathon_world_record_progression"
       }
     ]
   },
@@ -312,10 +327,11 @@
     "context": "Jena, Germany, 1996",
     "date": "1996-05-25",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Men's javelin throw world record progression",
+        "url": "https://en.wikipedia.org/wiki/Men's_javelin_throw_world_record_progression"
       }
     ]
   },
@@ -333,10 +349,11 @@
     "context": "Paris 2024 Olympics",
     "date": "2024-08-08",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Athletics at the 2024 Summer Olympics – Men's javelin throw",
+        "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_javelin_throw"
       }
     ]
   },
@@ -350,15 +367,16 @@
       "athleteId": "neeraj-chopra",
       "countryId": "india"
     },
-    "value": 89.94,
+    "value": 90.23,
     "unit": "metres",
-    "context": "Stockholm Diamond League, 2022",
-    "date": "2022-06-30",
+    "context": "Doha Diamond League, 2025",
+    "date": "2025-05-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Indian records in athletics",
+        "url": "https://en.wikipedia.org/wiki/List_of_Indian_records_in_athletics"
       }
     ]
   },
@@ -373,13 +391,14 @@
     },
     "value": 24,
     "unit": "titles",
-    "context": "2008-2023 (Australian Open, French Open, Wimbledon, US Open)",
+    "context": "2008-2023",
     "date": "2023-09-10",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Grand Slam men's singles champions",
+        "url": "https://en.wikipedia.org/wiki/List_of_Grand_Slam_men's_singles_champions"
       }
     ]
   },
@@ -389,18 +408,19 @@
     "category": "Grand Slams",
     "title": "Women's Grand Slam Singles Titles",
     "holder": {
-      "name": "Serena Williams",
-      "countryId": "united-states"
+      "name": "Margaret Court",
+      "countryId": "australia"
     },
-    "value": 23,
+    "value": 24,
     "unit": "titles",
-    "context": "1999-2017",
-    "date": "2017-01-28",
+    "context": "1960-1973 (Serena Williams holds the Open Era record with 23)",
+    "date": null,
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Grand Slam women's singles champions",
+        "url": "https://en.wikipedia.org/wiki/List_of_Grand_Slam_women's_singles_champions"
       }
     ]
   },
@@ -418,10 +438,11 @@
     "context": "Hamilton: 2008, 2014-15, 2017-20; Schumacher: 1994-95, 2000-04",
     "date": "2020-11-15",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Lewis Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
       }
     ]
   },
@@ -434,15 +455,16 @@
       "name": "Lewis Hamilton",
       "countryId": "united-kingdom"
     },
-    "value": 104,
+    "value": 106,
     "unit": "wins",
-    "context": "As of end-2024",
-    "date": "2024-12-08",
+    "context": "As of the end of the 2026 season",
+    "date": "2026-12-06",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Lewis Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
       }
     ]
   },
@@ -455,15 +477,16 @@
       "name": "Lewis Hamilton",
       "countryId": "united-kingdom"
     },
-    "value": 104,
+    "value": 105,
     "unit": "pole positions",
-    "context": "As of end-2024",
-    "date": "2024-12-08",
+    "context": "As of the end of the 2026 season",
+    "date": "2026-12-06",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Lewis Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
       }
     ]
   },
@@ -481,10 +504,11 @@
     "context": "Reached May 2014",
     "date": "2014-05-01",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Magnus Carlsen",
+        "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen"
       }
     ]
   },
@@ -498,15 +522,16 @@
       "teamId": "patna-pirates",
       "countryId": "india"
     },
-    "value": 4,
+    "value": 3,
     "unit": "titles",
-    "context": "Seasons 4, 5, 6, 10",
-    "date": "2024-01-19",
+    "context": "Seasons 3, 4 and 5",
+    "date": null,
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Pro Kabaddi League",
+        "url": "https://en.wikipedia.org/wiki/Pro_Kabaddi_League"
       }
     ]
   },
@@ -517,7 +542,7 @@
     "title": "India Men's Hockey Olympic Golds",
     "holder": {
       "name": "India",
-      "teamId": "india-hockey",
+      "teamId": "india-hockey-men",
       "countryId": "india"
     },
     "value": 8,
@@ -525,10 +550,11 @@
     "context": "1928, 1932, 1936, 1948, 1952, 1956, 1964, 1980",
     "date": "1980-07-26",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: India men's national field hockey team",
+        "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team"
       }
     ]
   }

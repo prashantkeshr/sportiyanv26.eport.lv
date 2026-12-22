@@ -1,0 +1,33 @@
+{
+  "id": "us-open-2026-mens-final",
+  "sportId": "tennis",
+  "competitionId": "us-open",
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Alexander Zverev"
+    },
+    {
+      "teamId": null,
+      "label": "Ben Shelton"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-09-13",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Alexander Zverev",
+    "summary": "Zverev beat Shelton 6–3, 7–6, 5–7, 6–2."
+  },
+  "season": "2026",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2026 US Open – Men's singles",
+      "url": "https://en.wikipedia.org/wiki/2026_US_Open_%E2%80%93_Men's_singles"
+    }
+  ]
+}

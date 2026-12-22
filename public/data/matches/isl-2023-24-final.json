@@ -17,29 +17,21 @@
   "date": "2024-05-04",
   "status": "completed",
   "result": {
-    "winner": "mohun-bagan-sg",
-    "summary": "Mohun Bagan SG retained the ISL title.",
-    "score": "1–0"
+    "winner": "mumbai-city-fc",
+    "summary": "Mumbai City beat Mohun Bagan SG 3–1 to win their second ISL Cup.",
+    "score": "1–3"
   },
   "season": "2023-24",
   "venueLabel": "Salt Lake Stadium, Kolkata",
-  "goals": [
-    {
-      "minute": 55,
-      "scorer": "Jason Cummings",
-      "team": "Mohun Bagan SG",
-      "type": "goal"
-    }
-  ],
   "highlights": [
-    "Mohun Bagan SG became back-to-back ISL champions.",
-    "A partisan home crowd of 65,000 witnessed the final."
+    "Cummings (44′) put Mohun Bagan ahead; Pereyra Díaz (53′), Bipin (81′) and Vojtuš (90+7′) replied for Mumbai City."
   ],
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2024 Indian Super League final",
+      "url": "https://en.wikipedia.org/wiki/2024_Indian_Super_League_final"
     }
   ]
 }

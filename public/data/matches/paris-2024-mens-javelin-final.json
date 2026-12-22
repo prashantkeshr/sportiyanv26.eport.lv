@@ -1,16 +1,16 @@
 {
   "id": "paris-2024-mens-javelin-final",
   "sportId": "athletics",
-  "competitionId": null,
+  "competitionId": "olympic-games",
   "matchType": "Men's Javelin Final",
   "teams": [
     {
       "teamId": null,
-      "label": "Neeraj Chopra"
+      "label": "Arshad Nadeem"
     },
     {
       "teamId": null,
-      "label": "Anderson Peters"
+      "label": "Neeraj Chopra"
     }
   ],
   "venueId": null,
@@ -22,11 +22,12 @@
     "summary": "Pakistan's Arshad Nadeem won gold with an Olympic-record 92.97m; Neeraj Chopra won silver."
   },
   "season": "Paris 2024",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Athletics at the 2024 Summer Olympics – Men's javelin throw",
+      "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_javelin_throw"
     }
   ]
 }

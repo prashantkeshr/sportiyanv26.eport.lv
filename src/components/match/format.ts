@@ -25,14 +25,10 @@ export interface MatchData {
 }
 
 /**
- * Records in the demonstration dataset that are unconfirmed or conflict with the
- * public record. They stay listed, carry a warning, and are never used editorially.
+ * Match ids whose record could not be confirmed against a source. They carry a
+ * warning and are never used editorially. Currently every match has a source.
  */
-export const UNVERIFIED = new Set([
-  'isl-2023-24-final', 'f1-2024-abu-dhabi-gp', 'f1-2025-bahrain-gp', 'ipl-2025-final',
-  'wimbledon-2025-mens-final', 'isl-2025-26-final', 't20wc-2026-final', 'euro-2026-final',
-  'wimbledon-2026-mens-final', 'nba-finals-2026',
-]);
+export const UNVERIFIED = new Set<string>([]);
 
 export const titleCase = (id?: string | null) =>
   (id ?? '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());

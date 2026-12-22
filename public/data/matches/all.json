@@ -6,11 +6,11 @@
     "matchType": "ODI Final",
     "teams": [
       {
-        "teamId": "india",
+        "teamId": "india-cricket-men",
         "label": "India"
       },
       {
-        "teamId": "australia",
+        "teamId": "australia-cricket-men",
         "label": "Australia"
       }
     ],
@@ -18,8 +18,8 @@
     "date": "2023-11-19",
     "status": "completed",
     "result": {
-      "winner": "australia",
-      "summary": "Australia beat India by 6 wickets to win their 6th ODI World Cup title.",
+      "winner": "australia-cricket-men",
+      "summary": "Australia beat India by 6 wickets to win their sixth ODI World Cup title.",
       "score": "240 – 241/4"
     },
     "season": "2023",
@@ -42,9 +42,9 @@
             "balls": 63
           },
           {
-            "name": "Shreyas Iyer",
-            "runs": 4,
-            "balls": 7
+            "name": "Rohit Sharma",
+            "runs": 47,
+            "balls": 31
           }
         ],
         "topBowlers": [
@@ -85,26 +85,19 @@
             "wickets": 2,
             "runs": 43,
             "overs": 9
-          },
-          {
-            "name": "Mohammed Siraj",
-            "wickets": 1,
-            "runs": 57,
-            "overs": 10
           }
         ]
       }
     ],
     "highlights": [
-      "Travis Head scored a sensational 137 off 120 balls to anchor the chase.",
-      "India were on track for a historic win but Australia turned the game in the 42nd over.",
-      "Pat Cummins led Australia to their record-equalling 6th ODI World Cup title."
+      "Travis Head scored 137 off 120 balls and was named player of the match."
     ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2023 Cricket World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_final"
       }
     ]
   },
@@ -123,16 +116,16 @@
         "label": "SRH"
       }
     ],
-    "venueId": "narendra-modi-stadium",
+    "venueId": "chepauk",
     "date": "2024-05-26",
     "status": "completed",
     "result": {
       "winner": "kolkata-knight-riders",
-      "summary": "KKR beat SRH by 8 wickets to win their 3rd IPL title.",
+      "summary": "KKR beat SRH by 8 wickets to win their third IPL title.",
       "score": "113 – 114/2"
     },
     "season": "2024",
-    "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+    "venueLabel": "M. A. Chidambaram Stadium, Chennai",
     "innings": [
       {
         "team": "SRH",
@@ -141,23 +134,28 @@
         "overs": 18.3,
         "topScorers": [
           {
-            "name": "Heinrich Klaasen",
-            "runs": 52,
-            "balls": 39
+            "name": "Pat Cummins",
+            "runs": 24,
+            "balls": 19
+          },
+          {
+            "name": "Aiden Markram",
+            "runs": 20,
+            "balls": 23
           }
         ],
         "topBowlers": [
           {
-            "name": "Mitchell Starc",
+            "name": "Andre Russell",
             "wickets": 3,
-            "runs": 14,
-            "overs": 3
+            "runs": 19,
+            "overs": 2.3
           },
           {
-            "name": "Harshit Rana",
-            "wickets": 3,
-            "runs": 24,
-            "overs": 3.3
+            "name": "Mitchell Starc",
+            "wickets": 2,
+            "runs": 14,
+            "overs": 3
           }
         ]
       },
@@ -169,28 +167,34 @@
         "topScorers": [
           {
             "name": "Venkatesh Iyer",
-            "runs": 58,
+            "runs": 52,
             "balls": 26
           },
           {
-            "name": "Ramandeep Singh",
-            "runs": 35,
-            "balls": 15
+            "name": "Rahmanullah Gurbaz",
+            "runs": 39,
+            "balls": 32
           }
         ],
-        "topBowlers": []
+        "topBowlers": [
+          {
+            "name": "Pat Cummins",
+            "wickets": 1,
+            "runs": 18,
+            "overs": 2
+          }
+        ]
       }
     ],
     "highlights": [
-      "Mitchell Starc bowled a spell of 3/14 to restrict SRH to 113.",
-      "Venkatesh Iyer blazed 58 off 26 balls to seal the chase with 57 balls to spare.",
-      "KKR won their 3rd IPL title under Pat Cummins."
+      "Mitchell Starc was named player of the match."
     ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2024 Indian Premier League final",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_Premier_League_final"
       }
     ]
   },
@@ -201,11 +205,11 @@
     "matchType": "T20I Final",
     "teams": [
       {
-        "teamId": "india",
+        "teamId": "india-cricket-men",
         "label": "India"
       },
       {
-        "teamId": "south-africa",
+        "teamId": "south-africa-cricket-men",
         "label": "South Africa"
       }
     ],
@@ -213,9 +217,9 @@
     "date": "2024-06-29",
     "status": "completed",
     "result": {
-      "winner": "india",
+      "winner": "india-cricket-men",
       "summary": "India beat South Africa by 7 runs to win their second T20 World Cup.",
-      "score": "176/4 – 169/8"
+      "score": "176/7 – 169/8"
     },
     "season": "2024",
     "venueLabel": "Kensington Oval, Bridgetown, Barbados",
@@ -223,7 +227,7 @@
       {
         "team": "India",
         "runs": 176,
-        "wickets": 4,
+        "wickets": 7,
         "overs": 20,
         "topScorers": [
           {
@@ -239,9 +243,15 @@
         ],
         "topBowlers": [
           {
-            "name": "Kagiso Rabada",
+            "name": "Keshav Maharaj",
             "wickets": 2,
-            "runs": 27,
+            "runs": 23,
+            "overs": 3
+          },
+          {
+            "name": "Anrich Nortje",
+            "wickets": 2,
+            "runs": 26,
             "overs": 4
           }
         ]
@@ -258,12 +268,18 @@
             "balls": 27
           },
           {
-            "name": "David Miller",
-            "runs": 21,
-            "balls": 19
+            "name": "Quinton de Kock",
+            "runs": 39,
+            "balls": 31
           }
         ],
         "topBowlers": [
+          {
+            "name": "Hardik Pandya",
+            "wickets": 3,
+            "runs": 20,
+            "overs": 3
+          },
           {
             "name": "Jasprit Bumrah",
             "wickets": 2,
@@ -271,8 +287,8 @@
             "overs": 4
           },
           {
-            "name": "Hardik Pandya",
-            "wickets": 3,
+            "name": "Arshdeep Singh",
+            "wickets": 2,
             "runs": 20,
             "overs": 4
           }
@@ -280,31 +296,29 @@
       }
     ],
     "highlights": [
-      "Virat Kohli ended his T20I drought with a crucial 76 to set up the total.",
-      "Hardik Pandya dismissed Klaasen in the 19th over to turn the match.",
-      "India defended 7 runs in the last over to claim a historic victory.",
-      "India became the first unbeaten team to win a T20 World Cup."
+      "Virat Kohli was named player of the match."
     ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2024 Men's T20 World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2024_Men's_T20_World_Cup_final"
       }
     ]
   },
   {
-    "id": "ind-aus-brisbane-test-2024",
+    "id": "ind-aus-melbourne-test-2024",
     "sportId": "cricket",
     "competitionId": null,
-    "matchType": "Test Match",
+    "matchType": "Test Match (4th Test)",
     "teams": [
       {
-        "teamId": "india",
+        "teamId": "india-cricket-men",
         "label": "India"
       },
       {
-        "teamId": "australia",
+        "teamId": "australia-cricket-men",
         "label": "Australia"
       }
     ],
@@ -312,22 +326,504 @@
     "date": "2024-12-26",
     "status": "completed",
     "result": {
-      "winner": "australia",
-      "summary": "Australia won by 184 runs in the Boxing Day Test."
+      "winner": "australia-cricket-men",
+      "summary": "Australia won the Boxing Day Test by 184 runs."
     },
-    "season": "BGT 2024-25",
+    "season": "Border–Gavaskar Trophy 2024-25",
     "venueLabel": "Melbourne Cricket Ground",
-    "highlights": [
-      "Australia posted 474 in their first innings, anchored by Steve Smith.",
-      "India were bowled out for 369, with Yashasvi Jaiswal top-scoring with 82.",
-      "Jasprit Bumrah took 4/61 but Australia set a target of 340.",
-      "India were dismissed for 155 as Nathan Lyon took 5 wickets."
+    "innings": [
+      {
+        "team": "Australia",
+        "runs": 474,
+        "wickets": 10,
+        "overs": 122.4,
+        "topScorers": [
+          {
+            "name": "Steve Smith",
+            "runs": 140,
+            "balls": 197
+          }
+        ]
+      },
+      {
+        "team": "India",
+        "runs": 369,
+        "wickets": 10,
+        "overs": 119.3,
+        "topScorers": [
+          {
+            "name": "Nitish Kumar Reddy",
+            "runs": 114,
+            "balls": 189
+          }
+        ]
+      },
+      {
+        "team": "Australia",
+        "runs": 234,
+        "wickets": 10,
+        "overs": 83.4,
+        "topScorers": [
+          {
+            "name": "Marnus Labuschagne",
+            "runs": 70,
+            "balls": 139
+          }
+        ]
+      },
+      {
+        "team": "India",
+        "runs": 155,
+        "wickets": 10,
+        "overs": 79.1,
+        "topScorers": [
+          {
+            "name": "Yashasvi Jaiswal",
+            "runs": 84,
+            "balls": 208
+          }
+        ]
+      }
     ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "highlights": [
+      "Jasprit Bumrah took 4/99 and 5/57.",
+      "Pat Cummins was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Indian cricket team in Australia in 2024–25",
+        "url": "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_2024%E2%80%9325"
+      }
+    ]
+  },
+  {
+    "id": "ipl-2025-final",
+    "sportId": "cricket",
+    "competitionId": "indian-premier-league",
+    "matchType": "T20 Final",
+    "teams": [
+      {
+        "teamId": "royal-challengers-bengaluru",
+        "label": "Royal Challengers Bengaluru"
+      },
+      {
+        "teamId": null,
+        "label": "Punjab Kings"
+      }
+    ],
+    "venueId": "narendra-modi-stadium",
+    "date": "2025-06-03",
+    "status": "completed",
+    "result": {
+      "winner": "royal-challengers-bengaluru",
+      "summary": "Royal Challengers Bengaluru beat Punjab Kings by 6 runs to win their first IPL title.",
+      "score": "190/9 – 184/7"
+    },
+    "season": "2025",
+    "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+    "innings": [
+      {
+        "team": "Royal Challengers Bengaluru",
+        "runs": 190,
+        "wickets": 9,
+        "overs": 20
+      },
+      {
+        "team": "Punjab Kings",
+        "runs": 184,
+        "wickets": 7,
+        "overs": 20
+      }
+    ],
+    "highlights": [
+      "Krunal Pandya was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2025 Indian Premier League final",
+        "url": "https://en.wikipedia.org/wiki/2025_Indian_Premier_League_final"
+      }
+    ]
+  },
+  {
+    "id": "wtc-2025-final",
+    "sportId": "cricket",
+    "competitionId": "icc-world-test-championship",
+    "matchType": "Test Final",
+    "teams": [
+      {
+        "teamId": "australia-cricket-men",
+        "label": "Australia"
+      },
+      {
+        "teamId": "south-africa-cricket-men",
+        "label": "South Africa"
+      }
+    ],
+    "venueId": "lords",
+    "date": "2025-06-11",
+    "status": "completed",
+    "result": {
+      "winner": "south-africa-cricket-men",
+      "summary": "South Africa beat Australia by 5 wickets at Lord's."
+    },
+    "season": "2023–25",
+    "venueLabel": "Lord's, London",
+    "innings": [
+      {
+        "team": "Australia",
+        "runs": 212,
+        "wickets": 10,
+        "overs": 56.4
+      },
+      {
+        "team": "South Africa",
+        "runs": 138,
+        "wickets": 10,
+        "overs": 57.1
+      },
+      {
+        "team": "Australia",
+        "runs": 207,
+        "wickets": 10,
+        "overs": 65
+      },
+      {
+        "team": "South Africa",
+        "runs": 282,
+        "wickets": 5,
+        "overs": 83.4
+      }
+    ],
+    "highlights": [
+      "Aiden Markram was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2025 World Test Championship final",
+        "url": "https://en.wikipedia.org/wiki/2025_World_Test_Championship_final"
+      }
+    ]
+  },
+  {
+    "id": "womens-cwc-2025-final",
+    "sportId": "cricket",
+    "competitionId": "icc-womens-cricket-world-cup",
+    "matchType": "Women's ODI Final",
+    "teams": [
+      {
+        "teamId": "india-cricket-women",
+        "label": "India"
+      },
+      {
+        "teamId": null,
+        "label": "South Africa"
+      }
+    ],
+    "venueId": null,
+    "date": "2025-11-02",
+    "status": "completed",
+    "result": {
+      "winner": "india-cricket-women",
+      "summary": "India beat South Africa by 52 runs to win the Women's Cricket World Cup.",
+      "score": "298/7 – 246"
+    },
+    "season": "2025",
+    "venueLabel": "DY Patil Stadium, Navi Mumbai",
+    "innings": [
+      {
+        "team": "India",
+        "runs": 298,
+        "wickets": 7,
+        "overs": 50
+      },
+      {
+        "team": "South Africa",
+        "runs": 246,
+        "wickets": 10,
+        "overs": 45.3
+      }
+    ],
+    "highlights": [
+      "Shafali Verma was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2025 Women's Cricket World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2025_Women's_Cricket_World_Cup_final"
+      }
+    ]
+  },
+  {
+    "id": "t20wc-2026-final",
+    "sportId": "cricket",
+    "competitionId": "icc-t20-world-cup",
+    "matchType": "T20I Final",
+    "teams": [
+      {
+        "teamId": "india-cricket-men",
+        "label": "India"
+      },
+      {
+        "teamId": "new-zealand-cricket-men",
+        "label": "New Zealand"
+      }
+    ],
+    "venueId": "narendra-modi-stadium",
+    "date": "2026-03-08",
+    "status": "completed",
+    "result": {
+      "winner": "india-cricket-men",
+      "summary": "India beat New Zealand by 96 runs to retain the T20 World Cup.",
+      "score": "255/5 – 159"
+    },
+    "season": "2026",
+    "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+    "innings": [
+      {
+        "team": "India",
+        "runs": 255,
+        "wickets": 5,
+        "overs": 20
+      },
+      {
+        "team": "New Zealand",
+        "runs": 159,
+        "wickets": 10,
+        "overs": 19
+      }
+    ],
+    "highlights": [
+      "Jasprit Bumrah was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 Men's T20 World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2026_Men's_T20_World_Cup_final"
+      }
+    ]
+  },
+  {
+    "id": "ipl-2026-final",
+    "sportId": "cricket",
+    "competitionId": "indian-premier-league",
+    "matchType": "T20 Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Gujarat Titans"
+      },
+      {
+        "teamId": "royal-challengers-bengaluru",
+        "label": "Royal Challengers Bengaluru"
+      }
+    ],
+    "venueId": "narendra-modi-stadium",
+    "date": "2026-05-31",
+    "status": "completed",
+    "result": {
+      "winner": "royal-challengers-bengaluru",
+      "summary": "Royal Challengers Bengaluru beat Gujarat Titans by 5 wickets to retain the IPL title.",
+      "score": "155/8 – 161/5"
+    },
+    "season": "2026",
+    "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+    "innings": [
+      {
+        "team": "Gujarat Titans",
+        "runs": 155,
+        "wickets": 8,
+        "overs": 20
+      },
+      {
+        "team": "Royal Challengers Bengaluru",
+        "runs": 161,
+        "wickets": 5,
+        "overs": 18
+      }
+    ],
+    "highlights": [
+      "Virat Kohli was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 Indian Premier League final",
+        "url": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League_final"
+      }
+    ]
+  },
+  {
+    "id": "womens-t20wc-2026-final",
+    "sportId": "cricket",
+    "competitionId": null,
+    "matchType": "Women's T20I Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "England"
+      },
+      {
+        "teamId": "australia-cricket-women",
+        "label": "Australia"
+      }
+    ],
+    "venueId": "lords",
+    "date": "2026-07-05",
+    "status": "completed",
+    "result": {
+      "winner": "australia-cricket-women",
+      "summary": "Australia beat England by 7 wickets to win the Women's T20 World Cup.",
+      "score": "150/4 – 153/3"
+    },
+    "season": "2026",
+    "venueLabel": "Lord's, London",
+    "innings": [
+      {
+        "team": "England",
+        "runs": 150,
+        "wickets": 4,
+        "overs": 20
+      },
+      {
+        "team": "Australia",
+        "runs": 153,
+        "wickets": 3,
+        "overs": 17.1
+      }
+    ],
+    "highlights": [
+      "Beth Mooney was named player of the match."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 Women's T20 World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2026_Women's_T20_World_Cup_final"
+      }
+    ]
+  },
+  {
+    "id": "aus-nz-perth-test-2026",
+    "sportId": "cricket",
+    "competitionId": null,
+    "matchType": "Test Match (1st Test)",
+    "teams": [
+      {
+        "teamId": "australia-cricket-men",
+        "label": "Australia"
+      },
+      {
+        "teamId": "new-zealand-cricket-men",
+        "label": "New Zealand"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-12-09",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "summary": "The first Test was drawn."
+    },
+    "season": "2026-27",
+    "venueLabel": "Perth Stadium, Perth",
+    "innings": [
+      {
+        "team": "Australia",
+        "runs": 379,
+        "wickets": 10,
+        "overs": 112.5
+      },
+      {
+        "team": "New Zealand",
+        "runs": 480,
+        "wickets": 10,
+        "overs": 168.2
+      },
+      {
+        "team": "Australia",
+        "runs": 307,
+        "wickets": 6,
+        "overs": 135.1
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
+      }
+    ]
+  },
+  {
+    "id": "aus-nz-adelaide-test-2026",
+    "sportId": "cricket",
+    "competitionId": null,
+    "matchType": "Test Match (2nd Test)",
+    "teams": [
+      {
+        "teamId": "new-zealand-cricket-men",
+        "label": "New Zealand"
+      },
+      {
+        "teamId": "australia-cricket-men",
+        "label": "Australia"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-12-17",
+    "status": "completed",
+    "result": {
+      "winner": "new-zealand-cricket-men",
+      "summary": "New Zealand beat Australia by 77 runs in the second Test."
+    },
+    "season": "2026-27",
+    "venueLabel": "Adelaide Oval, Adelaide",
+    "innings": [
+      {
+        "team": "New Zealand",
+        "runs": 384,
+        "wickets": 10,
+        "overs": 131.3
+      },
+      {
+        "team": "Australia",
+        "runs": 363,
+        "wickets": 10,
+        "overs": 116.5
+      },
+      {
+        "team": "New Zealand",
+        "runs": 329,
+        "wickets": 8,
+        "overs": 90.5
+      },
+      {
+        "team": "Australia",
+        "runs": 273,
+        "wickets": 10,
+        "overs": 88.1
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
       }
     ]
   },
@@ -351,11 +847,11 @@
     "status": "completed",
     "result": {
       "winner": "argentina-football-men",
-      "summary": "Argentina beat France 4–2 on penalties after a 3–3 draw. Messi won his first World Cup.",
+      "summary": "Argentina beat France 4–2 on penalties after a 3–3 draw.",
       "score": "3–3 (AET)"
     },
     "season": "2022",
-    "venueLabel": "Lusail Iconic Stadium, Qatar",
+    "venueLabel": "Lusail Stadium, Qatar",
     "goals": [
       {
         "minute": 23,
@@ -395,16 +891,142 @@
       }
     ],
     "highlights": [
-      "Argentina led 2–0 with 10 minutes remaining before Mbappé scored twice in 97 seconds.",
-      "Messi scored in extra time to restore the lead, but Mbappé completed his hat-trick from the spot.",
-      "Argentina won the penalty shoot-out 4–2; Messi finally claimed the World Cup.",
-      "Mbappé scored a hat-trick in the final, the second player ever to do so."
+      "Mbappé scored twice in 97 seconds to level at 2–2.",
+      "Mbappé became the second male player to score a hat-trick in a World Cup final.",
+      "Argentina won their third World Cup."
     ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2022 FIFA World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+      }
+    ]
+  },
+  {
+    "id": "epl-man-city-arsenal-2024",
+    "sportId": "football",
+    "competitionId": "english-premier-league",
+    "matchType": "League Match",
+    "teams": [
+      {
+        "teamId": "manchester-city",
+        "label": "Manchester City"
+      },
+      {
+        "teamId": "arsenal-fc",
+        "label": "Arsenal"
+      }
+    ],
+    "venueId": null,
+    "date": "2024-03-31",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "summary": "Manchester City and Arsenal drew 0–0.",
+      "score": "0–0"
+    },
+    "season": "2023-24",
+    "venueLabel": "City of Manchester Stadium, Manchester",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2023–24 Manchester City F.C. season",
+        "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Manchester_City_F.C._season"
+      }
+    ]
+  },
+  {
+    "id": "isl-2023-24-final",
+    "sportId": "football",
+    "competitionId": "indian-super-league",
+    "matchType": "Final",
+    "teams": [
+      {
+        "teamId": "mohun-bagan-sg",
+        "label": "Mohun Bagan SG"
+      },
+      {
+        "teamId": "mumbai-city-fc",
+        "label": "Mumbai City FC"
+      }
+    ],
+    "venueId": "salt-lake-stadium",
+    "date": "2024-05-04",
+    "status": "completed",
+    "result": {
+      "winner": "mumbai-city-fc",
+      "summary": "Mumbai City beat Mohun Bagan SG 3–1 to win their second ISL Cup.",
+      "score": "1–3"
+    },
+    "season": "2023-24",
+    "venueLabel": "Salt Lake Stadium, Kolkata",
+    "highlights": [
+      "Cummings (44′) put Mohun Bagan ahead; Pereyra Díaz (53′), Bipin (81′) and Vojtuš (90+7′) replied for Mumbai City."
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2024 Indian Super League final",
+        "url": "https://en.wikipedia.org/wiki/2024_Indian_Super_League_final"
+      }
+    ]
+  },
+  {
+    "id": "euro-2024-final",
+    "sportId": "football",
+    "competitionId": "uefa-european-championship",
+    "matchType": "Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Spain"
+      },
+      {
+        "teamId": null,
+        "label": "England"
+      }
+    ],
+    "venueId": null,
+    "date": "2024-07-14",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Spain",
+      "summary": "Spain beat England 2–1 to win UEFA Euro 2024.",
+      "score": "2–1"
+    },
+    "season": "2024",
+    "venueLabel": "Olympiastadion, Berlin",
+    "goals": [
+      {
+        "minute": 47,
+        "scorer": "Nico Williams",
+        "team": "Spain",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "scorer": "Cole Palmer",
+        "team": "England",
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "scorer": "Mikel Oyarzabal",
+        "team": "Spain",
+        "type": "goal"
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: UEFA Euro 2024 final",
+        "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_final"
       }
     ]
   },
@@ -428,126 +1050,150 @@
     "status": "completed",
     "result": {
       "winner": "paris-saint-germain",
-      "summary": "PSG defeated Inter 1–0 to win their first Champions League title.",
-      "score": "1–0"
+      "summary": "PSG beat Inter Milan 5–0 to win their first Champions League title.",
+      "score": "5–0"
     },
     "season": "2024-25",
     "venueLabel": "Allianz Arena, Munich",
     "goals": [
       {
-        "minute": 70,
-        "scorer": "Ousmane Dembélé",
+        "minute": 12,
+        "scorer": "Achraf Hakimi",
+        "team": "PSG",
+        "type": "goal"
+      },
+      {
+        "minute": 20,
+        "scorer": "Désiré Doué",
+        "team": "PSG",
+        "type": "goal"
+      },
+      {
+        "minute": 63,
+        "scorer": "Désiré Doué",
+        "team": "PSG",
+        "type": "goal"
+      },
+      {
+        "minute": 73,
+        "scorer": "Khvicha Kvaratskhelia",
+        "team": "PSG",
+        "type": "goal"
+      },
+      {
+        "minute": 86,
+        "scorer": "Senny Mayulu",
         "team": "PSG",
         "type": "goal"
       }
     ],
     "highlights": [
-      "PSG's first ever Champions League title in their 50th anniversary season.",
-      "Gianluigi Donnarumma made two crucial saves in the second half.",
-      "Ousmane Dembélé scored the winner with a clinical finish from the edge of the box."
+      "Désiré Doué was named man of the match."
     ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2025 UEFA Champions League final",
+        "url": "https://en.wikipedia.org/wiki/2025_UEFA_Champions_League_final"
       }
     ]
   },
   {
-    "id": "epl-man-city-arsenal-2024",
+    "id": "ucl-2025-26-final",
     "sportId": "football",
-    "competitionId": "english-premier-league",
-    "matchType": "League Match",
-    "teams": [
-      {
-        "teamId": "arsenal-fc",
-        "label": "Arsenal"
-      },
-      {
-        "teamId": "manchester-city",
-        "label": "Manchester City"
-      }
-    ],
-    "venueId": null,
-    "date": "2024-03-31",
-    "status": "completed",
-    "result": {
-      "winner": "manchester-city",
-      "summary": "Manchester City won 0–1 at Emirates Stadium.",
-      "score": "0–1"
-    },
-    "season": "2023-24",
-    "venueLabel": "Emirates Stadium, London",
-    "goals": [
-      {
-        "minute": 76,
-        "scorer": "Leandro Trossard",
-        "team": "Arsenal",
-        "type": "own goal"
-      }
-    ],
-    "highlights": [
-      "An own goal from Trossard handed City a vital win in the title race.",
-      "City's win put them level on points with Arsenal at the top of the table."
-    ],
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "isl-2023-24-final",
-    "sportId": "football",
-    "competitionId": "indian-super-league",
+    "competitionId": "uefa-champions-league",
     "matchType": "Final",
     "teams": [
       {
-        "teamId": "mohun-bagan-sg",
-        "label": "Mohun Bagan SG"
+        "teamId": "paris-saint-germain",
+        "label": "PSG"
       },
       {
-        "teamId": "mumbai-city-fc",
-        "label": "Mumbai City FC"
+        "teamId": "arsenal-fc",
+        "label": "Arsenal"
       }
     ],
-    "venueId": "salt-lake-stadium",
-    "date": "2024-05-04",
+    "venueId": null,
+    "date": "2026-05-30",
     "status": "completed",
     "result": {
-      "winner": "mohun-bagan-sg",
-      "summary": "Mohun Bagan SG retained the ISL title.",
-      "score": "1–0"
+      "winner": "paris-saint-germain",
+      "summary": "PSG beat Arsenal 4–3 on penalties after a 1–1 draw.",
+      "score": "1–1 (AET)"
     },
-    "season": "2023-24",
-    "venueLabel": "Salt Lake Stadium, Kolkata",
+    "season": "2025-26",
+    "venueLabel": "Puskás Aréna, Budapest",
     "goals": [
       {
-        "minute": 55,
-        "scorer": "Jason Cummings",
-        "team": "Mohun Bagan SG",
+        "minute": 6,
+        "scorer": "Kai Havertz",
+        "team": "Arsenal",
+        "type": "goal"
+      },
+      {
+        "minute": 65,
+        "scorer": "Ousmane Dembélé",
+        "team": "PSG",
+        "type": "penalty"
+      }
+    ],
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 UEFA Champions League final",
+        "url": "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final"
+      }
+    ]
+  },
+  {
+    "id": "fifa-wc-2026-final",
+    "sportId": "football",
+    "competitionId": "fifa-world-cup",
+    "matchType": "Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Spain"
+      },
+      {
+        "teamId": "argentina-football-men",
+        "label": "Argentina"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-07-19",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Spain",
+      "summary": "Spain beat Argentina 1–0 after extra time to win the 2026 World Cup.",
+      "score": "1–0 (AET)"
+    },
+    "season": "2026",
+    "venueLabel": "MetLife Stadium, East Rutherford, New Jersey",
+    "goals": [
+      {
+        "minute": 106,
+        "scorer": "Ferran Torres",
+        "team": "Spain",
         "type": "goal"
       }
     ],
-    "highlights": [
-      "Mohun Bagan SG became back-to-back ISL champions.",
-      "A partisan home crowd of 65,000 witnessed the final."
-    ],
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2026 FIFA World Cup final",
+        "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final"
       }
     ]
   },
   {
     "id": "wimbledon-2024-mens-final",
     "sportId": "tennis",
-    "competitionId": null,
+    "competitionId": "wimbledon",
     "matchType": "Men's Final",
     "teams": [
       {
@@ -568,18 +1214,19 @@
       "summary": "Alcaraz beat Djokovic 6–2, 6–2, 7–6 to retain his Wimbledon title."
     },
     "season": "2024",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2024 Wimbledon Championships – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2024_Wimbledon_Championships_%E2%80%93_Men's_singles"
       }
     ]
   },
   {
     "id": "ao-2025-mens-final",
     "sportId": "tennis",
-    "competitionId": null,
+    "competitionId": "australian-open",
     "matchType": "Men's Final",
     "teams": [
       {
@@ -597,26 +1244,200 @@
     "result": {
       "winner": null,
       "winnerLabel": "Jannik Sinner",
-      "summary": "Sinner defeated Zverev in four sets to win his second Australian Open."
+      "summary": "Sinner beat Zverev 6–3, 7–6, 6–3 to win his second Australian Open."
     },
     "season": "2025",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2025 Australian Open – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2025_Australian_Open_%E2%80%93_Men's_singles"
+      }
+    ]
+  },
+  {
+    "id": "wimbledon-2025-mens-final",
+    "sportId": "tennis",
+    "competitionId": "wimbledon",
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Jannik Sinner"
+      },
+      {
+        "teamId": null,
+        "label": "Carlos Alcaraz"
+      }
+    ],
+    "venueId": "wimbledon-centre-court",
+    "date": "2025-07-13",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Jannik Sinner",
+      "summary": "Sinner beat Alcaraz 4–6, 6–4, 6–4, 6–4 to win his first Wimbledon title."
+    },
+    "season": "2025",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2025 Wimbledon Championships – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_%E2%80%93_Men's_singles"
+      }
+    ]
+  },
+  {
+    "id": "ao-2026-mens-final",
+    "sportId": "tennis",
+    "competitionId": "australian-open",
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Carlos Alcaraz"
+      },
+      {
+        "teamId": null,
+        "label": "Novak Djokovic"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-02-01",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Carlos Alcaraz",
+      "summary": "Alcaraz beat Djokovic 2–6, 6–2, 6–3, 7–5."
+    },
+    "season": "2026",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 Australian Open – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2026_Australian_Open_%E2%80%93_Men's_singles"
+      }
+    ]
+  },
+  {
+    "id": "french-open-2026-mens-final",
+    "sportId": "tennis",
+    "competitionId": "french-open",
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Alexander Zverev"
+      },
+      {
+        "teamId": null,
+        "label": "Flavio Cobolli"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-06-07",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Alexander Zverev",
+      "summary": "Zverev beat Cobolli 6–1, 4–6, 6–4, 6–7, 6–1."
+    },
+    "season": "2026",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 French Open – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2026_French_Open_%E2%80%93_Men's_singles"
+      }
+    ]
+  },
+  {
+    "id": "wimbledon-2026-mens-final",
+    "sportId": "tennis",
+    "competitionId": "wimbledon",
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Jannik Sinner"
+      },
+      {
+        "teamId": null,
+        "label": "Alexander Zverev"
+      }
+    ],
+    "venueId": "wimbledon-centre-court",
+    "date": "2026-07-12",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Jannik Sinner",
+      "summary": "Sinner beat Zverev 6–7, 7–6, 6–3, 6–4 to retain his Wimbledon title."
+    },
+    "season": "2026",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 Wimbledon Championships – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2026_Wimbledon_Championships_%E2%80%93_Men's_singles"
+      }
+    ]
+  },
+  {
+    "id": "us-open-2026-mens-final",
+    "sportId": "tennis",
+    "competitionId": "us-open",
+    "matchType": "Men's Final",
+    "teams": [
+      {
+        "teamId": null,
+        "label": "Alexander Zverev"
+      },
+      {
+        "teamId": null,
+        "label": "Ben Shelton"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-09-13",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Alexander Zverev",
+      "summary": "Zverev beat Shelton 6–3, 7–6, 5–7, 6–2."
+    },
+    "season": "2026",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 US Open – Men's singles",
+        "url": "https://en.wikipedia.org/wiki/2026_US_Open_%E2%80%93_Men's_singles"
       }
     ]
   },
   {
     "id": "f1-2024-abu-dhabi-gp",
     "sportId": "formula-1",
-    "competitionId": null,
+    "competitionId": "formula-1-world-championship",
     "matchType": "Grand Prix",
     "teams": [
       {
-        "teamId": "red-bull-racing",
-        "label": "Max Verstappen (Red Bull)"
+        "teamId": "mclaren",
+        "label": "Lando Norris (McLaren)"
+      },
+      {
+        "teamId": "ferrari",
+        "label": "Carlos Sainz Jr. (Ferrari)"
+      },
+      {
+        "teamId": "ferrari",
+        "label": "Charles Leclerc (Ferrari)"
       }
     ],
     "venueId": null,
@@ -624,43 +1445,131 @@
     "status": "completed",
     "result": {
       "winner": null,
-      "winnerLabel": "Carlos Sainz",
-      "summary": "Carlos Sainz won the Abu Dhabi GP, the final race of the 2024 season."
+      "winnerLabel": "Lando Norris",
+      "summary": "Lando Norris won the Abu Dhabi Grand Prix ahead of Sainz and Leclerc."
     },
     "season": "2024",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Yas Marina Circuit, Abu Dhabi",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2024 Abu Dhabi Grand Prix",
+        "url": "https://en.wikipedia.org/wiki/2024_Abu_Dhabi_Grand_Prix"
       }
     ]
   },
   {
     "id": "f1-2025-bahrain-gp",
     "sportId": "formula-1",
-    "competitionId": null,
+    "competitionId": "formula-1-world-championship",
     "matchType": "Grand Prix",
     "teams": [
       {
-        "teamId": "ferrari",
-        "label": "Charles Leclerc (Ferrari)"
+        "teamId": "mclaren",
+        "label": "Oscar Piastri (McLaren)"
+      },
+      {
+        "teamId": null,
+        "label": "George Russell (Mercedes)"
+      },
+      {
+        "teamId": "mclaren",
+        "label": "Lando Norris (McLaren)"
       }
     ],
     "venueId": null,
-    "date": "2025-03-02",
+    "date": "2025-04-13",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Oscar Piastri",
+      "summary": "Oscar Piastri won the Bahrain Grand Prix ahead of Russell and Norris."
+    },
+    "season": "2025",
+    "venueLabel": "Bahrain International Circuit, Sakhir",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2025 Bahrain Grand Prix",
+        "url": "https://en.wikipedia.org/wiki/2025_Bahrain_Grand_Prix"
+      }
+    ]
+  },
+  {
+    "id": "f1-2025-abu-dhabi-gp",
+    "sportId": "formula-1",
+    "competitionId": "formula-1-world-championship",
+    "matchType": "Grand Prix",
+    "teams": [
+      {
+        "teamId": "red-bull-racing",
+        "label": "Max Verstappen (Red Bull)"
+      },
+      {
+        "teamId": "mclaren",
+        "label": "Oscar Piastri (McLaren)"
+      },
+      {
+        "teamId": "mclaren",
+        "label": "Lando Norris (McLaren)"
+      }
+    ],
+    "venueId": null,
+    "date": "2025-12-07",
     "status": "completed",
     "result": {
       "winner": null,
       "winnerLabel": "Max Verstappen",
-      "summary": "Verstappen won the 2025 season opener in Bahrain."
+      "summary": "Max Verstappen won the Abu Dhabi Grand Prix ahead of Piastri and Norris."
     },
     "season": "2025",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Yas Marina Circuit, Abu Dhabi",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2025 Abu Dhabi Grand Prix",
+        "url": "https://en.wikipedia.org/wiki/2025_Abu_Dhabi_Grand_Prix"
+      }
+    ]
+  },
+  {
+    "id": "f1-2026-abu-dhabi-gp",
+    "sportId": "formula-1",
+    "competitionId": "formula-1-world-championship",
+    "matchType": "Grand Prix",
+    "teams": [
+      {
+        "teamId": "red-bull-racing",
+        "label": "Max Verstappen (Red Bull)"
+      },
+      {
+        "teamId": "mclaren",
+        "label": "Oscar Piastri (McLaren)"
+      },
+      {
+        "teamId": null,
+        "label": "Kimi Antonelli (Mercedes)"
+      }
+    ],
+    "venueId": null,
+    "date": "2026-12-06",
+    "status": "completed",
+    "result": {
+      "winner": null,
+      "winnerLabel": "Max Verstappen",
+      "summary": "Max Verstappen won the Abu Dhabi Grand Prix ahead of Piastri and Antonelli."
+    },
+    "season": "2026",
+    "venueLabel": "Yas Marina Circuit, Abu Dhabi",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: 2026 Abu Dhabi Grand Prix",
+        "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
       }
     ]
   },
@@ -671,8 +1580,8 @@
     "matchType": "Final",
     "teams": [
       {
-        "teamId": "patna-pirates",
-        "label": "Patna Pirates"
+        "teamId": null,
+        "label": "Puneri Paltan"
       },
       {
         "teamId": null,
@@ -680,25 +1589,29 @@
       }
     ],
     "venueId": null,
-    "date": "2024-01-19",
+    "date": "2024-03-01",
     "status": "completed",
     "result": {
-      "winner": "patna-pirates",
-      "summary": "Patna Pirates won their fourth PKL title in Season 10."
+      "winner": null,
+      "winnerLabel": "Puneri Paltan",
+      "summary": "Puneri Paltan beat Haryana Steelers 28–25 to win their first PKL title.",
+      "score": "28–25"
     },
     "season": "10",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Hyderabad",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2023–24 Pro Kabaddi League",
+        "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Pro_Kabaddi_League"
       }
     ]
   },
   {
     "id": "paris-2024-mens-100m-final",
     "sportId": "athletics",
-    "competitionId": null,
+    "competitionId": "olympic-games",
     "matchType": "Men's 100m Final",
     "teams": [
       {
@@ -716,30 +1629,31 @@
     "result": {
       "winner": null,
       "winnerLabel": "Noah Lyles",
-      "summary": "Noah Lyles won gold in 9.79s at Paris 2024, the closest 100m finish in Olympic history."
+      "summary": "Noah Lyles won gold in 9.79s, 0.005 seconds ahead of Kishane Thompson."
     },
     "season": "Paris 2024",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Athletics at the 2024 Summer Olympics – Men's 100 metres",
+        "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_100_metres"
       }
     ]
   },
   {
     "id": "paris-2024-mens-javelin-final",
     "sportId": "athletics",
-    "competitionId": null,
+    "competitionId": "olympic-games",
     "matchType": "Men's Javelin Final",
     "teams": [
       {
         "teamId": null,
-        "label": "Neeraj Chopra"
+        "label": "Arshad Nadeem"
       },
       {
         "teamId": null,
-        "label": "Anderson Peters"
+        "label": "Neeraj Chopra"
       }
     ],
     "venueId": null,
@@ -751,18 +1665,19 @@
       "summary": "Pakistan's Arshad Nadeem won gold with an Olympic-record 92.97m; Neeraj Chopra won silver."
     },
     "season": "Paris 2024",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Athletics at the 2024 Summer Olympics – Men's javelin throw",
+        "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_javelin_throw"
       }
     ]
   },
   {
     "id": "nba-finals-2024",
     "sportId": "basketball",
-    "competitionId": null,
+    "competitionId": "nba",
     "matchType": "NBA Finals Game 5",
     "teams": [
       {
@@ -779,21 +1694,24 @@
     "status": "completed",
     "result": {
       "winner": "boston-celtics",
-      "summary": "Boston Celtics won the 2024 NBA championship, their 18th title."
+      "summary": "Boston beat Dallas 106–88 to win the series 4–1.",
+      "score": "106–88"
     },
     "season": "2023-24",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "TD Garden, Boston",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2024 NBA Finals",
+        "url": "https://en.wikipedia.org/wiki/2024_NBA_Finals"
       }
     ]
   },
   {
     "id": "paris-2024-mens-basketball-final",
     "sportId": "basketball",
-    "competitionId": null,
+    "competitionId": "olympic-games",
     "matchType": "Men's Final",
     "teams": [
       {
@@ -811,328 +1729,119 @@
     "result": {
       "winner": null,
       "winnerLabel": "USA",
-      "summary": "USA beat France 98–87 to win men's basketball gold at Paris 2024."
+      "summary": "USA beat France 98–87 to win men's basketball gold.",
+      "score": "98–87"
     },
     "season": "Paris 2024",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Accor Arena, Paris",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "wimbledon-2025-mens-final",
-    "sportId": "tennis",
-    "competitionId": null,
-    "matchType": "Men's Final",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Carlos Alcaraz"
-      },
-      {
-        "teamId": null,
-        "label": "Jannik Sinner"
-      }
-    ],
-    "venueId": "wimbledon-centre-court",
-    "date": "2025-07-13",
-    "status": "completed",
-    "result": {
-      "winner": null,
-      "winnerLabel": "Carlos Alcaraz",
-      "summary": "Alcaraz won his third consecutive Wimbledon title, defeating Sinner in four sets."
-    },
-    "season": "2025",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "ipl-2025-final",
-    "sportId": "cricket",
-    "competitionId": "indian-premier-league",
-    "matchType": "T20 Final",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Mumbai Indians"
-      },
-      {
-        "teamId": null,
-        "label": "Royal Challengers Bengaluru"
-      }
-    ],
-    "venueId": "narendra-modi-stadium",
-    "date": "2025-06-01",
-    "status": "completed",
-    "result": {
-      "winner": null,
-      "winnerLabel": "Mumbai Indians",
-      "summary": "Mumbai Indians won their sixth IPL title by 15 runs."
-    },
-    "season": "2025",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "f1-2025-abu-dhabi-gp",
-    "sportId": "formula-1",
-    "competitionId": null,
-    "matchType": "Grand Prix",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Max Verstappen (Red Bull)"
-      }
-    ],
-    "venueId": null,
-    "date": "2025-12-07",
-    "status": "completed",
-    "result": {
-      "winner": null,
-      "winnerLabel": "Max Verstappen",
-      "summary": "Verstappen clinched the 2025 season finale in Abu Dhabi."
-    },
-    "season": "2025",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "isl-2025-26-final",
-    "sportId": "football",
-    "competitionId": "indian-super-league",
-    "matchType": "Final",
-    "teams": [
-      {
-        "teamId": "mohun-bagan-sg",
-        "label": "Mohun Bagan SG"
-      },
-      {
-        "teamId": null,
-        "label": "FC Goa"
-      }
-    ],
-    "venueId": "salt-lake-stadium",
-    "date": "2026-05-10",
-    "status": "completed",
-    "result": {
-      "winner": "mohun-bagan-sg",
-      "summary": "Mohun Bagan SG won their third ISL title with a 2-0 victory."
-    },
-    "season": "2025-26",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "t20wc-2026-final",
-    "sportId": "cricket",
-    "competitionId": "icc-t20-world-cup",
-    "matchType": "T20I Final",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Australia"
-      },
-      {
-        "teamId": null,
-        "label": "England"
-      }
-    ],
-    "venueId": null,
-    "date": "2026-06-28",
-    "status": "completed",
-    "result": {
-      "winner": null,
-      "winnerLabel": "Australia",
-      "summary": "Australia won the ICC T20 World Cup 2026 by 22 runs."
-    },
-    "season": "2026",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "euro-2026-final",
-    "sportId": "football",
-    "competitionId": null,
-    "matchType": "Final",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Spain"
-      },
-      {
-        "teamId": null,
-        "label": "Germany"
-      }
-    ],
-    "venueId": null,
-    "date": "2026-07-14",
-    "status": "completed",
-    "result": {
-      "winner": null,
-      "winnerLabel": "Spain",
-      "summary": "Spain retained UEFA Euro with a 2-1 win over Germany."
-    },
-    "season": "2026",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "wimbledon-2026-mens-final",
-    "sportId": "tennis",
-    "competitionId": null,
-    "matchType": "Men's Final",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Jannik Sinner"
-      },
-      {
-        "teamId": null,
-        "label": "Carlos Alcaraz"
-      }
-    ],
-    "venueId": "wimbledon-centre-court",
-    "date": "2026-07-12",
-    "status": "completed",
-    "result": {
-      "winner": null,
-      "winnerLabel": "Jannik Sinner",
-      "summary": "Sinner ended Alcaraz's Wimbledon reign with a five-set thriller."
-    },
-    "season": "2026",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Basketball at the 2024 Summer Olympics – Men's tournament",
+        "url": "https://en.wikipedia.org/wiki/Basketball_at_the_2024_Summer_Olympics_%E2%80%93_Men's_tournament"
       }
     ]
   },
   {
     "id": "nba-finals-2026",
     "sportId": "basketball",
-    "competitionId": null,
-    "matchType": "NBA Finals Game 7",
+    "competitionId": "nba",
+    "matchType": "NBA Finals Game 5",
     "teams": [
       {
         "teamId": null,
-        "label": "OKC Thunder"
+        "label": "New York Knicks"
       },
       {
         "teamId": null,
-        "label": "Cleveland Cavaliers"
+        "label": "San Antonio Spurs"
       }
     ],
     "venueId": null,
-    "date": "2026-06-20",
+    "date": "2026-06-13",
     "status": "completed",
     "result": {
       "winner": null,
-      "winnerLabel": "OKC Thunder",
-      "summary": "OKC Thunder won their first NBA championship in a seven-game series."
+      "winnerLabel": "New York Knicks",
+      "summary": "New York beat San Antonio 94–90 to win the series 4–1.",
+      "score": "94–90"
     },
     "season": "2025-26",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Frost Bank Center, San Antonio",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2026 NBA Finals",
+        "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals"
       }
     ]
   },
   {
-    "id": "f1-2026-abu-dhabi-gp",
-    "sportId": "formula-1",
-    "competitionId": null,
-    "matchType": "Grand Prix",
-    "teams": [
-      {
-        "teamId": null,
-        "label": "Max Verstappen"
-      },
-      {
-        "teamId": "ferrari",
-        "label": "Lewis Hamilton (Ferrari)"
-      }
-    ],
-    "venueId": null,
-    "date": "2026-12-06",
-    "status": "upcoming",
-    "result": null,
-    "season": "2026",
-    "dataStatus": "demo",
-    "lastVerified": null,
-    "sources": [
-      {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
-      }
-    ]
-  },
-  {
-    "id": "ashes-2026-27-boxing-day-test",
+    "id": "aus-nz-melbourne-test-2026",
     "sportId": "cricket",
     "competitionId": null,
-    "matchType": "Test Match",
+    "matchType": "Test Match (3rd Test)",
     "teams": [
       {
-        "teamId": "australia",
+        "teamId": "australia-cricket-men",
         "label": "Australia"
       },
       {
-        "teamId": null,
-        "label": "England"
+        "teamId": "new-zealand-cricket-men",
+        "label": "New Zealand"
       }
     ],
     "venueId": "mcg",
     "date": "2026-12-26",
     "status": "upcoming",
     "result": null,
-    "season": "Ashes 2026-27",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "season": "2026-27",
+    "venueLabel": "Melbourne Cricket Ground",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
+      }
+    ]
+  },
+  {
+    "id": "aus-nz-sydney-test-2027",
+    "sportId": "cricket",
+    "competitionId": null,
+    "matchType": "Test Match (4th Test)",
+    "teams": [
+      {
+        "teamId": "australia-cricket-men",
+        "label": "Australia"
+      },
+      {
+        "teamId": "new-zealand-cricket-men",
+        "label": "New Zealand"
+      }
+    ],
+    "venueId": null,
+    "date": "2027-01-04",
+    "status": "upcoming",
+    "result": null,
+    "season": "2026-27",
+    "venueLabel": "Sydney Cricket Ground",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
+    "sources": [
+      {
+        "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
       }
     ]
   },
   {
     "id": "ao-2027-mens-final",
     "sportId": "tennis",
-    "competitionId": null,
+    "competitionId": "australian-open",
     "matchType": "Men's Final",
     "teams": [
       {
@@ -1145,15 +1854,17 @@
       }
     ],
     "venueId": null,
-    "date": "2027-01-25",
+    "date": "2027-01-31",
     "status": "upcoming",
     "result": null,
     "season": "2027",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Melbourne Park",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2027 Australian Open",
+        "url": "https://en.wikipedia.org/wiki/2027_Australian_Open"
       }
     ]
   },
@@ -1172,23 +1883,24 @@
         "label": "TBD"
       }
     ],
-    "venueId": "narendra-modi-stadium",
-    "date": "2027-06-01",
+    "venueId": null,
+    "date": "2027-05-30",
     "status": "upcoming",
     "result": null,
     "season": "2027",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2027 Indian Premier League",
+        "url": "https://en.wikipedia.org/wiki/2027_Indian_Premier_League"
       }
     ]
   },
   {
     "id": "wimbledon-2027-mens-final",
     "sportId": "tennis",
-    "competitionId": null,
+    "competitionId": "wimbledon",
     "matchType": "Men's Final",
     "teams": [
       {
@@ -1205,11 +1917,12 @@
     "status": "upcoming",
     "result": null,
     "season": "2027",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "LTA: What is the schedule for Wimbledon 2027?",
+        "url": "https://www.lta.org.uk/fan-zone/wimbledon-championships/news/what-is-the-schedule-for-wimbledon-2027"
       }
     ]
   },
@@ -1233,11 +1946,13 @@
     "status": "upcoming",
     "result": null,
     "season": "2027",
-    "dataStatus": "demo",
-    "lastVerified": null,
+    "venueLabel": "Wanderers Stadium, Johannesburg",
+    "dataStatus": "reference",
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 2027 Cricket World Cup",
+        "url": "https://en.wikipedia.org/wiki/2027_Cricket_World_Cup"
       }
     ]
   }

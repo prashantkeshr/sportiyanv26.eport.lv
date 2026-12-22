@@ -5,8 +5,8 @@
   "matchType": "Final",
   "teams": [
     {
-      "teamId": "patna-pirates",
-      "label": "Patna Pirates"
+      "teamId": null,
+      "label": "Puneri Paltan"
     },
     {
       "teamId": null,
@@ -14,18 +14,22 @@
     }
   ],
   "venueId": null,
-  "date": "2024-01-19",
+  "date": "2024-03-01",
   "status": "completed",
   "result": {
-    "winner": "patna-pirates",
-    "summary": "Patna Pirates won their fourth PKL title in Season 10."
+    "winner": null,
+    "winnerLabel": "Puneri Paltan",
+    "summary": "Puneri Paltan beat Haryana Steelers 28–25 to win their first PKL title.",
+    "score": "28–25"
   },
   "season": "10",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Hyderabad",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2023–24 Pro Kabaddi League",
+      "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Pro_Kabaddi_League"
     }
   ]
 }

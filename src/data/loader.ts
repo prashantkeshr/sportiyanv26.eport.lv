@@ -54,7 +54,7 @@ export interface Ranking {
 export interface Record {
   id: string; sportId: string; category: string; title: string;
   holder: { name: string; athleteId?: string; teamId?: string; countryId?: string };
-  value: number; unit: string; context: string; date?: string;
+  value: number | string; unit: string; context: string; date?: string;
 }
 
 export interface SearchEntry {

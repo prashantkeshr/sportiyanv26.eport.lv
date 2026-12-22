@@ -5,18 +5,20 @@
     "category": "Goals - World Cup",
     "title": "All-Time World Cup Top Scorer",
     "holder": {
-      "name": "Miroslav Klose",
-      "countryId": "germany"
+      "name": "Kylian Mbappé",
+      "athleteId": "kylian-mbappe",
+      "countryId": "france"
     },
-    "value": 16,
+    "value": 22,
     "unit": "goals",
-    "context": "4 World Cups (2002-2014)",
-    "date": "2014-07-13",
+    "context": "3 World Cups (2018-2026)",
+    "date": "2026-07-19",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of FIFA World Cup top goalscorers",
+        "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
       }
     ]
   },
@@ -31,13 +33,14 @@
     },
     "value": 140,
     "unit": "goals",
-    "context": "1998/99 - 2022/23 (various clubs)",
-    "date": "2023-05-01",
+    "context": "Career total in the competition proper",
+    "date": null,
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of UEFA Champions League top scorers",
+        "url": "https://en.wikipedia.org/wiki/List_of_UEFA_Champions_League_top_scorers"
       }
     ]
   },
@@ -50,15 +53,16 @@
       "name": "Cristiano Ronaldo",
       "countryId": "portugal"
     },
-    "value": 135,
+    "value": 146,
     "unit": "goals",
-    "context": "2003-present (as of late 2024)",
-    "date": "2024-11-01",
+    "context": "2003-2026 (as of December 2026)",
+    "date": null,
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of men's footballers with 50 or more international goals",
+        "url": "https://en.wikipedia.org/wiki/List_of_men's_footballers_with_50_or_more_international_goals"
       }
     ]
   }

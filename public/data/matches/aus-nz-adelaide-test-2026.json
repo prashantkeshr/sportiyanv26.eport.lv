@@ -1,0 +1,59 @@
+{
+  "id": "aus-nz-adelaide-test-2026",
+  "sportId": "cricket",
+  "competitionId": null,
+  "matchType": "Test Match (2nd Test)",
+  "teams": [
+    {
+      "teamId": "new-zealand-cricket-men",
+      "label": "New Zealand"
+    },
+    {
+      "teamId": "australia-cricket-men",
+      "label": "Australia"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-12-17",
+  "status": "completed",
+  "result": {
+    "winner": "new-zealand-cricket-men",
+    "summary": "New Zealand beat Australia by 77 runs in the second Test."
+  },
+  "season": "2026-27",
+  "venueLabel": "Adelaide Oval, Adelaide",
+  "innings": [
+    {
+      "team": "New Zealand",
+      "runs": 384,
+      "wickets": 10,
+      "overs": 131.3
+    },
+    {
+      "team": "Australia",
+      "runs": 363,
+      "wickets": 10,
+      "overs": 116.5
+    },
+    {
+      "team": "New Zealand",
+      "runs": 329,
+      "wickets": 8,
+      "overs": 90.5
+    },
+    {
+      "team": "Australia",
+      "runs": 273,
+      "wickets": 10,
+      "overs": 88.1
+    }
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
+    }
+  ]
+}

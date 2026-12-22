@@ -5,28 +5,47 @@
   "matchType": "T20I Final",
   "teams": [
     {
-      "teamId": null,
-      "label": "Australia"
+      "teamId": "india-cricket-men",
+      "label": "India"
     },
     {
-      "teamId": null,
-      "label": "England"
+      "teamId": "new-zealand-cricket-men",
+      "label": "New Zealand"
     }
   ],
-  "venueId": null,
-  "date": "2026-06-28",
+  "venueId": "narendra-modi-stadium",
+  "date": "2026-03-08",
   "status": "completed",
   "result": {
-    "winner": null,
-    "winnerLabel": "Australia",
-    "summary": "Australia won the ICC T20 World Cup 2026 by 22 runs."
+    "winner": "india-cricket-men",
+    "summary": "India beat New Zealand by 96 runs to retain the T20 World Cup.",
+    "score": "255/5 – 159"
   },
   "season": "2026",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+  "innings": [
+    {
+      "team": "India",
+      "runs": 255,
+      "wickets": 5,
+      "overs": 20
+    },
+    {
+      "team": "New Zealand",
+      "runs": 159,
+      "wickets": 10,
+      "overs": 19
+    }
+  ],
+  "highlights": [
+    "Jasprit Bumrah was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2026 Men's T20 World Cup final",
+      "url": "https://en.wikipedia.org/wiki/2026_Men's_T20_World_Cup_final"
     }
   ]
 }

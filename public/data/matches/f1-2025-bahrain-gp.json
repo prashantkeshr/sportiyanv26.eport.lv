@@ -1,28 +1,38 @@
 {
   "id": "f1-2025-bahrain-gp",
   "sportId": "formula-1",
-  "competitionId": null,
+  "competitionId": "formula-1-world-championship",
   "matchType": "Grand Prix",
   "teams": [
     {
-      "teamId": "ferrari",
-      "label": "Charles Leclerc (Ferrari)"
+      "teamId": "mclaren",
+      "label": "Oscar Piastri (McLaren)"
+    },
+    {
+      "teamId": null,
+      "label": "George Russell (Mercedes)"
+    },
+    {
+      "teamId": "mclaren",
+      "label": "Lando Norris (McLaren)"
     }
   ],
   "venueId": null,
-  "date": "2025-03-02",
+  "date": "2025-04-13",
   "status": "completed",
   "result": {
     "winner": null,
-    "winnerLabel": "Max Verstappen",
-    "summary": "Verstappen won the 2025 season opener in Bahrain."
+    "winnerLabel": "Oscar Piastri",
+    "summary": "Oscar Piastri won the Bahrain Grand Prix ahead of Russell and Norris."
   },
   "season": "2025",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Bahrain International Circuit, Sakhir",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2025 Bahrain Grand Prix",
+      "url": "https://en.wikipedia.org/wiki/2025_Bahrain_Grand_Prix"
     }
   ]
 }

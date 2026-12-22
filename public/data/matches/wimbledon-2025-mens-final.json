@@ -1,16 +1,16 @@
 {
   "id": "wimbledon-2025-mens-final",
   "sportId": "tennis",
-  "competitionId": null,
+  "competitionId": "wimbledon",
   "matchType": "Men's Final",
   "teams": [
     {
       "teamId": null,
-      "label": "Carlos Alcaraz"
+      "label": "Jannik Sinner"
     },
     {
       "teamId": null,
-      "label": "Jannik Sinner"
+      "label": "Carlos Alcaraz"
     }
   ],
   "venueId": "wimbledon-centre-court",
@@ -18,15 +18,16 @@
   "status": "completed",
   "result": {
     "winner": null,
-    "winnerLabel": "Carlos Alcaraz",
-    "summary": "Alcaraz won his third consecutive Wimbledon title, defeating Sinner in four sets."
+    "winnerLabel": "Jannik Sinner",
+    "summary": "Sinner beat Alcaraz 4–6, 6–4, 6–4, 6–4 to win his first Wimbledon title."
   },
   "season": "2025",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2025 Wimbledon Championships – Men's singles",
+      "url": "https://en.wikipedia.org/wiki/2025_Wimbledon_Championships_%E2%80%93_Men's_singles"
     }
   ]
 }

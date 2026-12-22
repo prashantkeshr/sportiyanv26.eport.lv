@@ -1,0 +1,51 @@
+{
+  "id": "ipl-2026-final",
+  "sportId": "cricket",
+  "competitionId": "indian-premier-league",
+  "matchType": "T20 Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Gujarat Titans"
+    },
+    {
+      "teamId": "royal-challengers-bengaluru",
+      "label": "Royal Challengers Bengaluru"
+    }
+  ],
+  "venueId": "narendra-modi-stadium",
+  "date": "2026-05-31",
+  "status": "completed",
+  "result": {
+    "winner": "royal-challengers-bengaluru",
+    "summary": "Royal Challengers Bengaluru beat Gujarat Titans by 5 wickets to retain the IPL title.",
+    "score": "155/8 – 161/5"
+  },
+  "season": "2026",
+  "venueLabel": "Narendra Modi Stadium, Ahmedabad",
+  "innings": [
+    {
+      "team": "Gujarat Titans",
+      "runs": 155,
+      "wickets": 8,
+      "overs": 20
+    },
+    {
+      "team": "Royal Challengers Bengaluru",
+      "runs": 161,
+      "wickets": 5,
+      "overs": 18
+    }
+  ],
+  "highlights": [
+    "Virat Kohli was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2026 Indian Premier League final",
+      "url": "https://en.wikipedia.org/wiki/2026_Indian_Premier_League_final"
+    }
+  ]
+}

@@ -1,12 +1,20 @@
 {
   "id": "f1-2024-abu-dhabi-gp",
   "sportId": "formula-1",
-  "competitionId": null,
+  "competitionId": "formula-1-world-championship",
   "matchType": "Grand Prix",
   "teams": [
     {
-      "teamId": "red-bull-racing",
-      "label": "Max Verstappen (Red Bull)"
+      "teamId": "mclaren",
+      "label": "Lando Norris (McLaren)"
+    },
+    {
+      "teamId": "ferrari",
+      "label": "Carlos Sainz Jr. (Ferrari)"
+    },
+    {
+      "teamId": "ferrari",
+      "label": "Charles Leclerc (Ferrari)"
     }
   ],
   "venueId": null,
@@ -14,15 +22,17 @@
   "status": "completed",
   "result": {
     "winner": null,
-    "winnerLabel": "Carlos Sainz",
-    "summary": "Carlos Sainz won the Abu Dhabi GP, the final race of the 2024 season."
+    "winnerLabel": "Lando Norris",
+    "summary": "Lando Norris won the Abu Dhabi Grand Prix ahead of Sainz and Leclerc."
   },
   "season": "2024",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Yas Marina Circuit, Abu Dhabi",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2024 Abu Dhabi Grand Prix",
+      "url": "https://en.wikipedia.org/wiki/2024_Abu_Dhabi_Grand_Prix"
     }
   ]
 }

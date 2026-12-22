@@ -1,0 +1,55 @@
+{
+  "id": "euro-2024-final",
+  "sportId": "football",
+  "competitionId": "uefa-european-championship",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Spain"
+    },
+    {
+      "teamId": null,
+      "label": "England"
+    }
+  ],
+  "venueId": null,
+  "date": "2024-07-14",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Spain",
+    "summary": "Spain beat England 2–1 to win UEFA Euro 2024.",
+    "score": "2–1"
+  },
+  "season": "2024",
+  "venueLabel": "Olympiastadion, Berlin",
+  "goals": [
+    {
+      "minute": 47,
+      "scorer": "Nico Williams",
+      "team": "Spain",
+      "type": "goal"
+    },
+    {
+      "minute": 73,
+      "scorer": "Cole Palmer",
+      "team": "England",
+      "type": "goal"
+    },
+    {
+      "minute": 86,
+      "scorer": "Mikel Oyarzabal",
+      "team": "Spain",
+      "type": "goal"
+    }
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: UEFA Euro 2024 final",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2024_final"
+    }
+  ]
+}

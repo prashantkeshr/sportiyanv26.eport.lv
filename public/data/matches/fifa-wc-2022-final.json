@@ -18,11 +18,11 @@
   "status": "completed",
   "result": {
     "winner": "argentina-football-men",
-    "summary": "Argentina beat France 4–2 on penalties after a 3–3 draw. Messi won his first World Cup.",
+    "summary": "Argentina beat France 4–2 on penalties after a 3–3 draw.",
     "score": "3–3 (AET)"
   },
   "season": "2022",
-  "venueLabel": "Lusail Iconic Stadium, Qatar",
+  "venueLabel": "Lusail Stadium, Qatar",
   "goals": [
     {
       "minute": 23,
@@ -62,16 +62,16 @@
     }
   ],
   "highlights": [
-    "Argentina led 2–0 with 10 minutes remaining before Mbappé scored twice in 97 seconds.",
-    "Messi scored in extra time to restore the lead, but Mbappé completed his hat-trick from the spot.",
-    "Argentina won the penalty shoot-out 4–2; Messi finally claimed the World Cup.",
-    "Mbappé scored a hat-trick in the final, the second player ever to do so."
+    "Mbappé scored twice in 97 seconds to level at 2–2.",
+    "Mbappé became the second male player to score a hat-trick in a World Cup final.",
+    "Argentina won their third World Cup."
   ],
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2022 FIFA World Cup final",
+      "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
     }
   ]
 }

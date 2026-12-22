@@ -1,0 +1,62 @@
+{
+  "id": "wtc-2025-final",
+  "sportId": "cricket",
+  "competitionId": "icc-world-test-championship",
+  "matchType": "Test Final",
+  "teams": [
+    {
+      "teamId": "australia-cricket-men",
+      "label": "Australia"
+    },
+    {
+      "teamId": "south-africa-cricket-men",
+      "label": "South Africa"
+    }
+  ],
+  "venueId": "lords",
+  "date": "2025-06-11",
+  "status": "completed",
+  "result": {
+    "winner": "south-africa-cricket-men",
+    "summary": "South Africa beat Australia by 5 wickets at Lord's."
+  },
+  "season": "2023–25",
+  "venueLabel": "Lord's, London",
+  "innings": [
+    {
+      "team": "Australia",
+      "runs": 212,
+      "wickets": 10,
+      "overs": 56.4
+    },
+    {
+      "team": "South Africa",
+      "runs": 138,
+      "wickets": 10,
+      "overs": 57.1
+    },
+    {
+      "team": "Australia",
+      "runs": 207,
+      "wickets": 10,
+      "overs": 65
+    },
+    {
+      "team": "South Africa",
+      "runs": 282,
+      "wickets": 5,
+      "overs": 83.4
+    }
+  ],
+  "highlights": [
+    "Aiden Markram was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2025 World Test Championship final",
+      "url": "https://en.wikipedia.org/wiki/2025_World_Test_Championship_final"
+    }
+  ]
+}

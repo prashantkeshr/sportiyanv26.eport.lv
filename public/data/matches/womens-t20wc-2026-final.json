@@ -1,0 +1,51 @@
+{
+  "id": "womens-t20wc-2026-final",
+  "sportId": "cricket",
+  "competitionId": null,
+  "matchType": "Women's T20I Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "England"
+    },
+    {
+      "teamId": "australia-cricket-women",
+      "label": "Australia"
+    }
+  ],
+  "venueId": "lords",
+  "date": "2026-07-05",
+  "status": "completed",
+  "result": {
+    "winner": "australia-cricket-women",
+    "summary": "Australia beat England by 7 wickets to win the Women's T20 World Cup.",
+    "score": "150/4 – 153/3"
+  },
+  "season": "2026",
+  "venueLabel": "Lord's, London",
+  "innings": [
+    {
+      "team": "England",
+      "runs": 150,
+      "wickets": 4,
+      "overs": 20
+    },
+    {
+      "team": "Australia",
+      "runs": 153,
+      "wickets": 3,
+      "overs": 17.1
+    }
+  ],
+  "highlights": [
+    "Beth Mooney was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2026 Women's T20 World Cup final",
+      "url": "https://en.wikipedia.org/wiki/2026_Women's_T20_World_Cup_final"
+    }
+  ]
+}

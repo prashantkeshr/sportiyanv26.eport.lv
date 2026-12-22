@@ -1,7 +1,7 @@
 {
   "id": "nba-finals-2024",
   "sportId": "basketball",
-  "competitionId": null,
+  "competitionId": "nba",
   "matchType": "NBA Finals Game 5",
   "teams": [
     {
@@ -18,14 +18,17 @@
   "status": "completed",
   "result": {
     "winner": "boston-celtics",
-    "summary": "Boston Celtics won the 2024 NBA championship, their 18th title."
+    "summary": "Boston beat Dallas 106–88 to win the series 4–1.",
+    "score": "106–88"
   },
   "season": "2023-24",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "TD Garden, Boston",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2024 NBA Finals",
+      "url": "https://en.wikipedia.org/wiki/2024_NBA_Finals"
     }
   ]
 }

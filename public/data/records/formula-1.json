@@ -13,10 +13,11 @@
     "context": "Hamilton: 2008, 2014-15, 2017-20; Schumacher: 1994-95, 2000-04",
     "date": "2020-11-15",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Lewis Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
       }
     ]
   },
@@ -29,15 +30,16 @@
       "name": "Lewis Hamilton",
       "countryId": "united-kingdom"
     },
-    "value": 104,
+    "value": 106,
     "unit": "wins",
-    "context": "As of end-2024",
-    "date": "2024-12-08",
+    "context": "As of the end of the 2026 season",
+    "date": "2026-12-06",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Lewis Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
       }
     ]
   },
@@ -50,15 +52,16 @@
       "name": "Lewis Hamilton",
       "countryId": "united-kingdom"
     },
-    "value": 104,
+    "value": 105,
     "unit": "pole positions",
-    "context": "As of end-2024",
-    "date": "2024-12-08",
+    "context": "As of the end of the 2026 season",
+    "date": "2026-12-06",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Lewis Hamilton",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
       }
     ]
   }

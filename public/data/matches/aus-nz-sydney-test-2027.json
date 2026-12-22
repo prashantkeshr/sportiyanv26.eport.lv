@@ -1,0 +1,30 @@
+{
+  "id": "aus-nz-sydney-test-2027",
+  "sportId": "cricket",
+  "competitionId": null,
+  "matchType": "Test Match (4th Test)",
+  "teams": [
+    {
+      "teamId": "australia-cricket-men",
+      "label": "Australia"
+    },
+    {
+      "teamId": "new-zealand-cricket-men",
+      "label": "New Zealand"
+    }
+  ],
+  "venueId": null,
+  "date": "2027-01-04",
+  "status": "upcoming",
+  "result": null,
+  "season": "2026-27",
+  "venueLabel": "Sydney Cricket Ground",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "id": "ao-2025-mens-final",
   "sportId": "tennis",
-  "competitionId": null,
+  "competitionId": "australian-open",
   "matchType": "Men's Final",
   "teams": [
     {
@@ -19,14 +19,15 @@
   "result": {
     "winner": null,
     "winnerLabel": "Jannik Sinner",
-    "summary": "Sinner defeated Zverev in four sets to win his second Australian Open."
+    "summary": "Sinner beat Zverev 6–3, 7–6, 6–3 to win his second Australian Open."
   },
   "season": "2025",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2025 Australian Open – Men's singles",
+      "url": "https://en.wikipedia.org/wiki/2025_Australian_Open_%E2%80%93_Men's_singles"
     }
   ]
 }

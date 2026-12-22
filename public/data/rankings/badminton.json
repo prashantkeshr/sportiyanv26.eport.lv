@@ -4,84 +4,85 @@
     "sportId": "badminton",
     "governingBody": "BWF",
     "rankingType": "Men's Singles",
-    "asOf": "2024-11-01",
+    "asOf": "2026-12-22",
     "entries": [
       {
         "rank": 1,
-        "label": "Viktor Axelsen",
+        "label": "Anders Antonsen",
         "teamId": null,
-        "points": 112485,
+        "points": 93405,
         "change": 0
       },
       {
         "rank": 2,
-        "label": "Shi Yuqi",
+        "label": "Kunlavut Vitidsarn",
         "teamId": null,
-        "points": 95720,
+        "points": 90845,
         "change": 0
       },
       {
         "rank": 3,
-        "label": "Anders Antonsen",
+        "label": "Victor Lai",
         "teamId": null,
-        "points": 93860,
+        "points": 87145,
         "change": 0
       },
       {
         "rank": 4,
-        "label": "Lee Zii Jia",
+        "label": "Alex Lanier",
         "teamId": null,
-        "points": 87420,
+        "points": 85045,
         "change": 0
       },
       {
         "rank": 5,
-        "label": "Jonatan Christie",
+        "label": "Christo Popov",
         "teamId": null,
-        "points": 83750,
+        "points": 84832,
         "change": 0
       },
       {
         "rank": 6,
-        "label": "Lakshya Sen",
+        "label": "Chou Tien-chen",
         "teamId": null,
-        "points": 76430,
+        "points": 83330,
         "change": 0
       },
       {
         "rank": 7,
-        "label": "H. S. Prannoy",
+        "label": "Alwi Farhan",
         "teamId": null,
-        "points": 73110,
+        "points": 80019,
         "change": 0
       },
       {
         "rank": 8,
-        "label": "Kidambi Srikanth",
+        "label": "Jonatan Christie",
         "teamId": null,
-        "points": 61240,
+        "points": 75871,
         "change": 0
       },
       {
         "rank": 9,
-        "label": "Wang Tzu-wei",
+        "label": "Lakshya Sen",
         "teamId": null,
-        "points": 58970,
+        "points": 75083,
         "change": 0
       },
       {
         "rank": 10,
-        "label": "Zhao Jun Peng",
+        "label": "Kodai Naraoka",
         "teamId": null,
-        "points": 55620,
+        "points": 70990,
         "change": 0
       }
     ],
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: BWF World Ranking",
+        "url": "https://en.wikipedia.org/wiki/BWF_World_Ranking"
       }
     ]
   },
@@ -90,84 +91,85 @@
     "sportId": "badminton",
     "governingBody": "BWF",
     "rankingType": "Women's Singles",
-    "asOf": "2024-11-01",
+    "asOf": "2026-12-22",
     "entries": [
       {
         "rank": 1,
         "label": "An Se-young",
         "teamId": null,
-        "points": 115230,
+        "points": 119287,
         "change": 0
       },
       {
         "rank": 2,
-        "label": "He Bing Jiao",
+        "label": "Wang Zhiyi",
         "teamId": null,
-        "points": 98740,
+        "points": 104889,
         "change": 0
       },
       {
         "rank": 3,
         "label": "Akane Yamaguchi",
         "teamId": null,
-        "points": 93520,
+        "points": 103726,
         "change": 0
       },
       {
         "rank": 4,
-        "label": "Chen Yu Fei",
+        "label": "Chen Yufei",
         "teamId": null,
-        "points": 88140,
+        "points": 87351,
         "change": 0
       },
       {
         "rank": 5,
-        "label": "PV Sindhu",
+        "label": "P. V. Sindhu",
         "teamId": null,
-        "points": 72350,
+        "points": 77921,
         "change": 0
       },
       {
         "rank": 6,
-        "label": "Han Yue",
+        "label": "Tomoka Miyazaki",
         "teamId": null,
-        "points": 69870,
+        "points": 74396,
         "change": 0
       },
       {
         "rank": 7,
         "label": "Pornpawee Chochuwong",
         "teamId": null,
-        "points": 64520,
+        "points": 73037,
         "change": 0
       },
       {
         "rank": 8,
-        "label": "Gregoria Mariska",
+        "label": "Ratchanok Intanon",
         "teamId": null,
-        "points": 59890,
+        "points": 72566,
         "change": 0
       },
       {
         "rank": 9,
-        "label": "Wang Zhi Yi",
+        "label": "Nozomi Okuhara",
         "teamId": null,
-        "points": 57230,
+        "points": 68560,
         "change": 0
       },
       {
         "rank": 10,
-        "label": "Busanan Ongbamrungphan",
+        "label": "Putri Kusuma Wardani",
         "teamId": null,
-        "points": 53410,
+        "points": 67003,
         "change": 0
       }
     ],
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: BWF World Ranking",
+        "url": "https://en.wikipedia.org/wiki/BWF_World_Ranking"
       }
     ]
   }

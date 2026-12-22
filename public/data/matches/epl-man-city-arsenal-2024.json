@@ -5,41 +5,30 @@
   "matchType": "League Match",
   "teams": [
     {
-      "teamId": "arsenal-fc",
-      "label": "Arsenal"
-    },
-    {
       "teamId": "manchester-city",
       "label": "Manchester City"
+    },
+    {
+      "teamId": "arsenal-fc",
+      "label": "Arsenal"
     }
   ],
   "venueId": null,
   "date": "2024-03-31",
   "status": "completed",
   "result": {
-    "winner": "manchester-city",
-    "summary": "Manchester City won 0–1 at Emirates Stadium.",
-    "score": "0–1"
+    "winner": null,
+    "summary": "Manchester City and Arsenal drew 0–0.",
+    "score": "0–0"
   },
   "season": "2023-24",
-  "venueLabel": "Emirates Stadium, London",
-  "goals": [
-    {
-      "minute": 76,
-      "scorer": "Leandro Trossard",
-      "team": "Arsenal",
-      "type": "own goal"
-    }
-  ],
-  "highlights": [
-    "An own goal from Trossard handed City a vital win in the title race.",
-    "City's win put them level on points with Arsenal at the top of the table."
-  ],
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "City of Manchester Stadium, Manchester",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2023–24 Manchester City F.C. season",
+      "url": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Manchester_City_F.C._season"
     }
   ]
 }

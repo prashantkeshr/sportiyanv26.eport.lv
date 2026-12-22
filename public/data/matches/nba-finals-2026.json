@@ -1,32 +1,35 @@
 {
   "id": "nba-finals-2026",
   "sportId": "basketball",
-  "competitionId": null,
-  "matchType": "NBA Finals Game 7",
+  "competitionId": "nba",
+  "matchType": "NBA Finals Game 5",
   "teams": [
     {
       "teamId": null,
-      "label": "OKC Thunder"
+      "label": "New York Knicks"
     },
     {
       "teamId": null,
-      "label": "Cleveland Cavaliers"
+      "label": "San Antonio Spurs"
     }
   ],
   "venueId": null,
-  "date": "2026-06-20",
+  "date": "2026-06-13",
   "status": "completed",
   "result": {
     "winner": null,
-    "winnerLabel": "OKC Thunder",
-    "summary": "OKC Thunder won their first NBA championship in a seven-game series."
+    "winnerLabel": "New York Knicks",
+    "summary": "New York beat San Antonio 94–90 to win the series 4–1.",
+    "score": "94–90"
   },
   "season": "2025-26",
-  "dataStatus": "demo",
-  "lastVerified": null,
+  "venueLabel": "Frost Bank Center, San Antonio",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: 2026 NBA Finals",
+      "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals"
     }
   ]
 }

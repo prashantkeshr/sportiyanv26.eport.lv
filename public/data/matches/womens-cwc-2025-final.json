@@ -1,0 +1,51 @@
+{
+  "id": "womens-cwc-2025-final",
+  "sportId": "cricket",
+  "competitionId": "icc-womens-cricket-world-cup",
+  "matchType": "Women's ODI Final",
+  "teams": [
+    {
+      "teamId": "india-cricket-women",
+      "label": "India"
+    },
+    {
+      "teamId": null,
+      "label": "South Africa"
+    }
+  ],
+  "venueId": null,
+  "date": "2025-11-02",
+  "status": "completed",
+  "result": {
+    "winner": "india-cricket-women",
+    "summary": "India beat South Africa by 52 runs to win the Women's Cricket World Cup.",
+    "score": "298/7 – 246"
+  },
+  "season": "2025",
+  "venueLabel": "DY Patil Stadium, Navi Mumbai",
+  "innings": [
+    {
+      "team": "India",
+      "runs": 298,
+      "wickets": 7,
+      "overs": 50
+    },
+    {
+      "team": "South Africa",
+      "runs": 246,
+      "wickets": 10,
+      "overs": 45.3
+    }
+  ],
+  "highlights": [
+    "Shafali Verma was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2025 Women's Cricket World Cup final",
+      "url": "https://en.wikipedia.org/wiki/2025_Women's_Cricket_World_Cup_final"
+    }
+  ]
+}

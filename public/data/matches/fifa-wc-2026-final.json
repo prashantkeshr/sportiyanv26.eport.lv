@@ -1,0 +1,43 @@
+{
+  "id": "fifa-wc-2026-final",
+  "sportId": "football",
+  "competitionId": "fifa-world-cup",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Spain"
+    },
+    {
+      "teamId": "argentina-football-men",
+      "label": "Argentina"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-07-19",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Spain",
+    "summary": "Spain beat Argentina 1–0 after extra time to win the 2026 World Cup.",
+    "score": "1–0 (AET)"
+  },
+  "season": "2026",
+  "venueLabel": "MetLife Stadium, East Rutherford, New Jersey",
+  "goals": [
+    {
+      "minute": 106,
+      "scorer": "Ferran Torres",
+      "team": "Spain",
+      "type": "goal"
+    }
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2026 FIFA World Cup final",
+      "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_final"
+    }
+  ]
+}

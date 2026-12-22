@@ -1,201 +1,187 @@
-﻿import { src } from './common.mjs';
+// Dated ranking snapshots. No live feed. Each table was checked against the cited page.
 
-// Rankings — reference/demo data. No live feed.
-// Figures sourced from publicly available rankings as of approximate dates.
-
-const rk = (id, sportId, body, type, asOf, entries) => ({
+const rk = (id, sportId, body, type, asOf, sources, entries) => ({
   id, sportId, governingBody: body, rankingType: type,
   asOf, entries,
   dataStatus: 'reference',
-  lastVerified: null,
-  sources: src('curated'),
+  lastVerified: '2026-12-23',
+  sources,
 });
 
-const e = (rank, label, teamId, points, change) => ({
-  rank, label, teamId: teamId || null, points: points || null, change: change || 0,
+const e = (rank, label, teamId, points) => ({
+  rank, label, teamId: teamId || null, points: points ?? null, change: 0,
 });
 
 export const rankings = [
-  // ICC Men's Test Rankings (teams)
-  rk('icc-mens-test-team', 'cricket', 'ICC', 'Team – Test', '2024-11-01', [
-    e(1, 'India', 'india', 121),
-    e(2, 'Australia', 'australia', 116),
-    e(3, 'England', 'england', 108),
-    e(4, 'New Zealand', 'new-zealand', 95),
-    e(5, 'South Africa', 'south-africa', 89),
-    e(6, 'Pakistan', 'pakistan', 76),
-    e(7, 'Sri Lanka', 'sri-lanka', 71),
-    e(8, 'West Indies', 'west-indies', 62),
-    e(9, 'Bangladesh', 'bangladesh', 51),
-    e(10, 'Zimbabwe', null, 20),
+  rk('icc-mens-test-team', 'cricket', 'ICC', 'Team – Test', '2026-11-25', [{ label: "Wikipedia: ICC Men's Test Team Rankings", url: "https://en.wikipedia.org/wiki/ICC_Men's_Test_Team_Rankings" }], [
+    e(1, 'South Africa', 'south-africa', 125),
+    e(2, 'Australia', 'australia', 122),
+    e(3, 'New Zealand', 'new-zealand', 106),
+    e(4, 'India', 'india', 105),
+    e(5, 'England', 'england', 102),
+    e(6, 'West Indies', 'west-indies', 78),
+    e(7, 'Pakistan', 'pakistan', 75),
+    e(8, 'Bangladesh', 'bangladesh', 72),
+    e(9, 'Sri Lanka', 'sri-lanka', 70),
+    e(10, 'Zimbabwe', null, 21),
   ]),
 
-  // ICC Men's ODI Rankings (teams)
-  rk('icc-mens-odi-team', 'cricket', 'ICC', 'Team – ODI', '2024-11-01', [
-    e(1, 'India', 'india', 125),
-    e(2, 'Australia', 'australia', 119),
-    e(3, 'England', 'england', 103),
-    e(4, 'South Africa', 'south-africa', 97),
-    e(5, 'New Zealand', 'new-zealand', 91),
-    e(6, 'Pakistan', 'pakistan', 82),
-    e(7, 'Afghanistan', null, 68),
-    e(8, 'West Indies', 'west-indies', 55),
-    e(9, 'Sri Lanka', 'sri-lanka', 53),
-    e(10, 'Bangladesh', 'bangladesh', 48),
+  rk('icc-mens-odi-team', 'cricket', 'ICC', 'Team – ODI', '2026-12-20', [{ label: "Wikipedia: ICC Men's ODI Team Rankings", url: "https://en.wikipedia.org/wiki/ICC_Men's_ODI_Team_Rankings" }], [
+    e(1, 'India', 'india', 116),
+    e(2, 'New Zealand', 'new-zealand', 107),
+    e(3, 'South Africa', 'south-africa', 106),
+    e(4, 'Pakistan', 'pakistan', 104),
+    e(5, 'Australia', 'australia', 100),
+    e(6, 'England', 'england', 95),
+    e(7, 'Sri Lanka', 'sri-lanka', 94),
+    e(8, 'Afghanistan', null, 94),
+    e(9, 'West Indies', 'west-indies', 79),
+    e(10, 'Bangladesh', 'bangladesh', 79),
   ]),
 
-  // ICC Men's T20I Rankings (teams)
-  rk('icc-mens-t20i-team', 'cricket', 'ICC', 'Team – T20I', '2024-11-01', [
-    e(1, 'India', 'india', 270),
-    e(2, 'South Africa', 'south-africa', 264),
-    e(3, 'England', 'england', 253),
-    e(4, 'Australia', 'australia', 248),
-    e(5, 'Afghanistan', null, 232),
-    e(6, 'West Indies', 'west-indies', 221),
-    e(7, 'New Zealand', 'new-zealand', 219),
-    e(8, 'Pakistan', 'pakistan', 215),
-    e(9, 'Sri Lanka', 'sri-lanka', 189),
-    e(10, 'Bangladesh', 'bangladesh', 162),
+  rk('icc-mens-t20i-team', 'cricket', 'ICC', 'Team – T20I', '2026-12-22', [{ label: "Wikipedia: ICC Men's T20I Team Rankings", url: "https://en.wikipedia.org/wiki/ICC_Men's_T20I_Team_Rankings" }], [
+    e(1, 'England', 'england', 269),
+    e(2, 'India', 'india', 267),
+    e(3, 'Australia', 'australia', 260),
+    e(4, 'New Zealand', 'new-zealand', 248),
+    e(5, 'South Africa', 'south-africa', 244),
+    e(6, 'Pakistan', 'pakistan', 240),
+    e(7, 'West Indies', 'west-indies', 236),
+    e(8, 'Bangladesh', 'bangladesh', 222),
+    e(9, 'Sri Lanka', 'sri-lanka', 221),
+    e(10, 'Afghanistan', null, 220),
   ]),
 
-  // FIFA Men's World Rankings
-  rk('fifa-mens-world', 'football', 'FIFA', "Men's World Ranking", '2024-11-01', [
-    e(1, 'Argentina', 'argentina', 1890.68),
-    e(2, 'France', 'france', 1856.67),
-    e(3, 'England', 'england', 1818.09),
-    e(4, 'Spain', 'spain', 1816.76),
-    e(5, 'Brazil', 'brazil', 1812.56),
-    e(6, 'Portugal', 'portugal', 1796.08),
-    e(7, 'Netherlands', 'netherlands', 1795.86),
-    e(8, 'Belgium', null, 1783.49),
-    e(9, 'Italy', 'italy', 1769.71),
-    e(10, 'Germany', 'germany', 1753.90),
-    e(67, 'India', 'india', 1215.98),
+  rk('fifa-mens-world', 'football', 'FIFA', "Men's World Ranking", '2026-11-25', [{ label: "Wikipedia: FIFA ranking data (from FIFA)", url: "https://en.wikipedia.org/wiki/Module:SportsRankings/data/FIFA_World_Rankings" }], [
+    e(1, 'Spain', 'spain', 2004.48),
+    e(2, 'Argentina', 'argentina', 1966.13),
+    e(3, 'France', 'france', 1950.82),
+    e(4, 'England', 'england', 1938.9),
+    e(5, 'Portugal', 'portugal', 1801.28),
+    e(6, 'Brazil', 'brazil', 1800.91),
+    e(7, 'Morocco', null, 1791.35),
+    e(8, 'Belgium', null, 1790.37),
+    e(9, 'Netherlands', 'netherlands', 1774.06),
+    e(10, 'Colombia', null, 1735.9),
+    e(141, 'India', 'india', 1079.99),
   ]),
 
-  // FIFA Women's World Rankings
-  rk('fifa-womens-world', 'football', 'FIFA', "Women's World Ranking", '2024-11-01', [
-    e(1, 'Spain', 'spain', 2104.67),
-    e(2, 'USA', 'united-states', 2074.99),
-    e(3, 'England', 'england', 2057.43),
-    e(4, 'Germany', 'germany', 2043.21),
-    e(5, 'France', 'france', 2039.55),
-    e(6, 'Australia', 'australia', 2024.11),
-    e(7, 'Canada', 'canada', 2016.80),
-    e(8, 'Netherlands', 'netherlands', 2008.45),
-    e(9, 'Sweden', null, 2003.90),
-    e(10, 'Japan', 'japan', 1996.32),
+  rk('fifa-womens-world', 'football', 'FIFA', "Women's World Ranking", '2026-12-07', [{ label: "Wikipedia: FIFA ranking data (from FIFA)", url: "https://en.wikipedia.org/wiki/Module:SportsRankings/data/FIFA_Women%27s_World_Rankings" }], [
+    e(1, 'Spain', 'spain', 2120.53),
+    e(2, 'England', 'england', 2029.92),
+    e(3, 'Germany', 'germany', 2025.08),
+    e(4, 'USA', 'united-states', 2005.84),
+    e(5, 'Japan', 'japan', 1994.49),
+    e(6, 'France', 'france', 1982.7),
+    e(7, 'Brazil', 'brazil', 1971.41),
+    e(8, 'Canada', 'canada', 1933.96),
+    e(9, 'Netherlands', 'netherlands', 1927.08),
+    e(10, 'Sweden', null, 1920.73),
+    e(69, 'India', 'india', 1363.6),
   ]),
 
-  // ATP Men's Singles Rankings
-  rk('atp-mens-singles', 'tennis', 'ATP', "Men's Singles", '2024-11-04', [
-    e(1, 'Jannik Sinner', null, 11780),
-    e(2, 'Carlos Alcaraz', null, 9255),
-    e(3, 'Novak Djokovic', null, 7110),
-    e(4, 'Alexander Zverev', null, 6940),
-    e(5, 'Daniil Medvedev', null, 5765),
-    e(6, 'Andrey Rublev', null, 4305),
-    e(7, 'Grigor Dimitrov', null, 4300),
-    e(8, 'Casper Ruud', null, 4050),
-    e(9, 'Alex de Minaur', null, 3625),
-    e(10, 'Taylor Fritz', null, 3600),
+  rk('atp-mens-singles', 'tennis', 'ATP', "Men's Singles", '2026-12-07', [{ label: "Wikipedia: Current tennis rankings", url: "https://en.wikipedia.org/wiki/Current_tennis_rankings" }], [
+    e(1, 'Alexander Zverev', null, 10350),
+    e(2, 'Jannik Sinner', null, 7950),
+    e(3, 'Carlos Alcaraz', null, 7600),
+    e(4, 'Ben Shelton', null, 5570),
+    e(5, 'Daniil Medvedev', null, 4220),
+    e(6, 'Arthur Fils', null, 3825),
+    e(7, 'Flavio Cobolli', null, 3680),
+    e(8, 'Frances Tiafoe', null, 3590),
+    e(9, 'Taylor Fritz', null, 3300),
+    e(10, 'Rafael Jódar', null, 3234),
   ]),
 
-  // WTA Women's Singles Rankings
-  rk('wta-womens-singles', 'tennis', 'WTA', "Women's Singles", '2024-11-04', [
-    e(1, 'Aryna Sabalenka', null, 11185),
-    e(2, 'Iga Swiatek', null, 10750),
-    e(3, 'Coco Gauff', null, 7355),
-    e(4, 'Elena Rybakina', null, 6730),
-    e(5, 'Jasmine Paolini', null, 5950),
-    e(6, 'Mirra Andreeva', null, 4720),
-    e(7, 'Daria Kasatkina', null, 4680),
-    e(8, 'Barbora Krejcikova', null, 4310),
-    e(9, 'Emma Navarro', null, 4225),
-    e(10, 'Liudmila Samsonova', null, 3990),
+  rk('wta-womens-singles', 'tennis', 'WTA', "Women's Singles", '2026-12-07', [{ label: "Wikipedia: Current tennis rankings", url: "https://en.wikipedia.org/wiki/Current_tennis_rankings" }], [
+    e(1, 'Elena Rybakina', null, 8099),
+    e(2, 'Mirra Andreeva', null, 7806),
+    e(3, 'Aryna Sabalenka', null, 6685),
+    e(4, 'Coco Gauff', null, 6163),
+    e(5, 'Jessica Pegula', null, 6160),
+    e(6, 'Elina Svitolina', null, 5921),
+    e(7, 'Linda Nosková', null, 4743),
+    e(8, 'Karolína Muchová', null, 4665),
+    e(9, 'Iga Świątek', null, 4188),
+    e(10, 'Marta Kostyuk', null, 3910),
   ]),
 
-  // BWF Men's Singles Rankings
-  rk('bwf-mens-singles', 'badminton', 'BWF', "Men's Singles", '2024-11-01', [
-    e(1, 'Viktor Axelsen', null, 112485),
-    e(2, 'Shi Yuqi', null, 95720),
-    e(3, 'Anders Antonsen', null, 93860),
-    e(4, 'Lee Zii Jia', null, 87420),
-    e(5, 'Jonatan Christie', null, 83750),
-    e(6, 'Lakshya Sen', null, 76430),
-    e(7, 'H. S. Prannoy', null, 73110),
-    e(8, 'Kidambi Srikanth', null, 61240),
-    e(9, 'Wang Tzu-wei', null, 58970),
-    e(10, 'Zhao Jun Peng', null, 55620),
+  rk('bwf-mens-singles', 'badminton', 'BWF', "Men's Singles", '2026-12-22', [{ label: "Wikipedia: BWF World Ranking", url: "https://en.wikipedia.org/wiki/BWF_World_Ranking" }], [
+    e(1, 'Anders Antonsen', null, 93405),
+    e(2, 'Kunlavut Vitidsarn', null, 90845),
+    e(3, 'Victor Lai', null, 87145),
+    e(4, 'Alex Lanier', null, 85045),
+    e(5, 'Christo Popov', null, 84832),
+    e(6, 'Chou Tien-chen', null, 83330),
+    e(7, 'Alwi Farhan', null, 80019),
+    e(8, 'Jonatan Christie', null, 75871),
+    e(9, 'Lakshya Sen', null, 75083),
+    e(10, 'Kodai Naraoka', null, 70990),
   ]),
 
-  // BWF Women's Singles Rankings
-  rk('bwf-womens-singles', 'badminton', 'BWF', "Women's Singles", '2024-11-01', [
-    e(1, 'An Se-young', null, 115230),
-    e(2, 'He Bing Jiao', null, 98740),
-    e(3, 'Akane Yamaguchi', null, 93520),
-    e(4, 'Chen Yu Fei', null, 88140),
-    e(5, 'PV Sindhu', null, 72350),
-    e(6, 'Han Yue', null, 69870),
-    e(7, 'Pornpawee Chochuwong', null, 64520),
-    e(8, 'Gregoria Mariska', null, 59890),
-    e(9, 'Wang Zhi Yi', null, 57230),
-    e(10, 'Busanan Ongbamrungphan', null, 53410),
+  rk('bwf-womens-singles', 'badminton', 'BWF', "Women's Singles", '2026-12-22', [{ label: "Wikipedia: BWF World Ranking", url: "https://en.wikipedia.org/wiki/BWF_World_Ranking" }], [
+    e(1, 'An Se-young', null, 119287),
+    e(2, 'Wang Zhiyi', null, 104889),
+    e(3, 'Akane Yamaguchi', null, 103726),
+    e(4, 'Chen Yufei', null, 87351),
+    e(5, 'P. V. Sindhu', null, 77921),
+    e(6, 'Tomoka Miyazaki', null, 74396),
+    e(7, 'Pornpawee Chochuwong', null, 73037),
+    e(8, 'Ratchanok Intanon', null, 72566),
+    e(9, 'Nozomi Okuhara', null, 68560),
+    e(10, 'Putri Kusuma Wardani', null, 67003),
   ]),
 
-  // FIDE Chess World Rankings
-  rk('fide-chess-classical', 'chess', 'FIDE', 'Classical Chess', '2024-11-01', [
-    e(1, 'Magnus Carlsen', null, 2831),
-    e(2, 'D. Gukesh', null, 2794),
-    e(3, 'Hikaru Nakamura', null, 2794),
-    e(4, 'Fabiano Caruana', null, 2793),
-    e(5, 'Arjun Erigaisi', null, 2778),
-    e(6, 'Ian Nepomniachtchi', null, 2766),
-    e(7, 'Alireza Firouzja', null, 2760),
-    e(8, 'Wei Yi', null, 2756),
-    e(9, 'Praggnanandhaa R', null, 2747),
-    e(10, 'Nodirbek Abdusattorov', null, 2742),
+  rk('fide-chess-classical', 'chess', 'FIDE', 'Classical Chess', '2026-12-01', [{ label: "Wikipedia: FIDE rankings", url: "https://en.wikipedia.org/wiki/FIDE_rankings" }], [
+    e(1, 'Magnus Carlsen', null, 2804),
+    e(2, 'Fabiano Caruana', null, 2792),
+    e(3, 'Hikaru Nakamura', null, 2792),
+    e(4, 'Javokhir Sindarov', null, 2782),
+    e(5, 'Wei Yi', null, 2758),
+    e(6, 'Wesley So', null, 2757),
+    e(7, 'Alireza Firouzja', null, 2756),
+    e(8, 'Anish Giri', null, 2756),
+    e(9, 'Nodirbek Abdusattorov', null, 2751),
+    e(10, 'R Praggnanandhaa', null, 2751),
   ]),
 
-  // F1 Drivers' Championship 2024 (final)
-  rk('f1-2024-drivers', 'formula-1', 'FIA', 'Drivers Championship 2024', '2024-12-08', [
+  rk('f1-2024-drivers', 'formula-1', 'FIA', 'Drivers Championship 2024', '2024-12-08', [{ label: "Wikipedia: 2024 Formula One World Championship", url: "https://en.wikipedia.org/wiki/2024_Formula_One_World_Championship" }], [
     e(1, 'Max Verstappen', null, 437),
     e(2, 'Lando Norris', null, 374),
     e(3, 'Charles Leclerc', null, 356),
     e(4, 'Oscar Piastri', null, 292),
-    e(5, 'Carlos Sainz', null, 290),
+    e(5, 'Carlos Sainz Jr.', null, 290),
     e(6, 'George Russell', null, 245),
-    e(7, 'Lewis Hamilton', null, 221),
-    e(8, 'Fernando Alonso', null, 162),
-    e(9, 'Nico Hülkenberg', null, 31),
-    e(10, 'Lance Stroll', null, 24),
+    e(7, 'Lewis Hamilton', null, 223),
+    e(8, 'Sergio Pérez', null, 152),
+    e(9, 'Fernando Alonso', null, 70),
+    e(10, 'Pierre Gasly', null, 42),
   ]),
 
-  // F1 Constructors' Championship 2024 (final)
-  rk('f1-2024-constructors', 'formula-1', 'FIA', 'Constructors Championship 2024', '2024-12-08', [
+  rk('f1-2024-constructors', 'formula-1', 'FIA', 'Constructors Championship 2024', '2024-12-08', [{ label: "Wikipedia: 2024 Formula One World Championship", url: "https://en.wikipedia.org/wiki/2024_Formula_One_World_Championship" }], [
     e(1, 'McLaren', 'mclaren', 666),
     e(2, 'Ferrari', 'ferrari', 652),
     e(3, 'Red Bull Racing', 'red-bull-racing', 589),
-    e(4, 'Mercedes', 'mercedes-amg-petronas', 468),
-    e(5, 'Aston Martin', null, 86),
+    e(4, 'Mercedes', 'mercedes-f1', 468),
+    e(5, 'Aston Martin', null, 94),
     e(6, 'Alpine', null, 65),
     e(7, 'Haas', null, 58),
     e(8, 'RB', null, 46),
-    e(9, 'Williams', null, 17),
+    e(9, 'Williams', 'williams-f1', 17),
     e(10, 'Kick Sauber', null, 4),
   ]),
 
-  // World Athletics Men's 100m All-Time Top 10
-  rk('wa-mens-100m-alltime', 'athletics', 'World Athletics', "Men's 100m All-Time", '2024-11-01', [
-    e(1, 'Usain Bolt (JAM) – 9.58s, Berlin 2009', null, 9.58),
-    e(2, 'Tyson Gay (USA) – 9.69s, Shanghai 2009', null, 9.69),
-    e(3, 'Yohan Blake (JAM) – 9.69s, Lausanne 2012', null, 9.69),
-    e(4, 'Asafa Powell (JAM) – 9.72s, Lausanne 2008', null, 9.72),
-    e(5, 'Nesta Carter (JAM) – 9.78s, Rieti 2010', null, 9.78),
-    e(6, 'Mo Greene (USA) – 9.79s, Athens 1999', null, 9.79),
-    e(7, 'Steve Mullings (JAM) – 9.80s, Eugene 2011', null, 9.80),
-    e(8, 'Trayvon Bromell (USA) – 9.80s, Eugene 2021', null, 9.80),
-    e(9, 'Noah Lyles (USA) – 9.79s, Paris 2024', null, 9.79),
-    e(10, 'Kishane Thompson (JAM) – 9.79s, Paris 2024', null, 9.79),
+  rk('wa-mens-100m-alltime', 'athletics', 'World Athletics', "Men's 100m All-Time", '2026-07-31', [{ label: "Wikipedia: 100 metres", url: "https://en.wikipedia.org/wiki/100_metres" }], [
+    e(1, 'Usain Bolt (JAM), Berlin 2009', null, 9.58),
+    e(2, 'Tyson Gay (USA), Shanghai 2009', null, 9.69),
+    e(2, 'Yohan Blake (JAM), Lausanne 2012', null, 9.69),
+    e(4, 'Asafa Powell (JAM), Lausanne 2008', null, 9.72),
+    e(5, 'Justin Gatlin (USA), Doha 2015', null, 9.74),
+    e(6, 'Kishane Thompson (JAM), Kingston 2025', null, 9.75),
+    e(7, 'Christian Coleman (USA), Doha 2019', null, 9.76),
+    e(7, 'Trayvon Bromell (USA), Nairobi 2021', null, 9.76),
+    e(7, 'Fred Kerley (USA), Eugene 2022', null, 9.76),
+    e(10, 'Ferdinand Omanyala (KEN), Nairobi 2021', null, 9.77),
+    e(10, 'Oblique Seville (JAM), Tokyo 2025', null, 9.77),
   ]),
 ];

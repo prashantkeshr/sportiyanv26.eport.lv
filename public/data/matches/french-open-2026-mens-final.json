@@ -1,0 +1,33 @@
+{
+  "id": "french-open-2026-mens-final",
+  "sportId": "tennis",
+  "competitionId": "french-open",
+  "matchType": "Men's Final",
+  "teams": [
+    {
+      "teamId": null,
+      "label": "Alexander Zverev"
+    },
+    {
+      "teamId": null,
+      "label": "Flavio Cobolli"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-06-07",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "winnerLabel": "Alexander Zverev",
+    "summary": "Zverev beat Cobolli 6–1, 4–6, 6–4, 6–7, 6–1."
+  },
+  "season": "2026",
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2026 French Open – Men's singles",
+      "url": "https://en.wikipedia.org/wiki/2026_French_Open_%E2%80%93_Men's_singles"
+    }
+  ]
+}

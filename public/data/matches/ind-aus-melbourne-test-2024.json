@@ -1,0 +1,91 @@
+{
+  "id": "ind-aus-melbourne-test-2024",
+  "sportId": "cricket",
+  "competitionId": null,
+  "matchType": "Test Match (4th Test)",
+  "teams": [
+    {
+      "teamId": "india-cricket-men",
+      "label": "India"
+    },
+    {
+      "teamId": "australia-cricket-men",
+      "label": "Australia"
+    }
+  ],
+  "venueId": "mcg",
+  "date": "2024-12-26",
+  "status": "completed",
+  "result": {
+    "winner": "australia-cricket-men",
+    "summary": "Australia won the Boxing Day Test by 184 runs."
+  },
+  "season": "Border–Gavaskar Trophy 2024-25",
+  "venueLabel": "Melbourne Cricket Ground",
+  "innings": [
+    {
+      "team": "Australia",
+      "runs": 474,
+      "wickets": 10,
+      "overs": 122.4,
+      "topScorers": [
+        {
+          "name": "Steve Smith",
+          "runs": 140,
+          "balls": 197
+        }
+      ]
+    },
+    {
+      "team": "India",
+      "runs": 369,
+      "wickets": 10,
+      "overs": 119.3,
+      "topScorers": [
+        {
+          "name": "Nitish Kumar Reddy",
+          "runs": 114,
+          "balls": 189
+        }
+      ]
+    },
+    {
+      "team": "Australia",
+      "runs": 234,
+      "wickets": 10,
+      "overs": 83.4,
+      "topScorers": [
+        {
+          "name": "Marnus Labuschagne",
+          "runs": 70,
+          "balls": 139
+        }
+      ]
+    },
+    {
+      "team": "India",
+      "runs": 155,
+      "wickets": 10,
+      "overs": 79.1,
+      "topScorers": [
+        {
+          "name": "Yashasvi Jaiswal",
+          "runs": 84,
+          "balls": 208
+        }
+      ]
+    }
+  ],
+  "highlights": [
+    "Jasprit Bumrah took 4/99 and 5/57.",
+    "Pat Cummins was named player of the match."
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: Indian cricket team in Australia in 2024–25",
+      "url": "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_2024%E2%80%9325"
+    }
+  ]
+}

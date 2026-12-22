@@ -13,10 +13,11 @@
     "context": "Berlin World Championships, 2009",
     "date": "2009-08-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 100 metres",
+        "url": "https://en.wikipedia.org/wiki/100_metres"
       }
     ]
   },
@@ -34,10 +35,11 @@
     "context": "Indianapolis, 1988",
     "date": "1988-07-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: 100 metres",
+        "url": "https://en.wikipedia.org/wiki/100_metres"
       }
     ]
   },
@@ -47,18 +49,19 @@
     "category": "Road - Marathon",
     "title": "Men's Marathon World Record",
     "holder": {
-      "name": "Kelvin Kiptum",
+      "name": "Sabastian Sawe",
       "countryId": "kenya"
     },
-    "value": 2.0035,
-    "unit": "hours",
-    "context": "Chicago Marathon, 2023 (2:00:35)",
-    "date": "2023-10-08",
+    "value": "1:59:30",
+    "unit": "h:mm:ss",
+    "context": "London Marathon, 2026",
+    "date": "2026-04-26",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Marathon world record progression",
+        "url": "https://en.wikipedia.org/wiki/Marathon_world_record_progression"
       }
     ]
   },
@@ -71,15 +74,16 @@
       "name": "Ruth Chepngetich",
       "countryId": "kenya"
     },
-    "value": 2.0956,
-    "unit": "hours",
-    "context": "Chicago Marathon, 2024 (2:09:56)",
+    "value": "2:09:56",
+    "unit": "h:mm:ss",
+    "context": "Mixed race; Chicago Marathon, 2024",
     "date": "2024-10-13",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Marathon world record progression",
+        "url": "https://en.wikipedia.org/wiki/Marathon_world_record_progression"
       }
     ]
   },
@@ -97,10 +101,11 @@
     "context": "Jena, Germany, 1996",
     "date": "1996-05-25",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Men's javelin throw world record progression",
+        "url": "https://en.wikipedia.org/wiki/Men's_javelin_throw_world_record_progression"
       }
     ]
   },
@@ -118,10 +123,11 @@
     "context": "Paris 2024 Olympics",
     "date": "2024-08-08",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: Athletics at the 2024 Summer Olympics – Men's javelin throw",
+        "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_javelin_throw"
       }
     ]
   },
@@ -135,15 +141,16 @@
       "athleteId": "neeraj-chopra",
       "countryId": "india"
     },
-    "value": 89.94,
+    "value": 90.23,
     "unit": "metres",
-    "context": "Stockholm Diamond League, 2022",
-    "date": "2022-06-30",
+    "context": "Doha Diamond League, 2025",
+    "date": "2025-05-16",
     "dataStatus": "reference",
-    "lastVerified": null,
+    "lastVerified": "2026-12-23",
     "sources": [
       {
-        "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+        "label": "Wikipedia: List of Indian records in athletics",
+        "url": "https://en.wikipedia.org/wiki/List_of_Indian_records_in_athletics"
       }
     ]
   }

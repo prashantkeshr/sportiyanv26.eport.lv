@@ -1,0 +1,53 @@
+{
+  "id": "aus-nz-perth-test-2026",
+  "sportId": "cricket",
+  "competitionId": null,
+  "matchType": "Test Match (1st Test)",
+  "teams": [
+    {
+      "teamId": "australia-cricket-men",
+      "label": "Australia"
+    },
+    {
+      "teamId": "new-zealand-cricket-men",
+      "label": "New Zealand"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-12-09",
+  "status": "completed",
+  "result": {
+    "winner": null,
+    "summary": "The first Test was drawn."
+  },
+  "season": "2026-27",
+  "venueLabel": "Perth Stadium, Perth",
+  "innings": [
+    {
+      "team": "Australia",
+      "runs": 379,
+      "wickets": 10,
+      "overs": 112.5
+    },
+    {
+      "team": "New Zealand",
+      "runs": 480,
+      "wickets": 10,
+      "overs": 168.2
+    },
+    {
+      "team": "Australia",
+      "runs": 307,
+      "wickets": 6,
+      "overs": 135.1
+    }
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: New Zealand cricket team in Australia in 2026–27",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_Australia_in_2026%E2%80%9327"
+    }
+  ]
+}

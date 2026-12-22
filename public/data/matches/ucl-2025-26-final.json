@@ -1,0 +1,48 @@
+{
+  "id": "ucl-2025-26-final",
+  "sportId": "football",
+  "competitionId": "uefa-champions-league",
+  "matchType": "Final",
+  "teams": [
+    {
+      "teamId": "paris-saint-germain",
+      "label": "PSG"
+    },
+    {
+      "teamId": "arsenal-fc",
+      "label": "Arsenal"
+    }
+  ],
+  "venueId": null,
+  "date": "2026-05-30",
+  "status": "completed",
+  "result": {
+    "winner": "paris-saint-germain",
+    "summary": "PSG beat Arsenal 4–3 on penalties after a 1–1 draw.",
+    "score": "1–1 (AET)"
+  },
+  "season": "2025-26",
+  "venueLabel": "Puskás Aréna, Budapest",
+  "goals": [
+    {
+      "minute": 6,
+      "scorer": "Kai Havertz",
+      "team": "Arsenal",
+      "type": "goal"
+    },
+    {
+      "minute": 65,
+      "scorer": "Ousmane Dembélé",
+      "team": "PSG",
+      "type": "penalty"
+    }
+  ],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-23",
+  "sources": [
+    {
+      "label": "Wikipedia: 2026 UEFA Champions League final",
+      "url": "https://en.wikipedia.org/wiki/2026_UEFA_Champions_League_final"
+    }
+  ]
+}
