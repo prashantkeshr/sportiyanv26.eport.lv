@@ -11,7 +11,7 @@ export async function fetchData<T>(path: string): Promise<T> {
 export interface Sport {
   id: string; name: string; category: string; layout: string;
   icon: string; tagline: string; description: string; hue: number;
-  governingBody: string; olympic: boolean; dataStatus: string;
+  governingBody?: string | { name: string; url?: string }; olympic: boolean; dataStatus: string;
   aliases?: string[];
 }
 

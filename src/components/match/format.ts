@@ -34,10 +34,11 @@ export const UNVERIFIED = new Set([
   'wimbledon-2026-mens-final', 'nba-finals-2026',
 ]);
 
-export const titleCase = (id: string) =>
-  id.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+export const titleCase = (id?: string | null) =>
+  (id ?? '').replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
 
-export const sportName = (id: string) => (id === 'formula-1' ? 'Formula 1' : titleCase(id));
+export const sportName = (id?: string | null) =>
+  !id ? 'Multi-sport' : id === 'formula-1' ? 'Formula 1' : titleCase(id);
 
 export function fmtDate(iso: string, long = false) {
   return new Date(iso + 'T00:00:00').toLocaleDateString('en-GB', long

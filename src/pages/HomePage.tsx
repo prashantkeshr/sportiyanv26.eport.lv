@@ -38,6 +38,8 @@ function SectionHead({ id, title, to, link }: { id: string; title: string; to: s
   );
 }
 
+const govName = (g: Sport['governingBody']) => (typeof g === 'string' ? g : g?.name);
+
 export default function HomePage() {
   usePageMeta('', 'Scores, athletes, competitions, rankings and records: a reference sports database.');
   const { data: sports } = useFetch<Sport[]>('sports/all.json');
@@ -109,7 +111,7 @@ export default function HomePage() {
               <span className={styles.sportThumb}><SportImage sportId={sp.id} /></span>
               <span className="list-row__main">
                 <span className="list-row__title">{sp.name}</span>
-                <span className="list-row__meta">{sp.governingBody}</span>
+                <span className="list-row__meta">{govName(sp.governingBody)}</span>
               </span>
               <span className="text-faint"><SportIcon id={sp.id} size={18} /></span>
             </Link>
