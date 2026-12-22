@@ -115,15 +115,15 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
+      "label": "Wikipedia: Cricket World Cup",
+      "url": "https://en.wikipedia.org/wiki/Cricket_World_Cup"
     },
     {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: List of Cricket World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cricket_World_Cup_finals"
     }
   ],
   "id": "icc-cricket-world-cup",

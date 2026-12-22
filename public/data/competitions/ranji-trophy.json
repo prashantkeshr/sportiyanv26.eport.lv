@@ -17,11 +17,11 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BCCI",
-      "url": "https://www.bcci.tv"
+      "label": "Wikipedia: Ranji Trophy",
+      "url": "https://en.wikipedia.org/wiki/Ranji_Trophy"
     }
   ],
   "id": "ranji-trophy",

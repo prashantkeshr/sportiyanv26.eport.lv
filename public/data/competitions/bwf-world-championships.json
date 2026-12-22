@@ -17,11 +17,11 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BWF",
-      "url": "https://bwfbadminton.com"
+      "label": "Wikipedia: BWF World Championships",
+      "url": "https://en.wikipedia.org/wiki/BWF_World_Championships"
     }
   ],
   "id": "bwf-world-championships",

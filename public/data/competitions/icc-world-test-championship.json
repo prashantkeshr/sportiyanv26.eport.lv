@@ -9,7 +9,7 @@
   "organizer": "ICC",
   "format": "Test series count towards a points table; the top two sides contest a final.",
   "frequency": "Two-year cycles",
-  "firstEdition": 2021,
+  "firstEdition": 2019,
   "officialSite": "https://www.icc-cricket.com",
   "description": "A league of bilateral Test series culminating in a final.",
   "qualification": null,
@@ -36,16 +36,16 @@
       "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "Cycle-final results as listed in the dataset.",
+  "previousWinnersNote": "Results of each cycle final.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
+      "label": "Wikipedia: World Test Championship",
+      "url": "https://en.wikipedia.org/wiki/World_Test_Championship"
     }
   ],
   "id": "icc-world-test-championship",

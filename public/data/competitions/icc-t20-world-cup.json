@@ -8,8 +8,8 @@
   "countryId": null,
   "regionLabel": null,
   "organizer": "ICC",
-  "format": "Group stage followed by Super stage or knockout rounds, depending on edition.",
-  "frequency": "Every two years (varies)",
+  "format": "Group stage, a Super stage and knockout rounds.",
+  "frequency": "Every two years",
   "firstEdition": 2007,
   "officialSite": "https://www.icc-cricket.com",
   "description": "The global championship of men's Twenty20 International cricket.",
@@ -77,24 +77,27 @@
       "runnerUp": "South Africa",
       "host": "United States / West Indies",
       "winnerTeamId": "india-cricket-men"
+    },
+    {
+      "year": "2026",
+      "winner": "India",
+      "runnerUp": "New Zealand",
+      "host": "India / Sri Lanka",
+      "winnerTeamId": "india-cricket-men"
     }
   ],
-  "previousWinnersNote": "Winners listed through the 2024 edition.",
+  "previousWinnersNote": "Winners listed through the 2026 edition.",
   "seasonIds": [
     "icc-t20-world-cup-2024"
   ],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: Men's T20 World Cup",
+      "url": "https://en.wikipedia.org/wiki/Men's_T20_World_Cup"
     }
   ],
   "id": "icc-t20-world-cup",

@@ -7,7 +7,7 @@
   "birthPlace": "Baltimore, United States",
   "status": "retired",
   "role": "Swimmer",
-  "bio": "Michael Phelps is the most decorated Olympian in history, with 23 gold and 28 total medals across five Games.",
+  "bio": "Michael Phelps is the most decorated Olympian in history, with 23 gold and 28 medals in total.",
   "playingStyle": null,
   "achievements": [
     "23 Olympic gold medals",
@@ -26,18 +26,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
-    },
-    {
-      "label": "Olympics.com",
-      "url": "https://olympics.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Michael Phelps",
+      "url": "https://en.wikipedia.org/wiki/Michael_Phelps"
     }
   ],
   "name": "Michael Phelps",

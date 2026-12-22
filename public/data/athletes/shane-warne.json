@@ -49,14 +49,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Shane Warne",
+      "url": "https://en.wikipedia.org/wiki/Shane_Warne"
     }
   ],
   "name": "Shane Warne",

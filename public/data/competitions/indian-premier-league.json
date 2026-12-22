@@ -132,22 +132,36 @@
       "runnerUp": "Sunrisers Hyderabad",
       "host": null,
       "winnerTeamId": "kolkata-knight-riders"
+    },
+    {
+      "year": "2025",
+      "winner": "Royal Challengers Bengaluru",
+      "runnerUp": "Punjab Kings",
+      "host": null,
+      "winnerTeamId": "royal-challengers-bengaluru"
+    },
+    {
+      "year": "2026",
+      "winner": "Royal Challengers Bengaluru",
+      "runnerUp": "Gujarat Titans",
+      "host": null,
+      "winnerTeamId": "royal-challengers-bengaluru"
     }
   ],
-  "previousWinnersNote": "Winners listed through 2024.",
+  "previousWinnersNote": "Winners listed through 2026.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "IPL",
-      "url": "https://www.iplt20.com"
+      "label": "Wikipedia: Indian Premier League",
+      "url": "https://en.wikipedia.org/wiki/Indian_Premier_League"
     },
     {
-      "label": "BCCI",
-      "url": "https://www.bcci.tv"
+      "label": "Wikipedia: List of Indian Premier League seasons and results",
+      "url": "https://en.wikipedia.org/wiki/List_of_Indian_Premier_League_seasons_and_results"
     }
   ],
   "id": "indian-premier-league",

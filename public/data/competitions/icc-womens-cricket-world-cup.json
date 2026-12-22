@@ -5,7 +5,7 @@
   "countryId": null,
   "regionLabel": null,
   "organizer": "ICC",
-  "format": "Round-robin league followed by knockouts.",
+  "format": "One Day International tournament; the first two editions were decided on points and later editions by a final.",
   "frequency": "Every four years",
   "firstEdition": 1973,
   "officialSite": "https://www.icc-cricket.com",
@@ -95,18 +95,25 @@
       "runnerUp": "England",
       "host": "New Zealand",
       "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "India",
+      "runnerUp": "South Africa",
+      "host": "India / Sri Lanka",
+      "winnerTeamId": "india-cricket-women"
     }
   ],
-  "previousWinnersNote": "Winners listed through the 2022 edition.",
+  "previousWinnersNote": "Winners listed through the 2025 edition.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
+      "label": "Wikipedia: Women's Cricket World Cup",
+      "url": "https://en.wikipedia.org/wiki/Women's_Cricket_World_Cup"
     }
   ],
   "id": "icc-womens-cricket-world-cup",

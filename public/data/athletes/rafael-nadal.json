@@ -36,14 +36,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ATP Tour",
-      "url": "https://www.atptour.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Rafael Nadal",
+      "url": "https://en.wikipedia.org/wiki/Rafael_Nadal"
     }
   ],
   "name": "Rafael Nadal",

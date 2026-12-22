@@ -34,18 +34,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
-    },
-    {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Virat Kohli",
+      "url": "https://en.wikipedia.org/wiki/Virat_Kohli"
     }
   ],
   "name": "Virat Kohli",

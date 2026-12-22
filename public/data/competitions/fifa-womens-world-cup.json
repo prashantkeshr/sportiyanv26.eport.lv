@@ -17,7 +17,7 @@
       "winner": "United States",
       "runnerUp": "Norway",
       "host": "China",
-      "winnerTeamId": null
+      "winnerTeamId": "usa-football-women"
     },
     {
       "year": "1995",
@@ -31,7 +31,7 @@
       "winner": "United States",
       "runnerUp": "China",
       "host": "United States",
-      "winnerTeamId": null
+      "winnerTeamId": "usa-football-women"
     },
     {
       "year": "2003",
@@ -59,14 +59,14 @@
       "winner": "United States",
       "runnerUp": "Japan",
       "host": "Canada",
-      "winnerTeamId": null
+      "winnerTeamId": "usa-football-women"
     },
     {
       "year": "2019",
       "winner": "United States",
       "runnerUp": "Netherlands",
       "host": "France",
-      "winnerTeamId": null
+      "winnerTeamId": "usa-football-women"
     },
     {
       "year": "2023",
@@ -81,11 +81,15 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: FIFA Women's World Cup",
+      "url": "https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup"
+    },
+    {
+      "label": "Wikipedia: List of FIFA Women's World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_Women's_World_Cup_finals"
     }
   ],
   "id": "fifa-womens-world-cup",

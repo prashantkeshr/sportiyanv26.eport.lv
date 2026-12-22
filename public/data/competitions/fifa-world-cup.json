@@ -9,11 +9,11 @@
   "countryId": null,
   "regionLabel": null,
   "organizer": "FIFA",
-  "format": "Qualifying competitions worldwide feed a finals tournament with a group stage followed by knockout rounds. The 2026 edition expanded the finals field.",
+  "format": "Qualifying competitions worldwide feed a finals tournament with a group stage followed by knockout rounds. The 2026 edition expanded the finals to 48 teams.",
   "frequency": "Every four years",
   "firstEdition": 1930,
   "officialSite": "https://www.fifa.com",
-  "description": "The FIFA World Cup is the global championship of men's national football teams. Brazil have won it five times, Germany and Italy four times each, and Argentina three.",
+  "description": "The FIFA World Cup is the global championship of men's national football teams. Brazil have won it five times, Germany and Italy four times each, Argentina three, and France, Spain and Uruguay twice each.",
   "qualification": "Continental qualifying tournaments; the host nation(s) qualify automatically.",
   "previousWinners": [
     {
@@ -169,20 +169,31 @@
       "runnerUp": "France",
       "host": "Qatar",
       "winnerTeamId": "argentina-football-men"
+    },
+    {
+      "year": "2026",
+      "winner": "Spain",
+      "runnerUp": "Argentina",
+      "host": "Canada / Mexico / United States",
+      "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "Winners listed through the 2022 edition. Later editions are added after verification against FIFA.",
+  "previousWinnersNote": "Winners listed through the 2026 edition.",
   "seasonIds": [
     "fifa-world-cup-2022"
   ],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: FIFA World Cup",
+      "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
+    },
+    {
+      "label": "Wikipedia: List of FIFA World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
     }
   ],
   "id": "fifa-world-cup",

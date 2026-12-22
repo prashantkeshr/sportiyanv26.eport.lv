@@ -6,8 +6,8 @@
   "gender": "men",
   "countryId": "india",
   "regionLabel": null,
-  "organizer": "Football Sports Development Limited (FSDL) / AIFF",
-  "format": "League phase followed by playoffs; the ISL Cup winner is decided by playoffs and a final.",
+  "organizer": "All India Football Federation",
+  "format": "Double round-robin league. Playoffs decided the ISL Cup until 2024–25; from 2025–26 the team topping the table is champion.",
   "frequency": "Annual",
   "firstEdition": 2014,
   "officialSite": "https://www.indiansuperleague.com",
@@ -83,18 +83,32 @@
       "runnerUp": null,
       "host": null,
       "winnerTeamId": "mumbai-city-fc"
+    },
+    {
+      "year": "2024–25",
+      "winner": "Mohun Bagan Super Giant",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "mohun-bagan-sg"
+    },
+    {
+      "year": "2025–26",
+      "winner": "East Bengal",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "ISL Cup winners listed through 2023–24.",
+  "previousWinnersNote": "Champions listed through 2025–26. Up to 2024–25 this is the ISL Cup (playoff) winner; from 2025–26 the league-table winner.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Indian Super League",
-      "url": "https://www.indiansuperleague.com"
+      "label": "Wikipedia: Indian Super League",
+      "url": "https://en.wikipedia.org/wiki/Indian_Super_League"
     }
   ],
   "id": "indian-super-league",

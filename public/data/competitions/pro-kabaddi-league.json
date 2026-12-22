@@ -17,84 +17,98 @@
     {
       "year": "Season 1 (2014)",
       "winner": "Jaipur Pink Panthers",
-      "runnerUp": null,
+      "runnerUp": "U Mumba",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "Season 2 (2015)",
       "winner": "U Mumba",
-      "runnerUp": null,
+      "runnerUp": "Bengaluru Bulls",
       "host": null,
       "winnerTeamId": "u-mumba"
     },
     {
       "year": "Season 3 (2016)",
       "winner": "Patna Pirates",
-      "runnerUp": null,
+      "runnerUp": "U Mumba",
       "host": null,
       "winnerTeamId": "patna-pirates"
     },
     {
       "year": "Season 4 (2016)",
       "winner": "Patna Pirates",
-      "runnerUp": null,
+      "runnerUp": "Jaipur Pink Panthers",
       "host": null,
       "winnerTeamId": "patna-pirates"
     },
     {
       "year": "Season 5 (2017)",
       "winner": "Patna Pirates",
-      "runnerUp": null,
+      "runnerUp": "Gujarat Fortune Giants",
       "host": null,
       "winnerTeamId": "patna-pirates"
     },
     {
-      "year": "Season 6 (2018)",
+      "year": "Season 6 (2018–19)",
       "winner": "Bengaluru Bulls",
-      "runnerUp": null,
+      "runnerUp": "Gujarat Fortune Giants",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "Season 7 (2019)",
       "winner": "Bengal Warriors",
-      "runnerUp": null,
+      "runnerUp": "Dabang Delhi",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "Season 8 (2021–22)",
       "winner": "Dabang Delhi KC",
-      "runnerUp": null,
+      "runnerUp": "Patna Pirates",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "Season 9 (2022)",
       "winner": "Jaipur Pink Panthers",
-      "runnerUp": null,
+      "runnerUp": "Puneri Paltan",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "Season 10 (2023–24)",
       "winner": "Puneri Paltan",
-      "runnerUp": null,
+      "runnerUp": "Haryana Steelers",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 11 (2024)",
+      "winner": "Haryana Steelers",
+      "runnerUp": "Patna Pirates",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "Season 12 (2025)",
+      "winner": "Dabang Delhi KC",
+      "runnerUp": "Puneri Paltan",
       "host": null,
       "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "Champions listed through Season 10.",
+  "previousWinnersNote": "Champions listed through Season 12.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Pro Kabaddi League",
-      "url": "https://www.prokabaddi.com"
+      "label": "Wikipedia: Pro Kabaddi League",
+      "url": "https://en.wikipedia.org/wiki/Pro_Kabaddi_League"
     }
   ],
   "id": "pro-kabaddi-league",

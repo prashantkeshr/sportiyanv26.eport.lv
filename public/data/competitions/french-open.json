@@ -19,11 +19,11 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ITF",
-      "url": "https://www.itftennis.com"
+      "label": "Wikipedia: French Open",
+      "url": "https://en.wikipedia.org/wiki/French_Open"
     }
   ],
   "id": "french-open",

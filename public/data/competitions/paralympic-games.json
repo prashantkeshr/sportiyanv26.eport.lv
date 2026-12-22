@@ -19,11 +19,11 @@
   "historyId": "paralympic-games",
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "International Paralympic Committee",
-      "url": "https://www.paralympic.org"
+      "label": "Wikipedia: Paralympic Games",
+      "url": "https://en.wikipedia.org/wiki/Paralympic_Games"
     }
   ],
   "id": "paralympic-games",

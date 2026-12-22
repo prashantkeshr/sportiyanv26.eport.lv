@@ -17,11 +17,11 @@
   "historyId": "asian-games",
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Olympic Council of Asia",
-      "url": "https://www.ocasia.org"
+      "label": "Wikipedia: Asian Games",
+      "url": "https://en.wikipedia.org/wiki/Asian_Games"
     }
   ],
   "id": "asian-games",

@@ -9,7 +9,7 @@
   "birthPlace": null,
   "status": "retired",
   "role": "Opening batter",
-  "bio": "Sunil Gavaskar was the first batter to reach 10,000 Test runs and a pioneer of opening-batting technique against fast bowling.",
+  "bio": "Sunil Gavaskar was the first batter to reach 10,000 Test runs and was widely admired for his technique against fast bowling.",
   "playingStyle": null,
   "achievements": [
     "First batter to score 10,000 Test runs"
@@ -48,14 +48,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Sunil Gavaskar",
+      "url": "https://en.wikipedia.org/wiki/Sunil_Gavaskar"
     }
   ],
   "name": "Sunil Gavaskar",

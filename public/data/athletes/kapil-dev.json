@@ -55,14 +55,15 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: Kapil Dev",
+      "url": "https://en.wikipedia.org/wiki/Kapil_Dev"
     },
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: List of Cricket World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_Cricket_World_Cup_finals"
     }
   ],
   "name": "Kapil Dev",

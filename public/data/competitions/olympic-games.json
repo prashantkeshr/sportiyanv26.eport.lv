@@ -23,19 +23,11 @@
   "historyId": "olympic-games",
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Olympics.com",
-      "url": "https://olympics.com"
-    },
-    {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
-    },
-    {
-      "label": "International Olympic Committee",
-      "url": "https://olympics.com/ioc"
+      "label": "Wikipedia: Olympic Games",
+      "url": "https://en.wikipedia.org/wiki/Olympic_Games"
     }
   ],
   "id": "olympic-games",

@@ -17,28 +17,42 @@
     {
       "year": "2023",
       "winner": "Mumbai Indians",
-      "runnerUp": null,
+      "runnerUp": "Delhi Capitals",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2024",
-      "winner": "Royal Challengers Bangalore",
-      "runnerUp": null,
+      "winner": "Royal Challengers Bengaluru",
+      "runnerUp": "Delhi Capitals",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Mumbai Indians",
+      "runnerUp": "Delhi Capitals",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Royal Challengers Bengaluru",
+      "runnerUp": "Delhi Capitals",
       "host": null,
       "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "Winners listed through 2024.",
+  "previousWinnersNote": "Winners listed through 2026.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BCCI",
-      "url": "https://www.bcci.tv"
+      "label": "Wikipedia: Women's Premier League (cricket)",
+      "url": "https://en.wikipedia.org/wiki/Women's_Premier_League_(cricket)"
     }
   ],
   "id": "womens-premier-league",

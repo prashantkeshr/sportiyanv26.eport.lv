@@ -6,10 +6,10 @@
   "disciplines": [],
   "teamIds": [],
   "gender": "men",
-  "birthPlace": "Chennai, India",
+  "birthPlace": "Mayiladuthurai, India",
   "status": "active",
   "role": "Grandmaster",
-  "bio": "Viswanathan Anand became India's first chess grandmaster and was a five-time World Chess Champion.",
+  "bio": "Viswanathan Anand became India's first chess grandmaster and won five World Championship titles, including the 2000 FIDE title.",
   "playingStyle": null,
   "achievements": [
     "World Chess Champion in 2000, 2007, 2008, 2010 and 2012",
@@ -20,7 +20,7 @@
       "id": "chess.wc.titles",
       "label": "World Championship titles",
       "value": 5,
-      "scope": "Classical World Championship",
+      "scope": "World Championship (including FIDE 2000)",
       "asOf": "Career total"
     }
   ],
@@ -28,14 +28,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIDE",
-      "url": "https://www.fide.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Viswanathan Anand",
+      "url": "https://en.wikipedia.org/wiki/Viswanathan_Anand"
     }
   ],
   "name": "Viswanathan Anand",

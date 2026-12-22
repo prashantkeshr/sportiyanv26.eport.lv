@@ -2,14 +2,12 @@
   "id": "lebron-james",
   "aliases": [],
   "disciplines": [],
-  "teamIds": [
-    "los-angeles-lakers"
-  ],
+  "teamIds": [],
   "gender": "men",
   "birthPlace": "Akron, Ohio, United States",
   "status": "active",
   "role": "Forward",
-  "bio": "LeBron James became the NBA's all-time leading scorer in 2023 and has won four NBA championships.",
+  "bio": "LeBron James became the NBA's all-time leading scorer in 2023 and has won four NBA championships. He joined the Philadelphia 76ers in 2026.",
   "playingStyle": null,
   "achievements": [
     "Four NBA championships",
@@ -35,18 +33,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
-    },
-    {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: LeBron James",
+      "url": "https://en.wikipedia.org/wiki/LeBron_James"
     }
   ],
   "name": "LeBron James",

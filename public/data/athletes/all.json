@@ -61,7 +61,7 @@
     "countryId": "india",
     "status": "retired",
     "role": "Opening batter",
-    "bio": "Sunil Gavaskar was the first batter to reach 10,000 Test runs and a pioneer of opening-batting technique against fast bowling.",
+    "bio": "Sunil Gavaskar was the first batter to reach 10,000 Test runs and was widely admired for his technique against fast bowling.",
     "achievementCount": 1,
     "statCount": 4
   },
@@ -150,7 +150,7 @@
     "status": "retired",
     "role": "Batter / captain",
     "bio": "Mithali Raj captained India women to the final of the 2017 ICC Women's Cricket World Cup and finished her international career in 2022 as one of the leading run-scorers in women's cricket.",
-    "achievementCount": 2,
+    "achievementCount": 1,
     "statCount": 0
   },
   {
@@ -160,8 +160,8 @@
     "countryId": "india",
     "status": "active",
     "role": "Opening batter",
-    "bio": "Smriti Mandhana is a left-handed opening batter for India women and captain of Royal Challengers Bengaluru in the Women's Premier League.",
-    "achievementCount": 1,
+    "bio": "Smriti Mandhana is a left-handed opening batter who captains the India women's national team and Royal Challengers Bengaluru in the Women's Premier League.",
+    "achievementCount": 2,
     "statCount": 0
   },
   {
@@ -171,7 +171,7 @@
     "countryId": "argentina",
     "status": "active",
     "role": "Forward",
-    "bio": "Lionel Messi captained Argentina to victory at the 2022 FIFA World Cup, scoring seven goals and winning the Golden Ball. He has won the Ballon d'Or a record eight times.",
+    "bio": "Lionel Messi captained Argentina to victory at the 2022 FIFA World Cup, winning the Golden Ball, and retired from international football in 2026. He plays for Inter Miami and has won the Ballon d'Or a",
     "achievementCount": 3,
     "statCount": 4
   },
@@ -182,7 +182,7 @@
     "countryId": "portugal",
     "status": "active",
     "role": "Forward",
-    "bio": "Cristiano Ronaldo captained Portugal to victory at UEFA Euro 2016 and has played at five FIFA World Cups.",
+    "bio": "Cristiano Ronaldo captained Portugal to victory at UEFA Euro 2016 and played at six FIFA World Cups. He retired from international football in November 2026 and plays for Al-Nassr.",
     "achievementCount": 2,
     "statCount": 3
   },
@@ -215,7 +215,7 @@
     "countryId": "germany",
     "status": "retired",
     "role": "Striker",
-    "bio": "Miroslav Klose scored 16 goals at four World Cups for Germany, the most in the tournament's history, and won the 2014 FIFA World Cup.",
+    "bio": "Miroslav Klose scored 16 goals at four World Cups for Germany, a record until 2026, and won the 2014 FIFA World Cup.",
     "achievementCount": 2,
     "statCount": 2
   },
@@ -226,8 +226,8 @@
     "countryId": "france",
     "status": "active",
     "role": "Forward",
-    "bio": "Kylian Mbappé won the 2018 FIFA World Cup as a teenager and scored a hat-trick in the 2022 final, taking the Golden Boot with eight goals.",
-    "achievementCount": 3,
+    "bio": "Kylian Mbappé won the 2018 FIFA World Cup as a teenager and scored a hat-trick in the 2022 final, taking the Golden Boot with eight goals. He won it again in 2026 and is the leading goalscorer in Worl",
+    "achievementCount": 5,
     "statCount": 2
   },
   {
@@ -237,7 +237,7 @@
     "countryId": "india",
     "status": "active",
     "role": "Striker",
-    "bio": "Sunil Chhetri is India's all-time leading international goalscorer and has captained the national team for over a decade.",
+    "bio": "Sunil Chhetri is India's all-time leading international goalscorer who retired from the national team in 2025. He captains Bengaluru in the Indian Super League.",
     "achievementCount": 1,
     "statCount": 0
   },
@@ -248,8 +248,8 @@
     "countryId": "spain",
     "status": "active",
     "role": "Midfielder",
-    "bio": "Alexia Putellas won the Ballon d'Or Féminin in 2021 and 2022 and has been central to FC Barcelona Femení and Spain.",
-    "achievementCount": 1,
+    "bio": "Alexia Putellas won the Ballon d'Or Féminin in 2021, 2022 and 2026. After many seasons at Barcelona she joined London City Lionesses in 2026.",
+    "achievementCount": 2,
     "statCount": 1
   },
   {
@@ -290,9 +290,9 @@
     "name": "Serena Williams",
     "sportId": "tennis",
     "countryId": "united-states",
-    "status": "retired",
+    "status": "active",
     "role": "Singles / doubles",
-    "bio": "Serena Williams won 23 Grand Slam singles titles in the Open Era and four Olympic gold medals across singles and doubles.",
+    "bio": "Serena Williams won 23 Grand Slam singles titles in the Open Era and four Olympic gold medals across singles and doubles. She returned to competition in 2026, nearly four years after retiring.",
     "achievementCount": 2,
     "statCount": 2
   },
@@ -325,7 +325,7 @@
     "countryId": "united-states",
     "status": "retired",
     "role": "Swimmer",
-    "bio": "Michael Phelps is the most decorated Olympian in history, with 23 gold and 28 total medals across five Games.",
+    "bio": "Michael Phelps is the most decorated Olympian in history, with 23 gold and 28 medals in total.",
     "achievementCount": 2,
     "statCount": 1
   },
@@ -345,7 +345,7 @@
     "name": "Mary Kom",
     "sportId": "boxing",
     "countryId": "india",
-    "status": "retired",
+    "status": "unknown",
     "role": "Flyweight boxer",
     "bio": "Mary Kom won six World Amateur Boxing Championships and an Olympic bronze medal at London 2012.",
     "achievementCount": 2,
@@ -358,8 +358,8 @@
     "countryId": "india",
     "status": "active",
     "role": "Weightlifter",
-    "bio": "Mirabai Chanu won Olympic silver in Tokyo 2020, opening India's medal tally at those Games.",
-    "achievementCount": 1,
+    "bio": "Mirabai Chanu won Olympic silver in the women's 49 kg at Tokyo 2020 and was world champion in 2017.",
+    "achievementCount": 2,
     "statCount": 0
   },
   {
@@ -400,9 +400,9 @@
     "name": "Viktor Axelsen",
     "sportId": "badminton",
     "countryId": "denmark",
-    "status": "active",
+    "status": "retired",
     "role": "Singles",
-    "bio": "Viktor Axelsen won Olympic singles gold at Tokyo 2020 and Paris 2024.",
+    "bio": "Viktor Axelsen won Olympic singles gold at Tokyo 2020 and Paris 2024. He retired in April 2026.",
     "achievementCount": 1,
     "statCount": 1
   },
@@ -411,9 +411,9 @@
     "name": "Carolina Marín",
     "sportId": "badminton",
     "countryId": "spain",
-    "status": "active",
+    "status": "retired",
     "role": "Singles",
-    "bio": "Carolina Marín won Olympic singles gold at Rio 2016 and multiple world titles.",
+    "bio": "Carolina Marín won Olympic singles gold at Rio 2016 and three world titles. She retired in March 2026.",
     "achievementCount": 1,
     "statCount": 1
   },
@@ -446,7 +446,7 @@
     "countryId": "united-states",
     "status": "active",
     "role": "Forward",
-    "bio": "LeBron James became the NBA's all-time leading scorer in 2023 and has won four NBA championships.",
+    "bio": "LeBron James became the NBA's all-time leading scorer in 2023 and has won four NBA championships. He joined the Philadelphia 76ers in 2026.",
     "achievementCount": 2,
     "statCount": 2
   },
@@ -523,7 +523,7 @@
     "countryId": "india",
     "status": "active",
     "role": "Grandmaster",
-    "bio": "Viswanathan Anand became India's first chess grandmaster and was a five-time World Chess Champion.",
+    "bio": "Viswanathan Anand became India's first chess grandmaster and won five World Championship titles, including the 2000 FIDE title.",
     "achievementCount": 2,
     "statCount": 1
   },
@@ -534,7 +534,7 @@
     "countryId": "india",
     "status": "active",
     "role": "Grandmaster",
-    "bio": "D. Gukesh became the youngest undisputed World Chess Champion in December 2024 at age 18.",
+    "bio": "D. Gukesh became the youngest undisputed World Chess Champion in December 2024 at age 18. He lost the title to Javokhir Sindarov in December 2026.",
     "achievementCount": 1,
     "statCount": 1
   },

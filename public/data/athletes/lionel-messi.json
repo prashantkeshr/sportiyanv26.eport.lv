@@ -12,7 +12,7 @@
   "birthPlace": "Rosario, Argentina",
   "status": "active",
   "role": "Forward",
-  "bio": "Lionel Messi captained Argentina to victory at the 2022 FIFA World Cup, scoring seven goals and winning the Golden Ball. He has won the Ballon d'Or a record eight times.",
+  "bio": "Lionel Messi captained Argentina to victory at the 2022 FIFA World Cup, winning the Golden Ball, and retired from international football in 2026. He plays for Inter Miami and has won the Ballon d'Or a record eight times.",
   "playingStyle": null,
   "achievements": [
     "2022 FIFA World Cup winner and Golden Ball",
@@ -23,16 +23,16 @@
     {
       "id": "wc.appearances",
       "label": "World Cup appearances",
-      "value": 26,
+      "value": 34,
       "scope": "FIFA World Cup",
-      "asOf": "Through 2022 tournament"
+      "asOf": "Through 2026 tournament"
     },
     {
       "id": "wc.goals",
       "label": "World Cup goals",
-      "value": 13,
+      "value": 21,
       "scope": "FIFA World Cup",
-      "asOf": "Through 2022 tournament"
+      "asOf": "Through 2026 tournament"
     },
     {
       "id": "ballondor.wins",
@@ -57,23 +57,24 @@
     {
       "year": 2022,
       "text": "Captains Argentina to the World Cup title in Qatar."
+    },
+    {
+      "year": 2026,
+      "text": "Plays in a second consecutive World Cup final; retires from international football."
     }
   ],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: Lionel Messi",
+      "url": "https://en.wikipedia.org/wiki/Lionel_Messi"
     },
     {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: List of FIFA World Cup top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
     }
   ],
   "name": "Lionel Messi",

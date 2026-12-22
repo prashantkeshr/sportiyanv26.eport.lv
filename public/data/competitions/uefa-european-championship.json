@@ -70,11 +70,15 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "UEFA",
-      "url": "https://www.uefa.com"
+      "label": "Wikipedia: UEFA European Championship",
+      "url": "https://en.wikipedia.org/wiki/UEFA_European_Championship"
+    },
+    {
+      "label": "Wikipedia: List of UEFA European Championship finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_UEFA_European_Championship_finals"
     }
   ],
   "id": "uefa-european-championship",

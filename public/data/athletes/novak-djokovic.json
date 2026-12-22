@@ -19,7 +19,7 @@
       "label": "Grand Slam singles titles",
       "value": 24,
       "scope": "Grand Slam",
-      "asOf": "Through end of 2024 season"
+      "asOf": "As of December 2026"
     },
     {
       "id": "olympic.golds",
@@ -33,14 +33,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ATP Tour",
-      "url": "https://www.atptour.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Novak Djokovic",
+      "url": "https://en.wikipedia.org/wiki/Novak_Djokovic"
     }
   ],
   "name": "Novak Djokovic",

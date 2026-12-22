@@ -7,9 +7,9 @@
   "teamIds": [],
   "gender": "women",
   "birthPlace": "Huelva, Spain",
-  "status": "active",
+  "status": "retired",
   "role": "Singles",
-  "bio": "Carolina Marín won Olympic singles gold at Rio 2016 and multiple world titles.",
+  "bio": "Carolina Marín won Olympic singles gold at Rio 2016 and three world titles. She retired in March 2026.",
   "playingStyle": null,
   "achievements": [
     "Olympic gold, Rio 2016"
@@ -27,18 +27,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BWF",
-      "url": "https://bwfbadminton.com"
-    },
-    {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Carolina Marín",
+      "url": "https://en.wikipedia.org/wiki/Carolina_Mar%C3%ADn"
     }
   ],
   "name": "Carolina Marín",

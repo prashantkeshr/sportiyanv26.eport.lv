@@ -17,11 +17,11 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ITF",
-      "url": "https://www.itftennis.com"
+      "label": "Wikipedia: Australian Open",
+      "url": "https://en.wikipedia.org/wiki/Australian_Open"
     }
   ],
   "id": "australian-open",

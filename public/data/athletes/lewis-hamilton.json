@@ -2,7 +2,9 @@
   "id": "lewis-hamilton",
   "aliases": [],
   "disciplines": [],
-  "teamIds": [],
+  "teamIds": [
+    "ferrari"
+  ],
   "gender": "men",
   "birthPlace": "Stevenage, England",
   "status": "active",
@@ -11,7 +13,7 @@
   "playingStyle": null,
   "achievements": [
     "Seven World Drivers' Championships (2008, 2014, 2015, 2017, 2018, 2019, 2020)",
-    "103 Grand Prix wins through the 2024 season"
+    "106 Grand Prix wins as of December 2026"
   ],
   "statistics": [
     {
@@ -19,25 +21,18 @@
       "label": "F1 World Drivers' titles",
       "value": 7,
       "scope": "Formula 1",
-      "asOf": "Through 2024 season"
+      "asOf": "Through 2026 season"
     }
   ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
-    },
-    {
-      "label": "FIA",
-      "url": "https://www.fia.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Lewis Hamilton",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
     }
   ],
   "name": "Lewis Hamilton",

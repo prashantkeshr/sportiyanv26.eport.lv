@@ -12,41 +12,44 @@
   "birthPlace": "Paris, France",
   "status": "active",
   "role": "Forward",
-  "bio": "Kylian Mbappé won the 2018 FIFA World Cup as a teenager and scored a hat-trick in the 2022 final, taking the Golden Boot with eight goals.",
+  "bio": "Kylian Mbappé won the 2018 FIFA World Cup as a teenager and scored a hat-trick in the 2022 final, taking the Golden Boot with eight goals. He won it again in 2026 and is the leading goalscorer in World Cup history.",
   "playingStyle": null,
   "achievements": [
     "2018 FIFA World Cup winner",
     "2022 World Cup Golden Boot (8 goals)",
-    "Hat-trick in the 2022 final"
+    "Hat-trick in the 2022 final",
+    "2026 World Cup Golden Boot (10 goals)",
+    "Most World Cup goals: 22"
   ],
   "statistics": [
     {
       "id": "wc.appearances",
       "label": "World Cup appearances",
-      "value": 14,
+      "value": 22,
       "scope": "FIFA World Cup",
-      "asOf": "Through 2022 tournament"
+      "asOf": "Through 2026 tournament"
     },
     {
       "id": "wc.goals",
       "label": "World Cup goals",
-      "value": 12,
+      "value": 22,
       "scope": "FIFA World Cup",
-      "asOf": "Through 2022 tournament"
+      "asOf": "Through 2026 tournament"
     }
   ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: Kylian Mbappé",
+      "url": "https://en.wikipedia.org/wiki/Kylian_Mbapp%C3%A9"
     },
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: List of FIFA World Cup top goalscorers",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_top_goalscorers"
     }
   ],
   "name": "Kylian Mbappé",

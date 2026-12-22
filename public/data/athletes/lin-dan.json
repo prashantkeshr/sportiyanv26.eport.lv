@@ -25,18 +25,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BWF",
-      "url": "https://bwfbadminton.com"
-    },
-    {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Lin Dan",
+      "url": "https://en.wikipedia.org/wiki/Lin_Dan"
     }
   ],
   "name": "Lin Dan",

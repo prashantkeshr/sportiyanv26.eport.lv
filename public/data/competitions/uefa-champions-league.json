@@ -18,182 +18,189 @@
     {
       "year": "2000",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Valencia",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2001",
       "winner": "Bayern Munich",
-      "runnerUp": null,
+      "runnerUp": "Valencia",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2002",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Bayer Leverkusen",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2003",
       "winner": "AC Milan",
-      "runnerUp": null,
+      "runnerUp": "Juventus",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2004",
       "winner": "Porto",
-      "runnerUp": null,
+      "runnerUp": "Monaco",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2005",
       "winner": "Liverpool",
-      "runnerUp": null,
+      "runnerUp": "AC Milan",
       "host": null,
       "winnerTeamId": "liverpool-fc"
     },
     {
       "year": "2006",
       "winner": "FC Barcelona",
-      "runnerUp": null,
+      "runnerUp": "Arsenal",
       "host": null,
       "winnerTeamId": "fc-barcelona"
     },
     {
       "year": "2007",
       "winner": "AC Milan",
-      "runnerUp": null,
+      "runnerUp": "Liverpool",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2008",
       "winner": "Manchester United",
-      "runnerUp": null,
+      "runnerUp": "Chelsea",
       "host": null,
       "winnerTeamId": "manchester-united"
     },
     {
       "year": "2009",
       "winner": "FC Barcelona",
-      "runnerUp": null,
+      "runnerUp": "Manchester United",
       "host": null,
       "winnerTeamId": "fc-barcelona"
     },
     {
       "year": "2010",
       "winner": "Inter Milan",
-      "runnerUp": null,
+      "runnerUp": "Bayern Munich",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2011",
       "winner": "FC Barcelona",
-      "runnerUp": null,
+      "runnerUp": "Manchester United",
       "host": null,
       "winnerTeamId": "fc-barcelona"
     },
     {
       "year": "2012",
       "winner": "Chelsea",
-      "runnerUp": null,
+      "runnerUp": "Bayern Munich",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2013",
       "winner": "Bayern Munich",
-      "runnerUp": null,
+      "runnerUp": "Borussia Dortmund",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2014",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Atlético Madrid",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2015",
       "winner": "FC Barcelona",
-      "runnerUp": null,
+      "runnerUp": "Juventus",
       "host": null,
       "winnerTeamId": "fc-barcelona"
     },
     {
       "year": "2016",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Atlético Madrid",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2017",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Juventus",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2018",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Liverpool",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2019",
       "winner": "Liverpool",
-      "runnerUp": null,
+      "runnerUp": "Tottenham Hotspur",
       "host": null,
       "winnerTeamId": "liverpool-fc"
     },
     {
       "year": "2020",
       "winner": "Bayern Munich",
-      "runnerUp": null,
+      "runnerUp": "Paris Saint-Germain",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2021",
       "winner": "Chelsea",
-      "runnerUp": null,
+      "runnerUp": "Manchester City",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2022",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Liverpool",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2023",
       "winner": "Manchester City",
-      "runnerUp": null,
+      "runnerUp": "Inter Milan",
       "host": null,
       "winnerTeamId": null
     },
     {
       "year": "2024",
       "winner": "Real Madrid",
-      "runnerUp": null,
+      "runnerUp": "Borussia Dortmund",
       "host": null,
       "winnerTeamId": "real-madrid"
     },
     {
       "year": "2025",
       "winner": "Paris Saint-Germain",
-      "runnerUp": null,
+      "runnerUp": "Inter Milan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Paris Saint-Germain",
+      "runnerUp": "Arsenal",
       "host": null,
       "winnerTeamId": null
     }
@@ -203,11 +210,15 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "UEFA",
-      "url": "https://www.uefa.com"
+      "label": "Wikipedia: UEFA Champions League",
+      "url": "https://en.wikipedia.org/wiki/UEFA_Champions_League"
+    },
+    {
+      "label": "Wikipedia: List of European Cup and UEFA Champions League finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_European_Cup_and_UEFA_Champions_League_finals"
     }
   ],
   "id": "uefa-champions-league",

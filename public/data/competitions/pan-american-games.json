@@ -17,11 +17,11 @@
   "historyId": "pan-american-games",
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Panam Sports",
-      "url": "https://www.panamsports.org"
+      "label": "Wikipedia: Pan American Games",
+      "url": "https://en.wikipedia.org/wiki/Pan_American_Games"
     }
   ],
   "id": "pan-american-games",

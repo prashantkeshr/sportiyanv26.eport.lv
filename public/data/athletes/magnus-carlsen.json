@@ -26,14 +26,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIDE",
-      "url": "https://www.fide.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Magnus Carlsen",
+      "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen"
     }
   ],
   "name": "Magnus Carlsen",

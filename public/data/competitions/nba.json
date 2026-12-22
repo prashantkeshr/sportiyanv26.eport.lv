@@ -19,11 +19,11 @@
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
+      "label": "Wikipedia: National Basketball Association",
+      "url": "https://en.wikipedia.org/wiki/National_Basketball_Association"
     }
   ],
   "id": "nba",

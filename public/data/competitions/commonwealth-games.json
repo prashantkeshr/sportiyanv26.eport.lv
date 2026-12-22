@@ -17,11 +17,11 @@
   "historyId": "commonwealth-games",
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Commonwealth Sport",
-      "url": "https://thecgf.com"
+      "label": "Wikipedia: Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/Commonwealth_Games"
     }
   ],
   "id": "commonwealth-games",

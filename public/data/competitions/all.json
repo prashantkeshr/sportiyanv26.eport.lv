@@ -4,7 +4,7 @@
     "name": "FIFA World Cup",
     "shortName": "World Cup",
     "sportId": "football",
-    "format": "Qualifying competitions worldwide feed a finals tournament with a group stage followed by knockout rounds. The 2026 edition expanded the finals field.",
+    "format": "Qualifying competitions worldwide feed a finals tournament with a group stage followed by knockout rounds. The 2026 edition expanded the finals to 48 teams.",
     "winnersCount": 0
   },
   {
@@ -44,7 +44,7 @@
     "name": "Indian Super League",
     "shortName": "ISL",
     "sportId": "football",
-    "format": "League phase followed by playoffs; the ISL Cup winner is decided by playoffs and a final.",
+    "format": "Double round-robin league. Playoffs decided the ISL Cup until 2024–25; from 2025–26 the team topping the table is champion.",
     "winnersCount": 0
   },
   {
@@ -60,7 +60,7 @@
     "name": "ICC Men's T20 World Cup",
     "shortName": "T20 World Cup",
     "sportId": "cricket",
-    "format": "Group stage followed by Super stage or knockout rounds, depending on edition.",
+    "format": "Group stage, a Super stage and knockout rounds.",
     "winnersCount": 0
   },
   {
@@ -76,7 +76,7 @@
     "name": "ICC Women's Cricket World Cup",
     "shortName": "Women's Cricket World Cup",
     "sportId": "cricket",
-    "format": "Round-robin league followed by knockouts.",
+    "format": "One Day International tournament; the first two editions were decided on points and later editions by a final.",
     "winnersCount": 0
   },
   {
@@ -219,7 +219,7 @@
     "name": "FIH Hockey World Cup",
     "shortName": "Hockey World Cup",
     "sportId": "field-hockey",
-    "format": "Pool stage followed by crossovers and knockouts.",
+    "format": "Qualification tournaments followed by a final tournament.",
     "winnersCount": 0
   },
   {
@@ -243,7 +243,7 @@
     "name": "Chess Olympiad",
     "shortName": "Chess Olympiad",
     "sportId": "chess",
-    "format": "Team Swiss-system event with Open and Women's sections.",
+    "format": "Team event with Open and Women's sections.",
     "winnersCount": 0
   }
 ]

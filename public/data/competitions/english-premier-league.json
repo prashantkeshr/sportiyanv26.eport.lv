@@ -238,18 +238,36 @@
       "runnerUp": null,
       "host": null,
       "winnerTeamId": null
+    },
+    {
+      "year": "2024–25",
+      "winner": "Liverpool",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "liverpool-fc"
+    },
+    {
+      "year": "2025–26",
+      "winner": "Arsenal",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": "arsenal-fc"
     }
   ],
-  "previousWinnersNote": "Champions listed through 2023–24.",
+  "previousWinnersNote": "Champions listed through 2025–26.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Premier League",
-      "url": "https://www.premierleague.com"
+      "label": "Wikipedia: Premier League",
+      "url": "https://en.wikipedia.org/wiki/Premier_League"
+    },
+    {
+      "label": "Wikipedia: List of English football champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_English_football_champions"
     }
   ],
   "id": "english-premier-league",

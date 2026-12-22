@@ -9,7 +9,7 @@
   "birthPlace": "Secunderabad, India",
   "status": "active",
   "role": "Striker",
-  "bio": "Sunil Chhetri is India's all-time leading international goalscorer and has captained the national team for over a decade.",
+  "bio": "Sunil Chhetri is India's all-time leading international goalscorer who retired from the national team in 2025. He captains Bengaluru in the Indian Super League.",
   "playingStyle": null,
   "achievements": [
     "India's record international goalscorer"
@@ -19,10 +19,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Sunil Chhetri",
+      "url": "https://en.wikipedia.org/wiki/Sunil_Chhetri"
     }
   ],
   "name": "Sunil Chhetri",

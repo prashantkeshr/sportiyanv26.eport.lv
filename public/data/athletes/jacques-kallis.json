@@ -13,7 +13,7 @@
   "playingStyle": null,
   "achievements": [
     "Over 13,000 Test runs",
-    "One of the few players to score over 10,000 runs and take 250 wickets in both Tests and ODIs"
+    "The only player to score over 10,000 runs and take 250 wickets in both Tests and ODIs"
   ],
   "statistics": [
     {
@@ -47,7 +47,7 @@
     {
       "id": "odi.matches",
       "label": "ODI matches",
-      "value": 328,
+      "value": 329,
       "scope": "ODIs",
       "asOf": "Career total at retirement"
     },
@@ -77,18 +77,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
-    },
-    {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Jacques Kallis",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Kallis"
     }
   ],
   "name": "Jacques Kallis",

@@ -538,24 +538,38 @@
       "runnerUp": null,
       "host": null,
       "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Lando Norris",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Kimi Antonelli",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "Drivers' champions listed through the 2024 season.",
+  "previousWinnersNote": "Drivers' champions listed through the 2026 season.",
   "seasonIds": [
     "formula-1-world-championship-2024"
   ],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
+      "label": "Wikipedia: Formula One",
+      "url": "https://en.wikipedia.org/wiki/Formula_One"
     },
     {
-      "label": "FIA",
-      "url": "https://www.fia.com"
+      "label": "Wikipedia: List of Formula One World Drivers' Champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Formula_One_World_Drivers'_Champions"
     }
   ],
   "id": "formula-1-world-championship",

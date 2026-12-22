@@ -25,14 +25,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Wilt Chamberlain",
+      "url": "https://en.wikipedia.org/wiki/Wilt_Chamberlain"
     }
   ],
   "name": "Wilt Chamberlain",

@@ -20,25 +20,18 @@
       "label": "F1 World Drivers' titles",
       "value": 4,
       "scope": "Formula 1",
-      "asOf": "Through 2024 season"
+      "asOf": "Through 2026 season"
     }
   ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
-    },
-    {
-      "label": "FIA",
-      "url": "https://www.fia.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Max Verstappen",
+      "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
     }
   ],
   "name": "Max Verstappen",

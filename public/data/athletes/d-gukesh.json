@@ -10,10 +10,10 @@
   "birthPlace": "Chennai, India",
   "status": "active",
   "role": "Grandmaster",
-  "bio": "D. Gukesh became the youngest undisputed World Chess Champion in December 2024 at age 18.",
+  "bio": "D. Gukesh became the youngest undisputed World Chess Champion in December 2024 at age 18. He lost the title to Javokhir Sindarov in December 2026.",
   "playingStyle": null,
   "achievements": [
-    "World Chess Champion (December 2024)"
+    "World Chess Champion, 2024 to 2026"
   ],
   "statistics": [
     {
@@ -28,14 +28,11 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIDE",
-      "url": "https://www.fide.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Gukesh Dommaraju",
+      "url": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju"
     }
   ],
   "name": "D. Gukesh",

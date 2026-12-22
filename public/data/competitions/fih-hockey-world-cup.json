@@ -5,7 +5,7 @@
   "countryId": null,
   "regionLabel": null,
   "organizer": "FIH",
-  "format": "Pool stage followed by crossovers and knockouts.",
+  "format": "Qualification tournaments followed by a final tournament.",
   "frequency": "Every four years",
   "firstEdition": 1971,
   "officialSite": "https://www.fih.hockey",
@@ -116,18 +116,25 @@
       "runnerUp": "Belgium",
       "host": "India",
       "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Germany",
+      "runnerUp": "Spain",
+      "host": "Belgium / Netherlands",
+      "winnerTeamId": null
     }
   ],
-  "previousWinnersNote": "Winners listed through 2023.",
+  "previousWinnersNote": "Winners listed through 2026.",
   "seasonIds": [],
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIH",
-      "url": "https://www.fih.hockey"
+      "label": "Wikipedia: Men's FIH Hockey World Cup",
+      "url": "https://en.wikipedia.org/wiki/Men's_FIH_Hockey_World_Cup"
     }
   ],
   "id": "fih-hockey-world-cup",
