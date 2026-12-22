@@ -1,0 +1,31 @@
+{
+  "id": "pardeep-narwal",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Raider",
+  "bio": "Pardeep Narwal is an Indian former kabaddi raider who led the Patna Pirates to three straight Pro Kabaddi League titles.",
+  "playingStyle": null,
+  "achievements": [
+    "Three consecutive Pro Kabaddi League titles with Patna Pirates"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Pardeep Narwal",
+      "url": "https://en.wikipedia.org/wiki/Pardeep_Narwal"
+    }
+  ],
+  "name": "Pardeep Narwal",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": "1997-02-16"
+}

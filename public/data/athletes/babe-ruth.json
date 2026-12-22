@@ -1,0 +1,31 @@
+{
+  "id": "babe-ruth",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Baltimore, United States",
+  "status": "legend",
+  "role": "Pitcher / outfielder",
+  "bio": "Babe Ruth was an American baseball player whose Major League career ran from 1914 to 1935, first as a pitcher for the Boston Red Sox and then as a slugger for the New York Yankees. He died on 16 August 1948.",
+  "playingStyle": null,
+  "achievements": [
+    "One of the first five inductees of the Baseball Hall of Fame (1936)"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Babe Ruth",
+      "url": "https://en.wikipedia.org/wiki/Babe_Ruth"
+    }
+  ],
+  "name": "Babe Ruth",
+  "sportId": "baseball",
+  "countryId": "united-states",
+  "birthDate": "1895-02-06"
+}

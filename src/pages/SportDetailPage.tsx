@@ -1,186 +1,119 @@
-import { useMemo } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { useMedia } from '../data/media';
 import FavoriteButton from '../components/FavoriteButton';
-import SportIllustration from '../components/ui/SportIllustration';
-import { sportColor } from '../components/ui/SportIcon';
-import type { Sport, Athlete, Team, Competition, Ranking, Record } from '../data/loader';
-import styles from './DetailPage.module.css';
+import Photo from '../components/ui/Photo';
+import SportIcon from '../components/ui/SportIcon';
+import type { Competition, Ranking, Record as SportRecord } from '../data/loader';
+import { fmtDate, titleCase, useMany, type AthleteSummary, type FullCompetition, type FullTeam, type MatchItem, type Source } from '../components/entity/data';
+import { Breadcrumbs, Empty, Facts, Loading, Missing, Panel, PhotoCredit, Sources, Tabs, Timeline } from '../components/entity/ui';
+import { AthleteTable, CompetitionTable, MatchTable, RankingTable, RecordTable, TeamTable, sortMatches } from '../components/entity/tables';
+import s from '../components/entity/entity.module.css';
 
-const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-function fmtDate(iso: string) {
-  const d = new Date(iso + 'T00:00:00');
-  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
-}
-
-interface MatchSummary {
-  id: string; matchType: string; date: string; status: string;
-  teams: { label: string }[];
-  result?: { score?: string; winnerLabel?: string } | null;
+interface FullSport {
+  id: string; name: string; category: string; tagline: string; description: string; format?: string;
+  rules?: string[]; glossary?: { term: string; definition: string }[]; milestones?: { year: number; text: string }[];
+  related?: string[]; governingBody?: string | { name: string; url?: string }; olympic?: boolean | string | null;
+  paralympic?: boolean; sources?: Source[];
 }
 
 export default function SportDetailPage() {
   const { id } = useParams<{ id: string }>();
-  const { data: sport, loading, error } = useFetch<Sport>(`sports/${id}.json`);
-  const { data: athletes }   = useFetch<string[]>(`sports/${id}/athletes.json`);
-  const { data: teams }      = useFetch<string[]>(`sports/${id}/teams.json`);
-  const { data: comps }      = useFetch<string[]>(`sports/${id}/competitions.json`);
-  const { data: matchIds }   = useFetch<string[]>(`sports/${id}/matches.json`);
-  const { data: rankings }   = useFetch<Ranking[]>(`rankings/${id}.json`);
-  const { data: records }    = useFetch<Record[]>(`records/${id}.json`);
-  const { data: allMatches } = useFetch<MatchSummary[]>('matches/all.json');
-
-  const sportMatches = useMemo(() => {
-    if (!allMatches || !matchIds) return [];
-    const idSet = new Set(matchIds);
-    return allMatches
-      .filter(m => idSet.has(m.id))
-      .sort((a, b) => {
-        if (a.status === 'upcoming' && b.status !== 'upcoming') return -1;
-        if (b.status === 'upcoming' && a.status !== 'upcoming') return 1;
-        return b.date.localeCompare(a.date);
-      });
-  }, [allMatches, matchIds]);
+  const { data: sport, loading, error } = useFetch<FullSport>(`sports/${id}.json`);
+  const { data: athletes } = useFetch<AthleteSummary[]>('athletes/all.json');
+  const { data: teams } = useFetch<FullTeam[]>('teams/all.json');
+  const { data: compIndex } = useFetch<Competition[]>('competitions/all.json');
+  const { data: matches } = useFetch<MatchItem[]>('matches/all.json');
+  const { data: rankings } = useFetch<Ranking[]>('rankings/all.json');
+  const { data: records } = useFetch<SportRecord[]>('records/all.json');
+  const comps = useMany<FullCompetition>((compIndex ?? []).filter(c => c.sportId === id).map(c => `competitions/${c.id}.json`));
+  const athleteMedia = useMedia('athletes');
+  const sportMedia = useMedia('sports');
 
   usePageMeta(sport?.name ?? 'Sport', sport?.tagline);
 
-  if (loading) return <div className="container"><p className={styles.loading}>Loading…</p></div>;
-  if (error || !sport) return <div className="container"><p className={styles.error}>Sport not found.</p></div>;
+  if (loading) return <div className="container"><Loading /></div>;
+  if (error || !sport) return <Missing what="Sport" to="/sports" />;
+
+  const ownAthletes = (athletes ?? []).filter(a => a.sportId === sport.id);
+  const ownTeams = (teams ?? []).filter(t => t.sportId === sport.id);
+  const ownMatches = sortMatches((matches ?? []).filter(m => m.sportId === sport.id));
+  const ownRankings = (rankings ?? []).filter(r => r.sportId === sport.id);
+  const ownRecords = (records ?? []).filter(r => r.sportId === sport.id);
+  const gov = typeof sport.governingBody === 'string' ? { name: sport.governingBody, url: undefined } : sport.governingBody;
+  const photo = sportMedia[sport.id];
+  const compTable = comps === null ? <Loading /> : <CompetitionTable rows={comps} framed />;
+
+  const rankingPanels = ownRankings.length ? (
+    <div className={s.cols}>
+      {ownRankings.map(r => (
+        <Panel key={r.id} title={r.rankingType} note={`${r.governingBody} · as of ${fmtDate(r.asOf)}`}><RankingTable ranking={r} /></Panel>
+      ))}
+    </div>
+  ) : <Empty title="No rankings listed" description={`This dataset holds no ${sport.name} ranking.`} />;
 
   return (
-    <div>
-      {/* Illustration banner */}
-      <div className={styles.illustrationBanner}
-        style={{ '--sport-col': sportColor(sport.id) } as React.CSSProperties}>
-        <SportIllustration sportId={sport.id} className={styles.illustrationSvg} />
-        <div className={styles.illustrationOverlay} aria-hidden />
-      </div>
-
-      <div className="container">
-      <div className={styles.hero}>
-        <div className={styles.heroIcon}>{sport.icon}</div>
+    <div className={`container ${s.page}`}>
+      <Breadcrumbs items={[{ label: 'Sports', to: '/sports' }, { label: sport.name }]} />
+      <header className={`${s.profile} ${s.profileCrest}`}>
+        <div className={`${s.media} ${s.crest}`}>
+          {photo ? <Photo item={photo} alt={sport.name} eager /> : <SportIcon id={sport.id} size={40} />}
+        </div>
         <div>
-          <div className={styles.heroBadges}>
-            <span className="badge badge--reference">{sport.category}</span>
-            {sport.olympic && <span className="badge badge--demo">Olympic</span>}
-            <span className="badge badge--demo">{sport.dataStatus}</span>
-            <FavoriteButton item={{ id: sport.id, type: 'sport', label: sport.name, route: `/sports/${sport.id}`, icon: sport.icon }} />
+          <p className={s.eyebrow}>{titleCase(sport.category)} sport</p>
+          <div className={s.profileTitleRow}>
+            <h1 className={s.title}>{sport.name}</h1>
+            <FavoriteButton item={{ id: sport.id, type: 'sport', label: sport.name, route: `/sports/${sport.id}` }} />
           </div>
-          <h1 className={styles.heroTitle}>{sport.name}</h1>
-          <p className={styles.heroTagline}>{sport.tagline}</p>
-          {sport.governingBody && (
-            <p className={styles.govBody}>Governing body: <strong>{sport.governingBody}</strong></p>
-          )}
+          <p className={s.sub}>{sport.tagline}</p>
         </div>
-      </div>
+        <Facts items={[
+          ['Governing body', gov && (gov.url ? <a href={gov.url} target="_blank" rel="noreferrer">{gov.name}</a> : gov.name)],
+          ['Olympic', sport.olympic ? (typeof sport.olympic === 'string' ? `${titleCase(sport.olympic)} Games` : 'Yes') : 'No'],
+          ['Paralympic', sport.paralympic && 'Yes'],
+        ]} />
+        <PhotoCredit item={photo} />
+      </header>
 
-      <div className={styles.body}>
-        {sport.description && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>About</h2>
-            <p className={styles.prose}>{sport.description}</p>
-          </section>
-        )}
-
-        {/* Rankings */}
-        {rankings && rankings.length > 0 && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Rankings</h2>
-            <div className={styles.rankGrid}>
-              {rankings.map(r => (
-                <div key={r.id} className={`card ${styles.rankCard}`}>
-                  <div className={styles.rankHead}>
-                    <span className={styles.rankType}>{r.rankingType}</span>
-                    <span className={styles.rankAsOf}>as of {r.asOf}</span>
-                  </div>
-                  <ol className={styles.rankList}>
-                    {r.entries.slice(0, 10).map(e => (
-                      <li key={e.rank} className={styles.rankEntry}>
-                        <span className={styles.rankNum}>{e.rank}</span>
-                        <span className={styles.rankLabel}>{e.label}</span>
-                        {e.points != null && <span className={styles.rankPts}>{e.points}</span>}
-                      </li>
-                    ))}
-                  </ol>
-                </div>
-              ))}
+      <Tabs key={sport.id} label={`${sport.name} sections`} tabs={[
+        { id: 'overview', label: 'Overview', content: () => (
+          <div className={s.split}>
+            <div>
+              <Panel title="About" pad>
+                <p className={s.prose}>{sport.description}</p>
+                {sport.format && <p className={s.prose}>Format: {sport.format}</p>}
+              </Panel>
+              {ownMatches.length > 0 && <Panel title="Matches"><MatchTable rows={ownMatches.slice(0, 5)} /></Panel>}
+              {!!sport.rules?.length && (
+                <Panel title="How it is played"><ul className={s.list}>{sport.rules.map(r => <li key={r}>{r}</li>)}</ul></Panel>
+              )}
+              {!!sport.milestones?.length && (
+                <Panel title="Milestones" pad><Timeline items={sport.milestones} /></Panel>
+              )}
             </div>
-          </section>
-        )}
-
-        {/* Records */}
-        {records && records.length > 0 && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Records</h2>
-            <div className={styles.recordGrid}>
-              {records.map(rec => (
-                <div key={rec.id} className={`card ${styles.recordCard}`}>
-                  <span className={styles.recordCat}>{rec.category}</span>
-                  <h3 className={styles.recordTitle}>{rec.title}</h3>
-                  <div className={styles.recordValue}>
-                    <span className={styles.recordNum}>{rec.value}</span>
-                    <span className={styles.recordUnit}>{rec.unit}</span>
-                  </div>
-                  <p className={styles.recordHolder}>{rec.holder.name}</p>
-                  <p className={styles.recordCtx}>{rec.context}</p>
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Matches */}
-        {sportMatches.length > 0 && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>
-              Matches ({sportMatches.length})
-            </h2>
-            <div className={styles.matchMiniList}>
-              {sportMatches.slice(0, 8).map(m => (
-                <Link key={m.id} to={`/matches/${m.id}`} className={styles.matchMiniRow}>
-                  <span className={styles.matchMiniDate}>{fmtDate(m.date)}</span>
-                  <span className={styles.matchMiniTeams}>
-                    {m.teams.map(t => t.label).join(' vs ')}
-                  </span>
-                  <span className={`badge badge--${m.status === 'upcoming' ? 'reference' : m.status === 'live' ? 'live' : 'completed'}`}>
-                    {m.status}
-                  </span>
-                  {m.result?.score && (
-                    <span className={styles.matchMiniScore}>{m.result.score}</span>
-                  )}
-                </Link>
-              ))}
-            </div>
-            {sportMatches.length > 8 && (
-              <Link to="/matches" className={styles.quickLink} style={{ marginTop: 'var(--space-3)', display: 'inline-block' }}>
-                See all {sportMatches.length} matches →
-              </Link>
-            )}
-          </section>
-        )}
-
-        {/* Quick links */}
-        <div className={styles.quickLinks}>
-          {athletes && athletes.length > 0 && (
-            <Link to="/athletes" className={styles.quickLink}>
-              {athletes.length} athlete{athletes.length !== 1 ? 's' : ''} →
-            </Link>
-          )}
-          {teams && teams.length > 0 && (
-            <Link to="/teams" className={styles.quickLink}>
-              {teams.length} team{teams.length !== 1 ? 's' : ''} →
-            </Link>
-          )}
-          {comps && comps.length > 0 && (
-            <Link to="/competitions" className={styles.quickLink}>
-              {comps.length} competition{comps.length !== 1 ? 's' : ''} →
-            </Link>
-          )}
-          <Link to="/matches" className={styles.quickLink}>All matches →</Link>
-        </div>
-      </div>
-      </div>
+            <aside>
+              {!!sport.glossary?.length && (
+                <Panel title="Glossary" pad>
+                  {sport.glossary.map(g => <p key={g.term} className={s.prose}><strong>{g.term}.</strong> {g.definition}</p>)}
+                </Panel>
+              )}
+              {!!sport.related?.length && (
+                <Panel title="Related sports">
+                  <ul className={s.list}>{sport.related.map(r => <li key={r}><Link className={s.link} to={`/sports/${r}`}>{titleCase(r)}</Link></li>)}</ul>
+                </Panel>
+              )}
+              <Sources sources={sport.sources} />
+            </aside>
+          </div>
+        ) },
+        { id: 'competitions', label: 'Competitions', content: () => compTable },
+        { id: 'teams', label: 'Teams', content: () => <TeamTable rows={ownTeams} framed /> },
+        { id: 'athletes', label: 'Athletes', content: () => <AthleteTable rows={ownAthletes} media={athleteMedia} framed showSport={false} /> },
+        { id: 'matches', label: 'Matches', content: () => <MatchTable rows={ownMatches} framed /> },
+        { id: 'rankings', label: 'Rankings', content: () => rankingPanels },
+        { id: 'records', label: 'Records', content: () => <RecordTable rows={ownRecords} framed /> },
+      ]} />
     </div>
   );
 }

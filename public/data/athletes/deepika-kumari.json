@@ -1,0 +1,33 @@
+{
+  "id": "deepika-kumari",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Recurve archer",
+  "bio": "Deepika Kumari is an Indian recurve archer, a four-time Olympian and the first Indian archer to reach the world No. 1 ranking, in 2012.",
+  "playingStyle": null,
+  "achievements": [
+    "Two World Championships silver medals",
+    "World No. 1 (2012)",
+    "Padma Shri (2016)"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Deepika Kumari",
+      "url": "https://en.wikipedia.org/wiki/Deepika_Kumari"
+    }
+  ],
+  "name": "Deepika Kumari",
+  "sportId": "archery",
+  "countryId": "india",
+  "birthDate": "1994-06-13"
+}

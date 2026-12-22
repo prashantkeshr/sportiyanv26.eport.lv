@@ -1,0 +1,31 @@
+{
+  "id": "tony-hawk",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Vert skateboarder",
+  "bio": "Tony Hawk is an American skateboarder and pioneer of vertical skateboarding who completed the first documented 900 in 1999 and retired from professional competition in 2003.",
+  "playingStyle": null,
+  "achievements": [
+    "First documented 900 (1999)"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Tony Hawk",
+      "url": "https://en.wikipedia.org/wiki/Tony_Hawk"
+    }
+  ],
+  "name": "Tony Hawk",
+  "sportId": "skateboarding",
+  "countryId": "united-states",
+  "birthDate": "1968-05-12"
+}

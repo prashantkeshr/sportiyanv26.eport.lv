@@ -1,272 +1,167 @@
-import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Fragment, type ReactNode } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { ArrowLeftRight } from 'lucide-react';
 import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { useMedia } from '../data/media';
+import Photo from '../components/ui/Photo';
+import { fmtDate, fmtNum, titleCase, uniq, useNames, type AthleteSummary, type FullAthlete, type FullTeam, type Stat } from '../components/entity/data';
+import { Empty, Loading, PageHeader, Panel, Segmented, StatusTag } from '../components/entity/ui';
+import s from '../components/entity/entity.module.css';
 import styles from './ComparePage.module.css';
 
 type Mode = 'athletes' | 'teams';
+interface Line { label: string; a: ReactNode; b: ReactNode }
 
-interface AthleteSum {
-  id: string; name: string; sportId: string; countryId: string;
-  role: string; status: string; bio?: string;
-  achievementCount: number; statCount: number;
-}
-interface TeamSum {
-  id: string; name: string; shortName: string; sportId: string;
-  countryId: string; kind: string; city?: string; founded?: number; bio?: string;
-}
-
-interface StatEntry { id: string; label: string; value: string | number; scope?: string; asOf?: string; unit?: string; }
-interface TimelineEntry { year: number; text?: string; event?: string; }
-interface Honour { title: string; years: number[]; count: number; }
-
-interface FullAthlete extends AthleteSum {
-  achievements?: string[];
-  statistics?: StatEntry[];
-  timeline?: TimelineEntry[];
-  awards?: string[];
-  birthDate?: string;
-  birthPlace?: string;
-}
-interface FullTeam extends TeamSum {
-  description?: string;
-  honours?: Honour[];
-}
-
-function Row({ label, a, b }: { label: string; a: React.ReactNode; b: React.ReactNode }) {
+function Sheet({ title, names, lines }: { title: string; names: [ReactNode, ReactNode]; lines: Line[] }) {
+  const rows = lines.filter(l => l.a || l.b);
+  if (!rows.length) return null;
   return (
-    <tr className={styles.row}>
-      <td className={styles.cellA}>{a}</td>
-      <td className={styles.label}>{label}</td>
-      <td className={styles.cellB}>{b}</td>
-    </tr>
+    <Panel title={title}>
+      <table className={`data-table ${s.table} ${styles.sheet}`}>
+        <caption className="sr-only">{title}</caption>
+        <thead><tr><th scope="col">{names[0]}</th><th scope="col"><span className="sr-only">Measure</span></th><th scope="col">{names[1]}</th></tr></thead>
+        <tbody>
+          {rows.map(l => (
+            <tr key={l.label}><td>{l.a || '—'}</td><th scope="row">{l.label}</th><td>{l.b || '—'}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </Panel>
   );
-}
-
-function statusBadge(status: string) {
-  const cls = status === 'active' ? 'badge--live' : status === 'legend' ? 'badge--reference' : 'badge--completed';
-  return <span className={`badge ${cls}`}>{status}</span>;
 }
 
 function AthleteCompare({ idA, idB }: { idA: string; idB: string }) {
   const { data: a, loading: la } = useFetch<FullAthlete>(`athletes/${idA}.json`);
   const { data: b, loading: lb } = useFetch<FullAthlete>(`athletes/${idB}.json`);
+  const media = useMedia('athletes');
+  const { sport, country } = useNames();
 
-  if (la || lb) return <p className={styles.hint}>Loading comparison…</p>;
-  if (!a || !b) return <p className={styles.hint}>Could not load athlete data.</p>;
+  if (la || lb) return <Loading />;
+  if (!a || !b) return <Empty title="Could not load athlete data" />;
+
+  const names: [ReactNode, ReactNode] = [a.name, b.name];
+  const statIds = Array.from(new Set([...(a.statistics ?? []), ...(b.statistics ?? [])].map(x => x.id)));
+  const stat = (x?: Stat) => x && (
+    <><strong>{fmtNum(x.value)}{x.unit ? ` ${x.unit}` : ''}</strong>{x.asOf && <span className={styles.asOf}>{x.asOf}</span>}</>
+  );
+  const list = (x?: string[]) => !!x?.length && <ul className={styles.items}>{x.map(v => <li key={v}>{v}</li>)}</ul>;
 
   return (
-    <div className={styles.compareWrap}>
-      <div className={styles.compareHeader}>
-        <div className={styles.nameA}>
-          <Link to={`/athletes/${a.id}`} className={styles.nameLink}>{a.name}</Link>
-          <span className={styles.nameSub}>{a.sportId} · {a.countryId}</span>
-        </div>
-        <div className={styles.vsLabel}>VS</div>
-        <div className={styles.nameB}>
-          <Link to={`/athletes/${b.id}`} className={styles.nameLink}>{b.name}</Link>
-          <span className={styles.nameSub}>{b.sportId} · {b.countryId}</span>
-        </div>
+    <>
+      <div className={styles.heads}>
+        {[a, b].map(p => (
+          <Fragment key={p.id}>
+            <div className={styles.head}>
+              <div className={styles.photo}><Photo item={media[p.id]} alt={p.name} /></div>
+              <Link to={`/athletes/${p.id}`} className={s.link}>{p.name}</Link>
+              <span className={s.faint}>{sport(p.sportId)} · {country(p.countryId)}</span>
+              {media[p.id] && (
+                <a className={s.faint} href={media[p.id].pageUrl} target="_blank" rel="noreferrer">
+                  Photo: {media[p.id].author}, {media[p.id].license}
+                </a>
+              )}
+            </div>
+          </Fragment>
+        ))}
       </div>
-
-      <div style={{ overflowX: 'auto' }}>
-        <table className={styles.table}>
-          <tbody>
-            <Row label="Role"      a={a.role}       b={b.role} />
-            <Row label="Country"   a={a.countryId}  b={b.countryId} />
-            <Row label="Status"    a={statusBadge(a.status)} b={statusBadge(b.status)} />
-            {(a.birthDate || b.birthDate) && (
-              <Row label="Born"  a={a.birthDate ?? '—'} b={b.birthDate ?? '—'} />
-            )}
-            {(a.birthPlace || b.birthPlace) && (
-              <Row label="From"  a={a.birthPlace ?? '—'} b={b.birthPlace ?? '—'} />
-            )}
-            <Row
-              label="Achievements"
-              a={<strong className={styles.stat}>{a.achievementCount}</strong>}
-              b={<strong className={styles.stat}>{b.achievementCount}</strong>}
-            />
-            <Row
-              label="Career stats"
-              a={<strong className={styles.stat}>{a.statCount}</strong>}
-              b={<strong className={styles.stat}>{b.statCount}</strong>}
-            />
-            <Row
-              label="Timeline events"
-              a={<strong className={styles.stat}>{a.timeline?.length ?? 0}</strong>}
-              b={<strong className={styles.stat}>{b.timeline?.length ?? 0}</strong>}
-            />
-          </tbody>
-        </table>
-      </div>
-
-      {((a.achievements?.length ?? 0) > 0 || (b.achievements?.length ?? 0) > 0) && (
-        <div className={styles.listsGrid}>
-          <div className={styles.listCol}>
-            <h3 className={styles.listHead}>{a.name}</h3>
-            {a.achievements?.map((ach, i) => <div key={i} className={styles.listItem}>{ach}</div>)}
-          </div>
-          <div className={styles.listDivider}>Achievements</div>
-          <div className={styles.listCol}>
-            <h3 className={styles.listHead}>{b.name}</h3>
-            {b.achievements?.map((ach, i) => <div key={i} className={styles.listItem}>{ach}</div>)}
-          </div>
-        </div>
-      )}
-    </div>
+      <Sheet title="Profile" names={names} lines={[
+        { label: 'Sport', a: sport(a.sportId), b: sport(b.sportId) },
+        { label: 'Nationality', a: country(a.countryId), b: country(b.countryId) },
+        { label: 'Role', a: a.role, b: b.role },
+        { label: 'Status', a: <StatusTag status={a.status} />, b: <StatusTag status={b.status} /> },
+        { label: 'Born', a: a.birthDate && fmtDate(a.birthDate), b: b.birthDate && fmtDate(b.birthDate) },
+        { label: 'Birthplace', a: a.birthPlace, b: b.birthPlace },
+      ]} />
+      <Sheet title="Statistics" names={names} lines={statIds.map(id => {
+        const x = a.statistics?.find(v => v.id === id), y = b.statistics?.find(v => v.id === id);
+        const def = (x ?? y)!;
+        return { label: def.scope ? `${def.label} (${def.scope})` : def.label, a: stat(x), b: stat(y) };
+      })} />
+      <Sheet title="Achievements" names={names} lines={[{ label: 'Honours', a: list(a.achievements), b: list(b.achievements) }]} />
+    </>
   );
 }
 
 function TeamCompare({ idA, idB }: { idA: string; idB: string }) {
   const { data: a, loading: la } = useFetch<FullTeam>(`teams/${idA}.json`);
   const { data: b, loading: lb } = useFetch<FullTeam>(`teams/${idB}.json`);
+  const { sport, country } = useNames();
 
-  if (la || lb) return <p className={styles.hint}>Loading comparison…</p>;
-  if (!a || !b) return <p className={styles.hint}>Could not load team data.</p>;
+  if (la || lb) return <Loading />;
+  if (!a || !b) return <Empty title="Could not load team data" />;
 
-  const honA = a.honours?.reduce((n, h) => n + h.count, 0) ?? 0;
-  const honB = b.honours?.reduce((n, h) => n + h.count, 0) ?? 0;
+  const names: [ReactNode, ReactNode] = [
+    <Link to={`/teams/${a.id}`} className={s.link}>{a.name}</Link>,
+    <Link to={`/teams/${b.id}`} className={s.link}>{b.name}</Link>,
+  ];
+  const titles = uniq([...(a.honours ?? []), ...(b.honours ?? [])].map(h => h.title));
+  const honour = (t: FullTeam, title: string) => {
+    const h = t.honours?.find(x => x.title === title);
+    return h && <><strong>{h.count}</strong><span className={styles.asOf}>{h.years.join(', ')}</span></>;
+  };
 
   return (
-    <div className={styles.compareWrap}>
-      <div className={styles.compareHeader}>
-        <div className={styles.nameA}>
-          <Link to={`/teams/${a.id}`} className={styles.nameLink}>{a.name}</Link>
-          <span className={styles.nameSub}>{a.sportId} · {a.countryId}</span>
-        </div>
-        <div className={styles.vsLabel}>VS</div>
-        <div className={styles.nameB}>
-          <Link to={`/teams/${b.id}`} className={styles.nameLink}>{b.name}</Link>
-          <span className={styles.nameSub}>{b.sportId} · {b.countryId}</span>
-        </div>
-      </div>
-
-      <div style={{ overflowX: 'auto' }}>
-        <table className={styles.table}>
-          <tbody>
-            <Row label="Kind"    a={a.kind}            b={b.kind} />
-            <Row label="Country" a={a.countryId}       b={b.countryId} />
-            <Row label="City"    a={a.city ?? '—'}     b={b.city ?? '—'} />
-            <Row label="Founded" a={a.founded ?? '—'}  b={b.founded ?? '—'} />
-            <Row
-              label="Total honours"
-              a={<strong className={styles.stat}>{honA}</strong>}
-              b={<strong className={styles.stat}>{honB}</strong>}
-            />
-          </tbody>
-        </table>
-      </div>
-
-      {((a.honours?.length ?? 0) > 0 || (b.honours?.length ?? 0) > 0) && (
-        <div className={styles.listsGrid}>
-          <div className={styles.listCol}>
-            <h3 className={styles.listHead}>{a.name}</h3>
-            {a.honours?.map((h, i) => (
-              <div key={i} className={styles.listItem}>{h.title} <strong>×{h.count}</strong></div>
-            ))}
-          </div>
-          <div className={styles.listDivider}>Titles</div>
-          <div className={styles.listCol}>
-            <h3 className={styles.listHead}>{b.name}</h3>
-            {b.honours?.map((h, i) => (
-              <div key={i} className={styles.listItem}>{h.title} <strong>×{h.count}</strong></div>
-            ))}
-          </div>
-        </div>
-      )}
-    </div>
+    <>
+      <Sheet title="Profile" names={names} lines={[
+        { label: 'Sport', a: sport(a.sportId), b: sport(b.sportId) },
+        { label: 'Country', a: country(a.countryId), b: country(b.countryId) },
+        { label: 'Type', a: titleCase(a.kind), b: titleCase(b.kind) },
+        { label: 'City', a: a.city, b: b.city },
+        { label: 'Founded', a: a.founded, b: b.founded },
+        { label: 'Coach', a: a.coach, b: b.coach },
+        { label: 'Captain', a: a.captain, b: b.captain },
+      ]} />
+      <Sheet title="Honours" names={names} lines={titles.map(t => ({ label: t, a: honour(a, t), b: honour(b, t) }))} />
+    </>
   );
 }
 
 export default function ComparePage() {
   usePageMeta('Compare', 'Compare two athletes or teams side by side on Sportiya.');
+  const [params, setParams] = useSearchParams();
+  const mode: Mode = params.get('type') === 'teams' ? 'teams' : 'athletes';
+  const idA = params.get('a') ?? '';
+  const idB = params.get('b') ?? '';
+  const { data: athletes } = useFetch<AthleteSummary[]>('athletes/all.json');
+  const { data: teams } = useFetch<FullTeam[]>('teams/all.json');
+  const { sport } = useNames();
 
-  const [mode, setMode] = useState<Mode>('athletes');
-  const [idA, setIdA] = useState('');
-  const [idB, setIdB] = useState('');
-
-  const { data: athletes } = useFetch<AthleteSum[]>('athletes/all.json');
-  const { data: teams }    = useFetch<TeamSum[]>('teams/all.json');
-
-  const list = mode === 'athletes' ? (athletes ?? []) : (teams ?? []);
+  const list: { id: string; name: string; sportId: string }[] = (mode === 'athletes' ? athletes : teams) ?? [];
   const ready = idA !== '' && idB !== '' && idA !== idB;
+  const noun = mode === 'athletes' ? 'athlete' : 'team';
+  const set = (a: string, b: string, type: Mode = mode) => setParams({ type, ...(a && { a }), ...(b && { b }) }, { replace: true });
 
-  const handleMode = (m: Mode) => { setMode(m); setIdA(''); setIdB(''); };
+  const picker = (label: string, value: string, other: string, onChange: (v: string) => void) => (
+    <label className={s.field}>
+      <span className={s.faint}>{label}</span>
+      <select className={`select ${s.select}`} value={value} onChange={e => onChange(e.target.value)}>
+        <option value="">Select {noun}</option>
+        {uniq(list.map(x => x.sportId)).map(sp => (
+          <optgroup key={sp} label={sport(sp)}>
+            {list.filter(x => x.sportId === sp && x.id !== other).map(x => <option key={x.id} value={x.id}>{x.name}</option>)}
+          </optgroup>
+        ))}
+      </select>
+    </label>
+  );
 
   return (
-    <div className="container">
-      <div className={styles.head}>
-        <h1 className={styles.title}>Compare</h1>
-        <p className={styles.sub}>Pick two athletes or teams to see them side by side.</p>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Compare" sub="Two athletes or two teams, side by side" crumbs={[{ label: 'Compare' }]}>
+        <Segmented label="Compare type" value={mode} onChange={v => set('', '', v as Mode)}
+          options={[{ value: 'athletes', label: 'Athletes' }, { value: 'teams', label: 'Teams' }]} />
+      </PageHeader>
+      <div className={styles.pickers}>
+        {picker(`First ${noun}`, idA, idB, v => set(v, idB))}
+        <button type="button" className="btn btn--sm" onClick={() => set(idB, idA)} disabled={!idA && !idB} aria-label="Swap sides">
+          <ArrowLeftRight size={14} aria-hidden />
+        </button>
+        {picker(`Second ${noun}`, idB, idA, v => set(idA, v))}
       </div>
-
-      <div className={styles.controls}>
-        <div className={styles.modeToggle}>
-          <button
-            className={`${styles.modeBtn} ${mode === 'athletes' ? styles.modeActive : ''}`}
-            onClick={() => handleMode('athletes')}
-          >
-            Athletes
-          </button>
-          <button
-            className={`${styles.modeBtn} ${mode === 'teams' ? styles.modeActive : ''}`}
-            onClick={() => handleMode('teams')}
-          >
-            Teams
-          </button>
-        </div>
-
-        <div className={styles.selects}>
-          <div className={styles.selectWrap}>
-            <label className={styles.selectLabel}>
-              First {mode === 'athletes' ? 'athlete' : 'team'}
-            </label>
-            <select
-              className={styles.select}
-              value={idA}
-              onChange={e => setIdA(e.target.value)}
-            >
-              <option value="">— select —</option>
-              {list
-                .filter(x => x.id !== idB)
-                .map(x => (
-                  <option key={x.id} value={x.id}>
-                    {x.name} ({x.sportId})
-                  </option>
-                ))}
-            </select>
-          </div>
-
-          <div className={styles.selectWrap}>
-            <label className={styles.selectLabel}>
-              Second {mode === 'athletes' ? 'athlete' : 'team'}
-            </label>
-            <select
-              className={styles.select}
-              value={idB}
-              onChange={e => setIdB(e.target.value)}
-            >
-              <option value="">— select —</option>
-              {list
-                .filter(x => x.id !== idA)
-                .map(x => (
-                  <option key={x.id} value={x.id}>
-                    {x.name} ({x.sportId})
-                  </option>
-                ))}
-            </select>
-          </div>
-        </div>
-      </div>
-
-      {!ready && (
-        <p className={styles.hint}>
-          Select two {mode} above to compare them.
-        </p>
-      )}
-
+      {!ready && <Empty title={`Select two ${mode} to compare`} />}
       {ready && mode === 'athletes' && <AthleteCompare key={`${idA}-${idB}`} idA={idA} idB={idB} />}
-      {ready && mode === 'teams'    && <TeamCompare    key={`${idA}-${idB}`} idA={idA} idB={idB} />}
+      {ready && mode === 'teams' && <TeamCompare key={`${idA}-${idB}`} idA={idA} idB={idB} />}
     </div>
   );
 }

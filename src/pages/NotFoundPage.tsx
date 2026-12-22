@@ -1,23 +1,21 @@
 import { Link } from 'react-router-dom';
+import { usePageMeta } from '../hooks/usePageMeta';
+import { PageHeader, Panel } from '../components/entity/ui';
+import s from '../components/entity/entity.module.css';
+
+const LINKS: [string, string][] = [
+  ['Home', '/'], ['Sports', '/sports'], ['Athletes', '/athletes'], ['Teams', '/teams'],
+  ['Competitions', '/competitions'], ['Calendar', '/calendar'], ['Search', '/search'],
+];
 
 export default function NotFoundPage() {
+  usePageMeta('Page not found');
   return (
-    <div className="container" style={{ paddingBlock: 'var(--space-20)', textAlign: 'center' }}>
-      <div style={{ fontSize: '4rem', marginBottom: 'var(--space-4)' }}>🏟️</div>
-      <h1 style={{ fontSize: 'var(--text-4xl)', marginBottom: 'var(--space-4)' }}>404</h1>
-      <p style={{ color: 'var(--color-text-muted)', marginBottom: 'var(--space-6)' }}>
-        This page is out of bounds.
-      </p>
-      <Link
-        to="/"
-        style={{
-          display: 'inline-flex', alignItems: 'center', gap: 'var(--space-2)',
-          background: 'var(--color-accent)', color: '#000', fontWeight: 700,
-          padding: 'var(--space-3) var(--space-6)', borderRadius: 'var(--radius-full)',
-        }}
-      >
-        Back to home
-      </Link>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Page not found" sub="Error 404. The address does not match any page." crumbs={[{ label: 'Not found' }]} />
+      <Panel title="Continue to">
+        <ul className={s.list}>{LINKS.map(([label, to]) => <li key={to}><Link to={to} className={s.link}>{label}</Link></li>)}</ul>
+      </Panel>
     </div>
   );
 }

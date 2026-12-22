@@ -1,0 +1,33 @@
+{
+  "id": "eliud-kipchoge",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Marathon runner",
+  "bio": "Eliud Kipchoge is a Kenyan long-distance runner, Olympic marathon champion in 2016 and 2020 and marathon world record holder from 2018 to 2023.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic marathon gold 2016 and 2020",
+    "Marathon world record holder 2018 to 2023",
+    "2003 world 5000 m champion"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Eliud Kipchoge",
+      "url": "https://en.wikipedia.org/wiki/Eliud_Kipchoge"
+    }
+  ],
+  "name": "Eliud Kipchoge",
+  "sportId": "marathon",
+  "countryId": "kenya",
+  "birthDate": "1984-11-05"
+}

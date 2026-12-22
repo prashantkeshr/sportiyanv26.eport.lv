@@ -1,0 +1,32 @@
+{
+  "id": "devendra-jhajharia",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Javelin thrower",
+  "bio": "Devendra Jhajharia is an Indian Paralympic javelin thrower who won gold at Athens 2004 and Rio 2016 and silver at Tokyo 2020.",
+  "playingStyle": null,
+  "achievements": [
+    "Paralympic gold 2004 and 2016",
+    "Paralympic silver, Tokyo 2020"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Devendra Jhajharia",
+      "url": "https://en.wikipedia.org/wiki/Devendra_Jhajharia"
+    }
+  ],
+  "name": "Devendra Jhajharia",
+  "sportId": "para-athletics",
+  "countryId": "india",
+  "birthDate": "1981-06-10"
+}

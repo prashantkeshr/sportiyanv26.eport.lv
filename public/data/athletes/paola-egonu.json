@@ -1,0 +1,31 @@
+{
+  "id": "paola-egonu",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Opposite",
+  "bio": "Paola Egonu is an Italian volleyball player who plays as an opposite for the Italian women's national team and Vero Volley Milano.",
+  "playingStyle": null,
+  "achievements": [
+    "Italy women's national team opposite"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Paola Egonu",
+      "url": "https://en.wikipedia.org/wiki/Paola_Egonu"
+    }
+  ],
+  "name": "Paola Egonu",
+  "sportId": "volleyball",
+  "countryId": "italy",
+  "birthDate": "1998-12-18"
+}

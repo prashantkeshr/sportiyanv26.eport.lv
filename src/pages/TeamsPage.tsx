@@ -1,63 +1,41 @@
-import { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
-import { Search } from 'lucide-react';
+import { useState } from 'react';
 import { useFetch } from '../hooks/useFetch';
-import type { Team } from '../data/loader';
-import styles from './ListPage.module.css';
+import { usePageMeta } from '../hooks/usePageMeta';
+import { useNames, uniq, titleCase, type FullTeam } from '../components/entity/data';
+import { FilterInput, Loading, PageHeader, Segmented, Select } from '../components/entity/ui';
+import { TeamTable } from '../components/entity/tables';
+import s from '../components/entity/entity.module.css';
 
 export default function TeamsPage() {
-  const { data, loading } = useFetch<Team[]>('teams/all.json');
-  const [q, setQ]         = useState('');
-  const [kind, setKind]   = useState('All');
+  usePageMeta('Teams', 'National, club and franchise team profiles on Sportiya.');
+  const { data, loading } = useFetch<FullTeam[]>('teams/all.json');
+  const { sport, country } = useNames();
+  const [q, setQ] = useState('');
+  const [kind, setKind] = useState('');
+  const [sp, setSp] = useState('');
+  const [co, setCo] = useState('');
 
-  const kinds = useMemo(() => {
-    if (!data) return [];
-    return ['All', ...Array.from(new Set(data.map(t => t.kind))).sort()];
-  }, [data]);
-
-  const filtered = useMemo(() => {
-    if (!data) return [];
-    return data.filter(t => {
-      const mq = !q || t.name.toLowerCase().includes(q.toLowerCase()) || t.shortName?.toLowerCase().includes(q.toLowerCase());
-      const mk = kind === 'All' || t.kind === kind;
-      return mq && mk;
-    });
-  }, [data, q, kind]);
+  const all = data ?? [];
+  const needle = q.trim().toLowerCase();
+  const rows = all.filter(t =>
+    `${t.name} ${t.shortName}`.toLowerCase().includes(needle) &&
+    (!kind || t.kind === kind) && (!sp || t.sportId === sp) && (!co || t.countryId === co));
 
   return (
-    <div className="container">
-      <div className={styles.pageHead}>
-        <h1 className={styles.pageTitle}>Teams</h1>
-        <p className={styles.pageSub}>{data?.length ?? '…'} teams — national, club & franchise</p>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Teams" sub="National, club and franchise sides" crumbs={[{ label: 'Teams' }]}>
+        <Segmented label="Team type" value={kind} onChange={setKind}
+          options={[{ value: '', label: 'All' }, ...uniq(all.map(t => t.kind)).map(v => ({ value: v, label: titleCase(v) }))]} />
+      </PageHeader>
+      <div className={s.toolbar}>
+        <FilterInput label="Filter by name" value={q} onChange={setQ} />
+        <Select label="Sport" value={sp} onChange={setSp}
+          options={[{ value: '', label: 'All sports' }, ...uniq(all.map(t => t.sportId)).map(v => ({ value: v, label: sport(v) }))]} />
+        <Select label="Country" value={co} onChange={setCo}
+          options={[{ value: '', label: 'All countries' }, ...uniq(all.map(t => t.countryId)).map(v => ({ value: v, label: country(v) }))]} />
+        <span className={s.count} aria-live="polite">{rows.length} of {all.length}</span>
       </div>
-      <div className={styles.filters}>
-        <div className={styles.searchWrap}>
-          <Search size={15} className={styles.searchIcon} />
-          <input type="search" value={q} onChange={e => setQ(e.target.value)}
-            placeholder="Filter teams…" className={styles.filterInput} />
-        </div>
-        <div className={styles.chips}>
-          {kinds.map(k => (
-            <button key={k} onClick={() => setKind(k)}
-              className={`${styles.chip} ${kind === k ? styles.chipActive : ''}`}>
-              {k === 'All' ? 'All kinds' : k}
-            </button>
-          ))}
-        </div>
-      </div>
-      {loading && <p className={styles.loading}>Loading…</p>}
-      <div className={styles.tableGrid}>
-        {filtered.map(t => (
-          <Link key={t.id} to={`/teams/${t.id}`} className={`card ${styles.tableCard}`}>
-            <div className={styles.tableCardMain}>
-              <div className={styles.tableCardTitle}>{t.name}</div>
-              <div className={styles.tableCardSub}>{t.sportId} · {t.countryId}{t.city ? ` · ${t.city}` : ''}</div>
-            </div>
-            <span className="badge badge--demo">{t.kind}</span>
-          </Link>
-        ))}
-        {!loading && filtered.length === 0 && <p className={styles.empty}>No teams match.</p>}
-      </div>
+      {loading ? <Loading /> : <TeamTable rows={rows} framed empty="No teams match these filters" />}
     </div>
   );
 }

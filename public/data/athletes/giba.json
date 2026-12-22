@@ -1,0 +1,33 @@
+{
+  "id": "giba",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Outside hitter",
+  "bio": "Giba (Gilberto Amauri de Godoy Filho) is a Brazilian former volleyball player who won Olympic gold in 2004 and three world championships with the national team.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, 2004",
+    "World champion 2002, 2006, 2010",
+    "Eight World League titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Giba (volleyball)",
+      "url": "https://en.wikipedia.org/wiki/Giba_(volleyball)"
+    }
+  ],
+  "name": "Giba",
+  "sportId": "volleyball",
+  "countryId": "brazil",
+  "birthDate": "1976-12-23"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sebastien-loeb",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Driver",
+  "bio": "Sébastien Loeb is a French rally, racing and rallycross driver who won nine consecutive World Rally Championship titles.",
+  "playingStyle": null,
+  "achievements": [
+    "Nine consecutive World Rally Championship titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Sébastien Loeb",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Loeb"
+    }
+  ],
+  "name": "Sébastien Loeb",
+  "sportId": "rally",
+  "countryId": "france",
+  "birthDate": "1974-02-26"
+}

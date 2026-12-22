@@ -2,9 +2,15 @@
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
+  padding-bottom: var(--bottom-nav-height);
 }
 
 .main {
   flex: 1;
+  min-width: 0;
   padding-top: var(--nav-height);
 }
+
+.skip { position: fixed; top: var(--space-2); left: var(--space-2); z-index: 200; transform: translateY(-200%); }
+.skip:focus-visible { transform: none; }
+.main:focus { outline: none; }

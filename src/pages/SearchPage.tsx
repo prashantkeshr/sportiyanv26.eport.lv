@@ -1,90 +1,155 @@
-import { useState, useMemo, useEffect } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
-import { Search } from 'lucide-react';
+import { useEffect, useMemo, useState, type KeyboardEvent } from 'react';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { X } from 'lucide-react';
 import { useFetch } from '../hooks/useFetch';
+import { usePageMeta } from '../hooks/usePageMeta';
 import type { SearchEntry } from '../data/loader';
-import listStyles from './ListPage.module.css';
+import { titleCase } from '../components/entity/data';
+import { search } from '../components/entity/search';
+import { Loading, PageHeader, Panel, Segmented } from '../components/entity/ui';
+import EmptyState from '../components/ui/EmptyState';
+import s from '../components/entity/entity.module.css';
 import styles from './SearchPage.module.css';
 
-const TYPES = ['All', 'sport', 'athlete', 'team', 'competition', 'country', 'venue'];
+const GROUPS: [string, string][] = [
+  ['athlete', 'Athletes'], ['team', 'Teams'], ['competition', 'Competitions'],
+  ['sport', 'Sports'], ['country', 'Countries'], ['venue', 'Venues'],
+];
+const RECENT_KEY = 'sportiya:recent-searches';
+
+function loadRecent(): string[] {
+  try {
+    const v: unknown = JSON.parse(localStorage.getItem(RECENT_KEY) ?? '[]');
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : [];
+  } catch {
+    return [];
+  }
+}
+
+/** Venues have no page of their own; send them to their country. */
+const routeOf = (e: SearchEntry) => (e.type === 'venue' ? `/countries/${e.tags[1]}` : e.route);
+const metaOf = (e: SearchEntry) =>
+  e.type === 'venue' ? e.tags.filter(Boolean).map(titleCase).join(', ') : titleCase(e.type);
 
 export default function SearchPage() {
-  const [searchParams, setSearchParams] = useSearchParams();
-  const [q, setQ]       = useState(searchParams.get('q') ?? '');
-  const [type, setType] = useState('All');
+  usePageMeta('Search', 'Search athletes, teams, competitions, sports and countries.');
+  const [params, setParams] = useSearchParams();
+  const navigate = useNavigate();
+  const urlQ = params.get('q') ?? '';
+  const [q, setQ] = useState(urlQ);
+  const [type, setType] = useState('');
+  const [open, setOpen] = useState(false);
+  const [cursor, setCursor] = useState(-1);
+  const [recent, setRecent] = useState(loadRecent);
   const { data, loading } = useFetch<SearchEntry[]>('search/index.json');
 
-  useEffect(() => {
-    const param = searchParams.get('q');
-    if (param) setQ(param);
-  }, [searchParams]);
+  useEffect(() => { setQ(urlQ); }, [urlQ]);
 
-  const results = useMemo(() => {
-    if (!data || !q.trim()) return [];
-    const lq = q.toLowerCase();
-    return data.filter(e => {
-      const matchQ = e.label.toLowerCase().includes(lq) || e.tags.some(t => t?.toLowerCase().includes(lq));
-      const matchT = type === 'All' || e.type === type;
-      return matchQ && matchT;
-    });
-  }, [data, q, type]);
+  const results = useMemo(() => search(data ?? [], q), [data, q]);
+  const suggestions = results.slice(0, 7);
+  const shown = type ? results.filter(r => r.type === type) : results;
+  const expanded = open && suggestions.length > 0;
+
+  const remember = (term: string) => {
+    const t = term.trim();
+    if (!t) return;
+    const next = [t, ...recent.filter(r => r.toLowerCase() !== t.toLowerCase())].slice(0, 8);
+    setRecent(next);
+    try { localStorage.setItem(RECENT_KEY, JSON.stringify(next)); } catch { /* storage unavailable */ }
+  };
+  const clearRecent = () => {
+    setRecent([]);
+    try { localStorage.removeItem(RECENT_KEY); } catch { /* storage unavailable */ }
+  };
+  const submit = (term: string) => {
+    remember(term);
+    setQ(term);
+    setOpen(false);
+    setParams(term.trim() ? { q: term.trim() } : {});
+  };
+  const onKey = (e: KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (!expanded) { setOpen(true); return; }
+      const n = suggestions.length;
+      setCursor(c => (e.key === 'ArrowDown' ? (c + 1) % n : (c <= 0 ? n : c) - 1));
+    } else if (e.key === 'Escape') {
+      setOpen(false);
+      setCursor(-1);
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      const hit = expanded ? suggestions[cursor] : undefined;
+      if (hit) { remember(q); navigate(routeOf(hit)); }
+      else submit(q);
+    }
+  };
 
   return (
-    <div className="container">
-      <div className={listStyles.pageHead}>
-        <h1 className={listStyles.pageTitle}>Search</h1>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Search" crumbs={[{ label: 'Search' }]} />
+      <div className={styles.box}>
+        <label className="sr-only" htmlFor="page-search">Search Sportiya</label>
+        <input id="page-search" type="search" className={`input ${styles.input}`} autoFocus autoComplete="off"
+          placeholder="Athletes, teams, competitions, countries…"
+          role="combobox" aria-expanded={expanded} aria-controls="search-suggestions" aria-autocomplete="list"
+          aria-activedescendant={expanded && cursor >= 0 ? `suggestion-${cursor}` : undefined}
+          value={q} onKeyDown={onKey} onBlur={() => setOpen(false)}
+          onChange={e => { setQ(e.target.value); setOpen(true); setCursor(-1); }} />
+        <ul id="search-suggestions" role="listbox" aria-label="Suggestions" className={styles.suggestions} hidden={!expanded}>
+          {suggestions.map((r, i) => (
+            <li key={`${r.type}-${r.id}`} id={`suggestion-${i}`} role="option" aria-selected={i === cursor}
+              className={i === cursor ? styles.current : undefined}
+              onMouseDown={e => e.preventDefault()}
+              onClick={() => { remember(q); navigate(routeOf(r)); }}>
+              <span>{r.label}</span><span className={s.faint}>{titleCase(r.type)}</span>
+            </li>
+          ))}
+        </ul>
       </div>
 
-      <form className={styles.searchForm} onSubmit={e => { e.preventDefault(); setSearchParams(q ? { q } : {}); }}>
-        <div className={listStyles.searchWrap} style={{ width: '100%', maxWidth: '560px' }}>
-          <Search size={18} className={listStyles.searchIcon} />
-          <input
-            type="search"
-            value={q}
-            onChange={e => setQ(e.target.value)}
-            placeholder="Search sports, athletes, teams, countries…"
-            className={listStyles.filterInput}
-            style={{ width: '100%' }}
-            autoFocus
-          />
-        </div>
-      </form>
-
-      <div className={listStyles.chips} style={{ marginTop: 'var(--space-4)', marginBottom: 'var(--space-6)' }}>
-        {TYPES.map(t => (
-          <button key={t} onClick={() => setType(t)}
-            className={`${listStyles.chip} ${type === t ? listStyles.chipActive : ''}`}>
-            {t === 'All' ? 'All types' : t}
-          </button>
-        ))}
-      </div>
-
-      {loading && <p className={listStyles.loading}>Loading index…</p>}
-
-      {!loading && q.trim() && (
-        <p className={styles.resultCount}>
-          {results.length} result{results.length !== 1 ? 's' : ''} for "{q}"
-        </p>
-      )}
+      {loading && <Loading />}
 
       {!q.trim() && !loading && (
-        <p className={listStyles.loading}>Type something to search…</p>
+        recent.length > 0 ? (
+          <Panel title="Recent searches" note={<button type="button" className="btn btn--sm" onClick={clearRecent}><X size={12} aria-hidden />Clear</button>}>
+            <ul className={s.list}>
+              {recent.map(r => <li key={r}><button type="button" className={s.link} onClick={() => submit(r)}>{r}</button></li>)}
+            </ul>
+          </Panel>
+        ) : <EmptyState title="Start typing to search" description="Minor spelling mistakes are tolerated." />
       )}
 
-      <div className={listStyles.tableGrid} style={{ paddingBottom: 'var(--space-16)' }}>
-        {results.map(r => (
-          <Link key={`${r.type}-${r.id}`} to={r.route} className={`card ${listStyles.tableCard}`}>
-            <div className={listStyles.tableCardMain}>
-              <div className={listStyles.tableCardTitle}>{r.label}</div>
-              <div className={listStyles.tableCardSub}>{r.tags.filter(Boolean).join(' · ')}</div>
-            </div>
-            <span className="badge badge--reference">{r.type}</span>
-          </Link>
-        ))}
-        {!loading && q.trim() && results.length === 0 && (
-          <p className={listStyles.empty}>No results for "{q}".</p>
-        )}
-      </div>
+      {q.trim() && !loading && (
+        <>
+          <div className={s.toolbar}>
+            <Segmented label="Result type" value={type} onChange={setType}
+              options={[{ value: '', label: 'All' }, ...GROUPS.map(([value, label]) => ({ value, label }))]} />
+            <span className={s.count} aria-live="polite">{shown.length} result{shown.length === 1 ? '' : 's'}</span>
+          </div>
+          {shown.length === 0 && <EmptyState variant="search" ctaLabel="Browse sports" ctaHref="/sports" />}
+          <div className={s.cols}>
+            {GROUPS.map(([key, label]) => {
+              const items = shown.filter(r => r.type === key);
+              if (!items.length) return null;
+              const limit = type ? items.length : 8;
+              return (
+                <Panel key={key} title={label} note={items.length > limit
+                  ? <button type="button" className={s.textLink} onClick={() => setType(key)}>Show all {items.length}</button>
+                  : items.length}>
+                  <ul className={s.list}>
+                    {items.slice(0, limit).map(r => (
+                      <li key={r.id}>
+                        <Link to={routeOf(r)} className={s.link} onClick={() => remember(q)}>{r.label}</Link>
+                        <span className={s.faint}>{metaOf(r)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Panel>
+              );
+            })}
+          </div>
+        </>
+      )}
     </div>
   );
 }

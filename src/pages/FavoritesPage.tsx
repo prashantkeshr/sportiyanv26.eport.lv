@@ -1,60 +1,75 @@
 import { Link } from 'react-router-dom';
-import { useFavorites } from '../hooks/useFavorites';
+import { X } from 'lucide-react';
+import { useFavorites, type FavoriteItem } from '../hooks/useFavorites';
+import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { useMedia } from '../data/media';
+import { teamMatches, type FullTeam, type MatchItem } from '../components/entity/data';
+import { NameCell, PageHeader, Panel } from '../components/entity/ui';
+import { MatchTable, sortMatches } from '../components/entity/tables';
 import EmptyState from '../components/ui/EmptyState';
-import s from './FavoritesPage.module.css';
+import s from '../components/entity/entity.module.css';
 
-const TYPE_LABEL: Record<string, string> = {
-  sport: 'Sport', athlete: 'Athlete', team: 'Team',
-  competition: 'Competition', country: 'Country',
-};
+const GROUPS: [FavoriteItem['type'], string][] = [
+  ['athlete', 'Athletes'], ['team', 'Teams'], ['competition', 'Competitions'], ['sport', 'Sports'], ['country', 'Countries'],
+];
 
 export default function FavoritesPage() {
   usePageMeta('My Favorites', 'Your saved sports, athletes, teams and competitions on Sportiya.');
   const { favorites, toggle, clear } = useFavorites();
+  const { data: matches } = useFetch<MatchItem[]>('matches/all.json');
+  const { data: teams } = useFetch<FullTeam[]>('teams/all.json');
+  const media = useMedia('athletes');
 
-  const grouped = favorites.reduce<Record<string, typeof favorites>>((acc, item) => {
-    (acc[item.type] ??= []).push(item);
-    return acc;
-  }, {});
+  const ids = (type: FavoriteItem['type']) => new Set(favorites.filter(f => f.type === type).map(f => f.id));
+  const sportIds = ids('sport'), compIds = ids('competition'), teamIds = ids('team');
+  const followedTeams = (teams ?? []).filter(t => teamIds.has(t.id));
+  const teamMatchIds = new Set(followedTeams.flatMap(t => teamMatches(t, matches ?? []).map(m => m.id)));
+  const related = sortMatches((matches ?? []).filter(m =>
+    teamMatchIds.has(m.id) || sportIds.has(m.sportId) || (m.competitionId != null && compIds.has(m.competitionId)))).slice(0, 10);
 
   return (
-    <div className="container">
-      <div className={s.head}>
-        <h1 className={s.title}>My Favorites</h1>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Favorites" sub="Saved in this browser only" crumbs={[{ label: 'Favorites' }]}>
         {favorites.length > 0 && (
-          <button className={s.clearBtn} onClick={clear}>Clear all</button>
+          <button type="button" className="btn btn--sm"
+            onClick={() => { if (window.confirm('Remove all favorites?')) clear(); }}>
+            Clear all
+          </button>
         )}
-      </div>
+      </PageHeader>
 
       {favorites.length === 0 ? (
-        <EmptyState
-          variant="favorites"
-          ctaLabel="Explore sports"
-          ctaHref="/sports"
-        />
+        <EmptyState variant="favorites" ctaLabel="Explore sports" ctaHref="/sports" />
       ) : (
-        Object.entries(grouped).map(([type, items]) => (
-          <div key={type} className={s.group}>
-            <h2 className={s.groupTitle}>{TYPE_LABEL[type] ?? type}s</h2>
-            <div className={s.grid}>
-              {items.map(item => (
-                <div key={item.id} className={`card ${s.card}`}>
-                  {item.icon && <span className={s.cardIcon}>{item.icon}</span>}
-                  <Link to={item.route} className={s.cardLabel}>{item.label}</Link>
-                  <span className="badge badge--muted">{TYPE_LABEL[item.type]}</span>
-                  <button
-                    className={s.removeBtn}
-                    onClick={() => toggle(item)}
-                    aria-label={`Remove ${item.label} from favorites`}
-                  >
-                    ✕
-                  </button>
-                </div>
-              ))}
-            </div>
+        <>
+          <div className={s.cols}>
+            {GROUPS.map(([type, label]) => {
+              const items = favorites.filter(f => f.type === type);
+              if (!items.length) return null;
+              return (
+                <Panel key={type} title={label} note={items.length}>
+                  <ul className={s.list}>
+                    {items.map(item => (
+                      <li key={item.id}>
+                        <NameCell to={item.route} name={item.label} withPhoto={type === 'athlete'} photo={media[item.id]} />
+                        <button type="button" className="btn btn--sm" onClick={() => toggle(item)}
+                          aria-label={`Remove ${item.label} from favorites`}>
+                          <X size={12} aria-hidden />Remove
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                </Panel>
+              );
+            })}
           </div>
-        ))
+          {related.length > 0 && (
+            <Panel title="Matches involving your favorites" note={<Link to="/calendar">Full calendar</Link>}>
+              <MatchTable rows={related} />
+            </Panel>
+          )}
+        </>
       )}
     </div>
   );

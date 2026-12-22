@@ -1,83 +1,58 @@
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Search } from 'lucide-react';
 import { useFetch } from '../hooks/useFetch';
-import SportIcon, { sportColor } from '../components/ui/SportIcon';
-import type { Sport } from '../data/loader';
-import styles from './ListPage.module.css';
-
-const CATEGORIES = ['All', 'major', 'motorsport', 'combat', 'individual', 'regional', 'adaptive'];
+import { usePageMeta } from '../hooks/usePageMeta';
+import SportIcon from '../components/ui/SportIcon';
+import type { Sport, Competition } from '../data/loader';
+import { uniq, titleCase, type AthleteSummary, type FullTeam } from '../components/entity/data';
+import { DataTable, FilterInput, Loading, PageHeader, Segmented, Select } from '../components/entity/ui';
+import s from '../components/entity/entity.module.css';
 
 export default function SportsPage() {
+  usePageMeta('Sports', 'Directory of sports covered by Sportiya.');
   const { data, loading } = useFetch<Sport[]>('sports/all.json');
-  const [q, setQ]         = useState('');
-  const [cat, setCat]     = useState('All');
+  const { data: athletes } = useFetch<AthleteSummary[]>('athletes/all.json');
+  const { data: teams } = useFetch<FullTeam[]>('teams/all.json');
+  const { data: comps } = useFetch<Competition[]>('competitions/all.json');
+  const [q, setQ] = useState('');
+  const [cat, setCat] = useState('');
+  const [games, setGames] = useState('');
 
-  const filtered = useMemo(() => {
-    if (!data) return [];
-    return data.filter(s => {
-      const matchQ   = !q || s.name.toLowerCase().includes(q.toLowerCase()) ||
-                       s.aliases?.some(a => a.toLowerCase().includes(q.toLowerCase()));
-      const matchCat = cat === 'All' || s.category === cat;
-      return matchQ && matchCat;
-    });
-  }, [data, q, cat]);
+  const all = data ?? [];
+  const needle = q.trim().toLowerCase();
+  const olympic = (x: Sport) => (x as unknown as { olympic: string | boolean | null }).olympic;
+  const rows = all.filter(x =>
+    [x.name, ...(x.aliases ?? [])].some(n => n.toLowerCase().includes(needle)) &&
+    (!cat || x.category === cat) &&
+    (!games || (games === 'olympic' ? Boolean(olympic(x)) : !olympic(x))));
+  const count = (list: { sportId: string }[] | null, id: string) => list?.filter(x => x.sportId === id).length ?? 0;
 
   return (
-    <div className="container">
-      <div className={styles.pageHead}>
-        <h1 className={styles.pageTitle}>Sports directory</h1>
-        <p className={styles.pageSub}>{data?.length ?? '…'} sports across all categories</p>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Sports" sub="Competitions, teams, athletes and records by sport" crumbs={[{ label: 'Sports' }]} />
+      <div className={s.toolbar}>
+        <FilterInput label="Filter by name" value={q} onChange={setQ} />
+        <Segmented label="Category" value={cat} onChange={setCat}
+          options={[{ value: '', label: 'All' }, ...uniq(all.map(x => x.category)).map(v => ({ value: v, label: titleCase(v) }))]} />
+        <Select label="Olympic programme" value={games} onChange={setGames}
+          options={[{ value: '', label: 'All sports' }, { value: 'olympic', label: 'Olympic' }, { value: 'other', label: 'Non-Olympic' }]} />
+        <span className={s.count} aria-live="polite">{rows.length} of {all.length}</span>
       </div>
-
-      <div className={styles.filters}>
-        <div className={styles.searchWrap}>
-          <Search size={15} className={styles.searchIcon} aria-hidden />
-          <input
-            type="search"
-            value={q}
-            onChange={e => setQ(e.target.value)}
-            placeholder="Filter sports…"
-            className={styles.filterInput}
-            aria-label="Filter sports"
-          />
-        </div>
-        <div className={styles.chips} role="group" aria-label="Filter by category">
-          {CATEGORIES.map(c => (
-            <button
-              key={c}
-              onClick={() => setCat(c)}
-              className={`${styles.chip} ${cat === c ? styles.chipActive : ''}`}
-            >
-              {c.charAt(0).toUpperCase() + c.slice(1)}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      {loading && <p className={styles.loading}>Loading…</p>}
-
-      <div className={styles.grid}>
-        {filtered.map(sport => (
-          <Link key={sport.id} to={`/sports/${sport.id}`} className={`card ${styles.card}`}
-            style={{ '--sport-col': sportColor(sport.id) } as React.CSSProperties}>
-            <div className={styles.cardIcon}>
-              <SportIcon id={sport.id} size={28} />
-            </div>
-            <div className={styles.cardBody}>
-              <h2 className={styles.cardTitle}>{sport.name}</h2>
-              <p className={styles.cardSub}>{sport.tagline}</p>
-              <div className={styles.cardMeta}>
-                <span className={`badge badge--reference`}>{sport.category}</span>
-                {sport.olympic && <span className={`badge badge--demo`}>Olympic</span>}
-              </div>
-            </div>
-          </Link>
-        ))}
-        {!loading && filtered.length === 0 && (
-          <p className={styles.empty}>No sports match your filter.</p>
-        )}
-      </div>
+      {loading ? <Loading /> : (
+        <DataTable caption="Sports" framed rows={rows} rowKey={x => x.id} empty="No sports match these filters" columns={[
+          { key: 'name', header: 'Sport', sort: x => x.name, cell: x => (
+            <span className={s.entity}>
+              <SportIcon id={x.id} size={20} />
+              <span><Link to={`/sports/${x.id}`} className={s.link}>{x.name}</Link><span className={s.mobileMeta}>{titleCase(x.category)}</span></span>
+            </span>) },
+          { key: 'cat', header: 'Category', hideSm: true, sort: x => x.category, cell: x => titleCase(x.category) },
+          { key: 'olympic', header: 'Olympic', hideSm: true, cell: x => { const o = olympic(x); return o ? (typeof o === 'string' ? titleCase(o) : 'Yes') : '—'; } },
+          { key: 'athletes', header: 'Athletes', numeric: true, sort: x => count(athletes, x.id), cell: x => count(athletes, x.id) },
+          { key: 'teams', header: 'Teams', numeric: true, sort: x => count(teams, x.id), cell: x => count(teams, x.id) },
+          { key: 'comps', header: 'Competitions', numeric: true, hideSm: true,
+            sort: x => count(comps as { sportId: string }[] | null, x.id), cell: x => count(comps as { sportId: string }[] | null, x.id) },
+        ]} />
+      )}
     </div>
   );
 }

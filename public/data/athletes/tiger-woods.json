@@ -1,0 +1,33 @@
+{
+  "id": "tiger-woods",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Golfer",
+  "bio": "Tiger Woods is an American professional golfer, widely regarded as one of the greatest golfers of all time. He won his first major at the 1997 Masters by 12 strokes and won the 2000 U.S. Open by 15 strokes.",
+  "playingStyle": null,
+  "achievements": [
+    "1997 Masters champion",
+    "2000 U.S. Open champion by 15 strokes",
+    "World Golf Hall of Fame inductee"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Tiger Woods",
+      "url": "https://en.wikipedia.org/wiki/Tiger_Woods"
+    }
+  ],
+  "name": "Tiger Woods",
+  "sportId": "golf",
+  "countryId": "united-states",
+  "birthDate": "1975-12-30"
+}

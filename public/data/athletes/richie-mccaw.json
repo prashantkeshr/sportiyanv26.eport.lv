@@ -1,0 +1,33 @@
+{
+  "id": "richie-mccaw",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Flanker / captain",
+  "bio": "Richie McCaw is a retired New Zealand rugby union player who captained the All Blacks in 110 of his 148 Tests and won two Rugby World Cups.",
+  "playingStyle": null,
+  "achievements": [
+    "Two Rugby World Cup titles",
+    "148 Test caps",
+    "Three-time World Rugby Player of the Year"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Richie McCaw",
+      "url": "https://en.wikipedia.org/wiki/Richie_McCaw"
+    }
+  ],
+  "name": "Richie McCaw",
+  "sportId": "rugby",
+  "countryId": "new-zealand",
+  "birthDate": "1980-12-31"
+}

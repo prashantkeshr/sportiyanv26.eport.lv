@@ -1,0 +1,33 @@
+{
+  "id": "valentino-rossi",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Rider",
+  "bio": "Valentino Rossi is an Italian former motorcycle road racer and nine-time Grand Prix world champion, seven of those titles in the premier 500cc/MotoGP class. He now competes as a racing driver.",
+  "playingStyle": null,
+  "achievements": [
+    "Nine Grand Prix world championships",
+    "Seven premier-class titles",
+    "89 premier-class victories"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Valentino Rossi",
+      "url": "https://en.wikipedia.org/wiki/Valentino_Rossi"
+    }
+  ],
+  "name": "Valentino Rossi",
+  "sportId": "motogp",
+  "countryId": "italy",
+  "birthDate": "1979-02-16"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "saori-yoshida",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Freestyle wrestler",
+  "bio": "Saori Yoshida is a Japanese former freestyle wrestler who won three Olympic titles and 13 world championships.",
+  "playingStyle": null,
+  "achievements": [
+    "Three Olympic gold medals",
+    "13 world championships"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Saori Yoshida",
+      "url": "https://en.wikipedia.org/wiki/Saori_Yoshida"
+    }
+  ],
+  "name": "Saori Yoshida",
+  "sportId": "wrestling",
+  "countryId": "japan",
+  "birthDate": "1982-10-05"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "yuzuru-hanyu",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Singles skater",
+  "bio": "Yuzuru Hanyu is a Japanese figure skater who competed in men's singles from 2004 to 2022 and won consecutive Olympic titles in 2014 and 2018.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold 2014 and 2018",
+    "World champion 2014 and 2017",
+    "Four consecutive Grand Prix Final titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Yuzuru Hanyu",
+      "url": "https://en.wikipedia.org/wiki/Yuzuru_Hanyu"
+    }
+  ],
+  "name": "Yuzuru Hanyu",
+  "sportId": "figure-skating",
+  "countryId": "japan",
+  "birthDate": "1994-12-07"
+}

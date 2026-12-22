@@ -1,0 +1,32 @@
+{
+  "id": "wayne-gretzky",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Centre",
+  "bio": "Wayne Gretzky, \"the Great One\", is a Canadian former ice hockey player who played 20 NHL seasons from 1979 to 1999 and leads the league in career points and assists.",
+  "playingStyle": null,
+  "achievements": [
+    "NHL career leader in points and assists",
+    "Only NHL player with 200 points in a season"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Wayne Gretzky",
+      "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky"
+    }
+  ],
+  "name": "Wayne Gretzky",
+  "sportId": "ice-hockey",
+  "countryId": "canada",
+  "birthDate": "1961-01-26"
+}

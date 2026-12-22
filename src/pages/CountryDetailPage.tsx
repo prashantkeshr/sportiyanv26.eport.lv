@@ -1,136 +1,92 @@
-import { useParams, Link } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
+import { useMedia } from '../data/media';
+import type { Competition, Country } from '../data/loader';
 import FavoriteButton from '../components/FavoriteButton';
-import type { Country, Athlete, Team } from '../data/loader';
-import styles from './DetailPage.module.css';
-
-interface Association { name: string; sportId: string | null }
-interface FullCountry extends Country { associations: Association[] }
+import { useMany, useNames, type AthleteSummary, type FullCompetition, type FullTeam, type Source } from '../components/entity/data';
+import { Breadcrumbs, Empty, Facts, Loading, Missing, Panel, Sources, Tabs } from '../components/entity/ui';
+import { AthleteTable, CompetitionTable, TeamTable } from '../components/entity/tables';
+import s from '../components/entity/entity.module.css';
 
 export default function CountryDetailPage() {
   const { id } = useParams<{ id: string }>();
-  const { data: country, loading, error } = useFetch<FullCountry>(`countries/${id}.json`);
-  const { data: athleteIds }  = useFetch<string[]>(`countries/${id}/athletes.json`);
-  const { data: teamIds }     = useFetch<string[]>(`countries/${id}/teams.json`);
-  const { data: allAthletes } = useFetch<Athlete[]>('athletes/all.json');
-  const { data: allTeams }    = useFetch<Team[]>('teams/all.json');
+  const { data: country, loading, error } = useFetch<Country & { sources?: Source[] }>(`countries/${id}.json`);
+  const { data: allAthletes } = useFetch<AthleteSummary[]>('athletes/all.json');
+  const { data: allTeams } = useFetch<FullTeam[]>('teams/all.json');
+  const { data: compIndex } = useFetch<Competition[]>('competitions/all.json');
+  const comps = useMany<FullCompetition>((compIndex ?? []).map(c => `competitions/${c.id}.json`));
+  const teams = (allTeams ?? []).filter(t => t.countryId === id);
+  const teamDetails = useMany<FullTeam>(teams.map(t => `teams/${t.id}.json`));
+  const media = useMedia('athletes');
+  const { sport } = useNames();
 
   usePageMeta(country?.name ?? 'Country', country?.sportsOverview?.slice(0, 160));
 
-  if (loading) return <div className="container"><p className={styles.loading}>Loading…</p></div>;
-  if (error || !country) return <div className="container"><p className={styles.error}>Country not found.</p></div>;
+  if (loading) return <div className="container"><Loading /></div>;
+  if (error || !country) return <Missing what="Country" to="/countries" />;
 
-  const athletes = allAthletes && athleteIds
-    ? allAthletes.filter(a => athleteIds.includes(a.id))
-    : [];
-  const teams = allTeams && teamIds
-    ? allTeams.filter(t => teamIds.includes(t.id))
-    : [];
+  const athletes = (allAthletes ?? []).filter(a => a.countryId === id);
+  const national = teams.filter(t => t.kind === 'national');
+  const clubs = teams.filter(t => t.kind !== 'national');
+  const entered = new Set((teamDetails ?? []).flatMap(t => t.competitionIds ?? []));
+  const countryComps = (comps ?? []).filter(c => c.countryId === id || entered.has(c.id));
+  const majorSports = (
+    <Panel title="Major sports">
+      <ul className={s.list}>{country.majorSportIds.map(x => <li key={x}><Link className={s.link} to={`/sports/${x}`}>{sport(x)}</Link></li>)}</ul>
+    </Panel>
+  );
+  const associations = country.associations.length ? (
+    <Panel title="Governing bodies">
+      <ul className={s.list}>
+        {country.associations.map(a => (
+          <li key={a.name}>
+            <span>{a.name}</span>
+            {a.sportId && <Link className={s.textLink} to={`/sports/${a.sportId}`}>{sport(a.sportId)}</Link>}
+          </li>
+        ))}
+      </ul>
+    </Panel>
+  ) : <Empty title="No associations listed" />;
 
   return (
-    <div className="container">
-      <div className={styles.hero}>
+    <div className={`container ${s.page}`}>
+      <Breadcrumbs items={[{ label: 'Countries', to: '/countries' }, { label: country.name }]} />
+      <header className={`${s.profile} ${s.profileCrest}`}>
+        <div className={`${s.media} ${s.crest}`} aria-hidden>{country.code}</div>
         <div>
-          <div className={styles.heroBadges}>
-            <span className="badge badge--reference">{country.code}</span>
-            <span className="badge badge--demo">{country.region}</span>
+          <p className={s.eyebrow}>{country.region}</p>
+          <div className={s.profileTitleRow}>
+            <h1 className={s.title}>{country.name}</h1>
             <FavoriteButton item={{ id: country.id, type: 'country', label: country.name, route: `/countries/${country.id}` }} />
           </div>
-          <h1 className={styles.heroTitle}>{country.name}</h1>
-          <div className={styles.heroMeta}>
-            <span className={styles.heroMetaItem}>{athletes.length} athletes</span>
-            <span className={styles.heroMetaItem}>{teams.length} teams</span>
-            <span className={styles.heroMetaItem}>{country.majorSportIds.length} major sports</span>
-          </div>
         </div>
-      </div>
+        <Facts items={[['National teams', national.length], ['Clubs and franchises', clubs.length], ['Athletes', athletes.length]]} />
+      </header>
 
-      <div className={styles.body}>
-        {country.sportsOverview && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Sports overview</h2>
-            <p className={styles.prose}>{country.sportsOverview}</p>
-          </section>
-        )}
-
-        {/* Major sports */}
-        <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Major sports</h2>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)' }}>
-            {country.majorSportIds.map(s => (
-              <Link key={s} to={`/sports/${s}`} className="badge badge--reference" style={{ textDecoration: 'none', textTransform: 'capitalize' }}>
-                {s}
-              </Link>
-            ))}
+      <Tabs key={country.id} label={`${country.name} sections`} tabs={[
+        { id: 'overview', label: 'Overview', content: () => (
+          <div className={s.split}>
+            <div>
+              {country.sportsOverview && <Panel title="Sporting overview" pad><p className={s.prose}>{country.sportsOverview}</p></Panel>}
+              {national.length > 0 && <Panel title="National teams"><TeamTable rows={national} /></Panel>}
+              {athletes.length > 0 && <Panel title="Athletes"><AthleteTable rows={athletes.slice(0, 6)} media={media} /></Panel>}
+            </div>
+            <aside>{majorSports}<Sources sources={country.sources} /></aside>
           </div>
-        </section>
-
-        {/* Athletes */}
-        {athletes.length > 0 && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Athletes ({athletes.length})</h2>
-            <div className={styles.miniGrid}>
-              {athletes.map(a => (
-                <Link key={a.id} to={`/athletes/${a.id}`} className={`card ${styles.miniCard}`}>
-                  <div className={styles.miniCardMain}>
-                    <span className={styles.miniCardName}>{a.name}</span>
-                    <span className={styles.miniCardSub}>{a.role}</span>
-                  </div>
-                  <div className={styles.miniCardMeta}>
-                    <span className="badge badge--reference">{a.sportId}</span>
-                    {a.status === 'active' && <span className="badge badge--live">Active</span>}
-                    {a.status === 'legend'  && <span className="badge badge--reference">Legend</span>}
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Teams */}
-        {teams.length > 0 && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Teams ({teams.length})</h2>
-            <div className={styles.miniGrid}>
-              {teams.map(t => (
-                <Link key={t.id} to={`/teams/${t.id}`} className={`card ${styles.miniCard}`}>
-                  <div className={styles.miniCardMain}>
-                    <span className={styles.miniCardName}>{t.name}</span>
-                    <span className={styles.miniCardSub}>{t.city ?? t.kind}</span>
-                  </div>
-                  <span className="badge badge--reference">{t.sportId}</span>
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Governing bodies */}
-        {country.associations.length > 0 && (
-          <section className={styles.section}>
-            <h2 className={styles.sectionTitle}>Governing bodies</h2>
-            <ul className={styles.assocList}>
-              {country.associations.map((a, i) => (
-                <li key={i} className={styles.assocItem}>
-                  <span>{a.name}</span>
-                  {a.sportId && (
-                    <Link to={`/sports/${a.sportId}`} className="badge badge--reference" style={{ textDecoration: 'none' }}>
-                      {a.sportId}
-                    </Link>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        <div className={styles.quickLinks}>
-          <Link to="/countries" className={styles.quickLink}>← All countries</Link>
-          <Link to="/athletes"  className={styles.quickLink}>All athletes →</Link>
-          <Link to="/teams"     className={styles.quickLink}>All teams →</Link>
-        </div>
-      </div>
+        ) },
+        { id: 'teams', label: 'Teams', content: () => (
+          <>
+            {national.length > 0 && <Panel title="National teams"><TeamTable rows={national} /></Panel>}
+            {clubs.length > 0 && <Panel title="Clubs and franchises"><TeamTable rows={clubs} /></Panel>}
+            {teams.length === 0 && <Empty title="No teams listed" />}
+          </>
+        ) },
+        { id: 'athletes', label: 'Athletes', content: () => <AthleteTable rows={athletes} media={media} framed /> },
+        { id: 'competitions', label: 'Competitions', content: () => comps === null ? <Loading />
+          : <CompetitionTable rows={countryComps} framed empty="No competitions linked to this country" /> },
+        { id: 'associations', label: 'Associations', content: () => associations },
+      ]} />
     </div>
   );
 }

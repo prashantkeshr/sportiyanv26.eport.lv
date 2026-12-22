@@ -1,173 +1,103 @@
-import { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
-import { Search } from 'lucide-react';
+import { useMemo } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useFetch } from '../hooks/useFetch';
 import { usePageMeta } from '../hooks/usePageMeta';
-import styles from './MatchesPage.module.css';
+import Scoreboard from '../components/match/Scoreboard';
+import DatePicker from '../components/match/DatePicker';
+import { type MatchData, byDateAsc, byDateDesc, fmtDate, isFinished, sportName, todayIso } from '../components/match/format';
+import s from './MatchesPage.module.css';
 
-interface MatchResult {
-  winner?: string | null;
-  winnerLabel?: string;
-  summary?: string;
-  score?: string;
-}
-interface MatchItem {
-  id: string;
-  sportId: string;
-  competitionId: string | null;
-  matchType: string;
-  teams: { teamId?: string | null; label: string }[];
-  date: string;
-  status: 'upcoming' | 'live' | 'completed';
-  result?: MatchResult | null;
-  season?: string | null;
-}
-
-const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-
-function fmtDate(iso: string) {
-  const d = new Date(iso + 'T00:00:00');
-  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
-}
-
-function statusClass(status: string) {
-  if (status === 'live')     return 'badge--live';
-  if (status === 'upcoming') return 'badge--reference';
-  return 'badge--completed';
-}
-
-function sportLabel(id: string) {
-  const labels: Record<string, string> = {
-    cricket: 'Cricket', football: 'Football', tennis: 'Tennis',
-    'formula-1': 'F1', kabaddi: 'Kabaddi', athletics: 'Athletics',
-    basketball: 'Basketball',
-  };
-  return labels[id] ?? id;
-}
+const TABS = [['all', 'All'], ['upcoming', 'Upcoming'], ['finished', 'Finished']] as const;
 
 export default function MatchesPage() {
-  usePageMeta('Matches', 'Browse all Sportiya fixtures and results across sports.');
+  usePageMeta('Scores', 'Reference fixtures and results across sports, grouped by competition.');
+  const { data, loading, error } = useFetch<MatchData[]>('matches/all.json');
+  const { data: competitions } = useFetch<{ id: string; name: string }[]>('competitions/all.json');
 
-  const { data, loading } = useFetch<MatchItem[]>('matches/all.json');
-  const [q, setQ]           = useState('');
-  const [sport, setSport]   = useState('All');
-  const [status, setStatus] = useState('All');
+  const [params, setParams] = useSearchParams();
+  const tab = params.get('status') ?? 'all';
+  const sport = params.get('sport') ?? '';
+  const date = params.get('date') ?? '';
+  const q = params.get('q') ?? '';
 
-  const sports = useMemo(() => {
-    if (!data) return ['All'];
-    return ['All', ...Array.from(new Set(data.map(m => m.sportId))).sort()];
-  }, [data]);
+  const set = (key: string, value: string) => setParams(prev => {
+    const next = new URLSearchParams(prev);
+    if (value) next.set(key, value); else next.delete(key);
+    return next;
+  }, { replace: true });
 
-  const filtered = useMemo(() => {
-    if (!data) return [];
-    return data
-      .filter(m => {
-        const teams = m.teams.map(t => t.label).join(' ');
-        const mq = !q || teams.toLowerCase().includes(q.toLowerCase()) || m.matchType.toLowerCase().includes(q.toLowerCase());
-        const ms = sport === 'All' || m.sportId === sport;
-        const mt = status === 'All' || m.status === status;
-        return mq && ms && mt;
-      })
-      .sort((a, b) => {
-        // upcoming first (ascending date), completed last (descending date)
-        if (a.status === 'upcoming' && b.status !== 'upcoming') return -1;
-        if (b.status === 'upcoming' && a.status !== 'upcoming') return 1;
-        if (a.status === 'upcoming') return a.date.localeCompare(b.date);
-        return b.date.localeCompare(a.date);
-      });
-  }, [data, q, sport, status]);
+  const sports = useMemo(() => [...new Set(data?.map(m => m.sportId))].sort(), [data]);
 
-  const counts = useMemo(() => {
-    if (!data) return { upcoming: 0, completed: 0 };
-    return {
-      upcoming:  data.filter(m => m.status === 'upcoming').length,
-      completed: data.filter(m => m.status === 'completed').length,
-    };
-  }, [data]);
+  const scoped = useMemo(() => (data ?? []).filter(m =>
+    (!sport || m.sportId === sport) &&
+    (tab === 'all' || (tab === 'finished') === isFinished(m)) &&
+    (!q || `${m.teams.map(t => t.label).join(' ')} ${m.matchType}`.toLowerCase().includes(q.toLowerCase())),
+  ), [data, sport, tab, q]);
+
+  const days = useMemo(() => [...new Set(scoped.map(m => m.date))].sort(), [scoped]);
+
+  const upcoming = scoped.filter(m => !isFinished(m) && (!date || m.date === date)).sort(byDateAsc);
+  const finished = scoped.filter(m => isFinished(m) && (!date || m.date === date)).sort(byDateDesc);
 
   return (
     <div className="container">
-      <div className={styles.pageHead}>
-        <h1 className={styles.pageTitle}>Matches</h1>
-        <p className={styles.pageSub}>
-          {data?.length ?? '…'} fixtures · {counts.upcoming} upcoming · {counts.completed} completed
-        </p>
+      <nav className="breadcrumbs" aria-label="Breadcrumb">
+        <ol><li><Link to="/">Home</Link></li><li aria-current="page">Scores</li></ol>
+      </nav>
+      <header className="page-head">
+        <h1 className="page-title">Match centre</h1>
+        <p className="page-sub">Reference fixtures and results from a demonstration dataset. Nothing on this page is live.</p>
+      </header>
+
+      <div className="tabs" role="group" aria-label="Status">
+        {TABS.map(([id, label]) => (
+          <button key={id} type="button" className={`tab ${tab === id ? 'is-active' : ''}`}
+            aria-pressed={tab === id} onClick={() => set('status', id === 'all' ? '' : id)}>
+            {label}
+          </button>
+        ))}
       </div>
 
-      <div className={styles.filters}>
-        <div className={styles.searchWrap}>
-          <Search size={15} className={styles.searchIcon} aria-hidden />
-          <input
-            type="search"
-            value={q}
-            onChange={e => setQ(e.target.value)}
-            placeholder="Search teams or type…"
-            className={styles.filterInput}
-            aria-label="Search matches"
-          />
-        </div>
-
-        <div className={styles.chips}>
-          {(['All','upcoming','completed'] as const).map(s => (
-            <button
-              key={s}
-              onClick={() => setStatus(s)}
-              className={`${styles.chip} ${status === s ? styles.chipActive : ''}`}
-            >
-              {s === 'All' ? 'All status' : s.charAt(0).toUpperCase() + s.slice(1)}
-              {s === 'upcoming' && ` (${counts.upcoming})`}
-              {s === 'completed' && ` (${counts.completed})`}
+      <div className={s.filters}>
+        <div className="chips" role="group" aria-label="Sport">
+          {['', ...sports].map(id => (
+            <button key={id || 'all'} type="button" className="chip" aria-pressed={sport === id}
+              onClick={() => set('sport', id)}>
+              {id ? sportName(id) : 'All sports'}
             </button>
           ))}
         </div>
-
-        <div className={styles.chips}>
-          {sports.map(s => (
-            <button
-              key={s}
-              onClick={() => setSport(s)}
-              className={`${styles.chip} ${sport === s ? styles.chipActive : ''}`}
-            >
-              {s === 'All' ? 'All sports' : sportLabel(s)}
-            </button>
-          ))}
+        <div className={s.tools}>
+          <DatePicker value={date} days={days} today={todayIso()} onChange={v => set('date', v)} />
+          <input type="search" className={`input ${s.search}`} placeholder="Filter by team or round"
+            aria-label="Filter by team or round" value={q} onChange={e => set('q', e.target.value)} />
         </div>
       </div>
 
-      {loading && <p className={styles.loading}>Loading…</p>}
+      {loading && <div className={`skeleton ${s.loading}`} aria-label="Loading fixtures" />}
+      {error && <div className="empty-state" role="alert">The fixture list could not be loaded.</div>}
 
-      <div className={styles.matchGrid}>
-        {filtered.map(match => {
-          const teamStr = match.teams.map(t => t.label).join(' vs ');
-          const isUpcoming = match.status === 'upcoming';
-          return (
-            <Link
-              key={match.id}
-              to={`/matches/${match.id}`}
-              className={`card ${styles.matchCard} ${isUpcoming ? styles.upcoming : ''}`}
-            >
-              <div className={styles.cardTop}>
-                <span className={`badge badge--reference`}>{sportLabel(match.sportId)}</span>
-                <span className={`badge ${statusClass(match.status)}`}>{match.status}</span>
-                {match.result?.score && (
-                  <span className={styles.score}>{match.result.score}</span>
-                )}
-              </div>
-              <div className={styles.cardTeams}>{teamStr}</div>
-              <div className={styles.cardMeta}>
-                <span className={styles.cardType}>{match.matchType}</span>
-                <span className={styles.cardDate}>{fmtDate(match.date)}</span>
-              </div>
-              {match.result?.summary && (
-                <p className={styles.cardSummary}>{match.result.summary}</p>
-              )}
-            </Link>
-          );
-        })}
-        {!loading && filtered.length === 0 && (
-          <p className={styles.empty}>No matches match the filters.</p>
-        )}
-      </div>
+      {!loading && !error && upcoming.length + finished.length === 0 && (
+        <div className="empty-state" role="status">
+          <p className="empty-state__title">
+            {date ? `No fixtures on ${fmtDate(date)}` : 'No fixtures match these filters'}
+          </p>
+          <p>Change the filters or step to another match day.</p>
+        </div>
+      )}
+
+      {upcoming.length > 0 && (
+        <section className="section" aria-labelledby="up-h">
+          <div className="section-head"><h2 className="section-title" id="up-h">Upcoming</h2></div>
+          <Scoreboard matches={upcoming} competitions={competitions} />
+        </section>
+      )}
+      {finished.length > 0 && (
+        <section className="section" aria-labelledby="fin-h">
+          <div className="section-head"><h2 className="section-title" id="fin-h">Finished</h2></div>
+          <Scoreboard matches={finished} competitions={competitions} />
+        </section>
+      )}
     </div>
   );
 }

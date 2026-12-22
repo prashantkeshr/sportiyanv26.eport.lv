@@ -1,0 +1,33 @@
+{
+  "id": "vinesh-phogat",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Freestyle wrestler",
+  "bio": "Vinesh Phogat is an Indian freestyle wrestler and politician from Haryana, with medals at the World Championships, Asian Games and Commonwealth Games.",
+  "playingStyle": null,
+  "achievements": [
+    "Two World Championships bronze medals",
+    "Three Commonwealth Games gold medals",
+    "Asian Games gold medal"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Vinesh Phogat",
+      "url": "https://en.wikipedia.org/wiki/Vinesh_Phogat"
+    }
+  ],
+  "name": "Vinesh Phogat",
+  "sportId": "wrestling",
+  "countryId": "india",
+  "birthDate": "1994-08-25"
+}

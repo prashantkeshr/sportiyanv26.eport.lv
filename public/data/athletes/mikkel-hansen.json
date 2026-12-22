@@ -1,0 +1,32 @@
+{
+  "id": "mikkel-hansen",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Left back",
+  "bio": "Mikkel Hansen is a Danish former handball player who was named IHF World Player of the Year three times.",
+  "playingStyle": null,
+  "achievements": [
+    "Three-time IHF World Player of the Year",
+    "EHF Hall of Fame (2024)"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Mikkel Hansen",
+      "url": "https://en.wikipedia.org/wiki/Mikkel_Hansen"
+    }
+  ],
+  "name": "Mikkel Hansen",
+  "sportId": "handball",
+  "countryId": "denmark",
+  "birthDate": "1987-10-22"
+}

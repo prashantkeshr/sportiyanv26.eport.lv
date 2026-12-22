@@ -1,0 +1,32 @@
+{
+  "id": "mikaela-shiffrin",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Alpine skier",
+  "bio": "Mikaela Shiffrin is an American alpine skier with the most World Cup race wins of any alpine skier, having passed 100 victories.",
+  "playingStyle": null,
+  "achievements": [
+    "Three Olympic gold medals",
+    "Most alpine World Cup wins"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Mikaela Shiffrin",
+      "url": "https://en.wikipedia.org/wiki/Mikaela_Shiffrin"
+    }
+  ],
+  "name": "Mikaela Shiffrin",
+  "sportId": "skiing",
+  "countryId": "united-states",
+  "birthDate": "1995-03-13"
+}

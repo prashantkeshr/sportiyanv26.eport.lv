@@ -1,67 +1,46 @@
-import { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
-import { Search } from 'lucide-react';
+import { useState } from 'react';
 import { useFetch } from '../hooks/useFetch';
+import { usePageMeta } from '../hooks/usePageMeta';
 import type { Country } from '../data/loader';
-import styles from './ListPage.module.css';
+import { useNames, uniq, type AthleteSummary, type FullTeam } from '../components/entity/data';
+import { DataTable, FilterInput, Loading, NameCell, PageHeader, Select } from '../components/entity/ui';
+import s from '../components/entity/entity.module.css';
 
 export default function CountriesPage() {
+  usePageMeta('Countries', 'National sporting profiles on Sportiya.');
   const { data, loading } = useFetch<Country[]>('countries/all.json');
+  const { data: athletes } = useFetch<AthleteSummary[]>('athletes/all.json');
+  const { data: teams } = useFetch<FullTeam[]>('teams/all.json');
+  const { sport } = useNames();
   const [q, setQ] = useState('');
-  const [region, setRegion] = useState('All');
+  const [region, setRegion] = useState('');
 
-  const regions = useMemo(() => {
-    if (!data) return [];
-    return ['All', ...Array.from(new Set(data.map(c => c.region))).sort()];
-  }, [data]);
-
-  const filtered = useMemo(() => {
-    if (!data) return [];
-    return data.filter(c => {
-      const mq = !q || c.name.toLowerCase().includes(q.toLowerCase()) || c.code.toLowerCase().includes(q.toLowerCase());
-      const mr = region === 'All' || c.region === region;
-      return mq && mr;
-    });
-  }, [data, q, region]);
+  const all = data ?? [];
+  const needle = q.trim().toLowerCase();
+  const rows = all
+    .filter(c => `${c.name} ${c.code}`.toLowerCase().includes(needle) && (!region || c.region === region))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  const athleteCount = (id: string) => athletes?.filter(a => a.countryId === id).length ?? 0;
+  const teamCount = (id: string) => teams?.filter(t => t.countryId === id).length ?? 0;
 
   return (
-    <div className="container">
-      <div className={styles.pageHead}>
-        <h1 className={styles.pageTitle}>Countries</h1>
-        <p className={styles.pageSub}>{data?.length ?? '…'} countries & territories</p>
+    <div className={`container ${s.page}`}>
+      <PageHeader title="Countries" sub="National teams, athletes and governing bodies" crumbs={[{ label: 'Countries' }]} />
+      <div className={s.toolbar}>
+        <FilterInput label="Filter by name or code" value={q} onChange={setQ} />
+        <Select label="Region" value={region} onChange={setRegion}
+          options={[{ value: '', label: 'All regions' }, ...uniq(all.map(c => c.region)).map(v => ({ value: v, label: v }))]} />
+        <span className={s.count} aria-live="polite">{rows.length} of {all.length}</span>
       </div>
-      <div className={styles.filters}>
-        <div className={styles.searchWrap}>
-          <Search size={15} className={styles.searchIcon} />
-          <input type="search" value={q} onChange={e => setQ(e.target.value)}
-            placeholder="Filter countries…" className={styles.filterInput} />
-        </div>
-        <div className={styles.chips}>
-          {regions.map(r => (
-            <button key={r} onClick={() => setRegion(r)}
-              className={`${styles.chip} ${region === r ? styles.chipActive : ''}`}>
-              {r === 'All' ? 'All regions' : r}
-            </button>
-          ))}
-        </div>
-      </div>
-      {loading && <p className={styles.loading}>Loading…</p>}
-      <div className={styles.tableGrid}>
-        {filtered.map(c => (
-          <Link key={c.id} to={`/countries/${c.id}`} className={`card ${styles.tableCard}`}>
-            <div className={styles.tableCardMain}>
-              <div className={styles.tableCardTitle}>{c.name}</div>
-              <div className={styles.tableCardSub}>{c.code} · {c.region}</div>
-            </div>
-            <div className={styles.tableCardMeta}>
-              {c.majorSportIds.slice(0, 2).map(s => (
-                <span key={s} className="badge badge--demo" style={{ marginLeft: '4px' }}>{s}</span>
-              ))}
-            </div>
-          </Link>
-        ))}
-        {!loading && filtered.length === 0 && <p className={styles.empty}>No countries match.</p>}
-      </div>
+      {loading ? <Loading /> : (
+        <DataTable caption="Countries" framed rows={rows} rowKey={c => c.id} empty="No countries match these filters" columns={[
+          { key: 'name', header: 'Country', sort: c => c.name, cell: c => <NameCell to={`/countries/${c.id}`} name={c.name} code={c.code} meta={c.region} /> },
+          { key: 'region', header: 'Region', hideSm: true, sort: c => c.region, cell: c => c.region },
+          { key: 'sports', header: 'Major sports', hideSm: true, cell: c => <span className={s.muted}>{c.majorSportIds.slice(0, 4).map(sport).join(', ')}</span> },
+          { key: 'athletes', header: 'Athletes', numeric: true, sort: c => athleteCount(c.id), cell: c => athleteCount(c.id) },
+          { key: 'teams', header: 'Teams', numeric: true, sort: c => teamCount(c.id), cell: c => teamCount(c.id) },
+        ]} />
+      )}
     </div>
   );
 }

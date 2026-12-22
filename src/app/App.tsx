@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { lazy, Suspense } from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
 import Layout from '../components/layout/Layout';
 import HomePage from '../pages/HomePage';
@@ -22,30 +22,9 @@ import ComparePage from '../pages/ComparePage';
 import CalendarPage from '../pages/CalendarPage';
 import NotFoundPage from '../pages/NotFoundPage';
 
+const CreditsPage = lazy(() => import('../pages/CreditsPage'));
+
 export default function App() {
-  useEffect(() => {
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach(e => {
-          if (e.isIntersecting) {
-            (e.target as HTMLElement).dataset.revealed = '';
-            io.unobserve(e.target);
-          }
-        });
-      },
-      { threshold: 0.08, rootMargin: '0px 0px -16px 0px' }
-    );
-
-    const observe = () =>
-      document.querySelectorAll('[data-reveal]:not([data-revealed])')
-        .forEach(el => io.observe(el));
-
-    observe();
-    const mo = new MutationObserver(observe);
-    mo.observe(document.body, { childList: true, subtree: true });
-    return () => { io.disconnect(); mo.disconnect(); };
-  }, []);
-
   return (
     <HashRouter>
       <Layout>
@@ -69,6 +48,7 @@ export default function App() {
           <Route path="/compare"                   element={<ComparePage />} />
           <Route path="/calendar"                  element={<CalendarPage />} />
           <Route path="/search"                    element={<SearchPage />} />
+          <Route path="/credits"                   element={<Suspense fallback={<div className="container" aria-busy="true" />}><CreditsPage /></Suspense>} />
           <Route path="*"                          element={<NotFoundPage />} />
         </Routes>
       </Layout>

@@ -1,185 +1,140 @@
-import { useState, useCallback } from 'react';
-import { NavLink, Link, useNavigate } from 'react-router-dom';
-import { Search, Menu, X, Sun, Moon, Trophy, Star, CalendarDays, GitCompareArrows } from 'lucide-react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
+import { ChevronDown, House, Menu, Moon, Search, Star, Sun, Users, Volleyball, ClipboardList, X } from 'lucide-react';
 import { useTheme } from '../../hooks/useTheme';
-import { useFavorites } from '../../hooks/useFavorites';
 import styles from './Nav.module.css';
 
-const NAV_LINKS = [
-  { label: 'Sports',       to: '/sports' },
-  { label: 'Athletes',     to: '/athletes' },
-  { label: 'Teams',        to: '/teams' },
-  { label: 'Competitions', to: '/competitions' },
-  { label: 'Countries',    to: '/countries' },
-  { label: 'Rankings',     to: '/rankings' },
-  { label: 'Records',      to: '/records' },
-  { label: 'Matches',      to: '/matches' },
-  { label: 'Calendar',     to: '/calendar' },
-  { label: 'Compare',      to: '/compare' },
+const PRIMARY = [
+  ['Home', '/'], ['Scores', '/matches'], ['Cricket', '/sports/cricket'], ['Football', '/sports/football'],
+  ['Sports', '/sports'], ['Athletes', '/athletes'], ['Teams', '/teams'], ['Tournaments', '/competitions'],
+  ['Rankings', '/rankings'], ['Records', '/records'],
+];
+const MORE = [['Countries', '/countries'], ['Calendar', '/calendar'], ['Compare', '/compare']];
+
+const BOTTOM = [
+  { label: 'Home', to: '/', Icon: House },
+  { label: 'Scores', to: '/matches', Icon: ClipboardList },
+  { label: 'Sports', to: '/sports', Icon: Volleyball },
+  { label: 'Athletes', to: '/athletes', Icon: Users },
 ];
 
-export default function Nav() {
-  const { pref, setTheme } = useTheme();
-  const { favorites } = useFavorites();
-  const [menuOpen, setMenuOpen] = useState(false);
+export function Logo() {
+  const base = import.meta.env.BASE_URL;
+  return (
+    <Link to="/" className={styles.logo} aria-label="Sportiya home">
+      <img className={`${styles.mark} ${styles.onDark}`} src={`${base}brand/mark-on-dark.png`} alt="" width="48" height="26" />
+      <img className={`${styles.word} ${styles.onDark}`} src={`${base}brand/wordmark-on-dark.png`} alt="" width="121" height="14" />
+      <img className={`${styles.mark} ${styles.onLight}`} src={`${base}brand/mark.png`} alt="" width="48" height="26" />
+      <img className={`${styles.word} ${styles.onLight}`} src={`${base}brand/wordmark.png`} alt="" width="121" height="14" />
+    </Link>
+  );
+}
+
+function SearchForm({ id, className }: { id: string; className: string }) {
   const [query, setQuery] = useState('');
   const navigate = useNavigate();
-
-  const handleSearch = useCallback((e: React.FormEvent) => {
+  const submit = (e: FormEvent) => {
     e.preventDefault();
-    if (query.trim()) {
-      navigate(`/search?q=${encodeURIComponent(query.trim())}`);
-      setQuery('');
-      setMenuOpen(false);
-    }
-  }, [query, navigate]);
+    const q = query.trim();
+    navigate(q ? `/search?q=${encodeURIComponent(q)}` : '/search');
+    setQuery('');
+  };
+  return (
+    <form onSubmit={submit} className={className} role="search">
+      <label htmlFor={id} className="sr-only">Search Sportiya</label>
+      <Search size={15} aria-hidden />
+      <input id={id} type="search" value={query} onChange={e => setQuery(e.target.value)}
+        placeholder="Search athletes, teams, competitions" autoComplete="off" />
+    </form>
+  );
+}
 
-  const toggleTheme = () => setTheme(pref === 'light' ? 'dark' : 'light');
+export default function Nav() {
+  const { theme, setTheme } = useTheme();
+  const { pathname } = useLocation();
+  const [sheet, setSheet] = useState(false);
+  const moreRef = useRef<HTMLDetailsElement>(null);
+
+  useEffect(() => {
+    setSheet(false);
+    if (moreRef.current) moreRef.current.open = false;
+  }, [pathname]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      setSheet(false);
+      if (moreRef.current) moreRef.current.open = false;
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, []);
+
+  // "Sports" must not light up while Cricket or Football is the current page.
+  const current = (to: string) =>
+    to === '/' ? pathname === '/'
+    : to === '/sports' ? pathname.startsWith('/sports') && !/^\/sports\/(cricket|football)$/.test(pathname)
+    : pathname === to || pathname.startsWith(`${to}/`);
+
+  const link = ([label, to]: string[], className: string) => (
+    <Link key={to} to={to} className={`${className} ${current(to) ? styles.active : ''}`}
+      aria-current={current(to) ? 'page' : undefined}>{label}</Link>
+  );
 
   return (
-    <header className={styles.header} role="banner">
-      <div className={`container ${styles.inner}`}>
-        {/* Logo */}
-        <Link to="/" className={styles.logo} aria-label="Sportiya home">
-          <Trophy size={22} strokeWidth={2.5} aria-hidden />
-          <span className={styles.logoText}>Sportiya</span>
-        </Link>
-
-        {/* Desktop nav */}
-        <nav className={styles.desktopNav} aria-label="Main navigation">
-          {NAV_LINKS.map(l => (
-            <NavLink
-              key={l.to}
-              to={l.to}
-              className={({ isActive }) => `${styles.navLink} ${isActive ? styles.navLinkActive : ''}`}
-            >
-              {l.label}
+    <>
+      <header className={styles.header}>
+        <div className={`container ${styles.top}`}>
+          <Logo />
+          <SearchForm id="nav-search" className={styles.search} />
+          <div className={styles.actions}>
+            <NavLink to="/search" className={`${styles.iconBtn} ${styles.mobileOnly}`} aria-label="Search">
+              <Search size={18} aria-hidden />
             </NavLink>
-          ))}
-        </nav>
-
-        {/* Search + actions */}
-        <div className={styles.actions}>
-          <form onSubmit={handleSearch} className={styles.searchForm} role="search">
-            <label htmlFor="nav-search" className="sr-only">Search Sportiya</label>
-            <Search size={15} className={styles.searchIcon} aria-hidden />
-            <input
-              id="nav-search"
-              type="search"
-              value={query}
-              onChange={e => setQuery(e.target.value)}
-              placeholder="Search…"
-              className={styles.searchInput}
-              autoComplete="off"
-            />
-          </form>
-
-          <NavLink
-            to="/calendar"
-            className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
-            aria-label="Calendar"
-            title="Calendar"
-          >
-            <CalendarDays size={18} aria-hidden />
-          </NavLink>
-
-          <NavLink
-            to="/compare"
-            className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
-            aria-label="Compare"
-            title="Compare athletes & teams"
-          >
-            <GitCompareArrows size={18} aria-hidden />
-          </NavLink>
-
-          <NavLink
-            to="/favorites"
-            className={({ isActive }) => `${styles.iconBtn} ${isActive ? styles.navLinkActive : ''}`}
-            aria-label={`Favorites${favorites.length > 0 ? ` (${favorites.length})` : ''}`}
-            title="My Favorites"
-          >
-            <Star size={18} aria-hidden />
-            {favorites.length > 0 && <span className={styles.favBadge}>{favorites.length}</span>}
-          </NavLink>
-
-          <button
-            onClick={toggleTheme}
-            className={styles.iconBtn}
-            aria-label={pref === 'light' ? 'Switch to dark mode' : 'Switch to light mode'}
-          >
-            {pref === 'light' ? <Moon size={18} aria-hidden /> : <Sun size={18} aria-hidden />}
-          </button>
-
-          <button
-            className={styles.iconBtn}
-            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-            aria-expanded={menuOpen}
-            aria-controls="mobile-menu"
-            onClick={() => setMenuOpen(o => !o)}
-          >
-            {menuOpen ? <X size={20} aria-hidden /> : <Menu size={20} aria-hidden />}
-          </button>
+            <NavLink to="/favorites" className={styles.iconBtn} aria-label="Favorites" title="Favorites">
+              <Star size={18} aria-hidden />
+            </NavLink>
+            <button type="button" className={styles.iconBtn}
+              onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}
+              aria-label={theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'}>
+              {theme === 'light' ? <Moon size={18} aria-hidden /> : <Sun size={18} aria-hidden />}
+            </button>
+          </div>
         </div>
-      </div>
+        <nav className={styles.bar} aria-label="Main">
+          <div className={`container ${styles.barInner}`}>
+            <div className={styles.links}>{PRIMARY.map(l => link(l, styles.navLink))}</div>
+            <details className={styles.more} ref={moreRef}>
+              <summary className={styles.navLink}>More <ChevronDown size={14} aria-hidden /></summary>
+              <div className={styles.menu}>{MORE.map(l => link(l, styles.menuLink))}</div>
+            </details>
+          </div>
+        </nav>
+      </header>
 
-      {/* Mobile menu */}
-      {menuOpen && (
-        <div id="mobile-menu" className={styles.mobileMenu}>
-          <nav aria-label="Mobile navigation">
-            {NAV_LINKS.map(l => (
-              <NavLink
-                key={l.to}
-                to={l.to}
-                className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
-                onClick={() => setMenuOpen(false)}
-              >
-                {l.label}
-              </NavLink>
-            ))}
+      {sheet && (
+        <div className={styles.sheet} id="more-sheet">
+          <nav aria-label="All sections" className={styles.sheetGrid}>
+            {[...PRIMARY, ...MORE, ['Favorites', '/favorites'], ['Search', '/search']].map(l => link(l, styles.menuLink))}
           </nav>
-          <NavLink
-            to="/matches"
-            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
-            onClick={() => setMenuOpen(false)}
-          >
-            🏆 Matches
-          </NavLink>
-          <NavLink
-            to="/calendar"
-            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
-            onClick={() => setMenuOpen(false)}
-          >
-            📅 Calendar
-          </NavLink>
-          <NavLink
-            to="/compare"
-            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
-            onClick={() => setMenuOpen(false)}
-          >
-            ⚖️ Compare
-          </NavLink>
-          <NavLink
-            to="/favorites"
-            className={({ isActive }) => `${styles.mobileLink} ${isActive ? styles.mobileLinkActive : ''}`}
-            onClick={() => setMenuOpen(false)}
-          >
-            ★ Favorites{favorites.length > 0 ? ` (${favorites.length})` : ''}
-          </NavLink>
-          <form onSubmit={handleSearch} className={styles.mobileSearch} role="search">
-            <label htmlFor="mobile-search" className="sr-only">Search Sportiya</label>
-            <Search size={15} className={styles.searchIcon} aria-hidden />
-            <input
-              id="mobile-search"
-              type="search"
-              value={query}
-              onChange={e => setQuery(e.target.value)}
-              placeholder="Search sports, athletes, teams…"
-              className={styles.searchInput}
-              autoComplete="off"
-            />
-          </form>
         </div>
       )}
-    </header>
+
+      <nav className={styles.bottom} aria-label="Primary">
+        {BOTTOM.map(({ label, to, Icon }) => {
+          const on = !sheet && (to === '/sports' ? pathname.startsWith('/sports') : current(to));
+          return (
+            <Link key={to} to={to} className={`${styles.tab} ${on ? styles.tabOn : ''}`}
+              aria-current={on ? 'page' : undefined} onClick={() => setSheet(false)}>
+              <Icon size={20} aria-hidden /><span>{label}</span>
+            </Link>
+          );
+        })}
+        <button type="button" className={`${styles.tab} ${sheet ? styles.tabOn : ''}`}
+          aria-expanded={sheet} aria-controls="more-sheet" onClick={() => setSheet(v => !v)}>
+          {sheet ? <X size={20} aria-hidden /> : <Menu size={20} aria-hidden />}<span>More</span>
+        </button>
+      </nav>
+    </>
   );
 }

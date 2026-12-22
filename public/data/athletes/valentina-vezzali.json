@@ -1,0 +1,32 @@
+{
+  "id": "valentina-vezzali",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Foil fencer",
+  "bio": "Valentina Vezzali is an Italian retired foil fencer and politician who won six Olympic gold medals and 16 world titles.",
+  "playingStyle": null,
+  "achievements": [
+    "Six Olympic gold medals",
+    "16 World Championship titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Valentina Vezzali",
+      "url": "https://en.wikipedia.org/wiki/Valentina_Vezzali"
+    }
+  ],
+  "name": "Valentina Vezzali",
+  "sportId": "fencing",
+  "countryId": "italy",
+  "birthDate": "1974-02-14"
+}

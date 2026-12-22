@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-29T20:35:24.000Z",
+  "generatedAt": "2026-12-22T18:29:58.468Z",
   "counts": {
     "sports": 60,
     "countries": 37,
-    "athletes": 49,
+    "athletes": 79,
     "teams": 44,
     "venues": 19,
     "competitions": 31,
     "matches": 31,
     "rankings": 13,
     "records": 25,
-    "searchEntries": 240
+    "searchEntries": 270
   }
 }

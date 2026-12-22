@@ -1,0 +1,32 @@
+{
+  "id": "kelly-slater",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Surfer",
+  "bio": "Kelly Slater is an American surfer who has been World Surf League champion a record 11 times.",
+  "playingStyle": null,
+  "achievements": [
+    "Record 11 world titles",
+    "56 Championship Tour victories"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Kelly Slater",
+      "url": "https://en.wikipedia.org/wiki/Kelly_Slater"
+    }
+  ],
+  "name": "Kelly Slater",
+  "sportId": "surfing",
+  "countryId": "united-states",
+  "birthDate": "1972-02-11"
+}

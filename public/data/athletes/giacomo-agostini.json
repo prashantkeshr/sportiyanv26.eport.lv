@@ -1,0 +1,33 @@
+{
+  "id": "giacomo-agostini",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "retired",
+  "role": "Rider",
+  "bio": "Giacomo Agostini is an Italian former motorcycle road racer who competed in Grand Prix racing from 1963 to 1977 and won 15 world championships, the most of any rider.",
+  "playingStyle": null,
+  "achievements": [
+    "15 Grand Prix world championships",
+    "122 Grand Prix victories",
+    "Ten Isle of Man TT wins"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-22",
+  "sources": [
+    {
+      "label": "Wikipedia: Giacomo Agostini",
+      "url": "https://en.wikipedia.org/wiki/Giacomo_Agostini"
+    }
+  ],
+  "name": "Giacomo Agostini",
+  "sportId": "motogp",
+  "countryId": "italy",
+  "birthDate": "1942-06-16"
+}

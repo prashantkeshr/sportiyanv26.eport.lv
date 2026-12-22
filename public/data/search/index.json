@@ -1400,6 +1400,306 @@
     "route": "/athletes/d-gukesh"
   },
   {
+    "id": "tiger-woods",
+    "type": "athlete",
+    "label": "Tiger Woods",
+    "tags": [
+      "golf",
+      "united-states"
+    ],
+    "route": "/athletes/tiger-woods"
+  },
+  {
+    "id": "jack-nicklaus",
+    "type": "athlete",
+    "label": "Jack Nicklaus",
+    "tags": [
+      "golf",
+      "united-states"
+    ],
+    "route": "/athletes/jack-nicklaus"
+  },
+  {
+    "id": "ma-long",
+    "type": "athlete",
+    "label": "Ma Long",
+    "tags": [
+      "table-tennis",
+      "china"
+    ],
+    "route": "/athletes/ma-long"
+  },
+  {
+    "id": "sharath-kamal",
+    "type": "athlete",
+    "label": "Sharath Kamal",
+    "tags": [
+      "table-tennis",
+      "india"
+    ],
+    "route": "/athletes/sharath-kamal"
+  },
+  {
+    "id": "giacomo-agostini",
+    "type": "athlete",
+    "label": "Giacomo Agostini",
+    "tags": [
+      "motogp",
+      "italy"
+    ],
+    "route": "/athletes/giacomo-agostini"
+  },
+  {
+    "id": "valentino-rossi",
+    "type": "athlete",
+    "label": "Valentino Rossi",
+    "tags": [
+      "motogp",
+      "italy"
+    ],
+    "route": "/athletes/valentino-rossi"
+  },
+  {
+    "id": "vinesh-phogat",
+    "type": "athlete",
+    "label": "Vinesh Phogat",
+    "tags": [
+      "wrestling",
+      "india"
+    ],
+    "route": "/athletes/vinesh-phogat"
+  },
+  {
+    "id": "saori-yoshida",
+    "type": "athlete",
+    "label": "Saori Yoshida",
+    "tags": [
+      "wrestling",
+      "japan"
+    ],
+    "route": "/athletes/saori-yoshida"
+  },
+  {
+    "id": "pardeep-narwal",
+    "type": "athlete",
+    "label": "Pardeep Narwal",
+    "tags": [
+      "kabaddi",
+      "india"
+    ],
+    "route": "/athletes/pardeep-narwal"
+  },
+  {
+    "id": "anup-kumar",
+    "type": "athlete",
+    "label": "Anup Kumar",
+    "tags": [
+      "kabaddi",
+      "india"
+    ],
+    "route": "/athletes/anup-kumar"
+  },
+  {
+    "id": "jonah-lomu",
+    "type": "athlete",
+    "label": "Jonah Lomu",
+    "tags": [
+      "rugby",
+      "new-zealand"
+    ],
+    "route": "/athletes/jonah-lomu"
+  },
+  {
+    "id": "richie-mccaw",
+    "type": "athlete",
+    "label": "Richie McCaw",
+    "tags": [
+      "rugby",
+      "new-zealand"
+    ],
+    "route": "/athletes/richie-mccaw"
+  },
+  {
+    "id": "babe-ruth",
+    "type": "athlete",
+    "label": "Babe Ruth",
+    "tags": [
+      "baseball",
+      "united-states"
+    ],
+    "route": "/athletes/babe-ruth"
+  },
+  {
+    "id": "shohei-ohtani",
+    "type": "athlete",
+    "label": "Shohei Ohtani",
+    "tags": [
+      "baseball",
+      "japan"
+    ],
+    "route": "/athletes/shohei-ohtani"
+  },
+  {
+    "id": "giba",
+    "type": "athlete",
+    "label": "Giba",
+    "tags": [
+      "volleyball",
+      "brazil"
+    ],
+    "route": "/athletes/giba"
+  },
+  {
+    "id": "paola-egonu",
+    "type": "athlete",
+    "label": "Paola Egonu",
+    "tags": [
+      "volleyball",
+      "italy"
+    ],
+    "route": "/athletes/paola-egonu"
+  },
+  {
+    "id": "wayne-gretzky",
+    "type": "athlete",
+    "label": "Wayne Gretzky",
+    "tags": [
+      "ice-hockey",
+      "canada"
+    ],
+    "route": "/athletes/wayne-gretzky"
+  },
+  {
+    "id": "marianne-vos",
+    "type": "athlete",
+    "label": "Marianne Vos",
+    "tags": [
+      "cycling",
+      "netherlands"
+    ],
+    "route": "/athletes/marianne-vos"
+  },
+  {
+    "id": "eliud-kipchoge",
+    "type": "athlete",
+    "label": "Eliud Kipchoge",
+    "tags": [
+      "marathon",
+      "kenya"
+    ],
+    "route": "/athletes/eliud-kipchoge"
+  },
+  {
+    "id": "teddy-riner",
+    "type": "athlete",
+    "label": "Teddy Riner",
+    "tags": [
+      "judo",
+      "france"
+    ],
+    "route": "/athletes/teddy-riner"
+  },
+  {
+    "id": "muhammad-ali",
+    "type": "athlete",
+    "label": "Muhammad Ali",
+    "tags": [
+      "boxing",
+      "united-states"
+    ],
+    "route": "/athletes/muhammad-ali"
+  },
+  {
+    "id": "yuzuru-hanyu",
+    "type": "athlete",
+    "label": "Yuzuru Hanyu",
+    "tags": [
+      "figure-skating",
+      "japan"
+    ],
+    "route": "/athletes/yuzuru-hanyu"
+  },
+  {
+    "id": "mikaela-shiffrin",
+    "type": "athlete",
+    "label": "Mikaela Shiffrin",
+    "tags": [
+      "skiing",
+      "united-states"
+    ],
+    "route": "/athletes/mikaela-shiffrin"
+  },
+  {
+    "id": "kelly-slater",
+    "type": "athlete",
+    "label": "Kelly Slater",
+    "tags": [
+      "surfing",
+      "united-states"
+    ],
+    "route": "/athletes/kelly-slater"
+  },
+  {
+    "id": "tony-hawk",
+    "type": "athlete",
+    "label": "Tony Hawk",
+    "tags": [
+      "skateboarding",
+      "united-states"
+    ],
+    "route": "/athletes/tony-hawk"
+  },
+  {
+    "id": "deepika-kumari",
+    "type": "athlete",
+    "label": "Deepika Kumari",
+    "tags": [
+      "archery",
+      "india"
+    ],
+    "route": "/athletes/deepika-kumari"
+  },
+  {
+    "id": "valentina-vezzali",
+    "type": "athlete",
+    "label": "Valentina Vezzali",
+    "tags": [
+      "fencing",
+      "italy"
+    ],
+    "route": "/athletes/valentina-vezzali"
+  },
+  {
+    "id": "mikkel-hansen",
+    "type": "athlete",
+    "label": "Mikkel Hansen",
+    "tags": [
+      "handball",
+      "denmark"
+    ],
+    "route": "/athletes/mikkel-hansen"
+  },
+  {
+    "id": "devendra-jhajharia",
+    "type": "athlete",
+    "label": "Devendra Jhajharia",
+    "tags": [
+      "para-athletics",
+      "india"
+    ],
+    "route": "/athletes/devendra-jhajharia"
+  },
+  {
+    "id": "sebastien-loeb",
+    "type": "athlete",
+    "label": "Sébastien Loeb",
+    "tags": [
+      "rally",
+      "france"
+    ],
+    "route": "/athletes/sebastien-loeb"
+  },
+  {
     "id": "india-cricket-men",
     "type": "team",
     "label": "India (Men's Cricket)",
