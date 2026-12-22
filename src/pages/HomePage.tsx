@@ -9,6 +9,7 @@ import SportIcon from '../components/ui/SportIcon';
 import SportImage from '../components/ui/SportImage';
 import MatchRow from '../components/match/MatchRow';
 import Scoreboard from '../components/match/Scoreboard';
+import Spotlight from '../components/home/Spotlight';
 import DatePicker from '../components/match/DatePicker';
 import {
   type MatchData, UNVERIFIED, byDateAsc, byDateDesc, eventTitle, fmtDate, isFinished, sportName, titleCase, todayIso,
@@ -51,9 +52,7 @@ export default function HomePage() {
   const media = useMedia('athletes');
 
   const featured = pick(athletes, FEATURED_ATHLETES);
-  const lead = featured.find(a => media[a.id]) ?? featured[0];
-  const rail = featured.filter(a => a !== lead).slice(0, 6);
-  const leadPhoto = lead ? media[lead.id] : undefined;
+  const rail = featured.slice(0, 6);
 
   const today = todayIso();
   const upcoming = (matches ?? []).filter(m => !isFinished(m) && m.date >= today).sort(byDateAsc);
@@ -62,44 +61,16 @@ export default function HomePage() {
     <div className="container">
       <h1 className="sr-only">Sportiya sports reference</h1>
 
-      <div className={styles.hero}>
-        <article className={`panel ${styles.lead}`} aria-label="Featured athlete">
-          {lead ? (
-            <>
-              <figure className={styles.leadMedia}>
-                <Photo item={leadPhoto} alt={lead.name} eager />
-                {leadPhoto && (
-                  <figcaption><Link to="/credits">Photo: {leadPhoto.author}, {leadPhoto.license}</Link></figcaption>
-                )}
-              </figure>
-              <div className={styles.leadText}>
-                <p className="eyebrow">Featured athlete · {sportName(lead.sportId)}</p>
-                <h2 className={styles.leadName}><Link to={`/athletes/${lead.id}`}>{lead.name}</Link></h2>
-                <p className={styles.leadBio}>{lead.bio}</p>
-                <dl className={styles.facts}>
-                  <div><dt>Country</dt><dd>{titleCase(lead.countryId)}</dd></div>
-                  <div><dt>Role</dt><dd>{lead.role}</dd></div>
-                  <div><dt>Status</dt><dd>{titleCase(lead.status)}</dd></div>
-                </dl>
-                <div className={styles.actions}>
-                  <Link to={`/athletes/${lead.id}`} className="btn btn--primary btn--sm">View profile</Link>
-                  <Link to="/compare" className="btn btn--sm">Compare athletes</Link>
-                </div>
-              </div>
-            </>
-          ) : <div className={`skeleton ${styles.leadSkeleton}`} aria-hidden />}
-        </article>
+      <Spotlight athletes={athletes} matches={matches} records={records} next={upcoming[0]} />
 
-        <section className={`panel ${styles.next}`} aria-labelledby="next-h">
-          <div className="panel-head">
-            <h2 className={styles.panelTitle} id="next-h">Next scheduled</h2>
-            <Link to="/calendar" className="section-link">Calendar</Link>
-          </div>
-          {upcoming.length
-            ? <ul className="list-rows">{upcoming.slice(0, 4).map(m => <li key={m.id}><MatchRow match={m} /></li>)}</ul>
-            : <p className="panel-body text-muted">No future fixtures on file.</p>}
+      {upcoming.length > 0 && (
+        <section className="section" aria-labelledby="next-h">
+          <SectionHead id="next-h" title="Next scheduled" to="/calendar" link="Calendar" />
+          <ul className={styles.next}>
+            {upcoming.slice(0, 4).map(m => <li key={m.id} className="panel"><MatchRow match={m} /></li>)}
+          </ul>
         </section>
-      </div>
+      )}
 
       <ScoreSection matches={matches} competitions={competitions} />
 
@@ -202,7 +173,7 @@ export default function HomePage() {
 
       <p className="section notice">
         <span className="badge badge--demo">Reference data</span>
-        Figures are compiled for demonstration and await source verification. No live feed is connected.
+        Reference figures, not a live feed. Check the governing body for the latest official standings.
       </p>
     </div>
   );

@@ -38,7 +38,7 @@ export default function MatchRow({ match: m }: { match: MatchData }) {
         })}
         <span className={s.meta}>
           <SportIcon id={m.sportId} size={13} />
-          {sportName(m.sportId)} · {m.matchType}
+          <span>{sportName(m.sportId)} · {m.matchType}</span>
           {UNVERIFIED.has(m.id) && <span className="badge badge--demo">Unverified</span>}
         </span>
       </span>

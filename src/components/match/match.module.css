@@ -56,3 +56,6 @@ a.groupLink:hover { color: var(--color-brand); }
 
 .dates { display: flex; align-items: center; gap: var(--space-1); flex-wrap: wrap; }
 .dates button:disabled { opacity: 0.4; cursor: default; }
+
+.meta svg { flex-shrink: 0; }
+.meta > span:not(:global(.badge)) { flex: 1; min-width: 0; }
