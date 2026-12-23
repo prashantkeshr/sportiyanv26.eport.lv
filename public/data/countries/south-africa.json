@@ -4,7 +4,7 @@
   "code": "RSA",
   "region": "Africa",
   "hue": 145,
-  "sportsOverview": "South Africa is a leading rugby and cricket nation and hosted the 2010 FIFA World Cup.",
+  "sportsOverview": "Football, rugby union and cricket are South Africa's three most popular mainstream sports.",
   "associations": [
     {
       "name": "Cricket South Africa",
@@ -12,15 +12,20 @@
     }
   ],
   "majorSportIds": [
+    "football",
     "rugby",
-    "cricket",
-    "football"
+    "cricket"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in South Africa",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_South_Africa"
+    },
+    {
+      "label": "Wikipedia: Cricket South Africa",
+      "url": "https://en.wikipedia.org/wiki/Cricket_South_Africa"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

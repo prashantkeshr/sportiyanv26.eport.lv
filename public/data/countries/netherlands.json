@@ -4,7 +4,7 @@
   "code": "NED",
   "region": "Europe",
   "hue": 25,
-  "sportsOverview": "The Netherlands is strong in football, field hockey, speed skating and cycling.",
+  "sportsOverview": "Football is the most popular sport in the Netherlands, followed among team sports by field hockey and volleyball. Speed skating, cycling, tennis and golf are widely played.",
   "associations": [
     {
       "name": "Royal Dutch Football Association (KNVB)",
@@ -14,13 +14,21 @@
   "majorSportIds": [
     "football",
     "field-hockey",
-    "cycling"
+    "volleyball",
+    "cycling",
+    "tennis",
+    "golf"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in the Netherlands",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_the_Netherlands"
+    },
+    {
+      "label": "Wikipedia: Royal Dutch Football Association",
+      "url": "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

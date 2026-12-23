@@ -17,7 +17,7 @@
     "name": "World ParaVolley",
     "url": null
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "sitting-volleyball"
@@ -31,8 +31,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Sitting volleyball",
+      "url": "https://en.wikipedia.org/wiki/Sitting_volleyball"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

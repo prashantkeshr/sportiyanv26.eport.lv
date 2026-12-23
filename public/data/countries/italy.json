@@ -4,7 +4,7 @@
   "code": "ITA",
   "region": "Europe",
   "hue": 150,
-  "sportsOverview": "Italy has four World Cup titles and a tradition in volleyball, fencing, cycling, motorsport and tennis.",
+  "sportsOverview": "Football is Italy's most popular sport; the men's team has won four World Cups. Basketball, volleyball and rugby are other popular team sports.",
   "associations": [
     {
       "name": "Italian Football Federation (FIGC)",
@@ -13,15 +13,20 @@
   ],
   "majorSportIds": [
     "football",
+    "basketball",
     "volleyball",
-    "fencing",
-    "cycling"
+    "rugby"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Italy",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Italy"
+    },
+    {
+      "label": "Wikipedia: Italian Football Federation",
+      "url": "https://en.wikipedia.org/wiki/Italian_Football_Federation"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

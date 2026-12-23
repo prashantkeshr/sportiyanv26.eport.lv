@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Taekwondo",
+      "url": "https://en.wikipedia.org/wiki/Taekwondo"
+    },
+    {
+      "label": "World Taekwondo",
       "url": "https://www.worldtaekwondo.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

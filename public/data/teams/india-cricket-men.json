@@ -9,7 +9,7 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "The India men's national cricket team is governed by the BCCI and plays Test, ODI and T20 International cricket. It has won the Cricket World Cup twice and the T20 World Cup twice.",
+  "description": "The India men's national cricket team is governed by the BCCI and plays Test, ODI and T20 International cricket. It has won the Cricket World Cup twice and the T20 World Cup three times.",
   "honours": [
     {
       "title": "ICC Cricket World Cup",
@@ -23,9 +23,10 @@
       "title": "ICC T20 World Cup",
       "years": [
         2007,
-        2024
+        2024,
+        2026
       ],
-      "count": 2
+      "count": 3
     },
     {
       "title": "ICC Champions Trophy",
@@ -39,8 +40,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Gautam Gambhir",
+  "captain": "Shubman Gill (Test, ODI); Shreyas Iyer (T20I)",
   "rivalries": [
     "pakistan-cricket-men",
     "australia-cricket-men"
@@ -51,19 +52,11 @@
     "icc-world-test-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BCCI",
-      "url": "https://www.bcci.tv"
-    },
-    {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: India national cricket team",
+      "url": "https://en.wikipedia.org/wiki/India_national_cricket_team"
     }
   ],
   "id": "india-cricket-men",

@@ -97,7 +97,7 @@ export default function HomePage() {
             {rail.map(a => (
               <li key={a.id}>
                 <Link to={`/athletes/${a.id}`} className={`card ${styles.athlete}`}>
-                  <span className="media-frame media-frame--portrait"><Photo item={media[a.id]} alt={a.name} /></span>
+                  <span className="media-frame media-frame--portrait"><Photo item={media[a.id]} alt={a.name} small /></span>
                   <span className={styles.athleteText}>
                     <span className="list-row__title">{a.name}</span>
                     <span className="list-row__meta">{sportName(a.sportId)} · {titleCase(a.countryId)}</span>

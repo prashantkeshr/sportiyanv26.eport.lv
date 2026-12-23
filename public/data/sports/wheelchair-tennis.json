@@ -14,10 +14,10 @@
   ],
   "format": "Knockout draws.",
   "governingBody": {
-    "name": "ITF",
-    "url": "https://www.itftennis.com"
+    "name": "World Tennis (formerly the ITF)",
+    "url": "https://www.world.tennis"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "wheelchair-tennis"
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
-      "url": "https://www.itftennis.com"
+      "label": "Wikipedia: Wheelchair tennis",
+      "url": "https://en.wikipedia.org/wiki/Wheelchair_tennis"
+    },
+    {
+      "label": "World Tennis (formerly the ITF)",
+      "url": "https://www.world.tennis"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

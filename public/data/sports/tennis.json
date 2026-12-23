@@ -14,8 +14,8 @@
   ],
   "format": "Knockout draws of 32, 64 or 128 players; round-robin stages in some tour finals.",
   "governingBody": {
-    "name": "International Tennis Federation (ITF)",
-    "url": "https://www.itftennis.com"
+    "name": "World Tennis (formerly the International Tennis Federation)",
+    "url": "https://www.world.tennis"
   },
   "olympic": "summer",
   "paralympic": true,
@@ -70,9 +70,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
-      "url": "https://www.itftennis.com"
+      "label": "Wikipedia: Tennis",
+      "url": "https://en.wikipedia.org/wiki/Tennis"
+    },
+    {
+      "label": "World Tennis (formerly the International Tennis Federation)",
+      "url": "https://www.world.tennis"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

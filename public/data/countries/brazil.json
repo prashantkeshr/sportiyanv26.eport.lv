@@ -4,7 +4,7 @@
   "code": "BRA",
   "region": "South America",
   "hue": 130,
-  "sportsOverview": "Brazil is the only nation to have played in every FIFA World Cup and holds five titles. Volleyball, judo and surfing are also prominent.",
+  "sportsOverview": "Football is Brazil's most popular sport; the men's team has won a record five World Cups. Volleyball, basketball, mixed martial arts, tennis and motor sport are also popular.",
   "associations": [
     {
       "name": "Brazilian Football Confederation (CBF)",
@@ -14,14 +14,20 @@
   "majorSportIds": [
     "football",
     "volleyball",
-    "judo",
-    "surfing"
+    "basketball",
+    "mma",
+    "tennis"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Brazil",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Brazil"
+    },
+    {
+      "label": "Wikipedia: Brazilian Football Confederation",
+      "url": "https://en.wikipedia.org/wiki/Brazilian_Football_Confederation"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

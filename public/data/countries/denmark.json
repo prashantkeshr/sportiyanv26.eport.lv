@@ -4,18 +4,21 @@
   "code": "DEN",
   "region": "Europe",
   "hue": 355,
-  "sportsOverview": "Denmark has world-class badminton and handball programs and a strong football tradition.",
+  "sportsOverview": "Football is Denmark's biggest club sport and the men won Euro 1992. Handball, cycling, sailing and badminton are also popular.",
   "associations": [],
   "majorSportIds": [
-    "badminton",
+    "football",
     "handball",
-    "football"
+    "cycling",
+    "sailing",
+    "badminton"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Denmark",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Denmark"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

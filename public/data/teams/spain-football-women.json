@@ -5,7 +5,7 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "Spain women won the FIFA Women's World Cup in 2023.",
+  "description": "Spain women won the FIFA Women's World Cup in 2023 and the UEFA Women's Nations League in 2024 and 2025.",
   "honours": [
     {
       "title": "FIFA Women's World Cup",
@@ -13,21 +13,29 @@
         2023
       ],
       "count": 1
+    },
+    {
+      "title": "UEFA Women's Nations League",
+      "years": [
+        2024,
+        2025
+      ],
+      "count": 2
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Sonia Bermúdez",
+  "captain": "Irene Paredes",
   "rivalries": [],
   "competitionIds": [
     "fifa-womens-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: Spain women's national football team",
+      "url": "https://en.wikipedia.org/wiki/Spain_women's_national_football_team"
     }
   ],
   "id": "spain-football-women",

@@ -8,20 +8,29 @@
   "founded": 2008,
   "venueId": null,
   "description": "Royal Challengers Bengaluru are an Indian Premier League franchise based in Bengaluru, renamed from Royal Challengers Bangalore in 2024.",
-  "honours": [],
+  "honours": [
+    {
+      "title": "Indian Premier League",
+      "years": [
+        2025,
+        2026
+      ],
+      "count": 2
+    }
+  ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Andy Flower",
+  "captain": "Rajat Patidar",
   "rivalries": [],
   "competitionIds": [
     "indian-premier-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "IPL",
-      "url": "https://www.iplt20.com"
+      "label": "Wikipedia: Royal Challengers Bengaluru",
+      "url": "https://en.wikipedia.org/wiki/Royal_Challengers_Bengaluru"
     }
   ],
   "id": "royal-challengers-bengaluru",

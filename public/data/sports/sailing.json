@@ -8,7 +8,6 @@
   "description": "Sailing regattas are decided over multiple races by low-point scoring, in dinghy, windsurfing and foiling classes.",
   "rules": [
     "Points equal finishing position; lowest total wins.",
-    "A medal race can carry double points.",
     "Courses are laid relative to the wind.",
     "Right-of-way rules govern encounters."
   ],
@@ -18,7 +17,7 @@
     "url": "https://www.sailing.org"
   },
   "olympic": "summer",
-  "paralympic": true,
+  "paralympic": false,
   "aliases": [
     "sailing"
   ],
@@ -31,9 +30,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Sailing (sport)",
+      "url": "https://en.wikipedia.org/wiki/Sailing_(sport)"
+    },
+    {
+      "label": "World Sailing",
       "url": "https://www.sailing.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

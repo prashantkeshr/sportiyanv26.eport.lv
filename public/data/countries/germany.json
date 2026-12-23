@@ -4,7 +4,7 @@
   "code": "GER",
   "region": "Europe",
   "hue": 55,
-  "sportsOverview": "Germany has won four men's World Cups and two women's, with strengths in handball, athletics, equestrian and winter sports.",
+  "sportsOverview": "Football is Germany's most popular sport. The men's team has won four World Cups and three European Championships.",
   "associations": [
     {
       "name": "German Football Association (DFB)",
@@ -12,15 +12,18 @@
     }
   ],
   "majorSportIds": [
-    "football",
-    "handball",
-    "equestrian"
+    "football"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Germany",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Germany"
+    },
+    {
+      "label": "Wikipedia: German Football Association",
+      "url": "https://en.wikipedia.org/wiki/German_Football_Association"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

@@ -5,7 +5,7 @@
   "layout": "generic",
   "icon": "Hand",
   "tagline": "Seven-a-side speed, throws and aerial finishes.",
-  "description": "Handball is a high-scoring indoor team sport in which players pass and throw a ball into a goal. It is especially strong in Europe, with Denmark, France, Spain, Germany and Sweden among the leaders.",
+  "description": "Handball is a high-scoring indoor team sport in which players pass and throw a ball into a goal.",
   "rules": [
     "Teams have six court players and a goalkeeper.",
     "Players may hold the ball for three seconds and take three steps before passing, shooting or dribbling.",
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Handball",
+      "url": "https://en.wikipedia.org/wiki/Handball"
+    },
+    {
+      "label": "International Handball Federation (IHF)",
       "url": "https://www.ihf.info"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

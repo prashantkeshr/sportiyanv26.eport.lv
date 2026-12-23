@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: International Shooting Sport Federation",
+      "url": "https://en.wikipedia.org/wiki/International_Shooting_Sport_Federation"
+    },
+    {
+      "label": "ISSF",
       "url": "https://www.issf-sports.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

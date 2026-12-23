@@ -3,9 +3,9 @@
   "kind": "club",
   "gender": "men",
   "city": "Los Angeles",
-  "founded": 1947,
+  "founded": 1946,
   "venueId": "crypto-com-arena",
-  "description": "The Lakers began in Minneapolis and moved to Los Angeles in 1960.",
+  "description": "The franchise began in 1946 as the Detroit Gems, became the Minneapolis Lakers, and moved to Los Angeles for the 1960–61 season.",
   "honours": [
     {
       "title": "NBA Championship",
@@ -15,7 +15,7 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "JJ Redick",
   "captain": null,
   "rivalries": [
     "boston-celtics"
@@ -24,11 +24,11 @@
     "nba"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
+      "label": "Wikipedia: Los Angeles Lakers",
+      "url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers"
     }
   ],
   "id": "los-angeles-lakers",

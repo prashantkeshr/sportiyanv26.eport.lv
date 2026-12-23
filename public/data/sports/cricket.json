@@ -5,7 +5,7 @@
   "layout": "cricket",
   "icon": "Target",
   "tagline": "A bat-and-ball game of patience, power and pace.",
-  "description": "Cricket is played between two teams of eleven, alternating between batting and fielding. It is contested in Test, One Day International and Twenty20 formats and is followed most intensely across South Asia, Australia, England, the Caribbean and Southern Africa.",
+  "description": "Cricket returns to the Olympics at Los Angeles 2028. It is played between two teams of eleven, alternating between batting and fielding. It is contested in Test, One Day International and Twenty20 formats.",
   "rules": [
     "A batting side tries to score runs while the fielding side tries to take ten wickets or bowl out the innings.",
     "An over is six legal deliveries bowled from one end by a single bowler.",
@@ -105,9 +105,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Cricket",
+      "url": "https://en.wikipedia.org/wiki/Cricket"
+    },
+    {
+      "label": "International Cricket Council (ICC)",
       "url": "https://www.icc-cricket.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

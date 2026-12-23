@@ -67,9 +67,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Sport of athletics",
+      "url": "https://en.wikipedia.org/wiki/Sport_of_athletics"
+    },
+    {
+      "label": "World Athletics",
       "url": "https://worldathletics.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

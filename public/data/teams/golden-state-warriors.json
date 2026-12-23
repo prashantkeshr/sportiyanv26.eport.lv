@@ -15,18 +15,18 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Steve Kerr",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "nba"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
+      "label": "Wikipedia: Golden State Warriors",
+      "url": "https://en.wikipedia.org/wiki/Golden_State_Warriors"
     }
   ],
   "id": "golden-state-warriors",

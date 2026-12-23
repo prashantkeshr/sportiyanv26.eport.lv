@@ -4,7 +4,7 @@
   "code": "IND",
   "region": "Asia",
   "hue": 28,
-  "sportsOverview": "India is cricket's largest market and home to the Indian Premier League. Field hockey, wrestling, badminton, kabaddi, chess and athletics are significant, with javelin and shooting delivering Olympic breakthroughs. The country is a rising force in chess and an emerging football and kabaddi market.",
+  "sportsOverview": "Cricket is India's most popular sport, followed by football and kabaddi, with field hockey and badminton next. India hosts the Indian Premier League.",
   "associations": [
     {
       "name": "Board of Control for Cricket in India (BCCI)",
@@ -64,8 +64,53 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in India",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_India"
+    },
+    {
+      "label": "Wikipedia: Board of Control for Cricket in India",
+      "url": "https://en.wikipedia.org/wiki/Board_of_Control_for_Cricket_in_India"
+    },
+    {
+      "label": "Wikipedia: All India Football Federation",
+      "url": "https://en.wikipedia.org/wiki/All_India_Football_Federation"
+    },
+    {
+      "label": "Wikipedia: Hockey India",
+      "url": "https://en.wikipedia.org/wiki/Hockey_India"
+    },
+    {
+      "label": "Wikipedia: Badminton Association of India",
+      "url": "https://en.wikipedia.org/wiki/Badminton_Association_of_India"
+    },
+    {
+      "label": "Wikipedia: Indian Athletics",
+      "url": "https://en.wikipedia.org/wiki/Indian_Athletics"
+    },
+    {
+      "label": "Wikipedia: Wrestling Federation of India",
+      "url": "https://en.wikipedia.org/wiki/Wrestling_Federation_of_India"
+    },
+    {
+      "label": "Wikipedia: All India Chess Federation",
+      "url": "https://en.wikipedia.org/wiki/All_India_Chess_Federation"
+    },
+    {
+      "label": "Wikipedia: India national kabaddi team",
+      "url": "https://en.wikipedia.org/wiki/India_national_kabaddi_team"
+    },
+    {
+      "label": "Wikipedia: Kho Kho Federation of India",
+      "url": "https://en.wikipedia.org/wiki/Kho_Kho_Federation_of_India"
+    },
+    {
+      "label": "Wikipedia: Indian Olympic Association",
+      "url": "https://en.wikipedia.org/wiki/Indian_Olympic_Association"
+    },
+    {
+      "label": "Wikipedia: Paralympic Committee of India",
+      "url": "https://en.wikipedia.org/wiki/Paralympic_Committee_of_India"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

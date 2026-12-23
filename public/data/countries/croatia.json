@@ -4,7 +4,7 @@
   "code": "CRO",
   "region": "Europe",
   "hue": 215,
-  "sportsOverview": "Croatia reached the World Cup final in 2018 and finished third in 2022, and is strong in handball and water polo.",
+  "sportsOverview": "Football is Croatia's most enduring sport; handball, basketball and water polo are other major team sports. The men reached the 2018 World Cup final.",
   "associations": [
     {
       "name": "Croatian Football Federation",
@@ -13,13 +13,19 @@
   ],
   "majorSportIds": [
     "football",
-    "handball"
+    "handball",
+    "basketball"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Croatia",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Croatia"
+    },
+    {
+      "label": "Wikipedia: Croatian Football Federation",
+      "url": "https://en.wikipedia.org/wiki/Croatian_Football_Federation"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

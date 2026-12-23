@@ -10,14 +10,14 @@
     "Three players per team defend and attack.",
     "The ball is rolled along the floor.",
     "Silence is required during play.",
-    "Matches are two halves."
+    "Matches are two 12-minute halves."
   ],
   "format": "Pool play and knockouts.",
   "governingBody": {
-    "name": "IBSA",
-    "url": null
+    "name": "International Blind Sports Federation (IBSA)",
+    "url": "http://www.ibsasport.org"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "goalball"
@@ -31,8 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Goalball",
+      "url": "https://en.wikipedia.org/wiki/Goalball"
+    },
+    {
+      "label": "International Blind Sports Federation (IBSA)",
+      "url": "http://www.ibsasport.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

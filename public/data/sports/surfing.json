@@ -8,7 +8,6 @@
   "description": "Surfing competition scores the best waves in a heat on commitment, difficulty, variety and speed.",
   "rules": [
     "Surfers catch waves within a heat window.",
-    "The best two scored waves are summed.",
     "Priority governs wave selection.",
     "Conditions determine schedule."
   ],
@@ -31,9 +30,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Surfing",
+      "url": "https://en.wikipedia.org/wiki/Surfing"
+    },
+    {
+      "label": "International Surfing Association (ISA) and professional tours",
       "url": "https://isasurf.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

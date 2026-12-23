@@ -5,7 +5,7 @@
   "layout": "generic",
   "icon": "Crown",
   "tagline": "Sixty-four squares, endless depth.",
-  "description": "Chess is a two-player strategy game with a deep competitive circuit, from the World Championship to Olympiads and elite tournaments. India has produced a wave of world-class players.",
+  "description": "Chess is a two-player strategy game with a deep competitive circuit, from the World Championship to Olympiads and elite tournaments.",
   "rules": [
     "Players alternate moves; White moves first.",
     "Checkmate wins; draws arise by stalemate, repetition, agreement and other rules.",
@@ -17,7 +17,7 @@
     "name": "FIDE",
     "url": "https://www.fide.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "shatranj",
@@ -65,9 +65,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Chess",
+      "url": "https://en.wikipedia.org/wiki/Chess"
+    },
+    {
+      "label": "FIDE",
       "url": "https://www.fide.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

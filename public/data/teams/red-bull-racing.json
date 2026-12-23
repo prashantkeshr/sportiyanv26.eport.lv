@@ -28,11 +28,11 @@
     "formula-1-world-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
+      "label": "Wikipedia: Red Bull Racing",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing"
     }
   ],
   "id": "red-bull-racing",

@@ -17,7 +17,7 @@
     "name": "FIM",
     "url": "https://www.fim-moto.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "moto gp",
@@ -32,9 +32,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Grand Prix motorcycle racing",
+      "url": "https://en.wikipedia.org/wiki/Grand_Prix_motorcycle_racing"
+    },
+    {
+      "label": "FIM",
       "url": "https://www.fim-moto.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

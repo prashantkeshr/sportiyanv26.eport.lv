@@ -8,30 +8,30 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "The India women's national cricket team plays Test, ODI and T20 International cricket and competes in the ICC Women's Cricket World Cup. It reached the 2017 World Cup final.",
-  "honours": [],
+  "description": "The India women's national cricket team plays Test, ODI and T20 International cricket. It won its first Women's Cricket World Cup in 2025, having lost the 2005 and 2017 finals.",
+  "honours": [
+    {
+      "title": "ICC Women's Cricket World Cup",
+      "years": [
+        2025
+      ],
+      "count": 1
+    }
+  ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Amol Muzumdar",
+  "captain": "Smriti Mandhana",
   "rivalries": [],
   "competitionIds": [
     "icc-womens-cricket-world-cup",
     "womens-premier-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "BCCI",
-      "url": "https://www.bcci.tv"
-    },
-    {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: India women's national cricket team",
+      "url": "https://en.wikipedia.org/wiki/India_women's_national_cricket_team"
     }
   ],
   "id": "india-cricket-women",

@@ -5,7 +5,7 @@
   "layout": "generic",
   "icon": "Sword",
   "tagline": "Skill, speed and short corners on an artificial pitch.",
-  "description": "Field hockey is a stick-and-ball team sport of eleven a side played on a synthetic pitch. India, the Netherlands, Australia, Germany and Argentina are among its leading nations.",
+  "description": "Field hockey is a stick-and-ball team sport of eleven a side played on a synthetic pitch. The International Hockey Federation (FIH) runs its major international tournaments.",
   "rules": [
     "Goals may only be scored from inside the shooting circle.",
     "Players may not use their feet or raised stick to play the ball dangerously.",
@@ -63,9 +63,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Field hockey",
+      "url": "https://en.wikipedia.org/wiki/Field_hockey"
+    },
+    {
+      "label": "International Hockey Federation (FIH)",
       "url": "https://www.fih.hockey"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

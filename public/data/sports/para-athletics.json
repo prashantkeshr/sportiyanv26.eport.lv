@@ -17,7 +17,7 @@
     "name": "World Para Athletics (IPC)",
     "url": "https://www.paralympic.org"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "para-athletics"
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Para athletics",
+      "url": "https://en.wikipedia.org/wiki/Para_athletics"
+    },
+    {
+      "label": "World Para Athletics (IPC)",
       "url": "https://www.paralympic.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

@@ -17,21 +17,31 @@
       ],
       "count": 4,
       "note": "The 1954, 1974 and 1990 titles were won as West Germany."
+    },
+    {
+      "title": "UEFA European Championship",
+      "years": [
+        1972,
+        1980,
+        1996
+      ],
+      "count": 3,
+      "note": "The 1972 and 1980 titles were won as West Germany."
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Jürgen Klopp",
+  "captain": "Joshua Kimmich",
   "rivalries": [],
   "competitionIds": [
     "fifa-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: Germany national football team",
+      "url": "https://en.wikipedia.org/wiki/Germany_national_football_team"
     }
   ],
   "id": "germany-football-men",

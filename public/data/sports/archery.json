@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Archery",
+      "url": "https://en.wikipedia.org/wiki/Archery"
+    },
+    {
+      "label": "World Archery",
       "url": "https://worldarchery.sport"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

@@ -14,10 +14,10 @@
   ],
   "format": "Judged competitions.",
   "governingBody": {
-    "name": "Mallakhamb Federation of India",
+    "name": "Mallakhamb Federation",
     "url": null
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "mallakhamb"
@@ -31,8 +31,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Mallakhamba",
+      "url": "https://en.wikipedia.org/wiki/Mallakhamba"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

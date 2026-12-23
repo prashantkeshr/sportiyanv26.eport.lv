@@ -5,7 +5,7 @@
   "layout": "generic",
   "icon": "Ping",
   "tagline": "Millisecond reactions and spin at the table.",
-  "description": "Table tennis is a racket sport played across a small table at extreme speed. China has dominated the modern era, with Japan, Germany, Korea and India among other strong nations.",
+  "description": "Table tennis is a racket sport played across a small table at extreme speed.",
   "rules": [
     "Games are played to 11 points with a two-point margin.",
     "Matches are usually best of five or seven games.",
@@ -33,9 +33,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Table tennis",
+      "url": "https://en.wikipedia.org/wiki/Table_tennis"
+    },
+    {
+      "label": "International Table Tennis Federation (ITTF)",
       "url": "https://www.ittf.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

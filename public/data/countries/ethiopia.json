@@ -4,17 +4,19 @@
   "code": "ETH",
   "region": "Africa",
   "hue": 120,
-  "sportsOverview": "Ethiopia has a legendary distance-running tradition from track to marathon.",
+  "sportsOverview": "Football is Ethiopia's most popular sport, followed by athletics. The country is best known internationally for its middle- and long-distance runners.",
   "associations": [],
   "majorSportIds": [
+    "football",
     "athletics",
     "marathon"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Ethiopia",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Ethiopia"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

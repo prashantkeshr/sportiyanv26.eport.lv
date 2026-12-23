@@ -4,7 +4,7 @@
   "code": "CAN",
   "region": "North America",
   "hue": 355,
-  "sportsOverview": "Canada is a leading ice hockey nation and has a growing profile in basketball and football.",
+  "sportsOverview": "Ice hockey and lacrosse are Canada's official national sports.",
   "associations": [
     {
       "name": "Hockey Canada",
@@ -12,14 +12,18 @@
     }
   ],
   "majorSportIds": [
-    "ice-hockey",
-    "basketball"
+    "ice-hockey"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sports in Canada",
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Canada"
+    },
+    {
+      "label": "Wikipedia: Hockey Canada",
+      "url": "https://en.wikipedia.org/wiki/Hockey_Canada"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

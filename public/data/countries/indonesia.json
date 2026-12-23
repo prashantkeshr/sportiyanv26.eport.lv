@@ -4,16 +4,20 @@
   "code": "INA",
   "region": "Asia",
   "hue": 355,
-  "sportsOverview": "Indonesia is passionate about badminton, with a record of world and Olympic champions.",
+  "sportsOverview": "Badminton is arguably Indonesia's most successful sport; football, volleyball and basketball are also popular.",
   "associations": [],
   "majorSportIds": [
-    "badminton"
+    "badminton",
+    "football",
+    "volleyball",
+    "basketball"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sports in Indonesia",
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Indonesia"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

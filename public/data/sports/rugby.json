@@ -55,9 +55,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Rugby football",
+      "url": "https://en.wikipedia.org/wiki/Rugby_football"
+    },
+    {
+      "label": "World Rugby",
       "url": "https://www.world.rugby"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

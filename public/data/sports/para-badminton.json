@@ -9,7 +9,7 @@
   "rules": [
     "Classes determine court size.",
     "Rally scoring to 21.",
-    "Wheelchair events use half court.",
+    "Classes are wheelchair, standing and short stature.",
     "Doubles and mixed are played."
   ],
   "format": "Knockout draws.",
@@ -17,7 +17,7 @@
     "name": "BWF",
     "url": "https://bwfbadminton.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "para-badminton"
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Para badminton",
+      "url": "https://en.wikipedia.org/wiki/Para_badminton"
+    },
+    {
+      "label": "BWF",
       "url": "https://bwfbadminton.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

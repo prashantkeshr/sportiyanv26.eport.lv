@@ -75,9 +75,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Basketball",
+      "url": "https://en.wikipedia.org/wiki/Basketball"
+    },
+    {
+      "label": "FIBA",
       "url": "https://www.fiba.basketball"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

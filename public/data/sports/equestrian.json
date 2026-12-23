@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Equestrianism",
+      "url": "https://en.wikipedia.org/wiki/Equestrianism"
+    },
+    {
+      "label": "FEI",
       "url": "https://www.fei.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

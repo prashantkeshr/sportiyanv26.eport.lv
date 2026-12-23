@@ -20,8 +20,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Kieron Pollard",
+  "captain": "Rohit Sharma",
   "rivalries": [
     "chennai-super-kings"
   ],
@@ -29,11 +29,11 @@
     "indian-premier-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "IPL",
-      "url": "https://www.iplt20.com"
+      "label": "Wikipedia: Mumbai Indians",
+      "url": "https://en.wikipedia.org/wiki/Mumbai_Indians"
     }
   ],
   "id": "mumbai-indians",

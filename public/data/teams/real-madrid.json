@@ -30,7 +30,7 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "José Mourinho",
   "captain": null,
   "rivalries": [
     "fc-barcelona"
@@ -39,11 +39,11 @@
     "uefa-champions-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "UEFA",
-      "url": "https://www.uefa.com"
+      "label": "Wikipedia: Real Madrid CF",
+      "url": "https://en.wikipedia.org/wiki/Real_Madrid_CF"
     }
   ],
   "id": "real-madrid",

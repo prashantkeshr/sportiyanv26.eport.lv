@@ -31,11 +31,11 @@
     "formula-1-world-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
+      "label": "Wikipedia: Williams Racing",
+      "url": "https://en.wikipedia.org/wiki/Williams_Racing"
     }
   ],
   "id": "williams-f1",

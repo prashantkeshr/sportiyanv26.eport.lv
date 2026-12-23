@@ -7,7 +7,7 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "England and Wales cricket is the sport's birthplace nation, winning the ICC Cricket World Cup in 2019 and the T20 World Cup in 2010 and 2022.",
+  "description": "The England men's team represents England and Wales. It played in the first Test match in 1877 and has won the Cricket World Cup once (2019) and the T20 World Cup twice (2010, 2022).",
   "honours": [
     {
       "title": "ICC Cricket World Cup",
@@ -26,8 +26,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Stephen Fleming (Test); Brendon McCullum (ODI, T20I)",
+  "captain": "Joe Root (Test); Harry Brook (ODI, T20I)",
   "rivalries": [
     "australia-cricket-men"
   ],
@@ -36,15 +36,11 @@
     "icc-t20-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: England cricket team",
+      "url": "https://en.wikipedia.org/wiki/England_cricket_team"
     }
   ],
   "id": "england-cricket-men",

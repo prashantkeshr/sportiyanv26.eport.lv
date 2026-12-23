@@ -32,9 +32,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Baseball",
+      "url": "https://en.wikipedia.org/wiki/Baseball"
+    },
+    {
+      "label": "World Baseball Softball Confederation (WBSC)",
       "url": "https://www.wbsc.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

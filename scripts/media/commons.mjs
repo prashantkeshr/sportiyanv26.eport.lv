@@ -16,7 +16,9 @@ const plain = (s = '') => s.replace(/<style[\s\S]*?<\/style>/g, '').replace(/<[^
   .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'")
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/\s+/g, ' ').trim();
 
-const FREE = /^(cc0|public domain|pd\b|cc by(-sa)? \d)/i;
+// GODL-India and the Open Government Licence (OGL) both permit reuse with attribution.
+const FREE = /^(cc0|public domain|pd\b|cc by(-sa)? \d|godl|ogl\b)/i;
+const LICENSE_URLS = { 'GODL-India': 'https://data.gov.in/government-open-data-license-india' };
 
 export function parse(page) {
   const ii = page?.imageinfo?.[0];
@@ -34,19 +36,19 @@ export function parse(page) {
       pageUrl: ii.descriptionurl,
       author: (plain(m.Artist?.value) || plain(m.Credit?.value) || 'Unknown author').replace(/^Unknown author Unknown author$/, 'Unknown author'),
       license,
-      licenseUrl: (m.LicenseUrl?.value || '').replace(/^http:/, 'https:') || undefined,
+      licenseUrl: (m.LicenseUrl?.value || '').replace(/^http:/, 'https:') || LICENSE_URLS[license],
     },
   };
 }
 
 export const INFO = { prop: 'imageinfo', iiprop: 'url|mime|extmetadata', iiurlwidth: '800' };
 
-/** Look up Commons files by "File:..." title. Returns Map(requested title -> parsed). */
-export async function files(titles) {
+/** Look up Commons files by "File:..." title, with thumbnails near `width` px. Returns Map(requested title -> parsed). */
+export async function files(titles, width = INFO.iiurlwidth) {
   const out = new Map();
   for (let i = 0; i < titles.length; i += 25) {
     const chunk = titles.slice(i, i + 25);
-    const j = await api('commons.wikimedia.org', { ...INFO, titles: chunk.join('|') });
+    const j = await api('commons.wikimedia.org', { ...INFO, iiurlwidth: String(width), titles: chunk.join('|') });
     const norm = new Map((j.query.normalized ?? []).map((n) => [n.to, n.from]));
     for (const p of j.query.pages) out.set(norm.get(p.title) ?? p.title, parse(p));
   }

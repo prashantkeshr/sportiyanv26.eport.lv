@@ -20,8 +20,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Zaheer Khan",
+  "captain": "Ruturaj Gaikwad",
   "rivalries": [
     "mumbai-indians"
   ],
@@ -29,11 +29,11 @@
     "indian-premier-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "IPL",
-      "url": "https://www.iplt20.com"
+      "label": "Wikipedia: Chennai Super Kings",
+      "url": "https://en.wikipedia.org/wiki/Chennai_Super_Kings"
     }
   ],
   "id": "chennai-super-kings",

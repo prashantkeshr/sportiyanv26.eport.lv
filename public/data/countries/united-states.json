@@ -4,7 +4,7 @@
   "code": "USA",
   "region": "North America",
   "hue": 215,
-  "sportsOverview": "The United States leads the Olympic medal tables in many editions and hosts the NBA, NFL, MLB and NHL. Swimming, athletics and gymnastics are traditional strengths.",
+  "sportsOverview": "American football is the most popular spectator sport in the United States; baseball, basketball, ice hockey and soccer also have large followings.",
   "associations": [
     {
       "name": "USA Basketball",
@@ -24,18 +24,33 @@
     }
   ],
   "majorSportIds": [
-    "basketball",
-    "athletics",
-    "swimming",
     "baseball",
-    "gymnastics",
+    "basketball",
+    "ice-hockey",
     "football"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sports in the United States",
+      "url": "https://en.wikipedia.org/wiki/Sports_in_the_United_States"
+    },
+    {
+      "label": "Wikipedia: USA Basketball",
+      "url": "https://en.wikipedia.org/wiki/USA_Basketball"
+    },
+    {
+      "label": "Wikipedia: United States Soccer Federation",
+      "url": "https://en.wikipedia.org/wiki/United_States_Soccer_Federation"
+    },
+    {
+      "label": "Wikipedia: USA Track & Field",
+      "url": "https://en.wikipedia.org/wiki/USA_Track_&_Field"
+    },
+    {
+      "label": "Wikipedia: USA Swimming",
+      "url": "https://en.wikipedia.org/wiki/USA_Swimming"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

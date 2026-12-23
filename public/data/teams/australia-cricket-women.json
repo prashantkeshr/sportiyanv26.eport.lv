@@ -5,7 +5,7 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "Australia women have been the most successful team in the ICC Women's Cricket World Cup and the Women's T20 World Cup.",
+  "description": "Australia women have won seven Women's Cricket World Cups and seven Women's T20 World Cups.",
   "honours": [
     {
       "title": "ICC Women's Cricket World Cup",
@@ -28,28 +28,25 @@
         2014,
         2018,
         2020,
-        2023
+        2023,
+        2026
       ],
-      "count": 6
+      "count": 7
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Shelley Nitschke",
+  "captain": "Sophie Molineux",
   "rivalries": [],
   "competitionIds": [
     "icc-womens-cricket-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: Australia women's national cricket team",
+      "url": "https://en.wikipedia.org/wiki/Australia_women's_national_cricket_team"
     }
   ],
   "id": "australia-cricket-women",

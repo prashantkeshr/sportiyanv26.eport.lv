@@ -9,7 +9,7 @@
   "rules": [
     "An ippon wins the contest outright.",
     "Scores come from throws, hold-downs, chokes and armlocks.",
-    "Contests are four minutes for seniors with a golden score period if tied.",
+    "Tied contests are settled by golden score.",
     "Athletes compete in weight categories."
   ],
   "format": "Knockout brackets with repechage.",
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Judo",
+      "url": "https://en.wikipedia.org/wiki/Judo"
+    },
+    {
+      "label": "International Judo Federation (IJF)",
       "url": "https://www.ijf.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

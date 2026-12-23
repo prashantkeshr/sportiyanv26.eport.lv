@@ -17,7 +17,7 @@
     "name": "FIA / ACO",
     "url": "https://www.fia.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "le mans",
@@ -33,9 +33,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Endurance racing (motorsport)",
+      "url": "https://en.wikipedia.org/wiki/Endurance_racing_(motorsport)"
+    },
+    {
+      "label": "FIA / ACO",
       "url": "https://www.fia.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

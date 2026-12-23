@@ -17,7 +17,7 @@
     "name": "Publishers and event organisers (no single governing body)",
     "url": null
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "gaming",
@@ -32,8 +32,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Esports",
+      "url": "https://en.wikipedia.org/wiki/Esports"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

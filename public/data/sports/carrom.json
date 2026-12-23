@@ -15,9 +15,9 @@
   "format": "Knockout events.",
   "governingBody": {
     "name": "International Carrom Federation",
-    "url": null
+    "url": "http://www.icfcarrom.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "carrom"
@@ -31,8 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Carrom",
+      "url": "https://en.wikipedia.org/wiki/Carrom"
+    },
+    {
+      "label": "International Carrom Federation",
+      "url": "http://www.icfcarrom.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

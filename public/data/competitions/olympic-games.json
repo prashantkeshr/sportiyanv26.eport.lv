@@ -16,11 +16,7 @@
   "qualification": null,
   "previousWinners": [],
   "previousWinnersNote": null,
-  "seasonIds": [
-    "olympic-games-2024",
-    "olympic-games-2020"
-  ],
-  "historyId": "olympic-games",
+  "historyId": null,
   "editions": [],
   "dataStatus": "reference",
   "lastVerified": "2026-12-23",

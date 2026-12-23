@@ -4,18 +4,17 @@
   "code": "HUN",
   "region": "Europe",
   "hue": 140,
-  "sportsOverview": "Hungary reached World Cup finals in 1938 and 1954 and has a strong Olympic record in water polo, fencing and swimming.",
+  "sportsOverview": "Hungary's men reached the FIFA World Cup final in 1938 and 1954.",
   "associations": [],
   "majorSportIds": [
-    "football",
-    "fencing",
-    "swimming"
+    "football"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: List of FIFA World Cup finals",
+      "url": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_finals"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

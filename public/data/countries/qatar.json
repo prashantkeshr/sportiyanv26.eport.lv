@@ -4,7 +4,7 @@
   "code": "QAT",
   "region": "Asia",
   "hue": 340,
-  "sportsOverview": "Qatar hosted the 2022 FIFA World Cup and has invested heavily in sports infrastructure.",
+  "sportsOverview": "Sport in Qatar centres on football. The country hosted the 2006 Asian Games and the 2022 FIFA World Cup.",
   "associations": [],
   "majorSportIds": [
     "football"
@@ -12,8 +12,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Qatar",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Qatar"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

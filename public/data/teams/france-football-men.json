@@ -27,23 +27,19 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Zinedine Zidane",
+  "captain": "Kylian Mbappé",
   "rivalries": [],
   "competitionIds": [
     "fifa-world-cup",
     "uefa-european-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
-    },
-    {
-      "label": "UEFA",
-      "url": "https://www.uefa.com"
+      "label": "Wikipedia: France national football team",
+      "url": "https://en.wikipedia.org/wiki/France_national_football_team"
     }
   ],
   "id": "france-football-men",

@@ -4,19 +4,19 @@
   "code": "CHN",
   "region": "Asia",
   "hue": 2,
-  "sportsOverview": "China dominates table tennis, badminton, diving and gymnastics, and hosted the Olympic Games in 2008 and the Winter Games in 2022.",
+  "sportsOverview": "Basketball and football are the most popular sports in China by fan surveys; the country's early international success came mainly in table tennis.",
   "associations": [],
   "majorSportIds": [
-    "table-tennis",
-    "badminton",
-    "diving",
-    "gymnastics"
+    "basketball",
+    "football",
+    "table-tennis"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in China",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_China"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

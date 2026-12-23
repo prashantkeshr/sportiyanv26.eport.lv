@@ -20,8 +20,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Lionel Scaloni",
+  "captain": "Cristian Romero",
   "rivalries": [
     "brazil-football-men"
   ],
@@ -29,11 +29,11 @@
     "fifa-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: Argentina national football team",
+      "url": "https://en.wikipedia.org/wiki/Argentina_national_football_team"
     }
   ],
   "id": "argentina-football-men",

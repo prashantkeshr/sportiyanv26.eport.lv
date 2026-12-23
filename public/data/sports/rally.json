@@ -17,7 +17,7 @@
     "name": "FIA",
     "url": "https://www.fia.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "wrc",
@@ -32,9 +32,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Rallying",
+      "url": "https://en.wikipedia.org/wiki/Rallying"
+    },
+    {
+      "label": "FIA",
       "url": "https://www.fia.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

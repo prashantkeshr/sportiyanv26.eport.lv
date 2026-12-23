@@ -6,20 +6,28 @@
   "founded": 2014,
   "venueId": null,
   "description": "U Mumba are a Pro Kabaddi League franchise from Mumbai.",
-  "honours": [],
+  "honours": [
+    {
+      "title": "Pro Kabaddi League",
+      "years": [
+        2015
+      ],
+      "count": 1
+    }
+  ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Anil Chaprana",
+  "captain": "Sunil Kumar",
   "rivalries": [],
   "competitionIds": [
     "pro-kabaddi-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Pro Kabaddi League",
-      "url": "https://www.prokabaddi.com"
+      "label": "Wikipedia: U Mumba",
+      "url": "https://en.wikipedia.org/wiki/U_Mumba"
     }
   ],
   "id": "u-mumba",

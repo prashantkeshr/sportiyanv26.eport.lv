@@ -18,7 +18,7 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Mauricio Pochettino",
   "captain": null,
   "rivalries": [
     "liverpool-fc"
@@ -28,15 +28,11 @@
     "uefa-champions-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Premier League",
-      "url": "https://www.premierleague.com"
-    },
-    {
-      "label": "UEFA",
-      "url": "https://www.uefa.com"
+      "label": "Wikipedia: Manchester United F.C.",
+      "url": "https://en.wikipedia.org/wiki/Manchester_United_F.C."
     }
   ],
   "id": "manchester-united",

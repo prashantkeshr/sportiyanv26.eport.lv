@@ -4,25 +4,24 @@
   "code": "GBR",
   "region": "Europe",
   "hue": 225,
-  "sportsOverview": "Great Britain competes as a single team at the Olympic and Paralympic Games, performing strongly in cycling, rowing, athletics and sailing.",
+  "sportsOverview": "The United Kingdom competes at the Olympics as Great Britain and Northern Ireland (Team GB), organised by the British Olympic Association. It has been represented at every modern Games.",
   "associations": [
     {
       "name": "British Olympic Association",
       "sportId": null
     }
   ],
-  "majorSportIds": [
-    "cycling",
-    "rowing",
-    "athletics",
-    "sailing",
-    "tennis"
-  ],
+  "majorSportIds": [],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Great Britain at the Olympics",
+      "url": "https://en.wikipedia.org/wiki/Great_Britain_at_the_Olympics"
+    },
+    {
+      "label": "Wikipedia: British Olympic Association",
+      "url": "https://en.wikipedia.org/wiki/British_Olympic_Association"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

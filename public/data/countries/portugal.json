@@ -4,7 +4,7 @@
   "code": "POR",
   "region": "Europe",
   "hue": 135,
-  "sportsOverview": "Portugal has produced several global football stars and won UEFA Euro 2016.",
+  "sportsOverview": "Football is Portugal's most popular sport; the men won UEFA Euro 2016.",
   "associations": [
     {
       "name": "Portuguese Football Federation",
@@ -17,8 +17,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Portugal",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Portugal"
+    },
+    {
+      "label": "Wikipedia: Portuguese Football Federation",
+      "url": "https://en.wikipedia.org/wiki/Portuguese_Football_Federation"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

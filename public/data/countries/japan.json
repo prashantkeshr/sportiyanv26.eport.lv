@@ -4,7 +4,7 @@
   "code": "JPN",
   "region": "Asia",
   "hue": 350,
-  "sportsOverview": "Japan hosts a rich ecosystem across baseball, judo, football, gymnastics, badminton and table tennis, and hosted the Olympics in 1964, 2020 and the Winter Games in 1972 and 1998.",
+  "sportsOverview": "Sumo is considered Japan's national sport. Baseball, football, basketball, tennis and martial arts such as judo are popular.",
   "associations": [
     {
       "name": "Japan Football Association (JFA)",
@@ -13,16 +13,21 @@
   ],
   "majorSportIds": [
     "baseball",
-    "judo",
     "football",
-    "gymnastics",
-    "table-tennis"
+    "basketball",
+    "tennis",
+    "judo"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sports in Japan",
+      "url": "https://en.wikipedia.org/wiki/Sports_in_Japan"
+    },
+    {
+      "label": "Wikipedia: Japan Football Association",
+      "url": "https://en.wikipedia.org/wiki/Japan_Football_Association"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

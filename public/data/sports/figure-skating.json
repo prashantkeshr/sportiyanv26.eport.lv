@@ -18,7 +18,7 @@
     "url": "https://www.isu.org"
   },
   "olympic": "winter",
-  "paralympic": true,
+  "paralympic": false,
   "aliases": [
     "figure-skating"
   ],
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Figure skating",
+      "url": "https://en.wikipedia.org/wiki/Figure_skating"
+    },
+    {
+      "label": "International Skating Union (ISU)",
       "url": "https://www.isu.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

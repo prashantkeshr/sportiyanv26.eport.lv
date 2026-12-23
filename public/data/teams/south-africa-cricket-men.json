@@ -5,7 +5,7 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "South Africa men have competed in World Cup finals and won the 2025 ICC World Test Championship.",
+  "description": "South Africa men, known as the Proteas, won the 1998 Champions Trophy and the 2025 ICC World Test Championship, and reached the 2024 T20 World Cup final.",
   "honours": [
     {
       "title": "ICC World Test Championship",
@@ -13,26 +13,29 @@
         2025
       ],
       "count": 1
+    },
+    {
+      "title": "ICC Champions Trophy",
+      "years": [
+        1998
+      ],
+      "count": 1
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Shukri Conrad",
+  "captain": "Temba Bavuma (Test, ODI); Aiden Markram (T20I)",
   "rivalries": [],
   "competitionIds": [
     "icc-cricket-world-cup",
     "icc-world-test-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: South Africa national cricket team",
+      "url": "https://en.wikipedia.org/wiki/South_Africa_national_cricket_team"
     }
   ],
   "id": "south-africa-cricket-men",

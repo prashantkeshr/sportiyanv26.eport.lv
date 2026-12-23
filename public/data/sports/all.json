@@ -6,7 +6,7 @@
     "layout": "cricket",
     "icon": "Target",
     "tagline": "A bat-and-ball game of patience, power and pace.",
-    "description": "Cricket is played between two teams of eleven, alternating between batting and fielding. It is contested in Test, One Day International and Twenty20 formats and is followed most intensely across South Asia, Australia, England, the Caribbean and Southern Africa.",
+    "description": "Cricket returns to the Olympics at Los Angeles 2028. It is played between two teams of eleven, alternating between batting and fielding. It is contested in Test, One Day International and Twenty20 formats.",
     "rules": [
       "A batting side tries to score runs while the fielding side tries to take ten wickets or bowl out the innings.",
       "An over is six legal deliveries bowled from one end by a single bowler.",
@@ -106,11 +106,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Cricket",
+        "url": "https://en.wikipedia.org/wiki/Cricket"
+      },
+      {
+        "label": "International Cricket Council (ICC)",
         "url": "https://www.icc-cricket.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "football",
@@ -132,7 +136,7 @@
       "url": "https://www.fifa.com"
     },
     "olympic": "summer",
-    "paralympic": false,
+    "paralympic": true,
     "aliases": [
       "soccer",
       "association football",
@@ -201,11 +205,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Association football",
+        "url": "https://en.wikipedia.org/wiki/Association_football"
+      },
+      {
+        "label": "FIFA",
         "url": "https://www.fifa.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "basketball",
@@ -284,11 +292,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Basketball",
+        "url": "https://en.wikipedia.org/wiki/Basketball"
+      },
+      {
+        "label": "FIBA",
         "url": "https://www.fiba.basketball"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "tennis",
@@ -306,8 +318,8 @@
     ],
     "format": "Knockout draws of 32, 64 or 128 players; round-robin stages in some tour finals.",
     "governingBody": {
-      "name": "International Tennis Federation (ITF)",
-      "url": "https://www.itftennis.com"
+      "name": "World Tennis (formerly the International Tennis Federation)",
+      "url": "https://www.world.tennis"
     },
     "olympic": "summer",
     "paralympic": true,
@@ -362,11 +374,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
-        "url": "https://www.itftennis.com"
+        "label": "Wikipedia: Tennis",
+        "url": "https://en.wikipedia.org/wiki/Tennis"
+      },
+      {
+        "label": "World Tennis (formerly the International Tennis Federation)",
+        "url": "https://www.world.tennis"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "badminton",
@@ -375,12 +391,12 @@
     "layout": "generic",
     "icon": "Feather",
     "tagline": "The fastest racket sport, measured in shuttle speed and court craft.",
-    "description": "Badminton is played with a feathered shuttlecock over a high net, in singles and doubles. It is hugely popular in Indonesia, China, Denmark, Malaysia, India and Japan.",
+    "description": "Badminton is played with a feathered shuttlecock over a high net, in singles and doubles.",
     "rules": [
       "Rallies are won by landing the shuttle in the opponent's court or forcing a fault.",
       "Matches are best of three games to 21 points, with a two-point lead needed up to a cap of 30.",
       "A point is scored on every rally (rally scoring).",
-      "Service must be hit below the waist."
+      "At the instant of the serve, the whole shuttle must be below 1.15 metres."
     ],
     "format": "BWF World Tour events, team championships and multi-sport competitions.",
     "governingBody": {
@@ -427,11 +443,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Badminton",
+        "url": "https://en.wikipedia.org/wiki/Badminton"
+      },
+      {
+        "label": "Badminton World Federation (BWF)",
         "url": "https://bwfbadminton.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "field-hockey",
@@ -440,7 +460,7 @@
     "layout": "generic",
     "icon": "Sword",
     "tagline": "Skill, speed and short corners on an artificial pitch.",
-    "description": "Field hockey is a stick-and-ball team sport of eleven a side played on a synthetic pitch. India, the Netherlands, Australia, Germany and Argentina are among its leading nations.",
+    "description": "Field hockey is a stick-and-ball team sport of eleven a side played on a synthetic pitch. The International Hockey Federation (FIH) runs its major international tournaments.",
     "rules": [
       "Goals may only be scored from inside the shooting circle.",
       "Players may not use their feet or raised stick to play the ball dangerously.",
@@ -498,11 +518,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Field hockey",
+        "url": "https://en.wikipedia.org/wiki/Field_hockey"
+      },
+      {
+        "label": "International Hockey Federation (FIH)",
         "url": "https://www.fih.hockey"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "ice-hockey",
@@ -538,11 +562,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Ice hockey",
+        "url": "https://en.wikipedia.org/wiki/Ice_hockey"
+      },
+      {
+        "label": "International Ice Hockey Federation (IIHF)",
         "url": "https://www.iihf.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "volleyball",
@@ -551,7 +579,7 @@
     "layout": "generic",
     "icon": "Volleyball",
     "tagline": "Rally-point drama at the net.",
-    "description": "Volleyball is played by two teams of six separated by a high net, with beach volleyball played in pairs. Brazil, Italy, Poland, the USA, Japan and Serbia are traditional powers.",
+    "description": "Volleyball is played by two teams of six separated by a high net, with beach volleyball played in pairs.",
     "rules": [
       "A team may touch the ball up to three times before returning it.",
       "Matches are best of five sets; sets are played to 25 points (the fifth to 15) with a two-point margin.",
@@ -560,8 +588,8 @@
     ],
     "format": "Pool play plus knockouts; league seasons such as the Volleyball Nations League.",
     "governingBody": {
-      "name": "FIVB / Volleyball World",
-      "url": "https://www.volleyballworld.com"
+      "name": "International Volleyball Federation (FIVB)",
+      "url": "https://www.fivb.com"
     },
     "olympic": "summer",
     "paralympic": true,
@@ -595,11 +623,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
-        "url": "https://www.volleyballworld.com"
+        "label": "Wikipedia: Volleyball",
+        "url": "https://en.wikipedia.org/wiki/Volleyball"
+      },
+      {
+        "label": "International Volleyball Federation (FIVB)",
+        "url": "https://www.fivb.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "rugby",
@@ -658,11 +690,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Rugby football",
+        "url": "https://en.wikipedia.org/wiki/Rugby_football"
+      },
+      {
+        "label": "World Rugby",
         "url": "https://www.world.rugby"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "baseball",
@@ -698,11 +734,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Baseball",
+        "url": "https://en.wikipedia.org/wiki/Baseball"
+      },
+      {
+        "label": "World Baseball Softball Confederation (WBSC)",
         "url": "https://www.wbsc.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "softball",
@@ -711,12 +751,12 @@
     "layout": "generic",
     "icon": "CircleDashed",
     "tagline": "Baseball's faster-paced cousin with underhand pitching.",
-    "description": "Softball uses a larger ball and a smaller diamond than baseball, with underhand pitching. It features at the Olympics and in leagues across Japan, the USA and Australia.",
+    "description": "Softball uses a larger ball and a smaller diamond than baseball, with underhand pitching. It is on the programme for the 2028 Olympics.",
     "rules": [
       "Pitches are delivered underhand.",
       "Games are typically seven innings.",
       "Fast-pitch is the Olympic form.",
-      "A tiebreaker rule places a runner on second base in extra innings."
+      "Pitching is underarm in both fast-pitch and slow-pitch forms."
     ],
     "format": "Pool play and knockouts at world championships.",
     "governingBody": {
@@ -737,11 +777,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Softball",
+        "url": "https://en.wikipedia.org/wiki/Softball"
+      },
+      {
+        "label": "World Baseball Softball Confederation (WBSC)",
         "url": "https://www.wbsc.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "golf",
@@ -798,11 +842,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Golf",
+        "url": "https://en.wikipedia.org/wiki/Golf"
+      },
+      {
+        "label": "The R&A / USGA (rules); tours govern competitions",
         "url": "https://www.randa.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "table-tennis",
@@ -811,7 +859,7 @@
     "layout": "generic",
     "icon": "Ping",
     "tagline": "Millisecond reactions and spin at the table.",
-    "description": "Table tennis is a racket sport played across a small table at extreme speed. China has dominated the modern era, with Japan, Germany, Korea and India among other strong nations.",
+    "description": "Table tennis is a racket sport played across a small table at extreme speed.",
     "rules": [
       "Games are played to 11 points with a two-point margin.",
       "Matches are usually best of five or seven games.",
@@ -839,11 +887,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Table tennis",
+        "url": "https://en.wikipedia.org/wiki/Table_tennis"
+      },
+      {
+        "label": "International Table Tennis Federation (ITTF)",
         "url": "https://www.ittf.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "handball",
@@ -852,7 +904,7 @@
     "layout": "generic",
     "icon": "Hand",
     "tagline": "Seven-a-side speed, throws and aerial finishes.",
-    "description": "Handball is a high-scoring indoor team sport in which players pass and throw a ball into a goal. It is especially strong in Europe, with Denmark, France, Spain, Germany and Sweden among the leaders.",
+    "description": "Handball is a high-scoring indoor team sport in which players pass and throw a ball into a goal.",
     "rules": [
       "Teams have six court players and a goalkeeper.",
       "Players may hold the ball for three seconds and take three steps before passing, shooting or dribbling.",
@@ -878,11 +930,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Handball",
+        "url": "https://en.wikipedia.org/wiki/Handball"
+      },
+      {
+        "label": "International Handball Federation (IHF)",
         "url": "https://www.ihf.info"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "formula-1",
@@ -903,7 +959,7 @@
       "name": "FIA",
       "url": "https://www.fia.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "f1",
@@ -923,10 +979,6 @@
       {
         "term": "Pole position",
         "definition": "The first starting position on the grid, earned by the fastest qualifying lap."
-      },
-      {
-        "term": "DRS",
-        "definition": "Drag Reduction System: a driver-controlled rear-wing opening used to aid overtaking in designated zones."
       },
       {
         "term": "Undercut",
@@ -958,11 +1010,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Formula One",
+        "url": "https://en.wikipedia.org/wiki/Formula_One"
+      },
+      {
+        "label": "FIA",
         "url": "https://www.fia.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "motogp",
@@ -983,7 +1039,7 @@
       "name": "FIM",
       "url": "https://www.fim-moto.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "moto gp",
@@ -998,11 +1054,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Grand Prix motorcycle racing",
+        "url": "https://en.wikipedia.org/wiki/Grand_Prix_motorcycle_racing"
+      },
+      {
+        "label": "FIM",
         "url": "https://www.fim-moto.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "rally",
@@ -1023,7 +1083,7 @@
       "name": "FIA",
       "url": "https://www.fia.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "wrc",
@@ -1038,11 +1098,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Rallying",
+        "url": "https://en.wikipedia.org/wiki/Rallying"
+      },
+      {
+        "label": "FIA",
         "url": "https://www.fia.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "endurance-racing",
@@ -1063,7 +1127,7 @@
       "name": "FIA / ACO",
       "url": "https://www.fia.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "le mans",
@@ -1079,11 +1143,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Endurance racing (motorsport)",
+        "url": "https://en.wikipedia.org/wiki/Endurance_racing_(motorsport)"
+      },
+      {
+        "label": "FIA / ACO",
         "url": "https://www.fia.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "nascar",
@@ -1095,7 +1163,7 @@
     "description": "NASCAR is a US stock-car racing organisation whose top series runs a season of races across oval, road and street circuits.",
     "rules": [
       "Races are run to a set number of laps or distance.",
-      "Stage points reward positions mid-race.",
+      "Points are awarded for finishing positions in races and stages.",
       "A playoff format determines the champion.",
       "Cautions bunch the field and can reshape races."
     ],
@@ -1104,7 +1172,7 @@
       "name": "NASCAR",
       "url": "https://www.nascar.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "nascar"
@@ -1118,11 +1186,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: NASCAR",
+        "url": "https://en.wikipedia.org/wiki/NASCAR"
+      },
+      {
+        "label": "NASCAR",
         "url": "https://www.nascar.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "boxing",
@@ -1157,10 +1229,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Boxing",
+        "url": "https://en.wikipedia.org/wiki/Boxing"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "mma",
@@ -1181,7 +1254,7 @@
       "name": "Promotion-based (no single global federation)",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "ufc",
@@ -1197,10 +1270,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Mixed martial arts",
+        "url": "https://en.wikipedia.org/wiki/Mixed_martial_arts"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "wrestling",
@@ -1209,7 +1283,7 @@
     "layout": "generic",
     "icon": "Swords",
     "tagline": "Freestyle and Greco-Roman on the mat.",
-    "description": "Olympic wrestling consists of freestyle and Greco-Roman styles, with women competing in freestyle. India has a strong tradition, especially in freestyle.",
+    "description": "Olympic wrestling consists of freestyle and Greco-Roman styles, with women competing in freestyle.",
     "rules": [
       "Points are scored by takedowns, exposures and reversals.",
       "A fall (pin) ends the bout immediately.",
@@ -1236,11 +1310,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Freestyle wrestling",
+        "url": "https://en.wikipedia.org/wiki/Freestyle_wrestling"
+      },
+      {
+        "label": "United World Wrestling (UWW)",
         "url": "https://uww.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "judo",
@@ -1253,7 +1331,7 @@
     "rules": [
       "An ippon wins the contest outright.",
       "Scores come from throws, hold-downs, chokes and armlocks.",
-      "Contests are four minutes for seniors with a golden score period if tied.",
+      "Tied contests are settled by golden score.",
       "Athletes compete in weight categories."
     ],
     "format": "Knockout brackets with repechage.",
@@ -1275,11 +1353,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Judo",
+        "url": "https://en.wikipedia.org/wiki/Judo"
+      },
+      {
+        "label": "International Judo Federation (IJF)",
         "url": "https://www.ijf.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "taekwondo",
@@ -1314,11 +1396,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Taekwondo",
+        "url": "https://en.wikipedia.org/wiki/Taekwondo"
+      },
+      {
+        "label": "World Taekwondo",
         "url": "https://www.worldtaekwondo.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "karate",
@@ -1339,7 +1425,7 @@
       "name": "World Karate Federation (WKF)",
       "url": "https://www.wkf.net"
     },
-    "olympic": "summer",
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "karate"
@@ -1353,11 +1439,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Karate",
+        "url": "https://en.wikipedia.org/wiki/Karate"
+      },
+      {
+        "label": "World Karate Federation (WKF)",
         "url": "https://www.wkf.net"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "fencing",
@@ -1392,11 +1482,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Fencing",
+        "url": "https://en.wikipedia.org/wiki/Fencing"
+      },
+      {
+        "label": "International Fencing Federation (FIE)",
         "url": "https://fie.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "athletics",
@@ -1467,11 +1561,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Sport of athletics",
+        "url": "https://en.wikipedia.org/wiki/Sport_of_athletics"
+      },
+      {
+        "label": "World Athletics",
         "url": "https://worldathletics.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "marathon",
@@ -1480,7 +1578,7 @@
     "layout": "generic",
     "icon": "Footprints",
     "tagline": "The 42.195 km test of endurance.",
-    "description": "The marathon is a road race of 42.195 kilometres. The World Marathon Majors in Tokyo, Boston, London, Berlin, Chicago, New York and Sydney anchor the calendar.",
+    "description": "The marathon is a road race of 42.195 kilometres. The World Marathon Majors in Tokyo, Boston, London, Berlin, Chicago, New York, Sydney and Cape Town anchor the calendar.",
     "rules": [
       "The distance is exactly 42.195 km.",
       "The first to cross the line wins; times are chip-recorded.",
@@ -1507,11 +1605,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Marathon",
+        "url": "https://en.wikipedia.org/wiki/Marathon"
+      },
+      {
+        "label": "World Athletics",
         "url": "https://worldathletics.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "swimming",
@@ -1546,11 +1648,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Competitive swimming",
+        "url": "https://en.wikipedia.org/wiki/Competitive_swimming"
+      },
+      {
+        "label": "World Aquatics",
         "url": "https://www.worldaquatics.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "gymnastics",
@@ -1568,7 +1674,7 @@
     ],
     "format": "Qualification, finals and team events.",
     "governingBody": {
-      "name": "International Gymnastics Federation (FIG)",
+      "name": "World Gymnastics (formerly FIG)",
       "url": "https://www.gymnastics.sport"
     },
     "olympic": "summer",
@@ -1585,11 +1691,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Gymnastics",
+        "url": "https://en.wikipedia.org/wiki/Gymnastics"
+      },
+      {
+        "label": "World Gymnastics (formerly FIG)",
         "url": "https://www.gymnastics.sport"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "weightlifting",
@@ -1603,7 +1713,7 @@
       "Three attempts are allowed in each lift.",
       "The total is the sum of the best snatch and best clean and jerk.",
       "Athletes compete in bodyweight categories.",
-      "Lifts need three referee lights for validity."
+      "The snatch is contested before the clean and jerk."
     ],
     "format": "Single-session events per category.",
     "governingBody": {
@@ -1624,11 +1734,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Olympic weightlifting",
+        "url": "https://en.wikipedia.org/wiki/Olympic_weightlifting"
+      },
+      {
+        "label": "International Weightlifting Federation (IWF)",
         "url": "https://iwf.sport"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "cycling",
@@ -1663,11 +1777,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Cycle sport",
+        "url": "https://en.wikipedia.org/wiki/Cycle_sport"
+      },
+      {
+        "label": "Union Cycliste Internationale (UCI)",
         "url": "https://www.uci.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "triathlon",
@@ -1702,11 +1820,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Triathlon",
+        "url": "https://en.wikipedia.org/wiki/Triathlon"
+      },
+      {
+        "label": "World Triathlon",
         "url": "https://www.triathlon.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "rowing",
@@ -1741,11 +1863,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Rowing (sport)",
+        "url": "https://en.wikipedia.org/wiki/Rowing_(sport)"
+      },
+      {
+        "label": "World Rowing",
         "url": "https://worldrowing.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "archery",
@@ -1780,11 +1906,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Archery",
+        "url": "https://en.wikipedia.org/wiki/Archery"
+      },
+      {
+        "label": "World Archery",
         "url": "https://worldarchery.sport"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "shooting",
@@ -1819,11 +1949,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: International Shooting Sport Federation",
+        "url": "https://en.wikipedia.org/wiki/International_Shooting_Sport_Federation"
+      },
+      {
+        "label": "ISSF",
         "url": "https://www.issf-sports.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "diving",
@@ -1858,11 +1992,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Diving (sport)",
+        "url": "https://en.wikipedia.org/wiki/Diving_(sport)"
+      },
+      {
+        "label": "World Aquatics",
         "url": "https://www.worldaquatics.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "equestrian",
@@ -1897,11 +2035,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Equestrianism",
+        "url": "https://en.wikipedia.org/wiki/Equestrianism"
+      },
+      {
+        "label": "FEI",
         "url": "https://www.fei.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "sailing",
@@ -1913,7 +2055,6 @@
     "description": "Sailing regattas are decided over multiple races by low-point scoring, in dinghy, windsurfing and foiling classes.",
     "rules": [
       "Points equal finishing position; lowest total wins.",
-      "A medal race can carry double points.",
       "Courses are laid relative to the wind.",
       "Right-of-way rules govern encounters."
     ],
@@ -1923,7 +2064,7 @@
       "url": "https://www.sailing.org"
     },
     "olympic": "summer",
-    "paralympic": true,
+    "paralympic": false,
     "aliases": [
       "sailing"
     ],
@@ -1936,11 +2077,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Sailing (sport)",
+        "url": "https://en.wikipedia.org/wiki/Sailing_(sport)"
+      },
+      {
+        "label": "World Sailing",
         "url": "https://www.sailing.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "skateboarding",
@@ -1975,11 +2120,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Skateboarding",
+        "url": "https://en.wikipedia.org/wiki/Skateboarding"
+      },
+      {
+        "label": "World Skate",
         "url": "https://www.worldskate.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "surfing",
@@ -1991,7 +2140,6 @@
     "description": "Surfing competition scores the best waves in a heat on commitment, difficulty, variety and speed.",
     "rules": [
       "Surfers catch waves within a heat window.",
-      "The best two scored waves are summed.",
       "Priority governs wave selection.",
       "Conditions determine schedule."
     ],
@@ -2014,11 +2162,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Surfing",
+        "url": "https://en.wikipedia.org/wiki/Surfing"
+      },
+      {
+        "label": "International Surfing Association (ISA) and professional tours",
         "url": "https://isasurf.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "skiing",
@@ -2053,11 +2205,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Skiing",
+        "url": "https://en.wikipedia.org/wiki/Skiing"
+      },
+      {
+        "label": "International Ski and Snowboard Federation (FIS)",
         "url": "https://www.fis-ski.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "snowboarding",
@@ -2092,11 +2248,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Snowboarding",
+        "url": "https://en.wikipedia.org/wiki/Snowboarding"
+      },
+      {
+        "label": "FIS",
         "url": "https://www.fis-ski.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "figure-skating",
@@ -2118,7 +2278,7 @@
       "url": "https://www.isu.org"
     },
     "olympic": "winter",
-    "paralympic": true,
+    "paralympic": false,
     "aliases": [
       "figure-skating"
     ],
@@ -2131,11 +2291,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Figure skating",
+        "url": "https://en.wikipedia.org/wiki/Figure_skating"
+      },
+      {
+        "label": "International Skating Union (ISU)",
         "url": "https://www.isu.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "kabaddi",
@@ -2144,11 +2308,10 @@
     "layout": "generic",
     "icon": "Users",
     "tagline": "A South Asian contact sport of raids and tackles.",
-    "description": "Kabaddi is a team contact sport originating in South Asia. A raider enters the opposing half, tags defenders and returns to their own half in a single breath while chanting. The Pro Kabaddi League has driven its modern popularity.",
+    "description": "Kabaddi is a team contact sport originating in South Asia. A raider enters the opposing half, tags defenders and returns to their own half in a single breath while chanting. The Pro Kabaddi League began in 2014.",
     "rules": [
       "A raider scores points by touching defenders and returning safely.",
       "Defenders score by stopping the raider.",
-      "Matches are two 20-minute halves.",
       "Players tackled are out until teammates score."
     ],
     "format": "League and playoff formats; Asian Games and world championships.",
@@ -2156,7 +2319,7 @@
       "name": "International Kabaddi Federation (IKF)",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "pro kabaddi",
@@ -2200,10 +2363,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Kabaddi",
+        "url": "https://en.wikipedia.org/wiki/Kabaddi"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "kho-kho",
@@ -2212,7 +2376,7 @@
     "layout": "generic",
     "icon": "Users",
     "tagline": "A tag game of chasers and runners.",
-    "description": "Kho-kho is a traditional Indian tag sport in which chasers pursue runners across a rectangular field. Ultimate Kho Kho and national championships have raised its profile.",
+    "description": "Kho-kho is a traditional Indian tag sport in which chasers pursue runners across a rectangular field.",
     "rules": [
       "A chasing team tries to tag runners within a time limit.",
       "Chasers sit in alternating directions and must obey rules about turns.",
@@ -2221,10 +2385,10 @@
     ],
     "format": "Turn-based innings.",
     "governingBody": {
-      "name": "Kho Kho Federation of India",
+      "name": "International Kho Kho Federation",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "kho-kho"
@@ -2238,10 +2402,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Kho kho",
+        "url": "https://en.wikipedia.org/wiki/Kho_kho"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "esports",
@@ -2262,7 +2427,7 @@
       "name": "Publishers and event organisers (no single governing body)",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "gaming",
@@ -2277,10 +2442,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Esports",
+        "url": "https://en.wikipedia.org/wiki/Esports"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "chess",
@@ -2289,7 +2455,7 @@
     "layout": "generic",
     "icon": "Crown",
     "tagline": "Sixty-four squares, endless depth.",
-    "description": "Chess is a two-player strategy game with a deep competitive circuit, from the World Championship to Olympiads and elite tournaments. India has produced a wave of world-class players.",
+    "description": "Chess is a two-player strategy game with a deep competitive circuit, from the World Championship to Olympiads and elite tournaments.",
     "rules": [
       "Players alternate moves; White moves first.",
       "Checkmate wins; draws arise by stalemate, repetition, agreement and other rules.",
@@ -2301,7 +2467,7 @@
       "name": "FIDE",
       "url": "https://www.fide.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "shatranj",
@@ -2349,11 +2515,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Chess",
+        "url": "https://en.wikipedia.org/wiki/Chess"
+      },
+      {
+        "label": "FIDE",
         "url": "https://www.fide.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "sepak-takraw",
@@ -2374,7 +2544,7 @@
       "name": "International Sepaktakraw Federation (ISTAF)",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "sepak-takraw"
@@ -2388,10 +2558,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Sepak takraw",
+        "url": "https://en.wikipedia.org/wiki/Sepak_takraw"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "mallakhamb",
@@ -2409,10 +2580,10 @@
     ],
     "format": "Judged competitions.",
     "governingBody": {
-      "name": "Mallakhamb Federation of India",
+      "name": "Mallakhamb Federation",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "mallakhamb"
@@ -2426,10 +2597,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Mallakhamba",
+        "url": "https://en.wikipedia.org/wiki/Mallakhamba"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "carrom",
@@ -2448,9 +2620,9 @@
     "format": "Knockout events.",
     "governingBody": {
       "name": "International Carrom Federation",
-      "url": null
+      "url": "http://www.icfcarrom.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": false,
     "aliases": [
       "carrom"
@@ -2464,10 +2636,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Carrom",
+        "url": "https://en.wikipedia.org/wiki/Carrom"
+      },
+      {
+        "label": "International Carrom Federation",
+        "url": "http://www.icfcarrom.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "para-athletics",
@@ -2488,7 +2665,7 @@
       "name": "World Para Athletics (IPC)",
       "url": "https://www.paralympic.org"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "para-athletics"
@@ -2502,11 +2679,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Para athletics",
+        "url": "https://en.wikipedia.org/wiki/Para_athletics"
+      },
+      {
+        "label": "World Para Athletics (IPC)",
         "url": "https://www.paralympic.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "para-swimming",
@@ -2527,7 +2708,7 @@
       "name": "World Para Swimming (IPC)",
       "url": "https://www.paralympic.org"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "para-swimming"
@@ -2541,11 +2722,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Para swimming",
+        "url": "https://en.wikipedia.org/wiki/Para_swimming"
+      },
+      {
+        "label": "World Para Swimming (IPC)",
         "url": "https://www.paralympic.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "wheelchair-basketball",
@@ -2557,8 +2742,7 @@
     "description": "Wheelchair basketball follows standard basketball rules with adaptations, including a classification point system for team balance.",
     "rules": [
       "Players dribble and push the chair alternately.",
-      "Teams respect a classification point limit.",
-      "Standard hoop height and court size apply.",
+      "Players are given classification points from 1 to 4; a team on court may not exceed 14.",
       "Contact rules are chair-specific."
     ],
     "format": "Round-robin and knockouts.",
@@ -2566,7 +2750,7 @@
       "name": "International Wheelchair Basketball Federation (IWBF)",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "wheelchair-basketball"
@@ -2580,10 +2764,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Wheelchair basketball",
+        "url": "https://en.wikipedia.org/wiki/Wheelchair_basketball"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "wheelchair-tennis",
@@ -2601,10 +2786,10 @@
     ],
     "format": "Knockout draws.",
     "governingBody": {
-      "name": "ITF",
-      "url": "https://www.itftennis.com"
+      "name": "World Tennis (formerly the ITF)",
+      "url": "https://www.world.tennis"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "wheelchair-tennis"
@@ -2618,11 +2803,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
-        "url": "https://www.itftennis.com"
+        "label": "Wikipedia: Wheelchair tennis",
+        "url": "https://en.wikipedia.org/wiki/Wheelchair_tennis"
+      },
+      {
+        "label": "World Tennis (formerly the ITF)",
+        "url": "https://www.world.tennis"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "goalball",
@@ -2636,14 +2825,14 @@
       "Three players per team defend and attack.",
       "The ball is rolled along the floor.",
       "Silence is required during play.",
-      "Matches are two halves."
+      "Matches are two 12-minute halves."
     ],
     "format": "Pool play and knockouts.",
     "governingBody": {
-      "name": "IBSA",
-      "url": null
+      "name": "International Blind Sports Federation (IBSA)",
+      "url": "http://www.ibsasport.org"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "goalball"
@@ -2657,10 +2846,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Goalball",
+        "url": "https://en.wikipedia.org/wiki/Goalball"
+      },
+      {
+        "label": "International Blind Sports Federation (IBSA)",
+        "url": "http://www.ibsasport.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "boccia",
@@ -2678,10 +2872,10 @@
     ],
     "format": "Pool play and knockouts.",
     "governingBody": {
-      "name": "Boccia International Sports Federation (BISFed)",
-      "url": null
+      "name": "World Boccia (formerly BISFed)",
+      "url": "https://www.worldboccia.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "boccia"
@@ -2695,10 +2889,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Boccia",
+        "url": "https://en.wikipedia.org/wiki/Boccia"
+      },
+      {
+        "label": "World Boccia (formerly BISFed)",
+        "url": "https://www.worldboccia.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "sitting-volleyball",
@@ -2719,7 +2918,7 @@
       "name": "World ParaVolley",
       "url": null
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "sitting-volleyball"
@@ -2733,10 +2932,11 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+        "label": "Wikipedia: Sitting volleyball",
+        "url": "https://en.wikipedia.org/wiki/Sitting_volleyball"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "para-badminton",
@@ -2749,7 +2949,7 @@
     "rules": [
       "Classes determine court size.",
       "Rally scoring to 21.",
-      "Wheelchair events use half court.",
+      "Classes are wheelchair, standing and short stature.",
       "Doubles and mixed are played."
     ],
     "format": "Knockout draws.",
@@ -2757,7 +2957,7 @@
       "name": "BWF",
       "url": "https://bwfbadminton.com"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "para-badminton"
@@ -2771,11 +2971,15 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Para badminton",
+        "url": "https://en.wikipedia.org/wiki/Para_badminton"
+      },
+      {
+        "label": "BWF",
         "url": "https://bwfbadminton.com"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   },
   {
     "id": "para-powerlifting",
@@ -2784,11 +2988,10 @@
     "layout": "generic",
     "icon": "Dumbbell",
     "tagline": "The bench press, judged by weight lifted.",
-    "description": "Para powerlifting is a bench-press competition for athletes with lower-limb impairments.",
+    "description": "Para powerlifting is a bench-press competition for athletes with disabilities.",
     "rules": [
       "Three attempts to lift the greatest weight.",
       "Weight classes apply.",
-      "Lifts must be paused on the chest.",
       "Officials call the lift."
     ],
     "format": "Single-session competition.",
@@ -2796,7 +2999,7 @@
       "name": "World Para Powerlifting (IPC)",
       "url": "https://www.paralympic.org"
     },
-    "olympic": null,
+    "olympic": false,
     "paralympic": true,
     "aliases": [
       "para-powerlifting"
@@ -2810,10 +3013,14 @@
     "dataStatus": "reference",
     "sources": [
       {
-        "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+        "label": "Wikipedia: Para powerlifting",
+        "url": "https://en.wikipedia.org/wiki/Para_powerlifting"
+      },
+      {
+        "label": "World Para Powerlifting (IPC)",
         "url": "https://www.paralympic.org"
       }
     ],
-    "lastVerified": null
+    "lastVerified": "2026-12-23"
   }
 ]

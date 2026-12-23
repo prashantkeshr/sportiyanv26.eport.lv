@@ -15,22 +15,18 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Erik Spoelstra",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "olympic-games"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIBA",
-      "url": "https://www.fiba.basketball"
-    },
-    {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
+      "label": "Wikipedia: United States men's national basketball team",
+      "url": "https://en.wikipedia.org/wiki/United_States_men's_national_basketball_team"
     }
   ],
   "id": "usa-basketball-men",

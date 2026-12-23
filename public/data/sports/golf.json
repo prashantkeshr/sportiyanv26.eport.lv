@@ -53,9 +53,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Golf",
+      "url": "https://en.wikipedia.org/wiki/Golf"
+    },
+    {
+      "label": "The R&A / USGA (rules); tours govern competitions",
       "url": "https://www.randa.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

@@ -17,7 +17,7 @@
     "name": "World Karate Federation (WKF)",
     "url": "https://www.wkf.net"
   },
-  "olympic": "summer",
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "karate"
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Karate",
+      "url": "https://en.wikipedia.org/wiki/Karate"
+    },
+    {
+      "label": "World Karate Federation (WKF)",
       "url": "https://www.wkf.net"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

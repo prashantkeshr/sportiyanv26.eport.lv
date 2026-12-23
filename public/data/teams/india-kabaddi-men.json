@@ -19,16 +19,17 @@
   ],
   "squad": [],
   "coach": null,
-  "captain": null,
+  "captain": "Sunil Kumar",
   "rivalries": [],
   "competitionIds": [
     "pro-kabaddi-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: India national kabaddi team",
+      "url": "https://en.wikipedia.org/wiki/India_national_kabaddi_team"
     }
   ],
   "id": "india-kabaddi-men",

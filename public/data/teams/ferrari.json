@@ -9,15 +9,46 @@
   "honours": [
     {
       "title": "Constructors' Championship",
-      "years": [],
-      "count": 16,
-      "note": "Count through 2008."
+      "years": [
+        1961,
+        1964,
+        1975,
+        1976,
+        1977,
+        1979,
+        1982,
+        1983,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2007,
+        2008
+      ],
+      "count": 16
     },
     {
       "title": "Drivers' Championship",
-      "years": [],
-      "count": 15,
-      "note": "Count through 2008."
+      "years": [
+        1952,
+        1953,
+        1956,
+        1958,
+        1961,
+        1964,
+        1975,
+        1977,
+        1979,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2007
+      ],
+      "count": 15
     }
   ],
   "squad": [],
@@ -28,11 +59,11 @@
     "formula-1-world-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
+      "label": "Wikipedia: Scuderia Ferrari",
+      "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari"
     }
   ],
   "id": "ferrari",

@@ -25,24 +25,25 @@
         1996,
         2004,
         2008,
-        2012
+        2012,
+        2024
       ],
-      "count": 4
+      "count": 5
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Emma Hayes",
+  "captain": "Lindsey Heaps",
   "rivalries": [],
   "competitionIds": [
     "fifa-womens-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: United States women's national soccer team",
+      "url": "https://en.wikipedia.org/wiki/United_States_women's_national_soccer_team"
     }
   ],
   "id": "usa-football-women",

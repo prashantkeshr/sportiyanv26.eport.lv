@@ -4,7 +4,7 @@
   "code": "BAN",
   "region": "Asia",
   "hue": 160,
-  "sportsOverview": "Bangladesh has grown into a full cricket nation with a passionate fan base and has seen football and kabaddi grow.",
+  "sportsOverview": "Cricket is Bangladesh's most popular sport, followed by football. Ha-du-du is the national sport.",
   "associations": [
     {
       "name": "Bangladesh Cricket Board",
@@ -13,13 +13,19 @@
   ],
   "majorSportIds": [
     "cricket",
+    "football",
     "kabaddi"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Bangladesh",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Bangladesh"
+    },
+    {
+      "label": "Wikipedia: Bangladesh Cricket Board",
+      "url": "https://en.wikipedia.org/wiki/Bangladesh_Cricket_Board"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

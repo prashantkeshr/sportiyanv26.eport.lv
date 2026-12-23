@@ -5,7 +5,7 @@
   "layout": "generic",
   "icon": "Footprints",
   "tagline": "The 42.195 km test of endurance.",
-  "description": "The marathon is a road race of 42.195 kilometres. The World Marathon Majors in Tokyo, Boston, London, Berlin, Chicago, New York and Sydney anchor the calendar.",
+  "description": "The marathon is a road race of 42.195 kilometres. The World Marathon Majors in Tokyo, Boston, London, Berlin, Chicago, New York, Sydney and Cape Town anchor the calendar.",
   "rules": [
     "The distance is exactly 42.195 km.",
     "The first to cross the line wins; times are chip-recorded.",
@@ -32,9 +32,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Marathon",
+      "url": "https://en.wikipedia.org/wiki/Marathon"
+    },
+    {
+      "label": "World Athletics",
       "url": "https://worldathletics.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

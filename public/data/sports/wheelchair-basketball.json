@@ -8,8 +8,7 @@
   "description": "Wheelchair basketball follows standard basketball rules with adaptations, including a classification point system for team balance.",
   "rules": [
     "Players dribble and push the chair alternately.",
-    "Teams respect a classification point limit.",
-    "Standard hoop height and court size apply.",
+    "Players are given classification points from 1 to 4; a team on court may not exceed 14.",
     "Contact rules are chair-specific."
   ],
   "format": "Round-robin and knockouts.",
@@ -17,7 +16,7 @@
     "name": "International Wheelchair Basketball Federation (IWBF)",
     "url": null
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "wheelchair-basketball"
@@ -31,8 +30,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Wheelchair basketball",
+      "url": "https://en.wikipedia.org/wiki/Wheelchair_basketball"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

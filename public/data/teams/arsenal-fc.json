@@ -6,9 +6,16 @@
   "founded": 1886,
   "venueId": "emirates-stadium",
   "description": "Arsenal are a London club founded in 1886 and play at the Emirates Stadium.",
-  "honours": [],
+  "honours": [
+    {
+      "title": "English league title",
+      "years": [],
+      "count": 14,
+      "note": "Count through 2025–26."
+    }
+  ],
   "squad": [],
-  "coach": null,
+  "coach": "Mikel Arteta",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
@@ -16,11 +23,11 @@
     "uefa-champions-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Premier League",
-      "url": "https://www.premierleague.com"
+      "label": "Wikipedia: Arsenal F.C.",
+      "url": "https://en.wikipedia.org/wiki/Arsenal_F.C."
     }
   ],
   "id": "arsenal-fc",

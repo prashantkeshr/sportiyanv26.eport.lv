@@ -7,21 +7,30 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "The India men's national football team, nicknamed the Blue Tigers, is governed by the AIFF. India qualified for the 1950 World Cup but did not take part.",
-  "honours": [],
+  "description": "The India men's national football team is governed by the AIFF. It qualified for the 1950 World Cup but withdrew, and won Asian Games gold in 1951 and 1962.",
+  "honours": [
+    {
+      "title": "Asian Games gold medal",
+      "years": [
+        1951,
+        1962
+      ],
+      "count": 2
+    }
+  ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Khalid Jamil",
+  "captain": "Gurpreet Singh Sandhu",
   "rivalries": [],
   "competitionIds": [
     "indian-super-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: India national football team",
+      "url": "https://en.wikipedia.org/wiki/India_national_football_team"
     }
   ],
   "id": "india-football-men",

@@ -4,17 +4,19 @@
   "code": "MEX",
   "region": "North America",
   "hue": 140,
-  "sportsOverview": "Mexico has hosted two men's World Cups (1970, 1986) co-hosted the 2026 World Cup with Canada and the USA, and is known for boxing and football.",
+  "sportsOverview": "Football is Mexico's most popular sport, followed by boxing. Mexico hosted the 1970 and 1986 men's World Cups and co-hosted in 2026.",
   "associations": [],
   "majorSportIds": [
     "football",
-    "boxing"
+    "boxing",
+    "baseball"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Mexico",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Mexico"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

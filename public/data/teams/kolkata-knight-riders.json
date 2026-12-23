@@ -18,18 +18,18 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Abhishek Nayar",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "indian-premier-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "IPL",
-      "url": "https://www.iplt20.com"
+      "label": "Wikipedia: Kolkata Knight Riders",
+      "url": "https://en.wikipedia.org/wiki/Kolkata_Knight_Riders"
     }
   ],
   "id": "kolkata-knight-riders",

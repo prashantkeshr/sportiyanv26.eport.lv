@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Skiing",
+      "url": "https://en.wikipedia.org/wiki/Skiing"
+    },
+    {
+      "label": "International Ski and Snowboard Federation (FIS)",
       "url": "https://www.fis-ski.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

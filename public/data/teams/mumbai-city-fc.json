@@ -6,20 +6,39 @@
   "founded": 2014,
   "venueId": null,
   "description": "Mumbai City FC are an Indian Super League club founded in 2014.",
-  "honours": [],
+  "honours": [
+    {
+      "title": "ISL Cup",
+      "years": [
+        2021,
+        2024
+      ],
+      "count": 2,
+      "note": "2020–21 and 2023–24 seasons."
+    },
+    {
+      "title": "ISL League Winners Shield",
+      "years": [
+        2021,
+        2023
+      ],
+      "count": 2,
+      "note": "2020–21 and 2022–23 seasons."
+    }
+  ],
   "squad": [],
-  "coach": null,
+  "coach": "Ashvir Singh Johal",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "indian-super-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Indian Super League",
-      "url": "https://www.indiansuperleague.com"
+      "label": "Wikipedia: Mumbai City FC",
+      "url": "https://en.wikipedia.org/wiki/Mumbai_City_FC"
     }
   ],
   "id": "mumbai-city-fc",

@@ -21,18 +21,18 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Tiago Splitter",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "nba"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
+      "label": "Wikipedia: Chicago Bulls",
+      "url": "https://en.wikipedia.org/wiki/Chicago_Bulls"
     }
   ],
   "id": "chicago-bulls",

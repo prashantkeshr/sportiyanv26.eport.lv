@@ -4,16 +4,19 @@
   "code": "JAM",
   "region": "North America",
   "hue": 100,
-  "sportsOverview": "Jamaica is known worldwide for sprinting, producing multiple Olympic and world champions.",
+  "sportsOverview": "Athletics is Jamaica's leading sport, with cricket and football also popular.",
   "associations": [],
   "majorSportIds": [
-    "athletics"
+    "athletics",
+    "cricket",
+    "football"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Jamaica",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Jamaica"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

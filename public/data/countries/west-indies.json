@@ -4,7 +4,7 @@
   "code": "WIN",
   "region": "North America",
   "hue": 340,
-  "sportsOverview": "The West Indies is a multinational cricket team representing English-speaking Caribbean territories; it won the first two Cricket World Cups and two T20 World Cups.",
+  "sportsOverview": "The West Indies cricket team represents a group of mainly English-speaking Caribbean countries and territories. It won the Cricket World Cup in 1975 and 1979 and the T20 World Cup in 2012 and 2016.",
   "associations": [
     {
       "name": "Cricket West Indies",
@@ -17,8 +17,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: West Indies cricket team",
+      "url": "https://en.wikipedia.org/wiki/West_Indies_cricket_team"
+    },
+    {
+      "label": "Wikipedia: Cricket West Indies",
+      "url": "https://en.wikipedia.org/wiki/Cricket_West_Indies"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

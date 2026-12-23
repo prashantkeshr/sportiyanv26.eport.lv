@@ -4,7 +4,7 @@
   "code": "FRA",
   "region": "Europe",
   "hue": 222,
-  "sportsOverview": "France hosts the Tour de France, Roland Garros and Le Mans, and has won the FIFA World Cup twice (1998, 2018). Handball, rugby and fencing are other strengths.",
+  "sportsOverview": "Cycling, fencing, football and handball are widely followed in France, whose men's football team won the World Cup in 1998 and 2018.",
   "associations": [
     {
       "name": "French Football Federation (FFF)",
@@ -12,17 +12,21 @@
     }
   ],
   "majorSportIds": [
+    "cycling",
+    "fencing",
     "football",
-    "handball",
-    "rugby",
-    "tennis",
-    "cycling"
+    "handball"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in France",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_France"
+    },
+    {
+      "label": "Wikipedia: French Football Federation",
+      "url": "https://en.wikipedia.org/wiki/French_Football_Federation"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

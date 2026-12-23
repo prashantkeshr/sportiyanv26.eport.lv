@@ -17,7 +17,7 @@
     "name": "FIA",
     "url": "https://www.fia.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "f1",
@@ -37,10 +37,6 @@
     {
       "term": "Pole position",
       "definition": "The first starting position on the grid, earned by the fastest qualifying lap."
-    },
-    {
-      "term": "DRS",
-      "definition": "Drag Reduction System: a driver-controlled rear-wing opening used to aid overtaking in designated zones."
     },
     {
       "term": "Undercut",
@@ -72,9 +68,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Formula One",
+      "url": "https://en.wikipedia.org/wiki/Formula_One"
+    },
+    {
+      "label": "FIA",
       "url": "https://www.fia.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

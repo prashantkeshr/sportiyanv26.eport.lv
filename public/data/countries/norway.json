@@ -4,17 +4,15 @@
   "code": "NOR",
   "region": "Europe",
   "hue": 5,
-  "sportsOverview": "Norway excels in winter sports and women's football and handball.",
+  "sportsOverview": "A Nordic country of about 5.6 million people.",
   "associations": [],
-  "majorSportIds": [
-    "skiing",
-    "handball"
-  ],
+  "majorSportIds": [],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Norway",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Norway"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

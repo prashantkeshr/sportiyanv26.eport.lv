@@ -4,7 +4,7 @@
   "code": "KEN",
   "region": "Africa",
   "hue": 5,
-  "sportsOverview": "Kenya is a global leader in middle- and long-distance running, particularly the marathon.",
+  "sportsOverview": "Kenya has a range of traditional sports; most modern sports arrived during British colonisation.",
   "associations": [],
   "majorSportIds": [
     "athletics",
@@ -13,8 +13,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Kenya",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Kenya"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

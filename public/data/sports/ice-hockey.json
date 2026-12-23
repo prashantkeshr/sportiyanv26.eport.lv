@@ -32,9 +32,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Ice hockey",
+      "url": "https://en.wikipedia.org/wiki/Ice_hockey"
+    },
+    {
+      "label": "International Ice Hockey Federation (IIHF)",
       "url": "https://www.iihf.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

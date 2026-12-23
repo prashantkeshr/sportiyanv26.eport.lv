@@ -10,7 +10,7 @@
     "Three attempts are allowed in each lift.",
     "The total is the sum of the best snatch and best clean and jerk.",
     "Athletes compete in bodyweight categories.",
-    "Lifts need three referee lights for validity."
+    "The snatch is contested before the clean and jerk."
   ],
   "format": "Single-session events per category.",
   "governingBody": {
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Olympic weightlifting",
+      "url": "https://en.wikipedia.org/wiki/Olympic_weightlifting"
+    },
+    {
+      "label": "International Weightlifting Federation (IWF)",
       "url": "https://iwf.sport"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

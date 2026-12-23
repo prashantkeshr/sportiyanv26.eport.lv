@@ -4,18 +4,19 @@
   "code": "KOR",
   "region": "Asia",
   "hue": 225,
-  "sportsOverview": "South Korea is a leader in archery, taekwondo, short-track speed skating and football.",
+  "sportsOverview": "Football and baseball are regarded as South Korea's most popular sports. Taekwondo is a martial art with Korean origins.",
   "associations": [],
   "majorSportIds": [
-    "archery",
-    "taekwondo",
-    "football"
+    "football",
+    "baseball",
+    "taekwondo"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in South Korea",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_South_Korea"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

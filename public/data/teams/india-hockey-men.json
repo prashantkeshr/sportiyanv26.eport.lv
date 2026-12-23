@@ -30,23 +30,19 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Craig Fulton",
+  "captain": "Harmanpreet Singh",
   "rivalries": [],
   "competitionIds": [
     "fih-hockey-world-cup",
     "olympic-games"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIH",
-      "url": "https://www.fih.hockey"
-    },
-    {
-      "label": "Olympedia",
-      "url": "https://www.olympedia.org"
+      "label": "Wikipedia: India men's national field hockey team",
+      "url": "https://en.wikipedia.org/wiki/India_men's_national_field_hockey_team"
     }
   ],
   "id": "india-hockey-men",

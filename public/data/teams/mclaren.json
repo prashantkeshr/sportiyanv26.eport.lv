@@ -9,9 +9,19 @@
   "honours": [
     {
       "title": "Constructors' Championship",
-      "years": [],
-      "count": 9,
-      "note": "Count through 2024."
+      "years": [
+        1974,
+        1984,
+        1985,
+        1988,
+        1989,
+        1990,
+        1991,
+        1998,
+        2024,
+        2025
+      ],
+      "count": 10
     }
   ],
   "squad": [],
@@ -22,11 +32,11 @@
     "formula-1-world-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
+      "label": "Wikipedia: McLaren",
+      "url": "https://en.wikipedia.org/wiki/McLaren"
     }
   ],
   "id": "mclaren",

@@ -6,20 +6,30 @@
   "founded": 2014,
   "venueId": null,
   "description": "Patna Pirates are a Pro Kabaddi League franchise from Patna.",
-  "honours": [],
+  "honours": [
+    {
+      "title": "Pro Kabaddi League",
+      "years": [
+        2016,
+        2017
+      ],
+      "count": 3,
+      "note": "Two seasons were played in 2016; Patna won both."
+    }
+  ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Randeep Dalal",
+  "captain": "Ankit Jaglan",
   "rivalries": [],
   "competitionIds": [
     "pro-kabaddi-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Pro Kabaddi League",
-      "url": "https://www.prokabaddi.com"
+      "label": "Wikipedia: Patna Pirates",
+      "url": "https://en.wikipedia.org/wiki/Patna_Pirates"
     }
   ],
   "id": "patna-pirates",

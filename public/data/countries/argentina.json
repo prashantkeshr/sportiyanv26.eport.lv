@@ -4,7 +4,7 @@
   "code": "ARG",
   "region": "South America",
   "hue": 200,
-  "sportsOverview": "Argentina is a football powerhouse with three World Cup titles and also excels in rugby, hockey, basketball and tennis.",
+  "sportsOverview": "Football is Argentina's most popular sport and the men's team has won three World Cups. Basketball, field hockey and rugby union are other team-sport strengths.",
   "associations": [
     {
       "name": "Argentine Football Association (AFA)",
@@ -20,8 +20,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Argentina",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Argentina"
+    },
+    {
+      "label": "Wikipedia: Argentine Football Association",
+      "url": "https://en.wikipedia.org/wiki/Argentine_Football_Association"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

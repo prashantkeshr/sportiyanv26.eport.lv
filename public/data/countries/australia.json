@@ -4,7 +4,7 @@
   "code": "AUS",
   "region": "Oceania",
   "hue": 48,
-  "sportsOverview": "Australia punches above its size in cricket, swimming, rugby, tennis, cycling and Australian rules football, and hosts the Australian Open and the Melbourne Cricket Ground.",
+  "sportsOverview": "Sport is an important part of Australian culture. Soccer, basketball, Australian football, cricket and netball are among the most played team sports.",
   "associations": [
     {
       "name": "Cricket Australia",
@@ -16,16 +16,24 @@
     }
   ],
   "majorSportIds": [
-    "cricket",
-    "swimming",
-    "rugby",
-    "tennis"
+    "football",
+    "basketball",
+    "cricket"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Australia",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Australia"
+    },
+    {
+      "label": "Wikipedia: Cricket Australia",
+      "url": "https://en.wikipedia.org/wiki/Cricket_Australia"
+    },
+    {
+      "label": "Wikipedia: Football Australia",
+      "url": "https://en.wikipedia.org/wiki/Football_Australia"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

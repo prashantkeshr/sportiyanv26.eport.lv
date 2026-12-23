@@ -7,7 +7,7 @@
   "city": "Brackley",
   "founded": 2010,
   "venueId": null,
-  "description": "Mercedes returned to Formula 1 as a works team in 2010 and won eight consecutive Constructors' Championships from 2014 to 2021.",
+  "description": "Mercedes returned to Formula 1 as a works team in 2010 and won eight consecutive Constructors' Championships from 2014 to 2021, plus a ninth in 2026.",
   "honours": [
     {
       "title": "Constructors' Championship",
@@ -19,9 +19,10 @@
         2018,
         2019,
         2020,
-        2021
+        2021,
+        2026
       ],
-      "count": 8
+      "count": 9
     }
   ],
   "squad": [],
@@ -32,11 +33,11 @@
     "formula-1-world-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Formula 1",
-      "url": "https://www.formula1.com"
+      "label": "Wikipedia: Mercedes-Benz in Formula One",
+      "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
     }
   ],
   "id": "mercedes-f1",

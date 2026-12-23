@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Rowing (sport)",
+      "url": "https://en.wikipedia.org/wiki/Rowing_(sport)"
+    },
+    {
+      "label": "World Rowing",
       "url": "https://worldrowing.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

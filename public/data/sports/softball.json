@@ -5,12 +5,12 @@
   "layout": "generic",
   "icon": "CircleDashed",
   "tagline": "Baseball's faster-paced cousin with underhand pitching.",
-  "description": "Softball uses a larger ball and a smaller diamond than baseball, with underhand pitching. It features at the Olympics and in leagues across Japan, the USA and Australia.",
+  "description": "Softball uses a larger ball and a smaller diamond than baseball, with underhand pitching. It is on the programme for the 2028 Olympics.",
   "rules": [
     "Pitches are delivered underhand.",
     "Games are typically seven innings.",
     "Fast-pitch is the Olympic form.",
-    "A tiebreaker rule places a runner on second base in extra innings."
+    "Pitching is underarm in both fast-pitch and slow-pitch forms."
   ],
   "format": "Pool play and knockouts at world championships.",
   "governingBody": {
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Softball",
+      "url": "https://en.wikipedia.org/wiki/Softball"
+    },
+    {
+      "label": "World Baseball Softball Confederation (WBSC)",
       "url": "https://www.wbsc.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

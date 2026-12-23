@@ -8,18 +8,18 @@
   "description": "Kerala Blasters are an Indian Super League club founded in 2014.",
   "honours": [],
   "squad": [],
-  "coach": null,
+  "coach": "Ashley Westwood",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "indian-super-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Indian Super League",
-      "url": "https://www.indiansuperleague.com"
+      "label": "Wikipedia: Kerala Blasters FC",
+      "url": "https://en.wikipedia.org/wiki/Kerala_Blasters_FC"
     }
   ],
   "id": "kerala-blasters",

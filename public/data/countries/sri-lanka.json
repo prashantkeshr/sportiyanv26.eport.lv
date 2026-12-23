@@ -4,7 +4,7 @@
   "code": "SRI",
   "region": "Asia",
   "hue": 175,
-  "sportsOverview": "Sri Lanka won the Cricket World Cup in 1996 and produced Muttiah Muralitharan, the leading Test wicket-taker.",
+  "sportsOverview": "Popular sports in Sri Lanka include cricket, rugby union, badminton and athletics. The men's cricket team won the 1996 World Cup.",
   "associations": [
     {
       "name": "Sri Lanka Cricket",
@@ -12,13 +12,21 @@
     }
   ],
   "majorSportIds": [
-    "cricket"
+    "cricket",
+    "rugby",
+    "badminton",
+    "athletics"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Sri Lanka",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Sri_Lanka"
+    },
+    {
+      "label": "Wikipedia: Sri Lanka Cricket",
+      "url": "https://en.wikipedia.org/wiki/Sri_Lanka_Cricket"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

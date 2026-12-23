@@ -4,17 +4,21 @@
   "code": "SRB",
   "region": "Europe",
   "hue": 355,
-  "sportsOverview": "Serbia is a tennis, basketball and water-polo power.",
+  "sportsOverview": "Popular sports in Serbia include football, basketball, handball, tennis, volleyball and water polo.",
   "associations": [],
   "majorSportIds": [
+    "football",
+    "basketball",
+    "handball",
     "tennis",
-    "basketball"
+    "volleyball"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Serbia",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Serbia"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

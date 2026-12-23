@@ -17,7 +17,7 @@
     "name": "World Para Swimming (IPC)",
     "url": "https://www.paralympic.org"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "para-swimming"
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Para swimming",
+      "url": "https://en.wikipedia.org/wiki/Para_swimming"
+    },
+    {
+      "label": "World Para Swimming (IPC)",
       "url": "https://www.paralympic.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

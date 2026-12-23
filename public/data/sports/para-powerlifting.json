@@ -5,11 +5,10 @@
   "layout": "generic",
   "icon": "Dumbbell",
   "tagline": "The bench press, judged by weight lifted.",
-  "description": "Para powerlifting is a bench-press competition for athletes with lower-limb impairments.",
+  "description": "Para powerlifting is a bench-press competition for athletes with disabilities.",
   "rules": [
     "Three attempts to lift the greatest weight.",
     "Weight classes apply.",
-    "Lifts must be paused on the chest.",
     "Officials call the lift."
   ],
   "format": "Single-session competition.",
@@ -17,7 +16,7 @@
     "name": "World Para Powerlifting (IPC)",
     "url": "https://www.paralympic.org"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "para-powerlifting"
@@ -31,9 +30,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Para powerlifting",
+      "url": "https://en.wikipedia.org/wiki/Para_powerlifting"
+    },
+    {
+      "label": "World Para Powerlifting (IPC)",
       "url": "https://www.paralympic.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

@@ -4,7 +4,7 @@
   "code": "NZL",
   "region": "Oceania",
   "hue": 195,
-  "sportsOverview": "New Zealand is synonymous with rugby (the All Blacks) and also strong in cricket, rowing and sailing.",
+  "sportsOverview": "Rugby union is New Zealand's national and most popular sport. The country also has success in cricket, sailing and motorsport.",
   "associations": [
     {
       "name": "New Zealand Cricket",
@@ -14,14 +14,18 @@
   "majorSportIds": [
     "rugby",
     "cricket",
-    "rowing",
     "sailing"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in New Zealand",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_New_Zealand"
+    },
+    {
+      "label": "Wikipedia: New Zealand Cricket",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_Cricket"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

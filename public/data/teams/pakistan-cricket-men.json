@@ -30,8 +30,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Mike Hesson",
+  "captain": "Babar Azam (Test); Shaheen Afridi (ODI); Sahibzada Farhan (T20I)",
   "rivalries": [
     "india-cricket-men"
   ],
@@ -40,15 +40,11 @@
     "icc-t20-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: Pakistan national cricket team",
+      "url": "https://en.wikipedia.org/wiki/Pakistan_national_cricket_team"
     }
   ],
   "id": "pakistan-cricket-men",

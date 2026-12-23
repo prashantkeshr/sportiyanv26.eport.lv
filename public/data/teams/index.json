@@ -8,7 +8,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "The India men's national cricket team is governed by the BCCI and plays Test, ODI and T20 International cricket. It has won the Cricket World Cup twice and the T20 World Cup twice."
+    "bio": "The India men's national cricket team is governed by the BCCI and plays Test, ODI and T20 International cricket. It has won the Cricket World Cup twice and the T20 World Cup three times."
   },
   "india-cricket-women": {
     "id": "india-cricket-women",
@@ -19,7 +19,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "The India women's national cricket team plays Test, ODI and T20 International cricket and competes in the ICC Women's Cricket World Cup. It reached the 2017 World Cup final."
+    "bio": "The India women's national cricket team plays Test, ODI and T20 International cricket. It won its first Women's Cricket World Cup in 2025, having lost the 2005 and 2017 finals."
   },
   "australia-cricket-men": {
     "id": "australia-cricket-men",
@@ -41,7 +41,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "Australia women have been the most successful team in the ICC Women's Cricket World Cup and the Women's T20 World Cup."
+    "bio": "Australia women have won seven Women's Cricket World Cups and seven Women's T20 World Cups."
   },
   "england-cricket-men": {
     "id": "england-cricket-men",
@@ -52,7 +52,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "England and Wales cricket is the sport's birthplace nation, winning the ICC Cricket World Cup in 2019 and the T20 World Cup in 2010 and 2022."
+    "bio": "The England men's team represents England and Wales. It played in the first Test match in 1877 and has won the Cricket World Cup once (2019) and the T20 World Cup twice (2010, 2022)."
   },
   "west-indies-cricket-men": {
     "id": "west-indies-cricket-men",
@@ -63,7 +63,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "West Indies won the first two Cricket World Cups and the T20 World Cup in 2012 and 2016."
+    "bio": "West Indies won the first two Cricket World Cups, the T20 World Cup in 2012 and 2016, and the 2004 Champions Trophy."
   },
   "pakistan-cricket-men": {
     "id": "pakistan-cricket-men",
@@ -85,7 +85,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "Sri Lanka men won the Cricket World Cup in 1996 and the T20 World Cup in 2014."
+    "bio": "Sri Lanka men won the Cricket World Cup in 1996 and the T20 World Cup in 2014, and shared the 2002 Champions Trophy with India."
   },
   "south-africa-cricket-men": {
     "id": "south-africa-cricket-men",
@@ -96,7 +96,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "South Africa men have competed in World Cup finals and won the 2025 ICC World Test Championship."
+    "bio": "South Africa men, known as the Proteas, won the 1998 Champions Trophy and the 2025 ICC World Test Championship, and reached the 2024 T20 World Cup final."
   },
   "new-zealand-cricket-men": {
     "id": "new-zealand-cricket-men",
@@ -107,7 +107,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "New Zealand men reached Cricket World Cup finals in 2015 and 2019 and won the inaugural World Test Championship in 2021."
+    "bio": "New Zealand men won the 2000 Champions Trophy and the first World Test Championship in 2021, and reached the 2015 and 2019 Cricket World Cup finals."
   },
   "mumbai-indians": {
     "id": "mumbai-indians",
@@ -206,7 +206,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "England men won the FIFA World Cup in 1966."
+    "bio": "England men won the FIFA World Cup in 1966 and finished third in 2026."
   },
   "india-football-men": {
     "id": "india-football-men",
@@ -217,7 +217,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "The India men's national football team, nicknamed the Blue Tigers, is governed by the AIFF. India qualified for the 1950 World Cup but did not take part."
+    "bio": "The India men's national football team is governed by the AIFF. It qualified for the 1950 World Cup but withdrew, and won Asian Games gold in 1951 and 1962."
   },
   "spain-football-women": {
     "id": "spain-football-women",
@@ -228,7 +228,7 @@
     "kind": "national",
     "city": null,
     "founded": null,
-    "bio": "Spain women won the FIFA Women's World Cup in 2023."
+    "bio": "Spain women won the FIFA Women's World Cup in 2023 and the UEFA Women's Nations League in 2024 and 2025."
   },
   "usa-football-women": {
     "id": "usa-football-women",
@@ -305,7 +305,7 @@
     "kind": "club",
     "city": "Kolkata",
     "founded": 1889,
-    "bio": "Mohun Bagan, founded in 1889, is among Asia's oldest football clubs. In 1911 it became the first Indian club to win the IFA Shield."
+    "bio": "Mohun Bagan, founded in 1889, is one of Asia's oldest football clubs. Its 1911 IFA Shield win made it the first all-Indian club to win a championship over a British club."
   },
   "mumbai-city-fc": {
     "id": "mumbai-city-fc",
@@ -337,8 +337,8 @@
     "countryId": "united-states",
     "kind": "club",
     "city": "Los Angeles",
-    "founded": 1947,
-    "bio": "The Lakers began in Minneapolis and moved to Los Angeles in 1960."
+    "founded": 1946,
+    "bio": "The franchise began in 1946 as the Detroit Gems, became the Minneapolis Lakers, and moved to Los Angeles for the 1960–61 season."
   },
   "boston-celtics": {
     "id": "boston-celtics",
@@ -349,7 +349,7 @@
     "kind": "club",
     "city": "Boston",
     "founded": 1946,
-    "bio": "The Celtics are among the NBA's founding franchises."
+    "bio": "The Celtics, founded in 1946, are one of the league's original eight teams."
   },
   "golden-state-warriors": {
     "id": "golden-state-warriors",
@@ -426,7 +426,7 @@
     "kind": "club",
     "city": "Brackley",
     "founded": 2010,
-    "bio": "Mercedes returned to Formula 1 as a works team in 2010 and won eight consecutive Constructors' Championships from 2014 to 2021."
+    "bio": "Mercedes returned to Formula 1 as a works team in 2010 and won eight consecutive Constructors' Championships from 2014 to 2021, plus a ninth in 2026."
   },
   "williams-f1": {
     "id": "williams-f1",

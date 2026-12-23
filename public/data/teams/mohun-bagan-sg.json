@@ -8,24 +8,21 @@
   "city": "Kolkata",
   "founded": 1889,
   "venueId": "salt-lake-stadium",
-  "description": "Mohun Bagan, founded in 1889, is among Asia's oldest football clubs. In 1911 it became the first Indian club to win the IFA Shield.",
+  "description": "Mohun Bagan, founded in 1889, is one of Asia's oldest football clubs. Its 1911 IFA Shield win made it the first all-Indian club to win a championship over a British club.",
   "honours": [],
   "squad": [],
-  "coach": null,
+  "coach": "Panagiotis Dilmperis",
   "captain": null,
   "rivalries": [],
   "competitionIds": [
     "indian-super-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Indian Super League",
-      "url": "https://www.indiansuperleague.com"
-    },
-    {
-      "label": "Sportiya editorial reference (compiled from public record; pending source verification)"
+      "label": "Wikipedia: Mohun Bagan Super Giant",
+      "url": "https://en.wikipedia.org/wiki/Mohun_Bagan_Super_Giant"
     }
   ],
   "id": "mohun-bagan-sg",

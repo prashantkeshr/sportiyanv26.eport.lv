@@ -5,11 +5,10 @@
   "layout": "generic",
   "icon": "Users",
   "tagline": "A South Asian contact sport of raids and tackles.",
-  "description": "Kabaddi is a team contact sport originating in South Asia. A raider enters the opposing half, tags defenders and returns to their own half in a single breath while chanting. The Pro Kabaddi League has driven its modern popularity.",
+  "description": "Kabaddi is a team contact sport originating in South Asia. A raider enters the opposing half, tags defenders and returns to their own half in a single breath while chanting. The Pro Kabaddi League began in 2014.",
   "rules": [
     "A raider scores points by touching defenders and returning safely.",
     "Defenders score by stopping the raider.",
-    "Matches are two 20-minute halves.",
     "Players tackled are out until teammates score."
   ],
   "format": "League and playoff formats; Asian Games and world championships.",
@@ -17,7 +16,7 @@
     "name": "International Kabaddi Federation (IKF)",
     "url": null
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "pro kabaddi",
@@ -61,8 +60,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Kabaddi",
+      "url": "https://en.wikipedia.org/wiki/Kabaddi"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

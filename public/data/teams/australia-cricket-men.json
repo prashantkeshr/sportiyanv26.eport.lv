@@ -35,11 +35,19 @@
         2023
       ],
       "count": 1
+    },
+    {
+      "title": "ICC Champions Trophy",
+      "years": [
+        2006,
+        2009
+      ],
+      "count": 2
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Andrew McDonald",
+  "captain": "Pat Cummins (Test, ODI); Mitchell Marsh (T20I)",
   "rivalries": [
     "england-cricket-men",
     "india-cricket-men"
@@ -49,15 +57,11 @@
     "icc-t20-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: Australia national cricket team",
+      "url": "https://en.wikipedia.org/wiki/Australia_national_cricket_team"
     }
   ],
   "id": "australia-cricket-men",

@@ -4,7 +4,7 @@
   "code": "ESP",
   "region": "Europe",
   "hue": 12,
-  "sportsOverview": "Spain won the men's World Cup in 2010 and the women's in 2023, and is strong in tennis, basketball, handball and cycling.",
+  "sportsOverview": "Football is Spain's most popular sport. The men won the World Cup in 2010 and 2026 and the women in 2023; tennis, basketball, cycling and handball are also prominent.",
   "associations": [
     {
       "name": "Royal Spanish Football Federation (RFEF)",
@@ -20,8 +20,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Spain",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Spain"
+    },
+    {
+      "label": "Wikipedia: Royal Spanish Football Federation",
+      "url": "https://en.wikipedia.org/wiki/Royal_Spanish_Football_Federation"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

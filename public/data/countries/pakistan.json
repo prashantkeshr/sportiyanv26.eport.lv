@@ -4,7 +4,7 @@
   "code": "PAK",
   "region": "Asia",
   "hue": 140,
-  "sportsOverview": "Pakistan is a major cricket nation with a World Cup win in 1992, a T20 World Cup win in 2009 and a strong squash and hockey history.",
+  "sportsOverview": "Cricket is Pakistan's most popular sport and field hockey is the national sport; the country also has a strong record in squash.",
   "associations": [
     {
       "name": "Pakistan Cricket Board",
@@ -13,13 +13,19 @@
   ],
   "majorSportIds": [
     "cricket",
-    "field-hockey"
+    "field-hockey",
+    "football"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Pakistan",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Pakistan"
+    },
+    {
+      "label": "Wikipedia: Pakistan Cricket Board",
+      "url": "https://en.wikipedia.org/wiki/Pakistan_Cricket_Board"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

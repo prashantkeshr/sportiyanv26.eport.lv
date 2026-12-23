@@ -1,13 +1,15 @@
 {
   "cricket": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pollock_to_Hussey.jpg",
-    "author": "Prescott Pym on Flickr",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/North_Middlesex_CC_v_Hampstead_CC_at_Crouch_End%2C_Haringey%2C_London_29.jpg/960px-North_Middlesex_CC_v_Hampstead_CC_at_Crouch_End%2C_Haringey%2C_London_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/North_Middlesex_CC_v_Hampstead_CC_at_Crouch_End%2C_Haringey%2C_London_29.jpg/250px-North_Middlesex_CC_v_Hampstead_CC_at_Crouch_End%2C_Haringey%2C_London_29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:North_Middlesex_CC_v_Hampstead_CC_at_Crouch_End,_Haringey,_London_29.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "football": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Forcejeo_Real_Madrid_-_FC_Barcelona.jpg/960px-Forcejeo_Real_Madrid_-_FC_Barcelona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Forcejeo_Real_Madrid_-_FC_Barcelona.jpg/250px-Forcejeo_Real_Madrid_-_FC_Barcelona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Forcejeo_Real_Madrid_-_FC_Barcelona.jpg",
     "author": "Alejandro Ramos",
     "license": "CC BY-SA 2.0",
@@ -15,6 +17,7 @@
   },
   "basketball": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Duke_and_Wake_Forest_basketball_game%2C_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg/960px-Duke_and_Wake_Forest_basketball_game%2C_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Duke_and_Wake_Forest_basketball_game%2C_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg/250px-Duke_and_Wake_Forest_basketball_game%2C_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Duke_and_Wake_Forest_basketball_game,_2025-03-03_Wake_Forest_Cooper_Flagg_dunking_B.jpg",
     "author": "Joe Loong",
     "license": "CC BY-SA 2.0",
@@ -22,6 +25,7 @@
   },
   "tennis": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2013_Australian_Open_-_Guillaume_Rufin.jpg/960px-2013_Australian_Open_-_Guillaume_Rufin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2013_Australian_Open_-_Guillaume_Rufin.jpg/250px-2013_Australian_Open_-_Guillaume_Rufin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg",
     "author": "Brendan Dennis",
     "license": "CC BY-SA 3.0",
@@ -29,6 +33,7 @@
   },
   "badminton": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Yonex_IFB_2013_-_Eightfinal_-_Kim_Ki-jung_-_Kim_So-young_%E2%80%94_Praveen_Jordan_-_Vita_Marissa_07.jpg/960px-Yonex_IFB_2013_-_Eightfinal_-_Kim_Ki-jung_-_Kim_So-young_%E2%80%94_Praveen_Jordan_-_Vita_Marissa_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Yonex_IFB_2013_-_Eightfinal_-_Kim_Ki-jung_-_Kim_So-young_%E2%80%94_Praveen_Jordan_-_Vita_Marissa_07.jpg/250px-Yonex_IFB_2013_-_Eightfinal_-_Kim_Ki-jung_-_Kim_So-young_%E2%80%94_Praveen_Jordan_-_Vita_Marissa_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Yonex_IFB_2013_-_Eightfinal_-_Kim_Ki-jung_-_Kim_So-young_%E2%80%94_Praveen_Jordan_-_Vita_Marissa_07.jpg",
     "author": "Pierre-Yves Beaudouin",
     "license": "CC BY-SA 4.0",
@@ -36,6 +41,7 @@
   },
   "field-hockey": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg/960px-Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg/250px-Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_(FR92)_-_2024-07-27_-_28.jpg",
     "author": "Chabe01",
     "license": "CC BY-SA 4.0",
@@ -43,6 +49,7 @@
   },
   "volleyball": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Triple_block_%28Serbia_vs_China%2C_Grand_Prix_2017%29.jpg/960px-Triple_block_%28Serbia_vs_China%2C_Grand_Prix_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Triple_block_%28Serbia_vs_China%2C_Grand_Prix_2017%29.jpg/250px-Triple_block_%28Serbia_vs_China%2C_Grand_Prix_2017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Triple_block_(Serbia_vs_China,_Grand_Prix_2017).jpg",
     "author": "Jeffrey Ng from Hong Kong",
     "license": "CC BY-SA 2.0",
@@ -50,6 +57,7 @@
   },
   "rugby": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Torneo_de_clasificaci%C3%B3n_WRWC_2014_-_Italia_vs_Espa%C3%B1a_-_86.jpg/960px-Torneo_de_clasificaci%C3%B3n_WRWC_2014_-_Italia_vs_Espa%C3%B1a_-_86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Torneo_de_clasificaci%C3%B3n_WRWC_2014_-_Italia_vs_Espa%C3%B1a_-_86.jpg/250px-Torneo_de_clasificaci%C3%B3n_WRWC_2014_-_Italia_vs_Espa%C3%B1a_-_86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Torneo_de_clasificaci%C3%B3n_WRWC_2014_-_Italia_vs_Espa%C3%B1a_-_86.jpg",
     "author": "Carlos Delgado",
     "license": "CC BY-SA 3.0",
@@ -57,6 +65,7 @@
   },
   "baseball": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mookie_Betts_hitting_the_ball_%2836478781664%29.jpg/960px-Mookie_Betts_hitting_the_ball_%2836478781664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mookie_Betts_hitting_the_ball_%2836478781664%29.jpg/250px-Mookie_Betts_hitting_the_ball_%2836478781664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mookie_Betts_hitting_the_ball_(36478781664).jpg",
     "author": "Keith Allison from Hanover, MD, USA",
     "license": "CC BY-SA 2.0",
@@ -64,6 +73,7 @@
   },
   "formula-1": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/960px-2010_Malaysian_GP_opening_lap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/250px-2010_Malaysian_GP_opening_lap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2010_Malaysian_GP_opening_lap.jpg",
     "author": "Morio",
     "license": "CC BY-SA 3.0",
@@ -71,12 +81,14 @@
   },
   "motogp": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Marc_M%C3%A1rquez_leading_the_pack_during_the_2025_Aragon_motorcycle_Grand_Prix_%28cropped%29.jpg/960px-Marc_M%C3%A1rquez_leading_the_pack_during_the_2025_Aragon_motorcycle_Grand_Prix_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Marc_M%C3%A1rquez_leading_the_pack_during_the_2025_Aragon_motorcycle_Grand_Prix_%28cropped%29.jpg/250px-Marc_M%C3%A1rquez_leading_the_pack_during_the_2025_Aragon_motorcycle_Grand_Prix_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_leading_the_pack_during_the_2025_Aragon_motorcycle_Grand_Prix_(cropped).jpg",
     "author": "TeamEG00",
     "license": "Public domain"
   },
   "athletics": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Women_100_m_French_Athletics_Championships_2013_t162400.jpg/960px-Women_100_m_French_Athletics_Championships_2013_t162400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Women_100_m_French_Athletics_Championships_2013_t162400.jpg/250px-Women_100_m_French_Athletics_Championships_2013_t162400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Women_100_m_French_Athletics_Championships_2013_t162400.jpg",
     "author": "Marie-Lan Nguyen",
     "license": "CC BY 3.0",
@@ -84,6 +96,7 @@
   },
   "boxing": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Boxing_at_the_2015_European_Games_4.jpg/960px-Boxing_at_the_2015_European_Games_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Boxing_at_the_2015_European_Games_4.jpg/250px-Boxing_at_the_2015_European_Games_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Boxing_at_the_2015_European_Games_4.jpg",
     "author": "Presidential Press and Information Office",
     "license": "CC BY 4.0",
@@ -91,6 +104,7 @@
   },
   "wrestling": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2018-10-13_Final_%28Wrestling_Women%27s_Freestyle_65kg%29_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93014.jpg/960px-2018-10-13_Final_%28Wrestling_Women%27s_Freestyle_65kg%29_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2018-10-13_Final_%28Wrestling_Women%27s_Freestyle_65kg%29_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93014.jpg/250px-2018-10-13_Final_%28Wrestling_Women%27s_Freestyle_65kg%29_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2018-10-13_Final_(Wrestling_Women%27s_Freestyle_65kg)_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93014.jpg",
     "author": "Sandro Halank , Wikimedia Commons",
     "license": "CC BY-SA 4.0",
@@ -98,6 +112,7 @@
   },
   "kabaddi": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Iran_men%27s_national_kabaddi_team_13970602000432636707284535394012_98208.jpg/960px-Iran_men%27s_national_kabaddi_team_13970602000432636707284535394012_98208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Iran_men%27s_national_kabaddi_team_13970602000432636707284535394012_98208.jpg/250px-Iran_men%27s_national_kabaddi_team_13970602000432636707284535394012_98208.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Iran_men%27s_national_kabaddi_team_13970602000432636707284535394012_98208.jpg",
     "author": "Amir Hosseini",
     "license": "CC BY 4.0",
@@ -105,6 +120,7 @@
   },
   "chess": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TataSteelChess2019-11.jpg/960px-TataSteelChess2019-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/TataSteelChess2019-11.jpg/250px-TataSteelChess2019-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:TataSteelChess2019-11.jpg",
     "author": "Vysotsky",
     "license": "CC BY-SA 4.0",
@@ -112,6 +128,7 @@
   },
   "swimming": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Depart4x100.jpg/960px-Depart4x100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Depart4x100.jpg/250px-Depart4x100.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Depart4x100.jpg",
     "author": "Jmex60",
     "license": "CC BY-SA 3.0",
@@ -119,6 +136,7 @@
   },
   "table-tennis": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg/960px-Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg/250px-Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg",
     "author": "Pierre-Yves Beaudouin",
     "license": "CC BY-SA 3.0",
@@ -126,6 +144,7 @@
   },
   "golf": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lee_Westwood_bunker.jpg/960px-Lee_Westwood_bunker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Lee_Westwood_bunker.jpg/250px-Lee_Westwood_bunker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lee_Westwood_bunker.jpg",
     "author": "SN#1 (Steven Newton)",
     "license": "CC BY 2.0",
@@ -133,6 +152,7 @@
   },
   "weightlifting": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Weightlifting_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_105_kg_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Weightlifting_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_105_kg_7.jpg/250px-Weightlifting_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_105_kg_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Weightlifting_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_105_kg_7.jpg",
     "author": "Javid Nikpour/Tasnimnews",
     "license": "CC BY 4.0",

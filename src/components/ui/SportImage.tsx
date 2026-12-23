@@ -17,7 +17,7 @@ export default function SportImage({ sportId, className }: Props) {
   return (
     <div className={cls} aria-hidden>
       {item
-        ? <Photo item={item} alt="" />
+        ? <Photo item={item} alt="" small />
         : <div className={styles.fallback}><SportIcon id={sportId} size={32} /></div>}
     </div>
   );

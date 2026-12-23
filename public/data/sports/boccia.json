@@ -14,10 +14,10 @@
   ],
   "format": "Pool play and knockouts.",
   "governingBody": {
-    "name": "Boccia International Sports Federation (BISFed)",
-    "url": null
+    "name": "World Boccia (formerly BISFed)",
+    "url": "https://www.worldboccia.com"
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": true,
   "aliases": [
     "boccia"
@@ -31,8 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Boccia",
+      "url": "https://en.wikipedia.org/wiki/Boccia"
+    },
+    {
+      "label": "World Boccia (formerly BISFed)",
+      "url": "https://www.worldboccia.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

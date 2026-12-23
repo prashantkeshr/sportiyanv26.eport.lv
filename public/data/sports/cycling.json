@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Cycle sport",
+      "url": "https://en.wikipedia.org/wiki/Cycle_sport"
+    },
+    {
+      "label": "Union Cycliste Internationale (UCI)",
       "url": "https://www.uci.org"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

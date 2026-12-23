@@ -22,8 +22,8 @@
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Carlo Ancelotti",
+  "captain": "Marquinhos",
   "rivalries": [
     "argentina-football-men"
   ],
@@ -31,11 +31,11 @@
     "fifa-world-cup"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "FIFA",
-      "url": "https://www.fifa.com"
+      "label": "Wikipedia: Brazil national football team",
+      "url": "https://en.wikipedia.org/wiki/Brazil_national_football_team"
     }
   ],
   "id": "brazil-football-men",

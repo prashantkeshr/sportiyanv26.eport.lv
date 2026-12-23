@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Diving (sport)",
+      "url": "https://en.wikipedia.org/wiki/Diving_(sport)"
+    },
+    {
+      "label": "World Aquatics",
       "url": "https://www.worldaquatics.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

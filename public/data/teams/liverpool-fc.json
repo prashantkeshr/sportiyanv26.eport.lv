@@ -21,7 +21,7 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Andoni Iraola",
   "captain": null,
   "rivalries": [
     "manchester-united"
@@ -31,15 +31,11 @@
     "uefa-champions-league"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "Premier League",
-      "url": "https://www.premierleague.com"
-    },
-    {
-      "label": "UEFA",
-      "url": "https://www.uefa.com"
+      "label": "Wikipedia: Liverpool F.C.",
+      "url": "https://en.wikipedia.org/wiki/Liverpool_F.C."
     }
   ],
   "id": "liverpool-fc",

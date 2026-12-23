@@ -18,7 +18,7 @@
     "url": "https://www.fifa.com"
   },
   "olympic": "summer",
-  "paralympic": false,
+  "paralympic": true,
   "aliases": [
     "soccer",
     "association football",
@@ -87,9 +87,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Association football",
+      "url": "https://en.wikipedia.org/wiki/Association_football"
+    },
+    {
+      "label": "FIFA",
       "url": "https://www.fifa.com"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

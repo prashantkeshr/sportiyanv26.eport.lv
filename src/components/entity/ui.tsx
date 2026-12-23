@@ -197,7 +197,7 @@ export function NameCell({ to, name, meta, photo, withPhoto, code }: {
 }) {
   return (
     <span className={s.entity}>
-      {withPhoto && <span className={s.avatar} aria-hidden><Photo item={photo} alt={name} /></span>}
+      {withPhoto && <span className={s.avatar} aria-hidden><Photo item={photo} alt={name} small /></span>}
       {code && <span className={s.code} aria-hidden>{code}</span>}
       <span>
         {to ? <Link to={to} className={s.link}>{name}</Link> : <span>{name}</span>}

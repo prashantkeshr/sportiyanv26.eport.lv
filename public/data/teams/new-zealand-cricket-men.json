@@ -7,7 +7,7 @@
   "city": null,
   "founded": null,
   "venueId": null,
-  "description": "New Zealand men reached Cricket World Cup finals in 2015 and 2019 and won the inaugural World Test Championship in 2021.",
+  "description": "New Zealand men won the 2000 Champions Trophy and the first World Test Championship in 2021, and reached the 2015 and 2019 Cricket World Cup finals.",
   "honours": [
     {
       "title": "ICC World Test Championship",
@@ -15,26 +15,29 @@
         2021
       ],
       "count": 1
+    },
+    {
+      "title": "ICC Champions Trophy",
+      "years": [
+        2000
+      ],
+      "count": 1
     }
   ],
   "squad": [],
-  "coach": null,
-  "captain": null,
+  "coach": "Rob Walter",
+  "captain": "Tom Latham (Test); Mitchell Santner (ODI, T20I)",
   "rivalries": [],
   "competitionIds": [
     "icc-cricket-world-cup",
     "icc-world-test-championship"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "ICC",
-      "url": "https://www.icc-cricket.com"
-    },
-    {
-      "label": "ESPNcricinfo",
-      "url": "https://www.espncricinfo.com"
+      "label": "Wikipedia: New Zealand national cricket team",
+      "url": "https://en.wikipedia.org/wiki/New_Zealand_national_cricket_team"
     }
   ],
   "id": "new-zealand-cricket-men",

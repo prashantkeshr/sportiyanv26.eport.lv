@@ -4,17 +4,19 @@
   "code": "SUI",
   "region": "Europe",
   "hue": 355,
-  "sportsOverview": "Switzerland is known for tennis, skiing and the Tour de Suisse, and is home to many international federations.",
+  "sportsOverview": "Winter sports are enjoyed throughout Switzerland, while football and ice hockey are the most popular sports.",
   "associations": [],
   "majorSportIds": [
-    "tennis",
+    "football",
+    "ice-hockey",
     "skiing"
   ],
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview (pending source verification)"
+      "label": "Wikipedia: Sport in Switzerland",
+      "url": "https://en.wikipedia.org/wiki/Sport_in_Switzerland"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

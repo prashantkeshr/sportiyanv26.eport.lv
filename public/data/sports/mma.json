@@ -17,7 +17,7 @@
     "name": "Promotion-based (no single global federation)",
     "url": null
   },
-  "olympic": null,
+  "olympic": false,
   "paralympic": false,
   "aliases": [
     "ufc",
@@ -33,8 +33,9 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules"
+      "label": "Wikipedia: Mixed martial arts",
+      "url": "https://en.wikipedia.org/wiki/Mixed_martial_arts"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }

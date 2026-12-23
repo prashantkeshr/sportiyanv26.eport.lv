@@ -5,7 +5,7 @@
   "city": "Boston",
   "founded": 1946,
   "venueId": "td-garden",
-  "description": "The Celtics are among the NBA's founding franchises.",
+  "description": "The Celtics, founded in 1946, are one of the league's original eight teams.",
   "honours": [
     {
       "title": "NBA Championship",
@@ -15,7 +15,7 @@
     }
   ],
   "squad": [],
-  "coach": null,
+  "coach": "Joe Mazzulla",
   "captain": null,
   "rivalries": [
     "los-angeles-lakers"
@@ -24,11 +24,11 @@
     "nba"
   ],
   "dataStatus": "reference",
-  "lastVerified": null,
+  "lastVerified": "2026-12-23",
   "sources": [
     {
-      "label": "NBA",
-      "url": "https://www.nba.com"
+      "label": "Wikipedia: Boston Celtics",
+      "url": "https://en.wikipedia.org/wiki/Boston_Celtics"
     }
   ],
   "id": "boston-celtics",

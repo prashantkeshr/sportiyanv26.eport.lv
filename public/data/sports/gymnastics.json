@@ -14,7 +14,7 @@
   ],
   "format": "Qualification, finals and team events.",
   "governingBody": {
-    "name": "International Gymnastics Federation (FIG)",
+    "name": "World Gymnastics (formerly FIG)",
     "url": "https://www.gymnastics.sport"
   },
   "olympic": "summer",
@@ -31,9 +31,13 @@
   "dataStatus": "reference",
   "sources": [
     {
-      "label": "Sportiya editorial overview; consult the governing body for authoritative rules",
+      "label": "Wikipedia: Gymnastics",
+      "url": "https://en.wikipedia.org/wiki/Gymnastics"
+    },
+    {
+      "label": "World Gymnastics (formerly FIG)",
       "url": "https://www.gymnastics.sport"
     }
   ],
-  "lastVerified": null
+  "lastVerified": "2026-12-23"
 }
