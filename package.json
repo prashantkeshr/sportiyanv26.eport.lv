@@ -14,7 +14,7 @@
     "predev": "npm run data:search",
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build:app": "vite build",
+    "build:app": "vite build && node scripts/generate-static-pages/index.mjs",
     "build": "npm run data && npm run typecheck && npm run build:app",
     "preview": "vite preview",
     "test": "vitest run"

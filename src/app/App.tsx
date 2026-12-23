@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { HashRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Layout from '../components/layout/Layout';
 import HomePage from '../pages/HomePage';
 import SportsPage from '../pages/SportsPage';
@@ -26,7 +26,7 @@ const CreditsPage = lazy(() => import('../pages/CreditsPage'));
 
 export default function App() {
   return (
-    <HashRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Layout>
         <Routes>
           <Route path="/"                          element={<HomePage />} />
@@ -52,6 +52,6 @@ export default function App() {
           <Route path="*"                          element={<NotFoundPage />} />
         </Routes>
       </Layout>
-    </HashRouter>
+    </BrowserRouter>
   );
 }
