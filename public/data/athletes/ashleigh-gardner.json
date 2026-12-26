@@ -1,0 +1,31 @@
+{
+  "id": "ashleigh-gardner",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "australia-cricket-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Bankstown, Australia",
+  "status": "active",
+  "role": "All-rounder",
+  "bio": "Ashleigh Gardner is an Australian all-rounder who bats right-handed and bowls right-arm off spin.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ashleigh Gardner",
+      "url": "https://en.wikipedia.org/wiki/Ashleigh_Gardner"
+    }
+  ],
+  "name": "Ashleigh Gardner",
+  "sportId": "cricket",
+  "countryId": "australia",
+  "birthDate": "1997-04-15"
+}

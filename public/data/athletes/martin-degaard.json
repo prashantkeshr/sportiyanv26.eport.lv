@@ -1,0 +1,31 @@
+{
+  "id": "martin-degaard",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "arsenal-fc"
+  ],
+  "gender": "men",
+  "birthPlace": "Drammen, Norway",
+  "status": "active",
+  "role": "Midfielder / captain",
+  "bio": "Martin Ødegaard captains both Arsenal and the Norway national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Martin Ødegaard",
+      "url": "https://en.wikipedia.org/wiki/Martin_%C3%98degaard"
+    }
+  ],
+  "name": "Martin Ødegaard",
+  "sportId": "football",
+  "countryId": "norway",
+  "birthDate": "1998-12-17"
+}

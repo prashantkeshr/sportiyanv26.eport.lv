@@ -1,0 +1,31 @@
+{
+  "id": "steven-lopez",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "New York City, United States",
+  "status": "unknown",
+  "role": "Taekwondo athlete",
+  "bio": "Steven López is an American taekwondo competitor who won Olympic gold in 2000 and 2004 and bronze in 2008.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, 2000 and 2004"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Steven López",
+      "url": "https://en.wikipedia.org/wiki/Steven_L%C3%B3pez"
+    }
+  ],
+  "name": "Steven López",
+  "sportId": "taekwondo",
+  "countryId": "united-states",
+  "birthDate": "1978-11-09"
+}

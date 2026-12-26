@@ -1,0 +1,34 @@
+{
+  "id": "jayson-tatum",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "boston-celtics",
+    "usa-basketball-men"
+  ],
+  "gender": "men",
+  "birthPlace": "St. Louis, United States",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Jayson Tatum plays for the Boston Celtics and won Olympic gold with the United States in 2024.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, Paris 2024"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Jayson Tatum",
+      "url": "https://en.wikipedia.org/wiki/Jayson_Tatum"
+    }
+  ],
+  "name": "Jayson Tatum",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1998-03-03"
+}

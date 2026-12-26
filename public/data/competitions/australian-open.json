@@ -11,20 +11,161 @@
   "officialSite": "https://ausopen.com",
   "description": "The first Grand Slam tennis tournament of the year, played in Melbourne.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": "Winner rolls are not yet loaded.",
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Roger Federer",
+      "runnerUp": "Fernando González",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Jo-Wilfried Tsonga",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Roger Federer",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Stan Wawrinka",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Roger Federer",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Roger Federer",
+      "runnerUp": "Marin Čilić",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Dominic Thiem",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Daniil Medvedev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Daniil Medvedev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Stefanos Tsitsipas",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Jannik Sinner",
+      "runnerUp": "Daniil Medvedev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Jannik Sinner",
+      "runnerUp": "Alexander Zverev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's singles champions only, last 20 editions held.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: Australian Open",
-      "url": "https://en.wikipedia.org/wiki/Australian_Open"
+      "label": "Wikipedia: List of Australian Open men's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Australian_Open_men's_singles_champions"
     }
   ],
   "id": "australian-open",
-  "name": "Australian Open",
+  "name": "Australian Open — Men's Singles",
   "shortName": "AO",
   "sportId": "tennis"
 }

@@ -1,0 +1,115 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "FEI",
+  "format": "Multiple equestrian disciplines.",
+  "frequency": null,
+  "firstEdition": 1990,
+  "officialSite": null,
+  "description": "World championships of equestrian sport organised by the FEI from 1990 to 2018.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1990",
+      "winner": "West Germany",
+      "runnerUp": "France",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Germany",
+      "runnerUp": "France",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Germany",
+      "runnerUp": "New Zealand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Germany",
+      "runnerUp": "France",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Germany",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Great Britain",
+      "runnerUp": "Germany",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Great Britain",
+      "runnerUp": "Netherlands",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Germany",
+      "runnerUp": "Netherlands",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner and runner-up are the first and second placed nations in the medal table. The format was discontinued after 2018.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: 1990 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/1990_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 1994 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/1994_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 1998 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/1998_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 2002 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/2002_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 2006 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/2006_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 2010 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/2010_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 2014 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/2014_FEI_World_Equestrian_Games"
+    },
+    {
+      "label": "Wikipedia: 2018 FEI World Equestrian Games",
+      "url": "https://en.wikipedia.org/wiki/2018_FEI_World_Equestrian_Games"
+    }
+  ],
+  "id": "fei-world-equestrian-games",
+  "name": "FEI World Equestrian Games",
+  "shortName": "FEI World Equestrian Games",
+  "sportId": "equestrian"
+}

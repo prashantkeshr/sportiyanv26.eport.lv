@@ -1,0 +1,32 @@
+{
+  "id": "raphinha",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "fc-barcelona",
+    "brazil-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Porto Alegre, Brazil",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Raphinha captains Barcelona and plays for the Brazil national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Raphinha",
+      "url": "https://en.wikipedia.org/wiki/Raphinha"
+    }
+  ],
+  "name": "Raphinha",
+  "sportId": "football",
+  "countryId": "brazil",
+  "birthDate": "1996-12-14"
+}

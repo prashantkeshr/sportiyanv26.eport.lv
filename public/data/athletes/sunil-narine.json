@@ -1,0 +1,31 @@
+{
+  "id": "sunil-narine",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "kolkata-knight-riders"
+  ],
+  "gender": "men",
+  "birthPlace": "Arima, Trinidad and Tobago",
+  "status": "active",
+  "role": "All-rounder",
+  "bio": "Sunil Narine is a Trinidadian off-spinner and left-handed batter who represented the West Indies between 2011 and 2019.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Sunil Narine",
+      "url": "https://en.wikipedia.org/wiki/Sunil_Narine"
+    }
+  ],
+  "name": "Sunil Narine",
+  "sportId": "cricket",
+  "countryId": "west-indies",
+  "birthDate": "1988-05-26"
+}

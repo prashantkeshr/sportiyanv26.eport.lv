@@ -1,0 +1,31 @@
+{
+  "id": "federico-valverde",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "real-madrid"
+  ],
+  "gender": "men",
+  "birthPlace": "Montevideo, Uruguay",
+  "status": "active",
+  "role": "Midfielder / club captain",
+  "bio": "Federico Valverde captains Real Madrid and plays for the Uruguay national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Federico Valverde",
+      "url": "https://en.wikipedia.org/wiki/Federico_Valverde"
+    }
+  ],
+  "name": "Federico Valverde",
+  "sportId": "football",
+  "countryId": "uruguay",
+  "birthDate": "1998-07-22"
+}

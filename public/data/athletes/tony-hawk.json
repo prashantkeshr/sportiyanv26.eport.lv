@@ -12,12 +12,20 @@
   "achievements": [
     "First documented 900 (1999)"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "contest.wins",
+      "label": "Professional contest wins",
+      "value": 73,
+      "scope": "Skateboarding (103 contests)",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Tony Hawk",

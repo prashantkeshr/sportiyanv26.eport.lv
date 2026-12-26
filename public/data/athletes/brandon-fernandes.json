@@ -1,0 +1,31 @@
+{
+  "id": "brandon-fernandes",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mumbai-city-fc"
+  ],
+  "gender": "men",
+  "birthPlace": "Margao, India",
+  "status": "active",
+  "role": "Attacking midfielder",
+  "bio": "Brandon Fernandes is an attacking midfielder for Mumbai City and India.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Brandon Fernandes",
+      "url": "https://en.wikipedia.org/wiki/Brandon_Fernandes"
+    }
+  ],
+  "name": "Brandon Fernandes",
+  "sportId": "football",
+  "countryId": "india",
+  "birthDate": "1994-09-20"
+}

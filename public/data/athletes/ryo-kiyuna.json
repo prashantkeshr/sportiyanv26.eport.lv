@@ -1,0 +1,32 @@
+{
+  "id": "ryo-kiyuna",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Okinawa, Japan",
+  "status": "unknown",
+  "role": "Kata",
+  "bio": "Ryo Kiyuna is an Okinawan karateka who won Olympic men's kata gold at Tokyo 2020.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic kata gold, Tokyo 2020",
+    "Four world individual kata titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ryo Kiyuna",
+      "url": "https://en.wikipedia.org/wiki/Ryo_Kiyuna"
+    }
+  ],
+  "name": "Ryo Kiyuna",
+  "sportId": "karate",
+  "countryId": "japan",
+  "birthDate": "1990-07-12"
+}

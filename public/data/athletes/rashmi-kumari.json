@@ -1,0 +1,29 @@
+{
+  "id": "rashmi-kumari",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "unknown",
+  "role": "Carrom player",
+  "bio": "Rashmi Kumari is a carrom player from Bihar who has won multiple world titles and a record number of national titles.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Rashmi Kumari",
+      "url": "https://en.wikipedia.org/wiki/Rashmi_Kumari"
+    }
+  ],
+  "name": "Rashmi Kumari",
+  "sportId": "carrom",
+  "countryId": "india",
+  "birthDate": null
+}

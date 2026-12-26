@@ -1,0 +1,101 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "IWBF",
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "World championship of wheelchair basketball; the 1973 edition was unofficial.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1990",
+      "winner": "United States",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Canada",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Canada",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Canada",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Canada",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "United States",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Canada",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Netherlands",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Netherlands",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "United States",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's champions.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: IWBF World Wheelchair Basketball Championship",
+      "url": "https://en.wikipedia.org/wiki/IWBF_World_Wheelchair_Basketball_Championship"
+    }
+  ],
+  "id": "wheelchair-basketball-world-championship-women",
+  "name": "Wheelchair Basketball World Championship — Women",
+  "shortName": "Wheelchair Basketball World Championship — Women",
+  "sportId": "wheelchair-basketball"
+}

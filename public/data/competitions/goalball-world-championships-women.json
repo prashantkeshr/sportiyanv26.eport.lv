@@ -1,0 +1,115 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "IBSA",
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "World championships of goalball, held every four years since 1978.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1982",
+      "winner": "United States",
+      "runnerUp": "Denmark",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "United States",
+      "runnerUp": "Denmark",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "Denmark",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Finland",
+      "runnerUp": "Germany",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Finland",
+      "runnerUp": "Sweden",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "United States",
+      "runnerUp": "Canada",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Canada",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "China",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "United States",
+      "runnerUp": "Russia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Russia",
+      "runnerUp": "Turkey",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Turkey",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "China",
+      "runnerUp": "Israel",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's champions and runners-up.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Goalball World Championships",
+      "url": "https://en.wikipedia.org/wiki/Goalball_World_Championships"
+    }
+  ],
+  "id": "goalball-world-championships-women",
+  "name": "IBSA Goalball World Championships — Women",
+  "shortName": "IBSA Goalball World Championships — Women",
+  "sportId": "goalball"
+}

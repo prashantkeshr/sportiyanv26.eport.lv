@@ -12,12 +12,34 @@
   "achievements": [
     "2016 Japan Series winner"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "mlb.hr",
+      "label": "Home runs",
+      "value": 310,
+      "scope": "MLB",
+      "asOf": "Through 2026 season"
+    },
+    {
+      "id": "mlb.avg",
+      "label": "Batting average",
+      "value": ".281",
+      "scope": "MLB",
+      "asOf": "Through 2026 season"
+    },
+    {
+      "id": "mlb.so",
+      "label": "Pitching strikeouts",
+      "value": 765,
+      "scope": "MLB",
+      "asOf": "Through 2026 season"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Shohei Ohtani",

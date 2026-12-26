@@ -13,20 +13,161 @@
   "officialSite": "https://www.wimbledon.com",
   "description": "The oldest tennis tournament in the world, played on grass at the All England Club in London since 1877.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": "Winner rolls are not yet loaded; consult wimbledon.com.",
+  "previousWinners": [
+    {
+      "year": "2006",
+      "winner": "Roger Federer",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Roger Federer",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Roger Federer",
+      "runnerUp": "Andy Roddick",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Tomáš Berdych",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Roger Federer",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Andy Murray",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Andy Murray",
+      "runnerUp": "Milos Raonic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Roger Federer",
+      "runnerUp": "Marin Čilić",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Kevin Anderson",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Matteo Berrettini",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Nick Kyrgios",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Jannik Sinner",
+      "runnerUp": "Carlos Alcaraz",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Jannik Sinner",
+      "runnerUp": "Alexander Zverev",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Gentlemen's singles champions only, last 20 editions held.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: Wimbledon Championships",
-      "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships"
+      "label": "Wikipedia: List of Wimbledon gentlemen's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Wimbledon_gentlemen's_singles_champions"
     }
   ],
   "id": "wimbledon",
-  "name": "Wimbledon (The Championships)",
+  "name": "Wimbledon — Men's Singles",
   "shortName": "Wimbledon",
   "sportId": "tennis",
   "venueNote": "All England Lawn Tennis and Croquet Club, London."

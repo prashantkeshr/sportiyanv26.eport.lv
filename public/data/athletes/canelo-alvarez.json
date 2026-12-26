@@ -1,0 +1,32 @@
+{
+  "id": "canelo-alvarez",
+  "aliases": [
+    "Saul Alvarez",
+    "Canelo Alvarez"
+  ],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Guadalajara, Mexico",
+  "status": "active",
+  "role": "Boxer",
+  "bio": "Saúl \"Canelo\" Álvarez is a Mexican professional boxer who has held world championships in four weight classes.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Canelo Álvarez",
+      "url": "https://en.wikipedia.org/wiki/Canelo_%C3%81lvarez"
+    }
+  ],
+  "name": "Canelo Álvarez",
+  "sportId": "boxing",
+  "countryId": "mexico",
+  "birthDate": "1990-07-18"
+}

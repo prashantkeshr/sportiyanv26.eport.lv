@@ -1,0 +1,31 @@
+{
+  "id": "tahlia-mcgrath",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "australia-cricket-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Adelaide, Australia",
+  "status": "active",
+  "role": "All-rounder",
+  "bio": "Tahlia McGrath is the vice-captain of the Australia women's national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Tahlia McGrath",
+      "url": "https://en.wikipedia.org/wiki/Tahlia_McGrath"
+    }
+  ],
+  "name": "Tahlia McGrath",
+  "sportId": "cricket",
+  "countryId": "australia",
+  "birthDate": "1995-11-10"
+}

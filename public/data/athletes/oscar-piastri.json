@@ -1,0 +1,31 @@
+{
+  "id": "oscar-piastri",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mclaren"
+  ],
+  "gender": "men",
+  "birthPlace": "Melbourne, Australia",
+  "status": "active",
+  "role": "Driver",
+  "bio": "Oscar Piastri is an Australian driver who competes in Formula One for McLaren.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Oscar Piastri",
+      "url": "https://en.wikipedia.org/wiki/Oscar_Piastri"
+    }
+  ],
+  "name": "Oscar Piastri",
+  "sportId": "formula-1",
+  "countryId": "australia",
+  "birthDate": "2001-04-06"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "a-maria-irudayam",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Chennai, India",
+  "status": "unknown",
+  "role": "Carrom player",
+  "bio": "A. Maria Irudayam is a two-time world carrom champion and nine-time national champion of India.",
+  "playingStyle": null,
+  "achievements": [
+    "Arjuna Award, 1996"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: A. Maria Irudayam",
+      "url": "https://en.wikipedia.org/wiki/A._Maria_Irudayam"
+    }
+  ],
+  "name": "A. Maria Irudayam",
+  "sportId": "carrom",
+  "countryId": "india",
+  "birthDate": null
+}

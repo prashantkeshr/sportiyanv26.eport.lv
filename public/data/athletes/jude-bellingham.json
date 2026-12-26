@@ -1,0 +1,32 @@
+{
+  "id": "jude-bellingham",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "real-madrid",
+    "england-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Stourbridge, England",
+  "status": "active",
+  "role": "Attacking midfielder",
+  "bio": "Jude Bellingham is an attacking midfielder for Real Madrid and England.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Jude Bellingham",
+      "url": "https://en.wikipedia.org/wiki/Jude_Bellingham"
+    }
+  ],
+  "name": "Jude Bellingham",
+  "sportId": "football",
+  "countryId": "england",
+  "birthDate": "2003-06-29"
+}

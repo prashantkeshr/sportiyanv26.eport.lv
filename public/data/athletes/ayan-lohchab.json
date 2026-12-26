@@ -1,0 +1,31 @@
+{
+  "id": "ayan-lohchab",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "patna-pirates"
+  ],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Raider",
+  "bio": "Ayan Lohchab is a raider for Patna Pirates who was part of India's 2026 Asian Games gold-winning team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ayan Lohchab",
+      "url": "https://en.wikipedia.org/wiki/Ayan_Lohchab"
+    }
+  ],
+  "name": "Ayan Lohchab",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": null
+}

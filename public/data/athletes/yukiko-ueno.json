@@ -1,0 +1,32 @@
+{
+  "id": "yukiko-ueno",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Fukuoka, Japan",
+  "status": "active",
+  "role": "Pitcher",
+  "bio": "Yukiko Ueno is a Japanese softball pitcher who threw the first perfect game at the Olympics.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, 2008 and 2020",
+    "Olympic bronze, 2004"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Yukiko Ueno",
+      "url": "https://en.wikipedia.org/wiki/Yukiko_Ueno"
+    }
+  ],
+  "name": "Yukiko Ueno",
+  "sportId": "softball",
+  "countryId": "japan",
+  "birthDate": "1982-07-22"
+}

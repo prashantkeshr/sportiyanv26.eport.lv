@@ -177,5 +177,362 @@
     "author": "Javid Nikpour/Tasnimnews",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "ice-hockey": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg/960px-Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg/500px-Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg/250px-Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins,_Washington_Capitals,_Bryan_Rust_(33744033514).jpg",
+    "author": "Keith Allison from Hanover, MD, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "softball": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Australia_v_Japan_Game_7_034.JPG/960px-Australia_v_Japan_Game_7_034.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Australia_v_Japan_Game_7_034.JPG/500px-Australia_v_Japan_Game_7_034.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Australia_v_Japan_Game_7_034.JPG/250px-Australia_v_Japan_Game_7_034.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Australia_v_Japan_Game_7_034.JPG",
+    "author": "LauraHale",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "handball": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/CZE_vs_FRA_%2801%29_-_2010_European_Men%27s_Handball_Championship.jpg/960px-CZE_vs_FRA_%2801%29_-_2010_European_Men%27s_Handball_Championship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/CZE_vs_FRA_%2801%29_-_2010_European_Men%27s_Handball_Championship.jpg/500px-CZE_vs_FRA_%2801%29_-_2010_European_Men%27s_Handball_Championship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/CZE_vs_FRA_%2801%29_-_2010_European_Men%27s_Handball_Championship.jpg/250px-CZE_vs_FRA_%2801%29_-_2010_European_Men%27s_Handball_Championship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:CZE_vs_FRA_(01)_-_2010_European_Men%27s_Handball_Championship.jpg",
+    "author": "Steindy ( talk ) 00:03, 21 January 2010 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "rally": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Petter_Solberg_-_2006_Cyprus_Rally.jpg/960px-Petter_Solberg_-_2006_Cyprus_Rally.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Petter_Solberg_-_2006_Cyprus_Rally.jpg/500px-Petter_Solberg_-_2006_Cyprus_Rally.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Petter_Solberg_-_2006_Cyprus_Rally.jpg/250px-Petter_Solberg_-_2006_Cyprus_Rally.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Petter_Solberg_-_2006_Cyprus_Rally.jpg",
+    "author": "Leonid Mamchenkov ( https://www.flickr.com/people/mamchenkov/ )",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "endurance-racing": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/IMSA_WeatherTech_SportsCar_Championship_%2826964718068%29.jpg/960px-IMSA_WeatherTech_SportsCar_Championship_%2826964718068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/IMSA_WeatherTech_SportsCar_Championship_%2826964718068%29.jpg/500px-IMSA_WeatherTech_SportsCar_Championship_%2826964718068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/IMSA_WeatherTech_SportsCar_Championship_%2826964718068%29.jpg/250px-IMSA_WeatherTech_SportsCar_Championship_%2826964718068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:IMSA_WeatherTech_SportsCar_Championship_(26964718068).jpg",
+    "author": "United Autosports",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "nascar": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg/960px-U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg/500px-U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg/250px-U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:U.S._Army_swears_in_future_Soldiers_during_Independence_Day_NASCAR_Cup_Series_210704-A-KL464-094.jpg",
+    "author": "Anthony L. Taylor",
+    "license": "Public domain"
+  },
+  "mma": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/UFC_131_Carwin_vs._JDS.jpg/960px-UFC_131_Carwin_vs._JDS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/UFC_131_Carwin_vs._JDS.jpg/500px-UFC_131_Carwin_vs._JDS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/UFC_131_Carwin_vs._JDS.jpg/250px-UFC_131_Carwin_vs._JDS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:UFC_131_Carwin_vs._JDS.jpg",
+    "author": "Bad intentionz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "judo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg/960px-Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg/500px-Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg/250px-Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Diyora_Keldiyorova_at_the_2024_Summer_Olympics_01.jpg",
+    "author": "National Olympic Committee of the Republic of Uzbekistan",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "taekwondo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg/500px-Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg/250px-Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg",
+    "author": "Javid Nikpour/Tasnim",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "karate": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg/960px-K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg/500px-K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg/250px-K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:K1PL_Berlin_2018-09-16_Female_Kumite_%E2%80%9368_kg_26.jpg",
+    "author": "Martin Rulsch , Wikimedia Commons",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "fencing": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Final_Trophee_Monal_2012_n08.jpg/960px-Final_Trophee_Monal_2012_n08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Final_Trophee_Monal_2012_n08.jpg/500px-Final_Trophee_Monal_2012_n08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Final_Trophee_Monal_2012_n08.jpg/250px-Final_Trophee_Monal_2012_n08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Final_Trophee_Monal_2012_n08.jpg",
+    "author": "Marie-Lan Nguyen",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "marathon": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg/960px-Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg/500px-Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg/250px-Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Lead_runners_in_York_Marathon_-_geograph.org.uk_-_8176678.jpg",
+    "author": "DS Pugh",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "gymnastics": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg/960px-ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg/500px-ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg/250px-ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_(28849586476).jpg",
+    "author": "Fernando Frazão/Agência Brasil",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "cycling": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_women%27s_Olympic_Road_Race%2C_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg/960px-The_women%27s_Olympic_Road_Race%2C_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_women%27s_Olympic_Road_Race%2C_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg/500px-The_women%27s_Olympic_Road_Race%2C_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/The_women%27s_Olympic_Road_Race%2C_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg/250px-The_women%27s_Olympic_Road_Race%2C_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_women%27s_Olympic_Road_Race,_the_peloton_in_the_rain_-_geograph.org.uk_-_3058501.jpg",
+    "author": "Stefan Czapski",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "triathlon": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg/960px-Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg/500px-Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg/250px-Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg",
+    "author": "Rz98",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rowing": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Two_rowing_eights_racing_down_the_River_Dee_-_geograph.org.uk_-_1126780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Two_rowing_eights_racing_down_the_River_Dee_-_geograph.org.uk_-_1126780.jpg/500px-Two_rowing_eights_racing_down_the_River_Dee_-_geograph.org.uk_-_1126780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Two_rowing_eights_racing_down_the_River_Dee_-_geograph.org.uk_-_1126780.jpg/250px-Two_rowing_eights_racing_down_the_River_Dee_-_geograph.org.uk_-_1126780.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Two_rowing_eights_racing_down_the_River_Dee_-_geograph.org.uk_-_1126780.jpg",
+    "author": "John S Turner",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "archery": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ArcheryGermanyEarly1980s-2.jpg/960px-ArcheryGermanyEarly1980s-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ArcheryGermanyEarly1980s-2.jpg/500px-ArcheryGermanyEarly1980s-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ArcheryGermanyEarly1980s-2.jpg/250px-ArcheryGermanyEarly1980s-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:ArcheryGermanyEarly1980s-2.jpg",
+    "author": "derivative work: Saibo ( Δ ) Image-ArcheryGermanyEarly1980s-OriginalScan.jpg : RX-Guru",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "shooting": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg/960px-Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg/500px-Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg/250px-Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_(2).jpg",
+    "author": "Xfigpower",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "diving": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg/500px-Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg/250px-Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg",
+    "author": "Javid Nikpour / Tasnimnews",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "equestrian": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/R3DE_StadiumJump.jpg/960px-R3DE_StadiumJump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/R3DE_StadiumJump.jpg/500px-R3DE_StadiumJump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/R3DE_StadiumJump.jpg/250px-R3DE_StadiumJump.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:R3DE_StadiumJump.jpg",
+    "author": "Ronjamin (Ronald C. Yochum Jr.)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+  },
+  "sailing": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Sailing_at_the_2020_Summer_Olympics_-_Argentina_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sailing_at_the_2020_Summer_Olympics_-_Argentina_%282%29.jpg/500px-Sailing_at_the_2020_Summer_Olympics_-_Argentina_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sailing_at_the_2020_Summer_Olympics_-_Argentina_%282%29.jpg/250px-Sailing_at_the_2020_Summer_Olympics_-_Argentina_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sailing_at_the_2020_Summer_Olympics_-_Argentina_(2).jpg",
+    "author": "Secretaría de Deportes",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "skateboarding": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BackSmithGrind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/BackSmithGrind.jpg/500px-BackSmithGrind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/BackSmithGrind.jpg/250px-BackSmithGrind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:BackSmithGrind.jpg",
+    "author": "Vlwisconsin ( talk )",
+    "license": "Public domain"
+  },
+  "surfing": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mavericks_Surf_Contest_2010b.jpg/960px-Mavericks_Surf_Contest_2010b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mavericks_Surf_Contest_2010b.jpg/500px-Mavericks_Surf_Contest_2010b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mavericks_Surf_Contest_2010b.jpg/250px-Mavericks_Surf_Contest_2010b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg",
+    "author": "Shalom Jacobovitz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "skiing": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tonje_Sekse_Norway_2011_Slalom.jpg/960px-Tonje_Sekse_Norway_2011_Slalom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tonje_Sekse_Norway_2011_Slalom.jpg/500px-Tonje_Sekse_Norway_2011_Slalom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tonje_Sekse_Norway_2011_Slalom.jpg/250px-Tonje_Sekse_Norway_2011_Slalom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tonje_Sekse_Norway_2011_Slalom.jpg",
+    "author": "NM i Trysil",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "snowboarding": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Snowboarding.jpg/960px-Snowboarding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Snowboarding.jpg/500px-Snowboarding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Snowboarding.jpg/250px-Snowboarding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Snowboarding.jpg",
+    "author": "Ripley119",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "figure-skating": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fumie_Suguri_at_the_2016_ISU_Adult_Figure_Skating_Competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fumie_Suguri_at_the_2016_ISU_Adult_Figure_Skating_Competition.jpg/500px-Fumie_Suguri_at_the_2016_ISU_Adult_Figure_Skating_Competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fumie_Suguri_at_the_2016_ISU_Adult_Figure_Skating_Competition.jpg/250px-Fumie_Suguri_at_the_2016_ISU_Adult_Figure_Skating_Competition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fumie_Suguri_at_the_2016_ISU_Adult_Figure_Skating_Competition.jpg",
+    "author": "Phantom Kabocha",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
+  "kho-kho": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg/960px-Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg/500px-Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg/250px-Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Glimpse_of_India_vs_Nepal_Match_during_4th_Asian_Kho_Kho_Championship.jpg",
+    "author": "Khokhofederation",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "esports": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/LoL_Worlds_2020_Stage_-_01.jpg/960px-LoL_Worlds_2020_Stage_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/LoL_Worlds_2020_Stage_-_01.jpg/500px-LoL_Worlds_2020_Stage_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/LoL_Worlds_2020_Stage_-_01.jpg/250px-LoL_Worlds_2020_Stage_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:LoL_Worlds_2020_Stage_-_01.jpg",
+    "author": "갱맘TV",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "sepak-takraw": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg/960px-Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg/500px-Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg/250px-Incheon_AsianGames_Sepaktakraw_09_%2815291705581%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Incheon_AsianGames_Sepaktakraw_09_(15291705581).jpg",
+    "author": "Republic of Korea from Seoul, Republic of Korea",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "mallakhamb": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Malakhambha_pradarshana_Nudisir_2015_02.JPG/960px-Malakhambha_pradarshana_Nudisir_2015_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Malakhambha_pradarshana_Nudisir_2015_02.JPG/500px-Malakhambha_pradarshana_Nudisir_2015_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Malakhambha_pradarshana_Nudisir_2015_02.JPG/250px-Malakhambha_pradarshana_Nudisir_2015_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Malakhambha_pradarshana_Nudisir_2015_02.JPG",
+    "author": "Manjunathgvt88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "carrom": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Carrom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Carrom.jpg/500px-Carrom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Carrom.jpg/250px-Carrom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Carrom.jpg",
+    "author": "Unknown author",
+    "license": "Public domain"
+  },
+  "para-athletics": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg/960px-Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg/500px-Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg/250px-Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Paris_2024_Paralympics_-_Women%27s_200m_-_T47_Heat_2_Race.jpg",
+    "author": "Nicolas22g",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "para-swimming": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Swimming_at_the_2008_Summer_Paralympics_-_women_Freestyle_swimming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Swimming_at_the_2008_Summer_Paralympics_-_women_Freestyle_swimming.jpg/500px-Swimming_at_the_2008_Summer_Paralympics_-_women_Freestyle_swimming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Swimming_at_the_2008_Summer_Paralympics_-_women_Freestyle_swimming.jpg/250px-Swimming_at_the_2008_Summer_Paralympics_-_women_Freestyle_swimming.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Swimming_at_the_2008_Summer_Paralympics_-_women_Freestyle_swimming.jpg",
+    "author": "王伟00715",
+    "license": "CC BY 2.5 cn",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/cn/deed.en"
+  },
+  "wheelchair-basketball": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wheelchair_basketball_090923_akita_cropped.jpg/960px-Wheelchair_basketball_090923_akita_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wheelchair_basketball_090923_akita_cropped.jpg/500px-Wheelchair_basketball_090923_akita_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Wheelchair_basketball_090923_akita_cropped.jpg/250px-Wheelchair_basketball_090923_akita_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Wheelchair_basketball_090923_akita_cropped.jpg",
+    "author": "Wheelchair_basketball_090923_akita.jpg : User:STB-1 derivative work: Haltiamieli ( talk )",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "wheelchair-tennis": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Dana_Mathewson_American_Wheelchair_tennis_player_Wilson_Photoshoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dana_Mathewson_American_Wheelchair_tennis_player_Wilson_Photoshoot.jpg/500px-Dana_Mathewson_American_Wheelchair_tennis_player_Wilson_Photoshoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Dana_Mathewson_American_Wheelchair_tennis_player_Wilson_Photoshoot.jpg/250px-Dana_Mathewson_American_Wheelchair_tennis_player_Wilson_Photoshoot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dana_Mathewson_American_Wheelchair_tennis_player_Wilson_Photoshoot.jpg",
+    "author": "Wilson Tennis Photographer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "goalball": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg/960px-Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg/500px-Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg/250px-Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Goalball-2019_Asia-Pac_Regional_JPN-AUS_F_defend.jpg",
+    "author": "Q8682",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "boccia": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Paralympics_Beijing_2008_286.JPG/960px-Paralympics_Beijing_2008_286.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Paralympics_Beijing_2008_286.JPG/500px-Paralympics_Beijing_2008_286.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Paralympics_Beijing_2008_286.JPG/250px-Paralympics_Beijing_2008_286.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Paralympics_Beijing_2008_286.JPG",
+    "author": "Stig Morten Skjæran",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "sitting-volleyball": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_2012_paralympic_volleyball_%281%29.jpg/960px-London_2012_paralympic_volleyball_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_2012_paralympic_volleyball_%281%29.jpg/500px-London_2012_paralympic_volleyball_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/London_2012_paralympic_volleyball_%281%29.jpg/250px-London_2012_paralympic_volleyball_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:London_2012_paralympic_volleyball_(1).jpg",
+    "author": "Darren Glanville from Acle, Norfolk, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "para-badminton": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/David_Toup%C3%A9_jouant_au_parabadminton.jpg/960px-David_Toup%C3%A9_jouant_au_parabadminton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/David_Toup%C3%A9_jouant_au_parabadminton.jpg/500px-David_Toup%C3%A9_jouant_au_parabadminton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/David_Toup%C3%A9_jouant_au_parabadminton.jpg/250px-David_Toup%C3%A9_jouant_au_parabadminton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:David_Toup%C3%A9_jouant_au_parabadminton.jpg",
+    "author": "Elisa Durand",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "para-powerlifting": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg/960px-221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg/500px-221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg/250px-221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:221000_-_Powerlifting_Suzanne_Twelftree_48kg_action_2_-_3b_-_Sydney_2000_match_photo.jpg",
+    "author": "Sport the library",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   }
 }

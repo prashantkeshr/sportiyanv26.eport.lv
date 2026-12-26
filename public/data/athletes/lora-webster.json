@@ -1,0 +1,31 @@
+{
+  "id": "lora-webster",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Phoenix, Arizona, United States",
+  "status": "unknown",
+  "role": "Sitting volleyball player",
+  "bio": "Lora Webster is an American sitting volleyball player who has won Paralympic gold, silver and bronze medals with the United States.",
+  "playingStyle": null,
+  "achievements": [
+    "Paralympic gold, 2016, 2020 and 2024"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Lora Webster",
+      "url": "https://en.wikipedia.org/wiki/Lora_Webster"
+    }
+  ],
+  "name": "Lora Webster",
+  "sportId": "sitting-volleyball",
+  "countryId": "united-states",
+  "birthDate": null
+}

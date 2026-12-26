@@ -11,16 +11,157 @@
   "officialSite": "https://www.wnba.com",
   "description": "The top professional women's basketball league in the United States, founded in 1996 and first played in 1997.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Phoenix Mercury",
+      "runnerUp": "Detroit Shock",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Detroit Shock",
+      "runnerUp": "San Antonio Silver Stars",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Phoenix Mercury",
+      "runnerUp": "Indiana Fever",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Seattle Storm",
+      "runnerUp": "Atlanta Dream",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Minnesota Lynx",
+      "runnerUp": "Atlanta Dream",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Indiana Fever",
+      "runnerUp": "Minnesota Lynx",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Minnesota Lynx",
+      "runnerUp": "Atlanta Dream",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Phoenix Mercury",
+      "runnerUp": "Chicago Sky",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Minnesota Lynx",
+      "runnerUp": "Indiana Fever",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Los Angeles Sparks",
+      "runnerUp": "Minnesota Lynx",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Minnesota Lynx",
+      "runnerUp": "Los Angeles Sparks",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Seattle Storm",
+      "runnerUp": "Washington Mystics",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Washington Mystics",
+      "runnerUp": "Connecticut Sun",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Seattle Storm",
+      "runnerUp": "Las Vegas Aces",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Chicago Sky",
+      "runnerUp": "Phoenix Mercury",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Las Vegas Aces",
+      "runnerUp": "Connecticut Sun",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Las Vegas Aces",
+      "runnerUp": "New York Liberty",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "New York Liberty",
+      "runnerUp": "Minnesota Lynx",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Las Vegas Aces",
+      "runnerUp": "Phoenix Mercury",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Golden State Valkyries",
+      "runnerUp": "Atlanta Dream",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "WNBA champions, last 20 seasons.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: Women's National Basketball Association",
-      "url": "https://en.wikipedia.org/wiki/Women's_National_Basketball_Association"
+      "label": "Wikipedia: WNBA Finals",
+      "url": "https://en.wikipedia.org/wiki/WNBA_Finals"
     }
   ],
   "id": "wnba",

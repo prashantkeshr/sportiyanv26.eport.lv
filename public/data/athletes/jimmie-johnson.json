@@ -1,0 +1,31 @@
+{
+  "id": "jimmie-johnson",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "El Cajon, California, United States",
+  "status": "active",
+  "role": "Driver / team owner",
+  "bio": "Jimmie Johnson has won seven NASCAR Cup championships, including five in a row.",
+  "playingStyle": null,
+  "achievements": [
+    "Seven Cup Series championships"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Jimmie Johnson",
+      "url": "https://en.wikipedia.org/wiki/Jimmie_Johnson"
+    }
+  ],
+  "name": "Jimmie Johnson",
+  "sportId": "nascar",
+  "countryId": "united-states",
+  "birthDate": "1975-09-17"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "mitchell-santner",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "new-zealand-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Hamilton, New Zealand",
+  "status": "active",
+  "role": "All-rounder / limited-overs captain",
+  "bio": "Mitchell Santner is a left-arm spin all-rounder who captains New Zealand in limited-overs cricket.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Mitchell Santner",
+      "url": "https://en.wikipedia.org/wiki/Mitchell_Santner"
+    }
+  ],
+  "name": "Mitchell Santner",
+  "sportId": "cricket",
+  "countryId": "new-zealand",
+  "birthDate": "1992-02-05"
+}

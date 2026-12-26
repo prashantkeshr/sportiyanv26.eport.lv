@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Singles event.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Season-ending wheelchair tennis singles championship.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2003",
+      "winner": "Robin Ammerlaan",
+      "runnerUp": "Stephen Welch",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2004",
+      "winner": "David Hall",
+      "runnerUp": "Michaël Jeremiasz",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Robin Ammerlaan",
+      "runnerUp": "Michaël Jeremiasz",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Robin Ammerlaan",
+      "runnerUp": "Shingo Kunieda",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Robin Ammerlaan",
+      "runnerUp": "Michaël Jeremiasz",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Stefan Olsson",
+      "runnerUp": "Robin Ammerlaan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Maikel Scheffers",
+      "runnerUp": "Robin Ammerlaan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Stefan Olsson",
+      "runnerUp": "Stéphane Houdet",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Stéphane Houdet",
+      "runnerUp": "Maikel Scheffers",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Shingo Kunieda",
+      "runnerUp": "Maikel Scheffers",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Shingo Kunieda",
+      "runnerUp": "Joachim Gérard",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Shingo Kunieda",
+      "runnerUp": "Nicolas Peifer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Joachim Gérard",
+      "runnerUp": "Shingo Kunieda",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Joachim Gérard",
+      "runnerUp": "Shingo Kunieda",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Joachim Gérard",
+      "runnerUp": "Alfie Hewett",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Alfie Hewett",
+      "runnerUp": "Gustavo Fernandez",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Tokito Oda",
+      "runnerUp": "Alfie Hewett",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Alfie Hewett",
+      "runnerUp": "Gustavo Fernandez",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Tokito Oda",
+      "runnerUp": "Gordon Reid",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Tokito Oda",
+      "runnerUp": "Alfie Hewett",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's singles champions, last 20 editions held.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Wheelchair Tennis Masters",
+      "url": "https://en.wikipedia.org/wiki/Wheelchair_Tennis_Masters"
+    }
+  ],
+  "id": "wheelchair-tennis-masters-men",
+  "name": "Wheelchair Tennis Masters — Men's Singles",
+  "shortName": "Wheelchair Tennis Masters — Men's Singles",
+  "sportId": "wheelchair-tennis"
+}

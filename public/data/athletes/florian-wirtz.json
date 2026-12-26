@@ -1,0 +1,32 @@
+{
+  "id": "florian-wirtz",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "germany-football-men",
+    "liverpool-fc"
+  ],
+  "gender": "men",
+  "birthPlace": "Pulheim, Germany",
+  "status": "active",
+  "role": "Attacking midfielder",
+  "bio": "Florian Wirtz is an attacking midfielder for Liverpool and Germany who came through at Köln and Bayer Leverkusen.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Florian Wirtz",
+      "url": "https://en.wikipedia.org/wiki/Florian_Wirtz"
+    }
+  ],
+  "name": "Florian Wirtz",
+  "sportId": "football",
+  "countryId": "germany",
+  "birthDate": "2003-05-03"
+}

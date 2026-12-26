@@ -14,12 +14,27 @@
     "World singles champion 2015, 2017, 2019",
     "Six Olympic gold medals"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 6,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    },
+    {
+      "id": "world.singles",
+      "label": "World Championship singles titles",
+      "value": 3,
+      "scope": "World Championships",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Ma Long",

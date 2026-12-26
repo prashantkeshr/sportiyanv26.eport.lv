@@ -1,0 +1,31 @@
+{
+  "id": "sophia-wilson",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "usa-football-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Windsor, Colorado, United States",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Sophia Wilson is a forward who represents the United States and has played for Portland Thorns FC.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Sophia Wilson",
+      "url": "https://en.wikipedia.org/wiki/Sophia_Wilson"
+    }
+  ],
+  "name": "Sophia Wilson",
+  "sportId": "football",
+  "countryId": "united-states",
+  "birthDate": "2000-08-10"
+}

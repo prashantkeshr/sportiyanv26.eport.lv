@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "BWF",
+  "format": "Knockout draw.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Women's singles event of the badminton world championships.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1999",
+      "winner": "Camilla Martin",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2001",
+      "winner": "Gong Ruina",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2003",
+      "winner": "Zhang Ning",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Xie Xingfang",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Xie Xingfang",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Zhu Lin",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Lu Lan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Wang Lin",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Wang Yihan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Ratchanok Intanon",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Carolina Marín",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Carolina Marín",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Nozomi Okuhara",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Carolina Marín",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "P. V. Sindhu",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Akane Yamaguchi",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Akane Yamaguchi",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "An Se-young",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Akane Yamaguchi",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "An Se-young",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's singles champions, last 20 editions. Doubles events are not listed here.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Gold medalists at the BWF World Championships",
+      "url": "https://en.wikipedia.org/wiki/Gold_medalists_at_the_BWF_World_Championships"
+    }
+  ],
+  "id": "bwf-world-championships-women",
+  "name": "BWF World Championships — Women's Singles",
+  "shortName": "BWF World Championships — Women's Singles",
+  "sportId": "badminton"
+}

@@ -1,0 +1,115 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Individual, pairs and team events.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Boccia competition of the Summer Paralympic Games.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1996",
+      "winner": "Spain",
+      "runnerUp": "Portugal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2000",
+      "winner": "Ireland",
+      "runnerUp": "Portugal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2004",
+      "winner": "Portugal",
+      "runnerUp": "Hong Kong",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Brazil",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Brazil",
+      "runnerUp": "Thailand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Thailand",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Slovakia",
+      "runnerUp": "Thailand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Hong Kong",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner and runner-up are the first and second placed nations in the boccia medal table.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Boccia at the 1996 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_1996_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2000 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2000_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2004 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2004_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2008 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2008_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2012 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2012_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2016 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2016_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2020 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2020_Summer_Paralympics"
+    },
+    {
+      "label": "Wikipedia: Boccia at the 2024 Summer Paralympics",
+      "url": "https://en.wikipedia.org/wiki/Boccia_at_the_2024_Summer_Paralympics"
+    }
+  ],
+  "id": "boccia-paralympics",
+  "name": "Boccia at the Summer Paralympics",
+  "shortName": "Boccia at the Summer Paralympics",
+  "sportId": "boccia"
+}

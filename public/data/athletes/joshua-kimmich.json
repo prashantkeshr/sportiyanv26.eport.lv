@@ -1,0 +1,31 @@
+{
+  "id": "joshua-kimmich",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "germany-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Rottweil, Germany",
+  "status": "active",
+  "role": "Midfielder / captain",
+  "bio": "Joshua Kimmich captains Germany and plays for Bayern Munich as a midfielder or right-back.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Joshua Kimmich",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Kimmich"
+    }
+  ],
+  "name": "Joshua Kimmich",
+  "sportId": "football",
+  "countryId": "germany",
+  "birthDate": "1995-02-08"
+}

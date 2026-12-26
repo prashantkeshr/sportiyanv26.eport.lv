@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "domestic",
+  "gender": "open",
+  "countryId": "united-states",
+  "regionLabel": null,
+  "organizer": "NASCAR",
+  "format": "A season of races deciding a drivers' champion.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "The top national stock car racing series of NASCAR, in the United States.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Jimmie Johnson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Jimmie Johnson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Jimmie Johnson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Jimmie Johnson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Tony Stewart",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Brad Keselowski",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Jimmie Johnson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Kevin Harvick",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Kyle Busch",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Jimmie Johnson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Martin Truex Jr.",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Joey Logano",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Kyle Busch",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Chase Elliott",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Kyle Larson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Joey Logano",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Ryan Blaney",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Joey Logano",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Kyle Larson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Kyle Larson",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Drivers' champions, last 20 seasons.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: List of NASCAR Cup Series champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_NASCAR_Cup_Series_champions"
+    }
+  ],
+  "id": "nascar-cup-series",
+  "name": "NASCAR Cup Series",
+  "shortName": "NASCAR Cup Series",
+  "sportId": "nascar"
+}

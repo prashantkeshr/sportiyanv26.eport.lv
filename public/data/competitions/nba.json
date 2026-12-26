@@ -13,16 +13,157 @@
   "officialSite": "https://www.nba.com",
   "description": "North America's professional men's basketball league, formed in 1946 as the Basketball Association of America.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": "See the Rankings section for NBA titles by franchise.",
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "San Antonio Spurs",
+      "runnerUp": "Cleveland Cavaliers",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Boston Celtics",
+      "runnerUp": "Los Angeles Lakers",
+      "host": null,
+      "winnerTeamId": "boston-celtics"
+    },
+    {
+      "year": "2009",
+      "winner": "Los Angeles Lakers",
+      "runnerUp": "Orlando Magic",
+      "host": null,
+      "winnerTeamId": "los-angeles-lakers"
+    },
+    {
+      "year": "2010",
+      "winner": "Los Angeles Lakers",
+      "runnerUp": "Boston Celtics",
+      "host": null,
+      "winnerTeamId": "los-angeles-lakers"
+    },
+    {
+      "year": "2011",
+      "winner": "Dallas Mavericks",
+      "runnerUp": "Miami Heat",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Miami Heat",
+      "runnerUp": "Oklahoma City Thunder",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Miami Heat",
+      "runnerUp": "San Antonio Spurs",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "San Antonio Spurs",
+      "runnerUp": "Miami Heat",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Golden State Warriors",
+      "runnerUp": "Cleveland Cavaliers",
+      "host": null,
+      "winnerTeamId": "golden-state-warriors"
+    },
+    {
+      "year": "2016",
+      "winner": "Cleveland Cavaliers",
+      "runnerUp": "Golden State Warriors",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Golden State Warriors",
+      "runnerUp": "Cleveland Cavaliers",
+      "host": null,
+      "winnerTeamId": "golden-state-warriors"
+    },
+    {
+      "year": "2018",
+      "winner": "Golden State Warriors",
+      "runnerUp": "Cleveland Cavaliers",
+      "host": null,
+      "winnerTeamId": "golden-state-warriors"
+    },
+    {
+      "year": "2019",
+      "winner": "Toronto Raptors",
+      "runnerUp": "Golden State Warriors",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Los Angeles Lakers",
+      "runnerUp": "Miami Heat",
+      "host": null,
+      "winnerTeamId": "los-angeles-lakers"
+    },
+    {
+      "year": "2021",
+      "winner": "Milwaukee Bucks",
+      "runnerUp": "Phoenix Suns",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Golden State Warriors",
+      "runnerUp": "Boston Celtics",
+      "host": null,
+      "winnerTeamId": "golden-state-warriors"
+    },
+    {
+      "year": "2023",
+      "winner": "Denver Nuggets",
+      "runnerUp": "Miami Heat",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Boston Celtics",
+      "runnerUp": "Dallas Mavericks",
+      "host": null,
+      "winnerTeamId": "boston-celtics"
+    },
+    {
+      "year": "2025",
+      "winner": "Oklahoma City Thunder",
+      "runnerUp": "Indiana Pacers",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "New York Knicks",
+      "runnerUp": "San Antonio Spurs",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "NBA champions by the year of the Finals, last 20.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: National Basketball Association",
-      "url": "https://en.wikipedia.org/wiki/National_Basketball_Association"
+      "label": "Wikipedia: List of NBA champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_NBA_champions"
     }
   ],
   "id": "nba",

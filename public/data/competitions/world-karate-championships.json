@@ -1,0 +1,137 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "World Karate Federation",
+  "format": "Kumite and kata events.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "World championships of karate organised by the World Karate Federation.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2006",
+      "winner": "Italy",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Japan",
+      "runnerUp": "France",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Serbia",
+      "runnerUp": "Italy",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "France",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Japan",
+      "runnerUp": "Egypt",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Japan",
+      "runnerUp": "France",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Japan",
+      "runnerUp": "Iran",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Japan",
+      "runnerUp": "Egypt",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Japan",
+      "runnerUp": "Egypt",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Egypt",
+      "runnerUp": "Iran",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner and runner-up are the first and second placed nations in the medal table of each edition.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: 2006 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2006_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2008 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2008_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2010 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2010_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2012 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2012_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2014 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2014_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2016 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2016_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2018 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2018_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2021 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2021_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2023 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2023_World_Karate_Championships"
+    },
+    {
+      "label": "Wikipedia: 2025 World Karate Championships",
+      "url": "https://en.wikipedia.org/wiki/2025_World_Karate_Championships"
+    }
+  ],
+  "id": "world-karate-championships",
+  "name": "World Karate Championships",
+  "shortName": "World Karate Championships",
+  "sportId": "karate"
+}

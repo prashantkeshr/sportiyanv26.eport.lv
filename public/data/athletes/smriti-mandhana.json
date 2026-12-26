@@ -15,12 +15,69 @@
     "Top run-scorer in women's international cricket",
     "Part of India's 2025 Women's Cricket World Cup-winning team"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 10,
+      "scope": "Tests",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 917,
+      "scope": "Tests",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 53.94,
+      "scope": "Tests",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 2,
+      "scope": "Tests",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 126,
+      "scope": "ODIs",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 5686,
+      "scope": "ODIs",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 48.18,
+      "scope": "ODIs",
+      "asOf": "As of 22 September 2026"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 15,
+      "scope": "ODIs",
+      "asOf": "As of 22 September 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Smriti Mandhana",

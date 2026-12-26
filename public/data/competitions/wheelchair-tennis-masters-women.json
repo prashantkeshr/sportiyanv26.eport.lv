@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Singles event.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Season-ending wheelchair tennis singles championship.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2003",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Sharon Walraven",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2004",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Jiske Griffioen",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Florence Gravellier",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Sharon Walraven",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Korie Homan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Korie Homan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Korie Homan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Daniela Di Toro",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Esther Vergeer",
+      "runnerUp": "Aniek van Koot",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Jiske Griffioen",
+      "runnerUp": "Aniek van Koot",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Yui Kamiji",
+      "runnerUp": "Jiske Griffioen",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Aniek van Koot",
+      "runnerUp": "Jiske Griffioen",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Jiske Griffioen",
+      "runnerUp": "Sabine Ellerbrock",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Diede de Groot",
+      "runnerUp": "Yui Kamiji",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Diede de Groot",
+      "runnerUp": "Yui Kamiji",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Diede de Groot",
+      "runnerUp": "Yui Kamiji",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Diede de Groot",
+      "runnerUp": "Yui Kamiji",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Diede de Groot",
+      "runnerUp": "Yui Kamiji",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Yui Kamiji",
+      "runnerUp": "Aniek van Koot",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Yui Kamiji",
+      "runnerUp": "Li Xiaohui",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's singles champions, last 20 editions held.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Wheelchair Tennis Masters",
+      "url": "https://en.wikipedia.org/wiki/Wheelchair_Tennis_Masters"
+    }
+  ],
+  "id": "wheelchair-tennis-masters-women",
+  "name": "Wheelchair Tennis Masters — Women's Singles",
+  "shortName": "Wheelchair Tennis Masters — Women's Singles",
+  "sportId": "wheelchair-tennis"
+}

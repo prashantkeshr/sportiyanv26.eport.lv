@@ -14,12 +14,27 @@
     "Three Commonwealth Games gold medals",
     "Asian Games gold medal"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "world.bronzes",
+      "label": "World Championship bronze medals",
+      "value": 2,
+      "scope": "World Championships",
+      "asOf": "As of December 2026"
+    },
+    {
+      "id": "cwg.golds",
+      "label": "Commonwealth Games gold medals",
+      "value": 3,
+      "scope": "Commonwealth Games",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Vinesh Phogat",

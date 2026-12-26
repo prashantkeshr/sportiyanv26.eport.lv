@@ -1,0 +1,122 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "IBSA",
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "World championships of goalball, held every four years since 1978.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1978",
+      "winner": "Germany",
+      "runnerUp": "Austria",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "United States",
+      "runnerUp": "Netherlands",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "Yugoslavia",
+      "runnerUp": "Israel",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "Germany",
+      "runnerUp": "Italy",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Finland",
+      "runnerUp": "Italy",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Slovenia",
+      "runnerUp": "Spain",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Sweden",
+      "runnerUp": "Lithuania",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Lithuania",
+      "runnerUp": "Sweden",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Lithuania",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Brazil",
+      "runnerUp": "Finland",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Brazil",
+      "runnerUp": "Germany",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Brazil",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "China",
+      "runnerUp": "Germany",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's champions and runners-up.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Goalball World Championships",
+      "url": "https://en.wikipedia.org/wiki/Goalball_World_Championships"
+    }
+  ],
+  "id": "goalball-world-championships-men",
+  "name": "IBSA Goalball World Championships — Men",
+  "shortName": "IBSA Goalball World Championships — Men",
+  "sportId": "goalball"
+}

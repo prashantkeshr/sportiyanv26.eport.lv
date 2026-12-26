@@ -1,0 +1,31 @@
+{
+  "id": "matheus-cunha",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "manchester-united"
+  ],
+  "gender": "men",
+  "birthPlace": "João Pessoa, Brazil",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Matheus Cunha is a Brazilian forward who plays for Manchester United.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Matheus Cunha",
+      "url": "https://en.wikipedia.org/wiki/Matheus_Cunha"
+    }
+  ],
+  "name": "Matheus Cunha",
+  "sportId": "football",
+  "countryId": "brazil",
+  "birthDate": "1999-05-27"
+}

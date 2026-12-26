@@ -1,0 +1,115 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "BWF",
+  "format": "Singles and doubles across sport classes.",
+  "frequency": null,
+  "firstEdition": 1998,
+  "officialSite": null,
+  "description": "World championships of Para badminton, first held in 1998.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2003",
+      "winner": "Chinese Taipei",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Malaysia",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "South Korea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "South Korea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "South Korea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "South Korea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "South Korea",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Indonesia",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner is the top nation of each edition.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: BWF Para-Badminton World Championships",
+      "url": "https://en.wikipedia.org/wiki/BWF_Para-Badminton_World_Championships"
+    }
+  ],
+  "id": "para-badminton-world-championships",
+  "name": "BWF Para-Badminton World Championships",
+  "shortName": "BWF Para-Badminton World Championships",
+  "sportId": "para-badminton"
+}

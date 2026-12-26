@@ -1,0 +1,31 @@
+{
+  "id": "bruno-fernandes",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "manchester-united"
+  ],
+  "gender": "men",
+  "birthPlace": "Maia, Portugal",
+  "status": "active",
+  "role": "Attacking midfielder / captain",
+  "bio": "Bruno Fernandes captains Manchester United and plays for Portugal.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Bruno Fernandes (footballer, born 1994)",
+      "url": "https://en.wikipedia.org/wiki/Bruno_Fernandes_%28footballer,_born_1994%29"
+    }
+  ],
+  "name": "Bruno Fernandes",
+  "sportId": "football",
+  "countryId": "portugal",
+  "birthDate": "1994-09-08"
+}

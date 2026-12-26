@@ -1,0 +1,36 @@
+{
+  "id": "sunil-kumar",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-kabaddi-men",
+    "u-mumba"
+  ],
+  "gender": "men",
+  "birthPlace": "Sonipat district, India",
+  "status": "active",
+  "role": "Defender / captain",
+  "bio": "Sunil Kumar is a defender who captained India to kabaddi gold at the 2026 Asian Games and plays for U Mumba.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Sunil Kumar (kabaddi)",
+      "url": "https://en.wikipedia.org/wiki/Sunil_Kumar_%28kabaddi%29"
+    },
+    {
+      "label": "Wikipedia: India national kabaddi team",
+      "url": "https://en.wikipedia.org/wiki/India_national_kabaddi_team"
+    }
+  ],
+  "name": "Sunil Kumar",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": "1997-05-12"
+}

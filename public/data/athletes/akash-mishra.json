@@ -1,0 +1,31 @@
+{
+  "id": "akash-mishra",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mumbai-city-fc"
+  ],
+  "gender": "men",
+  "birthPlace": "Balrampur, India",
+  "status": "active",
+  "role": "Left-back / captain",
+  "bio": "Akash Mishra is a left-back who captains Mumbai City and plays for India.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Akash Mishra",
+      "url": "https://en.wikipedia.org/wiki/Akash_Mishra"
+    }
+  ],
+  "name": "Akash Mishra",
+  "sportId": "football",
+  "countryId": "india",
+  "birthDate": "2001-11-27"
+}

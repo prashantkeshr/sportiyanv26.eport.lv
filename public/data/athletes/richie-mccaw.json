@@ -14,12 +14,34 @@
     "148 Test caps",
     "Three-time World Rugby Player of the Year"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.caps",
+      "label": "All Blacks caps",
+      "value": 148,
+      "scope": "Tests",
+      "asOf": "Career total"
+    },
+    {
+      "id": "test.captaincies",
+      "label": "Tests as captain",
+      "value": 110,
+      "scope": "Tests",
+      "asOf": "Career total"
+    },
+    {
+      "id": "rwc.titles",
+      "label": "Rugby World Cup titles",
+      "value": 2,
+      "scope": "Rugby World Cup",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Richie McCaw",

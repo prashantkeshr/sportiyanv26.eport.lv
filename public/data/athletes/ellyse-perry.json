@@ -1,0 +1,31 @@
+{
+  "id": "ellyse-perry",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "australia-cricket-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Wahroonga, Australia",
+  "status": "active",
+  "role": "All-rounder",
+  "bio": "Ellyse Perry is an Australian international cricketer and former footballer, the first woman to appear at both ICC and FIFA World Cups.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ellyse Perry",
+      "url": "https://en.wikipedia.org/wiki/Ellyse_Perry"
+    }
+  ],
+  "name": "Ellyse Perry",
+  "sportId": "cricket",
+  "countryId": "australia",
+  "birthDate": "1990-11-03"
+}

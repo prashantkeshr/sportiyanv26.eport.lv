@@ -1,0 +1,33 @@
+{
+  "id": "draymond-green",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "golden-state-warriors"
+  ],
+  "gender": "men",
+  "birthPlace": "Saginaw, Michigan, United States",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Draymond Green is a forward for the Golden State Warriors.",
+  "playingStyle": null,
+  "achievements": [
+    "Four NBA championships"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Draymond Green",
+      "url": "https://en.wikipedia.org/wiki/Draymond_Green"
+    }
+  ],
+  "name": "Draymond Green",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1990-03-04"
+}

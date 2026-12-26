@@ -13,12 +13,27 @@
     "Olympic silver, Tokyo 2020",
     "World champion, 2017"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "olympic.silvers",
+      "label": "Olympic silver medals",
+      "value": 1,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    },
+    {
+      "id": "cwg.golds",
+      "label": "Commonwealth Games gold medals",
+      "value": 3,
+      "scope": "Commonwealth Games",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Mirabai Chanu",

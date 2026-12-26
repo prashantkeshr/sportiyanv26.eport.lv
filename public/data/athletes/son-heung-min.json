@@ -1,0 +1,29 @@
+{
+  "id": "son-heung-min",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Chuncheon, South Korea",
+  "status": "active",
+  "role": "Winger / captain",
+  "bio": "Son Heung-min captains South Korea, plays for Los Angeles FC and is the top Asian goalscorer in Premier League history.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Son Heung-min",
+      "url": "https://en.wikipedia.org/wiki/Son_Heung-min"
+    }
+  ],
+  "name": "Son Heung-min",
+  "sportId": "football",
+  "countryId": "south-korea",
+  "birthDate": "1992-07-08"
+}

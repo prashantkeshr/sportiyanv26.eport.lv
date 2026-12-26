@@ -1,0 +1,32 @@
+{
+  "id": "katinka-hosszu",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Pécs, Hungary",
+  "status": "retired",
+  "role": "Individual medley swimmer",
+  "bio": "Katinka Hosszú is a Hungarian former swimmer who specialised in individual medley events.",
+  "playingStyle": null,
+  "achievements": [
+    "Three-time Olympic champion",
+    "Nine-time long-course world champion"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Katinka Hosszú",
+      "url": "https://en.wikipedia.org/wiki/Katinka_Hossz%C3%BA"
+    }
+  ],
+  "name": "Katinka Hosszú",
+  "sportId": "swimming",
+  "countryId": "hungary",
+  "birthDate": "1989-05-03"
+}

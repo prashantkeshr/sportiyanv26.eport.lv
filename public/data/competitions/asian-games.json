@@ -11,16 +11,233 @@
   "officialSite": "https://www.ocasia.org",
   "description": "The Asian Games are the continental multi-sport event of Asia, first held in New Delhi in 1951.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": null,
+  "previousWinners": [
+    {
+      "year": "1951",
+      "winner": "Japan",
+      "runnerUp": "India",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1954",
+      "winner": "Japan",
+      "runnerUp": "Philippines",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1958",
+      "winner": "Japan",
+      "runnerUp": "Philippines",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1962",
+      "winner": "Japan",
+      "runnerUp": "Indonesia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1966",
+      "winner": "Japan",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1970",
+      "winner": "Japan",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1974",
+      "winner": "Japan",
+      "runnerUp": "Iran",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1978",
+      "winner": "Japan",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "China",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "China",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "China",
+      "runnerUp": "South Korea",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "China",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "China",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "China",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner and runner-up are the first and second placed nations in the medal table of each edition.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: Asian Games",
-      "url": "https://en.wikipedia.org/wiki/Asian_Games"
+      "label": "Wikipedia: 1951 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1951_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1954 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1954_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1958 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1958_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1962 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1962_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1966 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1966_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1970 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1970_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1974 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1974_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1978 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1978_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1982 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1982_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1986 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1986_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1990 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1990_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1994 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1994_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 1998 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/1998_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2002 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2002_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2006 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2006_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2010 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2010_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2014 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2014_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2018 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2018_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2022 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2022_Asian_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2026 Asian Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2026_Asian_Games_medal_table"
     }
   ],
   "id": "asian-games",

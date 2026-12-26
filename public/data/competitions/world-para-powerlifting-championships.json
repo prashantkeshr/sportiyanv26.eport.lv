@@ -1,0 +1,87 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "World Para Powerlifting",
+  "format": "Bench press by weight category.",
+  "frequency": null,
+  "firstEdition": 1994,
+  "officialSite": null,
+  "description": "World championships of Para powerlifting, first held in 1994.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2006",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Egypt",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Nigeria",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "China",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner is the nation with most gold medals.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: World Para Powerlifting Championships",
+      "url": "https://en.wikipedia.org/wiki/World_Para_Powerlifting_Championships"
+    }
+  ],
+  "id": "world-para-powerlifting-championships",
+  "name": "World Para Powerlifting Championships",
+  "shortName": "World Para Powerlifting Championships",
+  "sportId": "para-powerlifting"
+}

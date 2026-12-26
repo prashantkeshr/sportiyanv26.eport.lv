@@ -1,0 +1,31 @@
+{
+  "id": "luka-modric",
+  "aliases": [
+    "Luka Modric"
+  ],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Zadar, Croatia",
+  "status": "active",
+  "role": "Midfielder / captain",
+  "bio": "Luka Modrić captains the Croatia national team and plays for AC Milan.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Luka Modrić",
+      "url": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87"
+    }
+  ],
+  "name": "Luka Modrić",
+  "sportId": "football",
+  "countryId": "croatia",
+  "birthDate": "1985-09-09"
+}

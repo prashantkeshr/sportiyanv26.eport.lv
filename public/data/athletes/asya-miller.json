@@ -1,0 +1,29 @@
+{
+  "id": "asya-miller",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Lapeer, Michigan, United States",
+  "status": "unknown",
+  "role": "Goalball player",
+  "bio": "Asya Miller is an American five-time Paralympic medallist, with four of those medals in goalball.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Asya Miller",
+      "url": "https://en.wikipedia.org/wiki/Asya_Miller"
+    }
+  ],
+  "name": "Asya Miller",
+  "sportId": "goalball",
+  "countryId": "united-states",
+  "birthDate": null
+}

@@ -13,12 +13,27 @@
     "15 World Championships across four disciplines",
     "Olympic gold 2008 (points race) and 2012 (road race)"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    },
+    {
+      "id": "cx.titles",
+      "label": "Cyclo-cross world titles",
+      "value": 8,
+      "scope": "World Championships",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Marianne Vos",

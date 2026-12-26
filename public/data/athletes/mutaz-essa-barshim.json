@@ -1,0 +1,29 @@
+{
+  "id": "mutaz-essa-barshim",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Doha, Qatar",
+  "status": "unknown",
+  "role": "High jumper",
+  "bio": "Mutaz Essa Barshim is a Qatari high jumper, a former Olympic and world champion with a personal best of 2.43 m.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Mutaz Essa Barshim",
+      "url": "https://en.wikipedia.org/wiki/Mutaz_Essa_Barshim"
+    }
+  ],
+  "name": "Mutaz Essa Barshim",
+  "sportId": "athletics",
+  "countryId": "qatar",
+  "birthDate": "1991-06-24"
+}

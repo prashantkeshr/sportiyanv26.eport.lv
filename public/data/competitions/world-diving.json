@@ -1,0 +1,170 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "World Aquatics",
+  "format": "Springboard and platform events.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Diving events of the World Aquatics Championships.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2003",
+      "winner": "China",
+      "runnerUp": "Russia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "China",
+      "runnerUp": "Canada",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "China",
+      "runnerUp": "Russia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "China",
+      "runnerUp": "Russia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "China",
+      "runnerUp": "Russia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "China",
+      "runnerUp": "Germany",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "China",
+      "runnerUp": "Great Britain",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "China",
+      "runnerUp": "Russia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "China",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "China",
+      "runnerUp": "Great Britain",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "China",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "China",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "China",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner and runner-up are the first and second placed nations in the medal table of each edition.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Diving at the 2003 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2003_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2005 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2005_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2007 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2007_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2009 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2009_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2011 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2011_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2013 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2013_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2015 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2015_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2017 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2017_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2019 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2019_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2022 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2022_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2023 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2023_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2024 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2024_World_Aquatics_Championships"
+    },
+    {
+      "label": "Wikipedia: Diving at the 2025 World Aquatics Championships",
+      "url": "https://en.wikipedia.org/wiki/Diving_at_the_2025_World_Aquatics_Championships"
+    }
+  ],
+  "id": "world-diving",
+  "name": "World Aquatics Championships — Diving",
+  "shortName": "World Aquatics Championships — Diving",
+  "sportId": "diving"
+}

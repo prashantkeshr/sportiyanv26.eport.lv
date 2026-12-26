@@ -1,0 +1,31 @@
+{
+  "id": "richard-petty",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Level Cross, North Carolina, United States",
+  "status": "retired",
+  "role": "Driver",
+  "bio": "Richard Petty, \"the King\", competed from 1958 to 1992 and was the first driver to win seven Cup Series championships.",
+  "playingStyle": null,
+  "achievements": [
+    "Seven Cup Series championships"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Richard Petty",
+      "url": "https://en.wikipedia.org/wiki/Richard_Petty"
+    }
+  ],
+  "name": "Richard Petty",
+  "sportId": "nascar",
+  "countryId": "united-states",
+  "birthDate": "1937-07-02"
+}

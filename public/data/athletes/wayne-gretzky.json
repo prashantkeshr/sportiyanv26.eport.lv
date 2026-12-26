@@ -13,12 +13,41 @@
     "NHL career leader in points and assists",
     "Only NHL player with 200 points in a season"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "nhl.games",
+      "label": "NHL games",
+      "value": 1487,
+      "scope": "NHL regular season",
+      "asOf": "Career total"
+    },
+    {
+      "id": "nhl.goals",
+      "label": "NHL goals",
+      "value": 894,
+      "scope": "NHL regular season",
+      "asOf": "Career total"
+    },
+    {
+      "id": "nhl.assists",
+      "label": "NHL assists",
+      "value": 1963,
+      "scope": "NHL regular season",
+      "asOf": "Career total"
+    },
+    {
+      "id": "nhl.points",
+      "label": "NHL points",
+      "value": 2857,
+      "scope": "NHL regular season",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Wayne Gretzky",

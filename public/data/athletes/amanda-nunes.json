@@ -1,0 +1,31 @@
+{
+  "id": "amanda-nunes",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Pojuca, Brazil",
+  "status": "active",
+  "role": "Bantamweight",
+  "bio": "Amanda Nunes is a Brazilian-American mixed martial artist and former UFC champion in two weight divisions.",
+  "playingStyle": null,
+  "achievements": [
+    "Former UFC bantamweight and featherweight champion"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Amanda Nunes",
+      "url": "https://en.wikipedia.org/wiki/Amanda_Nunes"
+    }
+  ],
+  "name": "Amanda Nunes",
+  "sportId": "mma",
+  "countryId": "brazil",
+  "birthDate": "1988-05-30"
+}

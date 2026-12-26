@@ -1,0 +1,33 @@
+{
+  "id": "faker",
+  "aliases": [
+    "Lee Sang-hyeok"
+  ],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Seoul, South Korea",
+  "status": "active",
+  "role": "Mid-laner (League of Legends)",
+  "bio": "Lee Sang-hyeok, known as Faker, has played mid lane for T1 since 2013.",
+  "playingStyle": null,
+  "achievements": [
+    "Six League of Legends World Championships"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Faker (gamer)",
+      "url": "https://en.wikipedia.org/wiki/Faker_%28gamer%29"
+    }
+  ],
+  "name": "Faker",
+  "sportId": "esports",
+  "countryId": "south-korea",
+  "birthDate": "1996-05-07"
+}

@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Knockout draw.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Women's singles event of the US Open Grand Slam tournament.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Justine Henin",
+      "runnerUp": "Svetlana Kuznetsova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Serena Williams",
+      "runnerUp": "Jelena Janković",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Kim Clijsters",
+      "runnerUp": "Caroline Wozniacki",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Kim Clijsters",
+      "runnerUp": "Vera Zvonareva",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Samantha Stosur",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Serena Williams",
+      "runnerUp": "Victoria Azarenka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Serena Williams",
+      "runnerUp": "Victoria Azarenka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Serena Williams",
+      "runnerUp": "Caroline Wozniacki",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Flavia Pennetta",
+      "runnerUp": "Roberta Vinci",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Angelique Kerber",
+      "runnerUp": "Karolína Plíšková",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Sloane Stephens",
+      "runnerUp": "Madison Keys",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Naomi Osaka",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Bianca Andreescu",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Naomi Osaka",
+      "runnerUp": "Victoria Azarenka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Emma Raducanu",
+      "runnerUp": "Leylah Fernandez",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Iga Świątek",
+      "runnerUp": "Ons Jabeur",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Coco Gauff",
+      "runnerUp": "Aryna Sabalenka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Aryna Sabalenka",
+      "runnerUp": "Jessica Pegula",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Aryna Sabalenka",
+      "runnerUp": "Amanda Anisimova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Elena Rybakina",
+      "runnerUp": "Aryna Sabalenka",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's singles champions only, last 20 editions held.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: List of US Open women's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_US_Open_women's_singles_champions"
+    }
+  ],
+  "id": "us-open-women",
+  "name": "US Open — Women's Singles",
+  "shortName": "US Open — Women's Singles",
+  "sportId": "tennis"
+}

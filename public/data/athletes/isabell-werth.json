@@ -1,0 +1,31 @@
+{
+  "id": "isabell-werth",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Issum, Germany",
+  "status": "active",
+  "role": "Dressage rider",
+  "bio": "Isabell Werth is a German dressage rider who has competed at seven Olympic Games, winning 14 medals.",
+  "playingStyle": null,
+  "achievements": [
+    "14 Olympic medals"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Isabell Werth",
+      "url": "https://en.wikipedia.org/wiki/Isabell_Werth"
+    }
+  ],
+  "name": "Isabell Werth",
+  "sportId": "equestrian",
+  "countryId": "germany",
+  "birthDate": "1969-07-21"
+}

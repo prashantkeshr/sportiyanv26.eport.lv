@@ -1,0 +1,31 @@
+{
+  "id": "himani-parab",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "unknown",
+  "role": "Mallakhamb athlete",
+  "bio": "Himani Parab received the Arjuna Award for mallakhamb in 2021.",
+  "playingStyle": null,
+  "achievements": [
+    "Arjuna Award, 2021"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Mallakhamba",
+      "url": "https://en.wikipedia.org/wiki/Mallakhamba"
+    }
+  ],
+  "name": "Himani Parab",
+  "sportId": "mallakhamb",
+  "countryId": "india",
+  "birthDate": null
+}

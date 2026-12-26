@@ -1,0 +1,42 @@
+{
+  "updated": "26 December 2026",
+  "contact": "support@dhurta.org",
+  "pages": {
+    "about": {
+      "title": "About Sportiya",
+      "summary": "Sportiya is a sports reference site covering sports, athletes, teams, competitions, matches, rankings and records. It is a Dhurta.Org project.",
+      "sections": [
+        { "heading": "What it is", "body": ["A compiled reference database you can browse and search. It is free to use and needs no account."] },
+        { "heading": "What it is not", "body": ["Sportiya has no live data feed. Nothing on the site is a live score, and fixtures and rankings can change after they were recorded. Check the official governing body before relying on any figure.", "Sportiya is not affiliated with or endorsed by the teams, leagues, athletes or governing bodies it describes. Their names and marks belong to their owners."] },
+        { "heading": "Where the information comes from", "body": ["Records are compiled mainly from Wikipedia and, in some cases, from official sources. Many entries link to the source used. Compilation is partly automated, so errors are possible.", "Photographs come from Wikimedia Commons under free licences. Each author and licence is listed on the photo credits page."] }
+      ]
+    },
+    "privacy": {
+      "title": "Privacy",
+      "summary": "Sportiya has no accounts, no advertising and no analytics, and it does not set cookies of its own.",
+      "sections": [
+        { "heading": "Stored in your browser", "body": ["Your theme choice, your favorites and your recent searches are kept in your browser's local storage. Sportiya does not receive them.", "To support offline use, your browser may also keep copies of pages and data you have opened. Clearing site data in your browser removes all of this."] },
+        { "heading": "Other services that receive requests", "body": ["The site is hosted on GitHub Pages. GitHub may log technical information such as your IP address when it serves a page.", "Photographs load directly from Wikimedia Commons, so the Wikimedia Foundation receives your IP address and browser details when an image loads.", "Links to other websites are governed by their own privacy policies."] },
+        { "heading": "If you email us", "body": ["We receive your email address and whatever you write, and use it to reply."] }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "summary": "By using Sportiya you accept that it is a reference compilation offered as it is, without any guarantee of accuracy or availability.",
+      "sections": [
+        { "heading": "No guarantee", "body": ["Information may be incomplete, out of date or wrong. Do not rely on it for betting, financial, legal or other decisions where an error would matter.", "To the extent the law allows, Sportiya is not liable for loss arising from use of the site."] },
+        { "heading": "Content and licences", "body": ["Photographs remain under the licences shown on the photo credits page, and you must follow those terms if you reuse them.", "Text drawn from Wikipedia may be subject to the Creative Commons Attribution-ShareAlike licence. Follow the source link on an entry for its terms."] },
+        { "heading": "Names and marks", "body": ["Team, league and event names are used only to identify them. If you own rights and object to how something is used, email us."] },
+        { "heading": "Changes", "body": ["These terms and the site itself may change. The date at the top shows the last update."] }
+      ]
+    },
+    "corrections": {
+      "title": "Corrections",
+      "summary": "If something on Sportiya is wrong, tell us and we will check it.",
+      "sections": [
+        { "heading": "How to report an error", "body": ["Email the page address, what is wrong, and a link to a reliable source showing the correct information."] },
+        { "heading": "What happens next", "body": ["We check the report against the source. Where it is confirmed we correct the entry, and where a claim cannot be verified we remove it.", "Photo subjects and rights holders can ask for an image to be reviewed or removed in the same way."] }
+      ]
+    }
+  }
+}

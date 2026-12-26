@@ -1,0 +1,31 @@
+{
+  "id": "alistair-brownlee",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Dewsbury, England",
+  "status": "retired",
+  "role": "Triathlete",
+  "bio": "Alistair Brownlee is an English former triathlete and the only athlete with two Olympic individual triathlon titles.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, 2012 and 2016"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Alistair Brownlee",
+      "url": "https://en.wikipedia.org/wiki/Alistair_Brownlee"
+    }
+  ],
+  "name": "Alistair Brownlee",
+  "sportId": "triathlon",
+  "countryId": "england",
+  "birthDate": "1988-04-23"
+}

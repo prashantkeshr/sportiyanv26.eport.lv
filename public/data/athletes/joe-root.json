@@ -1,0 +1,31 @@
+{
+  "id": "joe-root",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "england-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Sheffield, England",
+  "status": "active",
+  "role": "Batter / Test captain",
+  "bio": "Joe Root plays Tests and ODIs for England and captains the Test team, having been reappointed in 2026.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Joe Root",
+      "url": "https://en.wikipedia.org/wiki/Joe_Root"
+    }
+  ],
+  "name": "Joe Root",
+  "sportId": "cricket",
+  "countryId": "england",
+  "birthDate": "1990-12-30"
+}

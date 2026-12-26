@@ -1,0 +1,87 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Match race between a defender and a challenger.",
+  "frequency": null,
+  "firstEdition": 1851,
+  "officialSite": null,
+  "description": "International yacht match-racing trophy first raced in 1851.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2000",
+      "winner": "Team New Zealand",
+      "runnerUp": "Prada Challenge",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2003",
+      "winner": "Alinghi",
+      "runnerUp": "Team New Zealand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Alinghi",
+      "runnerUp": "Team New Zealand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "BMW Oracle Racing",
+      "runnerUp": "Alinghi",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Oracle Team USA",
+      "runnerUp": "Team New Zealand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Team New Zealand",
+      "runnerUp": "Oracle Team USA",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Emirates Team New Zealand",
+      "runnerUp": "Luna Rossa Prada Pirelli",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Emirates Team New Zealand",
+      "runnerUp": "INEOS Britannia",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Matches from 2000 onward; earlier editions date back to 1851.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: America's Cup",
+      "url": "https://en.wikipedia.org/wiki/America's_Cup"
+    }
+  ],
+  "id": "americas-cup",
+  "name": "America's Cup",
+  "shortName": "America's Cup",
+  "sportId": "sailing"
+}

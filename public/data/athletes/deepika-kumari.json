@@ -14,12 +14,27 @@
     "World No. 1 (2012)",
     "Padma Shri (2016)"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "world.silvers",
+      "label": "World Championship silver medals",
+      "value": 2,
+      "scope": "World Archery Championships",
+      "asOf": "As of December 2026"
+    },
+    {
+      "id": "olympic.appearances",
+      "label": "Olympic appearances",
+      "value": 4,
+      "scope": "Olympics",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Deepika Kumari",

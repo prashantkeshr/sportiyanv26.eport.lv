@@ -1,0 +1,31 @@
+{
+  "id": "mohammad-rizwan",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "pakistan-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Peshawar, Pakistan",
+  "status": "active",
+  "role": "Wicketkeeper-batter",
+  "bio": "Mohammad Rizwan is a Pakistani wicketkeeper-batter who has previously captained the ODI team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Mohammad Rizwan",
+      "url": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+    }
+  ],
+  "name": "Mohammad Rizwan",
+  "sportId": "cricket",
+  "countryId": "pakistan",
+  "birthDate": "1992-06-01"
+}

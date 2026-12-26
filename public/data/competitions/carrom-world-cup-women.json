@@ -1,0 +1,38 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "International carrom tournament with team, singles and doubles events; team champions are listed.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2018",
+      "winner": "India",
+      "runnerUp": "Sri Lanka",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Only the 2018 edition is verified here.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: 2018 Carrom World Cup",
+      "url": "https://en.wikipedia.org/wiki/2018_Carrom_World_Cup"
+    }
+  ],
+  "id": "carrom-world-cup-women",
+  "name": "Carrom World Cup — Women",
+  "shortName": "Carrom World Cup — Women",
+  "sportId": "carrom"
+}

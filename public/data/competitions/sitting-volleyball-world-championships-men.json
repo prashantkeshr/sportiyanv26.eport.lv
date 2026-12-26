@@ -1,0 +1,49 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "World ParaVolley",
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "World championships of sitting volleyball organised by World ParaVolley.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2022",
+      "winner": "Iran",
+      "runnerUp": "Bosnia and Herzegovina",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Iran",
+      "runnerUp": "Bosnia and Herzegovina",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Recent men's champions.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: 2022 Sitting Volleyball World Championships – Men's event",
+      "url": "https://en.wikipedia.org/wiki/2022_Sitting_Volleyball_World_Championships_%E2%80%93_Men's_event"
+    },
+    {
+      "label": "Wikipedia: 2026 Sitting Volleyball World Championships – Men's event",
+      "url": "https://en.wikipedia.org/wiki/2026_Sitting_Volleyball_World_Championships_%E2%80%93_Men's_event"
+    }
+  ],
+  "id": "sitting-volleyball-world-championships-men",
+  "name": "Sitting Volleyball World Championships — Men",
+  "shortName": "Sitting Volleyball World Championships — Men",
+  "sportId": "sitting-volleyball"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sahal-abdul-samad",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mohun-bagan-sg"
+  ],
+  "gender": "men",
+  "birthPlace": "Al Ain, United Arab Emirates",
+  "status": "active",
+  "role": "Midfielder",
+  "bio": "Sahal Abdul Samad is a midfielder for Mohun Bagan and India.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Sahal Abdul Samad",
+      "url": "https://en.wikipedia.org/wiki/Sahal_Abdul_Samad"
+    }
+  ],
+  "name": "Sahal Abdul Samad",
+  "sportId": "football",
+  "countryId": "india",
+  "birthDate": "1997-04-01"
+}

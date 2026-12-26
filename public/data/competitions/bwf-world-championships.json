@@ -1,7 +1,7 @@
 {
   "aliases": [],
   "level": "international",
-  "gender": "open",
+  "gender": "men",
   "countryId": null,
   "regionLabel": null,
   "organizer": "BWF",
@@ -11,20 +11,161 @@
   "officialSite": "https://bwfbadminton.com",
   "description": "The global individual championship of badminton, first held in Malmö in 1977.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": null,
+  "previousWinners": [
+    {
+      "year": "1999",
+      "winner": "Sun Jun",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2001",
+      "winner": "Hendrawan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2003",
+      "winner": "Xia Xuanze",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2005",
+      "winner": "Taufik Hidayat",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Lin Dan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Lin Dan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Lin Dan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Chen Jin",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Lin Dan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Lin Dan",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Chen Long",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Chen Long",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Viktor Axelsen",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Kento Momota",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Kento Momota",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Loh Kean Yew",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Viktor Axelsen",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Kunlavut Vitidsarn",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Shi Yuqi",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Alex Lanier",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's singles champions, last 20 editions. Doubles events are not listed here.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: BWF World Championships",
-      "url": "https://en.wikipedia.org/wiki/BWF_World_Championships"
+      "label": "Wikipedia: Gold medalists at the BWF World Championships",
+      "url": "https://en.wikipedia.org/wiki/Gold_medalists_at_the_BWF_World_Championships"
     }
   ],
   "id": "bwf-world-championships",
-  "name": "BWF World Championships",
+  "name": "BWF World Championships — Men's Singles",
   "shortName": "BWF Worlds",
   "sportId": "badminton"
 }

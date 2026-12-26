@@ -11,12 +11,153 @@
   "officialSite": "https://www.bcci.tv",
   "description": "India's premier domestic first-class cricket championship, first played in the 1934–35 season.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": null,
+  "previousWinners": [
+    {
+      "year": "2005–06",
+      "winner": "Uttar Pradesh",
+      "runnerUp": "Bengal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006–07",
+      "winner": "Mumbai",
+      "runnerUp": "Bengal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007–08",
+      "winner": "Delhi",
+      "runnerUp": "Uttar Pradesh",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008–09",
+      "winner": "Mumbai",
+      "runnerUp": "Uttar Pradesh",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009–10",
+      "winner": "Mumbai",
+      "runnerUp": "Karnataka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010–11",
+      "winner": "Rajasthan",
+      "runnerUp": "Baroda",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011–12",
+      "winner": "Rajasthan",
+      "runnerUp": "Tamil Nadu",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012–13",
+      "winner": "Mumbai",
+      "runnerUp": "Saurashtra",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013–14",
+      "winner": "Karnataka",
+      "runnerUp": "Maharashtra",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014–15",
+      "winner": "Karnataka",
+      "runnerUp": "Tamil Nadu",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015–16",
+      "winner": "Mumbai",
+      "runnerUp": "Saurashtra",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016–17",
+      "winner": "Gujarat",
+      "runnerUp": "Mumbai",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017–18",
+      "winner": "Vidarbha",
+      "runnerUp": "Delhi",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018–19",
+      "winner": "Vidarbha",
+      "runnerUp": "Saurashtra",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019–20",
+      "winner": "Saurashtra",
+      "runnerUp": "Bengal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021–22",
+      "winner": "Madhya Pradesh",
+      "runnerUp": "Mumbai",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022–23",
+      "winner": "Saurashtra",
+      "runnerUp": "Bengal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023–24",
+      "winner": "Mumbai",
+      "runnerUp": "Vidarbha",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024–25",
+      "winner": "Vidarbha",
+      "runnerUp": "Kerala",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025–26",
+      "winner": "Jammu and Kashmir",
+      "runnerUp": "Karnataka",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Last 20 completed seasons. The 2020–21 season was cancelled.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Ranji Trophy",

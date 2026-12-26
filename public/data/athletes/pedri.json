@@ -1,0 +1,31 @@
+{
+  "id": "pedri",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "fc-barcelona"
+  ],
+  "gender": "men",
+  "birthPlace": "Bajamar, Spain",
+  "status": "active",
+  "role": "Midfielder",
+  "bio": "Pedri is a midfielder for Barcelona and Spain who came through the Las Palmas youth system.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Pedri",
+      "url": "https://en.wikipedia.org/wiki/Pedri"
+    }
+  ],
+  "name": "Pedri",
+  "sportId": "football",
+  "countryId": "spain",
+  "birthDate": "2002-11-25"
+}

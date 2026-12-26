@@ -1,0 +1,31 @@
+{
+  "id": "harry-brook",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "england-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Keighley, England",
+  "status": "active",
+  "role": "Batter / ODI and T20I captain",
+  "bio": "Harry Brook plays all three formats for England and captains the ODI and T20I sides.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Harry Brook",
+      "url": "https://en.wikipedia.org/wiki/Harry_Brook"
+    }
+  ],
+  "name": "Harry Brook",
+  "sportId": "cricket",
+  "countryId": "england",
+  "birthDate": "1999-02-22"
+}

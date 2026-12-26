@@ -11,20 +11,161 @@
   "officialSite": "https://www.usopen.org",
   "description": "The final Grand Slam of the tennis season, played in New York.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": "Winner rolls are not yet loaded.",
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Roger Federer",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Roger Federer",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Juan Martín del Potro",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Rafael Nadal",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Andy Murray",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Marin Čilić",
+      "runnerUp": "Kei Nishikori",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Stan Wawrinka",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Kevin Anderson",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Juan Martín del Potro",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Daniil Medvedev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Dominic Thiem",
+      "runnerUp": "Alexander Zverev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Daniil Medvedev",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Casper Ruud",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Daniil Medvedev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Jannik Sinner",
+      "runnerUp": "Taylor Fritz",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Jannik Sinner",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Alexander Zverev",
+      "runnerUp": "Ben Shelton",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's singles champions only, last 20 editions held.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: US Open (tennis)",
-      "url": "https://en.wikipedia.org/wiki/US_Open_(tennis)"
+      "label": "Wikipedia: List of US Open men's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_US_Open_men's_singles_champions"
     }
   ],
   "id": "us-open",
-  "name": "US Open",
+  "name": "US Open — Men's Singles",
   "shortName": "US Open",
   "sportId": "tennis"
 }

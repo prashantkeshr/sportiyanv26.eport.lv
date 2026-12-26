@@ -5,6 +5,7 @@ import styles from './Footer.module.css';
 const COLUMNS = [
   ['Follow', [['Scores', '/matches'], ['Calendar', '/calendar'], ['Cricket', '/sports/cricket'], ['Football', '/sports/football']]],
   ['Explore', [['Sports', '/sports'], ['Athletes', '/athletes'], ['Teams', '/teams'], ['Tournaments', '/competitions'], ['Countries', '/countries']]],
+  ['Sportiya', [['About', '/about'], ['Corrections', '/corrections'], ['Privacy', '/privacy'], ['Terms', '/terms']]],
   ['Data', [['Rankings', '/rankings'], ['Records', '/records'], ['Compare', '/compare'], ['Search', '/search'], ['Photo credits', '/credits']]],
 ] as const;
 
@@ -15,8 +16,8 @@ export default function Footer() {
         <div className={styles.brand}>
           <Logo />
           <p className={styles.note}>
-            A sports reference database. Statistics, rankings, records and match entries are
-            demonstrational, may be out of date or unverified, and no live feed is connected.
+            A sports reference database. Statistics, rankings, records and match entries may be
+            out of date or wrong, and no live feed is connected.
           </p>
         </div>
 

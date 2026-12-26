@@ -1,0 +1,29 @@
+{
+  "id": "shakib-al-hasan",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Magura, Bangladesh",
+  "status": "unknown",
+  "role": "All-rounder",
+  "bio": "Shakib Al Hasan is a Bangladeshi all-rounder who has captained the national team and is considered one of the greatest all-rounders.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Shakib Al Hasan",
+      "url": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+    }
+  ],
+  "name": "Shakib Al Hasan",
+  "sportId": "cricket",
+  "countryId": "bangladesh",
+  "birthDate": "1987-03-24"
+}

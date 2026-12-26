@@ -1,0 +1,31 @@
+{
+  "id": "marquinhos",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "brazil-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "São Paulo, Brazil",
+  "status": "active",
+  "role": "Centre-back / captain",
+  "bio": "Marquinhos captains both Paris Saint-Germain and the Brazil national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Marquinhos",
+      "url": "https://en.wikipedia.org/wiki/Marquinhos"
+    }
+  ],
+  "name": "Marquinhos",
+  "sportId": "football",
+  "countryId": "brazil",
+  "birthDate": "1994-05-14"
+}

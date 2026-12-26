@@ -14,12 +14,69 @@
   "achievements": [
     "Captained India to the 2017 Women's Cricket World Cup final"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 12,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 699,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 43.68,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 1,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 232,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 7805,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 50.68,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 7,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Mithali Raj",

@@ -1,0 +1,101 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Regu and related team events.",
+  "frequency": null,
+  "firstEdition": 1990,
+  "officialSite": null,
+  "description": "Sepak takraw competition of the Asian Games, contested since 1990.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1990",
+      "winner": "Malaysia",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Malaysia",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Thailand",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner is the best nation in sepak takraw at each Asian Games.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Sepak takraw at the Asian Games",
+      "url": "https://en.wikipedia.org/wiki/Sepak_takraw_at_the_Asian_Games"
+    }
+  ],
+  "id": "asian-games-sepak-takraw",
+  "name": "Sepak Takraw at the Asian Games",
+  "shortName": "Sepak Takraw at the Asian Games",
+  "sportId": "sepak-takraw"
+}

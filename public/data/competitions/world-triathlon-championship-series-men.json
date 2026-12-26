@@ -1,0 +1,82 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "men",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "World Triathlon",
+  "format": "Series of races ending in a grand final.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Annual series deciding the world triathlon champion.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2022",
+      "winner": "Léo Bergère",
+      "runnerUp": "Alex Yee",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Dorian Coninx",
+      "runnerUp": "Hayden Wilde",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Alex Yee",
+      "runnerUp": "Léo Bergère",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Matthew Hauser",
+      "runnerUp": "Miguel Hidalgo",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Vasco Vilaça",
+      "runnerUp": "Matthew Hauser",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's overall series champions.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: 2022 World Triathlon Championship Series",
+      "url": "https://en.wikipedia.org/wiki/2022_World_Triathlon_Championship_Series"
+    },
+    {
+      "label": "Wikipedia: 2023 World Triathlon Championship Series",
+      "url": "https://en.wikipedia.org/wiki/2023_World_Triathlon_Championship_Series"
+    },
+    {
+      "label": "Wikipedia: 2024 World Triathlon Championship Series",
+      "url": "https://en.wikipedia.org/wiki/2024_World_Triathlon_Championship_Series"
+    },
+    {
+      "label": "Wikipedia: 2025 World Triathlon Championship Series",
+      "url": "https://en.wikipedia.org/wiki/2025_World_Triathlon_Championship_Series"
+    },
+    {
+      "label": "Wikipedia: 2026 World Triathlon Championship Series",
+      "url": "https://en.wikipedia.org/wiki/2026_World_Triathlon_Championship_Series"
+    }
+  ],
+  "id": "world-triathlon-championship-series-men",
+  "name": "World Triathlon Championship Series — Men",
+  "shortName": "World Triathlon Championship Series — Men",
+  "sportId": "triathlon"
+}

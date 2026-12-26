@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "A single 24-hour race; drivers share each car.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Endurance sports car race held at Le Mans, France.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Audi Sport North America (Audi R10 TDI)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Audi Sport North America (Audi R10 TDI)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Peugeot Sport Total (Peugeot 908 HDi FAP)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Audi Sport North America (Audi R15 TDI plus)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Audi Sport Team Joest (Audi R18 TDI)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Audi Sport Team Joest (Audi R18 e-tron quattro)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Audi Sport Team Joest (Audi R18 e-tron quattro)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Audi Sport Team Joest (Audi R18 e-tron quattro)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Porsche Team (Porsche 919 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Porsche Team (Porsche 919 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Porsche LMP Team (Porsche 919 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Toyota Gazoo Racing (Toyota TS050 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Toyota Gazoo Racing (Toyota TS050 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Toyota Gazoo Racing (Toyota TS050 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Toyota Gazoo Racing (Toyota GR010 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Toyota Gazoo Racing (Toyota GR010 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Ferrari AF Corse (Ferrari 499P)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Ferrari AF Corse (Ferrari 499P)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "AF Corse (Ferrari 499P)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Toyota Racing (Toyota TR010 Hybrid)",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Overall winning team and car, last 20 races.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: List of 24 Hours of Le Mans winners",
+      "url": "https://en.wikipedia.org/wiki/List_of_24_Hours_of_Le_Mans_winners"
+    }
+  ],
+  "id": "le-mans-24-hours",
+  "name": "24 Hours of Le Mans",
+  "shortName": "24 Hours of Le Mans",
+  "sportId": "endurance-racing"
+}

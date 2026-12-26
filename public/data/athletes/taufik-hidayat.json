@@ -1,0 +1,29 @@
+{
+  "id": "taufik-hidayat",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Bandung, Indonesia",
+  "status": "retired",
+  "role": "Singles",
+  "bio": "Taufik Hidayat is an Indonesian former badminton player and a world and Olympic champion.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Taufik Hidayat",
+      "url": "https://en.wikipedia.org/wiki/Taufik_Hidayat"
+    }
+  ],
+  "name": "Taufik Hidayat",
+  "sportId": "badminton",
+  "countryId": "indonesia",
+  "birthDate": "1981-08-10"
+}

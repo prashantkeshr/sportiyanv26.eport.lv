@@ -1,0 +1,31 @@
+{
+  "id": "daniel-dias",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Campinas, Brazil",
+  "status": "unknown",
+  "role": "Paralympic swimmer",
+  "bio": "Daniel Dias is a Brazilian Paralympic swimmer who won 27 medals, including 14 golds, between 2008 and 2020.",
+  "playingStyle": null,
+  "achievements": [
+    "14 Paralympic gold medals"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Daniel Dias",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Dias"
+    }
+  ],
+  "name": "Daniel Dias",
+  "sportId": "para-swimming",
+  "countryId": "brazil",
+  "birthDate": "1988-05-24"
+}

@@ -23,6 +23,8 @@ import CalendarPage from '../pages/CalendarPage';
 import NotFoundPage from '../pages/NotFoundPage';
 
 const CreditsPage = lazy(() => import('../pages/CreditsPage'));
+const InfoPage = lazy(() => import('../pages/InfoPage'));
+const INFO = ['about', 'privacy', 'terms', 'corrections'] as const;
 
 export default function App() {
   return (
@@ -49,6 +51,7 @@ export default function App() {
           <Route path="/calendar"                  element={<CalendarPage />} />
           <Route path="/search"                    element={<SearchPage />} />
           <Route path="/credits"                   element={<Suspense fallback={<div className="container" aria-busy="true" />}><CreditsPage /></Suspense>} />
+          {INFO.map(p => <Route key={p} path={`/${p}`} element={<Suspense fallback={<div className="container" aria-busy="true" />}><InfoPage page={p} /></Suspense>} />)}
           <Route path="*"                          element={<NotFoundPage />} />
         </Routes>
       </Layout>

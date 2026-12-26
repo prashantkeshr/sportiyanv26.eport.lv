@@ -16,7 +16,64 @@
     "Most runs in a single ICC Cricket World Cup: 765 (2023)",
     "Player of the Match in the 2024 T20 World Cup final"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 123,
+      "scope": "Tests",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 9230,
+      "scope": "Tests",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 46.85,
+      "scope": "Tests",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 30,
+      "scope": "Tests",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 325,
+      "scope": "ODIs",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 15449,
+      "scope": "ODIs",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 58.74,
+      "scope": "ODIs",
+      "asOf": "As of 14 December 2026"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 57,
+      "scope": "ODIs",
+      "asOf": "As of 14 December 2026"
+    }
+  ],
   "timeline": [
     {
       "year": 2011,
@@ -34,7 +91,7 @@
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Virat Kohli",

@@ -1,0 +1,31 @@
+{
+  "id": "subhasish-bose",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mohun-bagan-sg"
+  ],
+  "gender": "men",
+  "birthPlace": "Kolkata, India",
+  "status": "active",
+  "role": "Defender / captain",
+  "bio": "Subhasish Bose is a defender who captains Mohun Bagan and plays for India.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Subhasish Bose",
+      "url": "https://en.wikipedia.org/wiki/Subhasish_Bose"
+    }
+  ],
+  "name": "Subhasish Bose",
+  "sportId": "football",
+  "countryId": "india",
+  "birthDate": "1995-08-18"
+}

@@ -2,5 +2,9 @@
   "wimbledon",
   "australian-open",
   "french-open",
-  "us-open"
+  "us-open",
+  "wimbledon-women",
+  "australian-open-women",
+  "french-open-women",
+  "us-open-women"
 ]

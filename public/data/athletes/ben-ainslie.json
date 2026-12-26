@@ -1,0 +1,31 @@
+{
+  "id": "ben-ainslie",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Macclesfield, England",
+  "status": "unknown",
+  "role": "Sailor",
+  "bio": "Sir Ben Ainslie is the most successful sailor in Olympic history.",
+  "playingStyle": null,
+  "achievements": [
+    "Four consecutive Olympic golds, 2000 to 2012"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ben Ainslie",
+      "url": "https://en.wikipedia.org/wiki/Ben_Ainslie"
+    }
+  ],
+  "name": "Ben Ainslie",
+  "sportId": "sailing",
+  "countryId": "united-kingdom",
+  "birthDate": "1977-02-05"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ben-stokes",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "kolkata-knight-riders"
+  ],
+  "gender": "men",
+  "birthPlace": "Christchurch, New Zealand",
+  "status": "unknown",
+  "role": "All-rounder",
+  "bio": "Ben Stokes captained the England Test team from 2022 to 2026 and is listed as captain of Kolkata Knight Riders.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ben Stokes",
+      "url": "https://en.wikipedia.org/wiki/Ben_Stokes"
+    }
+  ],
+  "name": "Ben Stokes",
+  "sportId": "cricket",
+  "countryId": "england",
+  "birthDate": "1991-06-04"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "shingo-kunieda",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Tokyo, Japan",
+  "status": "retired",
+  "role": "Wheelchair tennis player",
+  "bio": "Shingo Kunieda is a Japanese former wheelchair tennis player widely considered the greatest male wheelchair player.",
+  "playingStyle": null,
+  "achievements": [
+    "Four Paralympic gold medals",
+    "50 major titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Shingo Kunieda",
+      "url": "https://en.wikipedia.org/wiki/Shingo_Kunieda"
+    }
+  ],
+  "name": "Shingo Kunieda",
+  "sportId": "wheelchair-tennis",
+  "countryId": "japan",
+  "birthDate": "1984-02-21"
+}

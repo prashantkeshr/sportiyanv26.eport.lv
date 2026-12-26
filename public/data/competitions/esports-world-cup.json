@@ -1,0 +1,52 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "open",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Clubs earn points across game tournaments for the Club Championship.",
+  "frequency": null,
+  "firstEdition": 2024,
+  "officialSite": null,
+  "description": "Annual multi-game esports tournament series first held in 2024.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2024",
+      "winner": "Team Falcons",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Team Falcons",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "AG.AL",
+      "runnerUp": null,
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Club Championship winners.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Esports World Cup",
+      "url": "https://en.wikipedia.org/wiki/Esports_World_Cup"
+    }
+  ],
+  "id": "esports-world-cup",
+  "name": "Esports World Cup",
+  "shortName": "Esports World Cup",
+  "sportId": "esports"
+}

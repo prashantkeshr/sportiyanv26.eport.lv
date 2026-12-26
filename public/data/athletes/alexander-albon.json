@@ -1,0 +1,31 @@
+{
+  "id": "alexander-albon",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "williams-f1"
+  ],
+  "gender": "men",
+  "birthPlace": "London, England",
+  "status": "active",
+  "role": "Driver",
+  "bio": "Alexander Albon is a London-born Thai and British driver who competes under the Thai flag for Williams.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Alex Albon",
+      "url": "https://en.wikipedia.org/wiki/Alex_Albon"
+    }
+  ],
+  "name": "Alexander Albon",
+  "sportId": "formula-1",
+  "countryId": "united-kingdom",
+  "birthDate": "1996-03-23"
+}

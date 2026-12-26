@@ -1,0 +1,35 @@
+{
+  "id": "pawan-sehrawat",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-kabaddi-men"
+  ],
+  "gender": "men",
+  "birthPlace": "New Delhi, India",
+  "status": "active",
+  "role": "All-rounder",
+  "bio": "Pawan Sehrawat was vice-captain of India's 2026 Asian Games gold-winning kabaddi squad.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Pawan Sehrawat",
+      "url": "https://en.wikipedia.org/wiki/Pawan_Sehrawat"
+    },
+    {
+      "label": "Wikipedia: India national kabaddi team",
+      "url": "https://en.wikipedia.org/wiki/India_national_kabaddi_team"
+    }
+  ],
+  "name": "Pawan Sehrawat",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": "1996-07-09"
+}

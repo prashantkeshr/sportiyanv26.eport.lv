@@ -1,0 +1,31 @@
+{
+  "id": "lindsey-heaps",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "usa-football-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Golden, Colorado, United States",
+  "status": "active",
+  "role": "Midfielder / captain",
+  "bio": "Lindsey Heaps captains the United States women's national team and plays for Denver Summit FC.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Lindsey Heaps",
+      "url": "https://en.wikipedia.org/wiki/Lindsey_Heaps"
+    }
+  ],
+  "name": "Lindsey Heaps",
+  "sportId": "football",
+  "countryId": "united-states",
+  "birthDate": "1994-05-26"
+}

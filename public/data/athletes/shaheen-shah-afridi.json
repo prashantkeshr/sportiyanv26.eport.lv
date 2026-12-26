@@ -1,0 +1,31 @@
+{
+  "id": "shaheen-shah-afridi",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "pakistan-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Landi Kotal, Pakistan",
+  "status": "active",
+  "role": "Fast bowler / ODI captain",
+  "bio": "Shaheen Shah Afridi is a left-arm fast bowler who captains Pakistan's ODI team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Shaheen Afridi",
+      "url": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+    }
+  ],
+  "name": "Shaheen Shah Afridi",
+  "sportId": "cricket",
+  "countryId": "pakistan",
+  "birthDate": "2000-04-06"
+}

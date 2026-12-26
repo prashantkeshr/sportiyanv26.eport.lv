@@ -1,0 +1,29 @@
+{
+  "id": "david-smith",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Eastleigh, England",
+  "status": "unknown",
+  "role": "Boccia player",
+  "bio": "David Smith is the most successful British boccia athlete, with three Paralympic golds among five medals.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: David Smith (boccia)",
+      "url": "https://en.wikipedia.org/wiki/David_Smith_%28boccia%29"
+    }
+  ],
+  "name": "David Smith",
+  "sportId": "boccia",
+  "countryId": "united-kingdom",
+  "birthDate": null
+}

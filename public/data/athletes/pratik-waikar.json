@@ -1,0 +1,31 @@
+{
+  "id": "pratik-waikar",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Wazir",
+  "bio": "Pratik Waikar captained the Indian men's team that won the first Kho Kho World Cup in January 2025.",
+  "playingStyle": null,
+  "achievements": [
+    "Kho Kho World Cup winner, 2025"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Pratik Waikar",
+      "url": "https://en.wikipedia.org/wiki/Pratik_Waikar"
+    }
+  ],
+  "name": "Pratik Waikar",
+  "sportId": "kho-kho",
+  "countryId": "india",
+  "birthDate": null
+}

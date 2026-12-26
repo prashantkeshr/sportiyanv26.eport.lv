@@ -1,0 +1,31 @@
+{
+  "id": "dominik-szoboszlai",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "liverpool-fc"
+  ],
+  "gender": "men",
+  "birthPlace": "Székesfehérvár, Hungary",
+  "status": "active",
+  "role": "Midfielder",
+  "bio": "Dominik Szoboszlai plays for Liverpool and captains the Hungary national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Dominik Szoboszlai",
+      "url": "https://en.wikipedia.org/wiki/Dominik_Szoboszlai"
+    }
+  ],
+  "name": "Dominik Szoboszlai",
+  "sportId": "football",
+  "countryId": "hungary",
+  "birthDate": "2000-10-25"
+}

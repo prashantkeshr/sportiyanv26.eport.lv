@@ -14,12 +14,20 @@
     "Marathon world record holder 2018 to 2023",
     "2003 world 5000 m champion"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Eliud Kipchoge",

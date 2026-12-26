@@ -1,0 +1,29 @@
+{
+  "id": "sarika-kale",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Osmanabad district, India",
+  "status": "unknown",
+  "role": "Kho kho player",
+  "bio": "Sarika Kale is a kho kho player from Maharashtra who captained India to victory at the 2016 South Asian Games.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Sarika Kale",
+      "url": "https://en.wikipedia.org/wiki/Sarika_Kale"
+    }
+  ],
+  "name": "Sarika Kale",
+  "sportId": "kho-kho",
+  "countryId": "india",
+  "birthDate": null
+}

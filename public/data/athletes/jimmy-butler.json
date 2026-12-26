@@ -1,0 +1,31 @@
+{
+  "id": "jimmy-butler",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "golden-state-warriors"
+  ],
+  "gender": "men",
+  "birthPlace": "Houston, United States",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Jimmy Butler is a forward for the Golden State Warriors and a six-time NBA All-Star.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Jimmy Butler",
+      "url": "https://en.wikipedia.org/wiki/Jimmy_Butler"
+    }
+  ],
+  "name": "Jimmy Butler",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1989-09-14"
+}

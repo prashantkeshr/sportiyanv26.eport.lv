@@ -12,12 +12,34 @@
   "achievements": [
     "One of the first five inductees of the Baseball Hall of Fame (1936)"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "mlb.hr",
+      "label": "Home runs",
+      "value": 714,
+      "scope": "MLB",
+      "asOf": "Career total"
+    },
+    {
+      "id": "mlb.avg",
+      "label": "Batting average",
+      "value": ".342",
+      "scope": "MLB",
+      "asOf": "Career total"
+    },
+    {
+      "id": "mlb.rbi",
+      "label": "Runs batted in",
+      "value": 2214,
+      "scope": "MLB",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Babe Ruth",

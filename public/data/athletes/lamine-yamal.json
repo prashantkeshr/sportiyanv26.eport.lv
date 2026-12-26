@@ -1,0 +1,31 @@
+{
+  "id": "lamine-yamal",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "fc-barcelona"
+  ],
+  "gender": "men",
+  "birthPlace": "Esplugues de Llobregat, Spain",
+  "status": "active",
+  "role": "Winger",
+  "bio": "Lamine Yamal is a right winger for Barcelona and Spain who came through the La Masia academy.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Lamine Yamal",
+      "url": "https://en.wikipedia.org/wiki/Lamine_Yamal"
+    }
+  ],
+  "name": "Lamine Yamal",
+  "sportId": "football",
+  "countryId": "spain",
+  "birthDate": "2007-07-13"
+}

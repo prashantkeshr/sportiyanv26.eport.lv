@@ -1,0 +1,31 @@
+{
+  "id": "amalia-perez",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Mexico City, Mexico",
+  "status": "unknown",
+  "role": "Powerlifter",
+  "bio": "Amalia Pérez is a Mexican Paralympic powerlifter and four-time Paralympic champion.",
+  "playingStyle": null,
+  "achievements": [
+    "Four Paralympic titles"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Amalia Pérez",
+      "url": "https://en.wikipedia.org/wiki/Amalia_P%C3%A9rez"
+    }
+  ],
+  "name": "Amalia Pérez",
+  "sportId": "para-powerlifting",
+  "countryId": "mexico",
+  "birthDate": "1973-07-10"
+}

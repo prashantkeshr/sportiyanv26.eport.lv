@@ -14,12 +14,34 @@
     "122 Grand Prix victories",
     "Ten Isle of Man TT wins"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "gp.titles",
+      "label": "Grand Prix world championships",
+      "value": 15,
+      "scope": "Grand Prix motorcycle racing",
+      "asOf": "Career total"
+    },
+    {
+      "id": "gp.wins",
+      "label": "Grand Prix wins",
+      "value": 122,
+      "scope": "Grand Prix motorcycle racing",
+      "asOf": "Career total"
+    },
+    {
+      "id": "tt.wins",
+      "label": "Isle of Man TT wins",
+      "value": 10,
+      "scope": "Isle of Man TT",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Giacomo Agostini",

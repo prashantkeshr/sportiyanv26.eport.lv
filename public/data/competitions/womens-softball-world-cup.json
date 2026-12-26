@@ -1,0 +1,157 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": "WBSC",
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": 1965,
+  "officialSite": null,
+  "description": "World championship for women's national softball teams, first held in 1965.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "1965",
+      "winner": "Australia",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1970",
+      "winner": "Japan",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1974",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1978",
+      "winner": "United States",
+      "runnerUp": "Canada",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "New Zealand",
+      "runnerUp": "Chinese Taipei",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "United States",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "United States",
+      "runnerUp": "New Zealand",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "United States",
+      "runnerUp": "China",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "United States",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Japan",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Japan",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "United States",
+      "runnerUp": "Japan",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Japan",
+      "runnerUp": "United States",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Champions and runners-up of the women's world championship.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Women's Softball World Cup",
+      "url": "https://en.wikipedia.org/wiki/Women's_Softball_World_Cup"
+    }
+  ],
+  "id": "womens-softball-world-cup",
+  "name": "Women's Softball World Cup",
+  "shortName": "Women's Softball World Cup",
+  "sportId": "softball"
+}

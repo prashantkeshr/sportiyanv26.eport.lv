@@ -13,12 +13,34 @@
     "Six-time world champion",
     "Olympic bronze, London 2012"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "world.titles",
+      "label": "World Amateur Boxing Championship titles",
+      "value": 6,
+      "scope": "World Championships",
+      "asOf": "As of December 2026"
+    },
+    {
+      "id": "world.medals",
+      "label": "World Championship medals",
+      "value": 8,
+      "scope": "World Championships",
+      "asOf": "As of December 2026"
+    },
+    {
+      "id": "olympic.bronzes",
+      "label": "Olympic bronze medals",
+      "value": 1,
+      "scope": "Olympics",
+      "asOf": "London 2012"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Mary Kom",

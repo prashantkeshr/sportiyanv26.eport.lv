@@ -1,0 +1,32 @@
+{
+  "id": "rinku-singh",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "kolkata-knight-riders",
+    "india-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Aligarh, India",
+  "status": "active",
+  "role": "Batter",
+  "bio": "Rinku Singh is a left-handed middle-order batter who was part of India's 2026 T20 World Cup-winning squad.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Rinku Singh (cricketer)",
+      "url": "https://en.wikipedia.org/wiki/Rinku_Singh_%28cricketer%29"
+    }
+  ],
+  "name": "Rinku Singh",
+  "sportId": "cricket",
+  "countryId": "india",
+  "birthDate": "1997-10-12"
+}

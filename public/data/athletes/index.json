@@ -107,7 +107,7 @@
     "role": "Batter",
     "bio": "Virat Kohli captained India across formats and scored 765 runs at the 2023 Cricket World Cup, the most by a batter in a single edition.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 8
   },
   "rohit-sharma": {
     "id": "rohit-sharma",
@@ -118,7 +118,7 @@
     "role": "Opening batter",
     "bio": "Rohit Sharma holds the highest individual score in One Day Internationals, 264 against Sri Lanka at Kolkata's Eden Gardens in 2014, and captained India to the 2024 T20 World Cup title.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 8
   },
   "ms-dhoni": {
     "id": "ms-dhoni",
@@ -129,7 +129,7 @@
     "role": "Wicketkeeper-batter / captain",
     "bio": "MS Dhoni captained India to the inaugural 2007 T20 World Cup, the 2011 ODI World Cup and the 2013 Champions Trophy, and led Chennai Super Kings in the IPL.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 8
   },
   "jasprit-bumrah": {
     "id": "jasprit-bumrah",
@@ -140,7 +140,7 @@
     "role": "Fast bowler",
     "bio": "Jasprit Bumrah is a fast bowler known for his unorthodox action and was named Player of the Tournament at the 2024 T20 World Cup.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 5
   },
   "mithali-raj": {
     "id": "mithali-raj",
@@ -151,7 +151,7 @@
     "role": "Batter / captain",
     "bio": "Mithali Raj captained India women to the final of the 2017 ICC Women's Cricket World Cup and finished her international career in 2022 as one of the leading run-scorers in women's cricket.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 8
   },
   "smriti-mandhana": {
     "id": "smriti-mandhana",
@@ -162,7 +162,7 @@
     "role": "Opening batter",
     "bio": "Smriti Mandhana is a left-handed opening batter who captains the India women's national team and Royal Challengers Bengaluru in the Women's Premier League.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 8
   },
   "lionel-messi": {
     "id": "lionel-messi",
@@ -239,7 +239,7 @@
     "role": "Striker",
     "bio": "Sunil Chhetri is India's all-time leading international goalscorer who retired from the national team in 2025. He captains Bengaluru in the Indian Super League.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 2
   },
   "alexia-putellas": {
     "id": "alexia-putellas",
@@ -349,7 +349,7 @@
     "role": "Flyweight boxer",
     "bio": "Mary Kom won six World Amateur Boxing Championships and an Olympic bronze medal at London 2012.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 3
   },
   "mirabai-chanu": {
     "id": "mirabai-chanu",
@@ -360,7 +360,7 @@
     "role": "Weightlifter",
     "bio": "Mirabai Chanu won Olympic silver in the women's 49 kg at Tokyo 2020 and was world champion in 2017.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "abhinav-bindra": {
     "id": "abhinav-bindra",
@@ -393,7 +393,7 @@
     "role": "Singles",
     "bio": "P. V. Sindhu won Olympic silver at Rio 2016 and bronze at Tokyo 2020 and became world champion in 2019.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "viktor-axelsen": {
     "id": "viktor-axelsen",
@@ -547,7 +547,7 @@
     "role": "Golfer",
     "bio": "Tiger Woods is an American professional golfer, widely regarded as one of the greatest golfers of all time. He won his first major at the 1997 Masters by 12 strokes and won the 2000 U.S. Open by 15 st",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 2
   },
   "jack-nicklaus": {
     "id": "jack-nicklaus",
@@ -558,7 +558,7 @@
     "role": "Golfer",
     "bio": "Jack Nicklaus, nicknamed \"the Golden Bear\", is a retired American golfer and course designer who won a record 18 major championships.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "ma-long": {
     "id": "ma-long",
@@ -569,7 +569,7 @@
     "role": "Singles",
     "bio": "Ma Long is a Chinese table tennis player who won Olympic singles gold in 2016 and 2020 and the World Championship singles title in 2015, 2017 and 2019.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 2
   },
   "sharath-kamal": {
     "id": "sharath-kamal",
@@ -580,7 +580,7 @@
     "role": "Table tennis player",
     "bio": "Achanta Sharath Kamal is an Indian former table tennis player and ten-time national champion who announced his retirement in 2025.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 1
   },
   "giacomo-agostini": {
     "id": "giacomo-agostini",
@@ -591,7 +591,7 @@
     "role": "Rider",
     "bio": "Giacomo Agostini is an Italian former motorcycle road racer who competed in Grand Prix racing from 1963 to 1977 and won 15 world championships, the most of any rider.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 3
   },
   "valentino-rossi": {
     "id": "valentino-rossi",
@@ -602,7 +602,7 @@
     "role": "Rider",
     "bio": "Valentino Rossi is an Italian former motorcycle road racer and nine-time Grand Prix world champion, seven of those titles in the premier 500cc/MotoGP class. He now competes as a racing driver.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 3
   },
   "vinesh-phogat": {
     "id": "vinesh-phogat",
@@ -613,7 +613,7 @@
     "role": "Freestyle wrestler",
     "bio": "Vinesh Phogat is an Indian freestyle wrestler and politician from Haryana, with medals at the World Championships, Asian Games and Commonwealth Games.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 2
   },
   "saori-yoshida": {
     "id": "saori-yoshida",
@@ -624,7 +624,7 @@
     "role": "Freestyle wrestler",
     "bio": "Saori Yoshida is a Japanese former freestyle wrestler who won three Olympic titles and 13 world championships.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "pardeep-narwal": {
     "id": "pardeep-narwal",
@@ -635,7 +635,7 @@
     "role": "Raider",
     "bio": "Pardeep Narwal is an Indian former kabaddi raider who led the Patna Pirates to three straight Pro Kabaddi League titles.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 1
   },
   "anup-kumar": {
     "id": "anup-kumar",
@@ -646,7 +646,7 @@
     "role": "Player / coach",
     "bio": "Anup Kumar is an Indian former professional kabaddi player and captain of the national team, later head coach of the Patna Pirates.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 1
   },
   "jonah-lomu": {
     "id": "jonah-lomu",
@@ -657,7 +657,7 @@
     "role": "Rugby union player",
     "bio": "Jonah Lomu was a New Zealand rugby union player widely regarded as the sport's first global superstar. He died on 18 November 2015.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 2
   },
   "richie-mccaw": {
     "id": "richie-mccaw",
@@ -668,7 +668,7 @@
     "role": "Flanker / captain",
     "bio": "Richie McCaw is a retired New Zealand rugby union player who captained the All Blacks in 110 of his 148 Tests and won two Rugby World Cups.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 3
   },
   "babe-ruth": {
     "id": "babe-ruth",
@@ -679,7 +679,7 @@
     "role": "Pitcher / outfielder",
     "bio": "Babe Ruth was an American baseball player whose Major League career ran from 1914 to 1935, first as a pitcher for the Boston Red Sox and then as a slugger for the New York Yankees. He died on 16 Augus",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 3
   },
   "shohei-ohtani": {
     "id": "shohei-ohtani",
@@ -690,7 +690,7 @@
     "role": "Designated hitter / pitcher",
     "bio": "Shohei Ohtani is a Japanese two-way player for the Los Angeles Dodgers who previously played for the Los Angeles Angels and the Hokkaido Nippon-Ham Fighters.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 3
   },
   "giba": {
     "id": "giba",
@@ -701,7 +701,7 @@
     "role": "Outside hitter",
     "bio": "Giba (Gilberto Amauri de Godoy Filho) is a Brazilian former volleyball player who won Olympic gold in 2004 and three world championships with the national team.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 2
   },
   "paola-egonu": {
     "id": "paola-egonu",
@@ -712,7 +712,7 @@
     "role": "Opposite",
     "bio": "Paola Egonu is an Italian volleyball player who plays as an opposite for the Italian women's national team and Vero Volley Milano.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 1
   },
   "wayne-gretzky": {
     "id": "wayne-gretzky",
@@ -723,7 +723,7 @@
     "role": "Centre",
     "bio": "Wayne Gretzky, \"the Great One\", is a Canadian former ice hockey player who played 20 NHL seasons from 1979 to 1999 and leads the league in career points and assists.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 4
   },
   "marianne-vos": {
     "id": "marianne-vos",
@@ -734,7 +734,7 @@
     "role": "Road / cyclo-cross / track",
     "bio": "Marianne Vos is a Dutch cyclist who has won world championships in cyclo-cross, gravel, road and track, and Olympic gold in 2008 and 2012.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "eliud-kipchoge": {
     "id": "eliud-kipchoge",
@@ -745,7 +745,7 @@
     "role": "Marathon runner",
     "bio": "Eliud Kipchoge is a Kenyan long-distance runner, Olympic marathon champion in 2016 and 2020 and marathon world record holder from 2018 to 2023.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 1
   },
   "teddy-riner": {
     "id": "teddy-riner",
@@ -756,7 +756,7 @@
     "role": "Heavyweight judoka",
     "bio": "Teddy Riner is a French heavyweight judoka with twelve gold medals at the World Judo Championships and Olympic +100 kg titles in 2012, 2016 and 2024.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "muhammad-ali": {
     "id": "muhammad-ali",
@@ -767,7 +767,7 @@
     "role": "Heavyweight boxer",
     "bio": "Muhammad Ali was an American boxer and activist, often regarded as the greatest heavyweight of all time. He won Olympic light heavyweight gold in 1960. He died on 3 June 2016.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 3
   },
   "yuzuru-hanyu": {
     "id": "yuzuru-hanyu",
@@ -778,7 +778,7 @@
     "role": "Singles skater",
     "bio": "Yuzuru Hanyu is a Japanese figure skater who competed in men's singles from 2004 to 2022 and won consecutive Olympic titles in 2014 and 2018.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 1
   },
   "mikaela-shiffrin": {
     "id": "mikaela-shiffrin",
@@ -789,7 +789,7 @@
     "role": "Alpine skier",
     "bio": "Mikaela Shiffrin is an American alpine skier with the most World Cup race wins of any alpine skier, having passed 100 victories.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "kelly-slater": {
     "id": "kelly-slater",
@@ -800,7 +800,7 @@
     "role": "Surfer",
     "bio": "Kelly Slater is an American surfer who has been World Surf League champion a record 11 times.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "tony-hawk": {
     "id": "tony-hawk",
@@ -811,7 +811,7 @@
     "role": "Vert skateboarder",
     "bio": "Tony Hawk is an American skateboarder and pioneer of vertical skateboarding who completed the first documented 900 in 1999 and retired from professional competition in 2003.",
     "achievementCount": 1,
-    "statCount": 0
+    "statCount": 1
   },
   "deepika-kumari": {
     "id": "deepika-kumari",
@@ -822,7 +822,7 @@
     "role": "Recurve archer",
     "bio": "Deepika Kumari is an Indian recurve archer, a four-time Olympian and the first Indian archer to reach the world No. 1 ranking, in 2012.",
     "achievementCount": 3,
-    "statCount": 0
+    "statCount": 2
   },
   "valentina-vezzali": {
     "id": "valentina-vezzali",
@@ -833,7 +833,7 @@
     "role": "Foil fencer",
     "bio": "Valentina Vezzali is an Italian retired foil fencer and politician who won six Olympic gold medals and 16 world titles.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "mikkel-hansen": {
     "id": "mikkel-hansen",
@@ -844,7 +844,7 @@
     "role": "Left back",
     "bio": "Mikkel Hansen is a Danish former handball player who was named IHF World Player of the Year three times.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "devendra-jhajharia": {
     "id": "devendra-jhajharia",
@@ -855,7 +855,7 @@
     "role": "Javelin thrower",
     "bio": "Devendra Jhajharia is an Indian Paralympic javelin thrower who won gold at Athens 2004 and Rio 2016 and silver at Tokyo 2020.",
     "achievementCount": 2,
-    "statCount": 0
+    "statCount": 2
   },
   "sebastien-loeb": {
     "id": "sebastien-loeb",
@@ -865,6 +865,1172 @@
     "status": "active",
     "role": "Driver",
     "bio": "Sébastien Loeb is a French rally, racing and rallycross driver who won nine consecutive World Rally Championship titles.",
+    "achievementCount": 1,
+    "statCount": 2
+  },
+  "sophie-molineux": {
+    "id": "sophie-molineux",
+    "name": "Sophie Molineux",
+    "sportId": "cricket",
+    "countryId": "australia",
+    "status": "active",
+    "role": "All-rounder / captain",
+    "bio": "Sophie Molineux is a left-arm orthodox all-rounder who captains the Australia women's team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "ellyse-perry": {
+    "id": "ellyse-perry",
+    "name": "Ellyse Perry",
+    "sportId": "cricket",
+    "countryId": "australia",
+    "status": "active",
+    "role": "All-rounder",
+    "bio": "Ellyse Perry is an Australian international cricketer and former footballer, the first woman to appear at both ICC and FIFA World Cups.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "ashleigh-gardner": {
+    "id": "ashleigh-gardner",
+    "name": "Ashleigh Gardner",
+    "sportId": "cricket",
+    "countryId": "australia",
+    "status": "active",
+    "role": "All-rounder",
+    "bio": "Ashleigh Gardner is an Australian all-rounder who bats right-handed and bowls right-arm off spin.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "tahlia-mcgrath": {
+    "id": "tahlia-mcgrath",
+    "name": "Tahlia McGrath",
+    "sportId": "cricket",
+    "countryId": "australia",
+    "status": "active",
+    "role": "All-rounder",
+    "bio": "Tahlia McGrath is the vice-captain of the Australia women's national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "joe-root": {
+    "id": "joe-root",
+    "name": "Joe Root",
+    "sportId": "cricket",
+    "countryId": "england",
+    "status": "active",
+    "role": "Batter / Test captain",
+    "bio": "Joe Root plays Tests and ODIs for England and captains the Test team, having been reappointed in 2026.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "harry-brook": {
+    "id": "harry-brook",
+    "name": "Harry Brook",
+    "sportId": "cricket",
+    "countryId": "england",
+    "status": "active",
+    "role": "Batter / ODI and T20I captain",
+    "bio": "Harry Brook plays all three formats for England and captains the ODI and T20I sides.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "ben-stokes": {
+    "id": "ben-stokes",
+    "name": "Ben Stokes",
+    "sportId": "cricket",
+    "countryId": "england",
+    "status": "unknown",
+    "role": "All-rounder",
+    "bio": "Ben Stokes captained the England Test team from 2022 to 2026 and is listed as captain of Kolkata Knight Riders.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "rinku-singh": {
+    "id": "rinku-singh",
+    "name": "Rinku Singh",
+    "sportId": "cricket",
+    "countryId": "india",
+    "status": "active",
+    "role": "Batter",
+    "bio": "Rinku Singh is a left-handed middle-order batter who was part of India's 2026 T20 World Cup-winning squad.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "sunil-narine": {
+    "id": "sunil-narine",
+    "name": "Sunil Narine",
+    "sportId": "cricket",
+    "countryId": "west-indies",
+    "status": "active",
+    "role": "All-rounder",
+    "bio": "Sunil Narine is a Trinidadian off-spinner and left-handed batter who represented the West Indies between 2011 and 2019.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "shaheen-shah-afridi": {
+    "id": "shaheen-shah-afridi",
+    "name": "Shaheen Shah Afridi",
+    "sportId": "cricket",
+    "countryId": "pakistan",
+    "status": "active",
+    "role": "Fast bowler / ODI captain",
+    "bio": "Shaheen Shah Afridi is a left-arm fast bowler who captains Pakistan's ODI team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "babar-azam": {
+    "id": "babar-azam",
+    "name": "Babar Azam",
+    "sportId": "cricket",
+    "countryId": "pakistan",
+    "status": "active",
+    "role": "Batter / Test captain",
+    "bio": "Babar Azam is a right-handed top-order batter who was part of Pakistan's 2017 Champions Trophy-winning team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "mohammad-rizwan": {
+    "id": "mohammad-rizwan",
+    "name": "Mohammad Rizwan",
+    "sportId": "cricket",
+    "countryId": "pakistan",
+    "status": "active",
+    "role": "Wicketkeeper-batter",
+    "bio": "Mohammad Rizwan is a Pakistani wicketkeeper-batter who has previously captained the ODI team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "tom-latham": {
+    "id": "tom-latham",
+    "name": "Tom Latham",
+    "sportId": "cricket",
+    "countryId": "new-zealand",
+    "status": "active",
+    "role": "Wicketkeeper-batter / Test captain",
+    "bio": "Tom Latham has captained New Zealand's Test team since 2024.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "mitchell-santner": {
+    "id": "mitchell-santner",
+    "name": "Mitchell Santner",
+    "sportId": "cricket",
+    "countryId": "new-zealand",
+    "status": "active",
+    "role": "All-rounder / limited-overs captain",
+    "bio": "Mitchell Santner is a left-arm spin all-rounder who captains New Zealand in limited-overs cricket.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "rachin-ravindra": {
+    "id": "rachin-ravindra",
+    "name": "Rachin Ravindra",
+    "sportId": "cricket",
+    "countryId": "new-zealand",
+    "status": "active",
+    "role": "All-rounder",
+    "bio": "Rachin Ravindra is a left-handed batter and left-arm spinner who represents New Zealand.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "shakib-al-hasan": {
+    "id": "shakib-al-hasan",
+    "name": "Shakib Al Hasan",
+    "sportId": "cricket",
+    "countryId": "bangladesh",
+    "status": "unknown",
+    "role": "All-rounder",
+    "bio": "Shakib Al Hasan is a Bangladeshi all-rounder who has captained the national team and is considered one of the greatest all-rounders.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "marquinhos": {
+    "id": "marquinhos",
+    "name": "Marquinhos",
+    "sportId": "football",
+    "countryId": "brazil",
+    "status": "active",
+    "role": "Centre-back / captain",
+    "bio": "Marquinhos captains both Paris Saint-Germain and the Brazil national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "raphinha": {
+    "id": "raphinha",
+    "name": "Raphinha",
+    "sportId": "football",
+    "countryId": "brazil",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Raphinha captains Barcelona and plays for the Brazil national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "federico-valverde": {
+    "id": "federico-valverde",
+    "name": "Federico Valverde",
+    "sportId": "football",
+    "countryId": "uruguay",
+    "status": "active",
+    "role": "Midfielder / club captain",
+    "bio": "Federico Valverde captains Real Madrid and plays for the Uruguay national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "vinicius-junior": {
+    "id": "vinicius-junior",
+    "name": "Vinícius Júnior",
+    "sportId": "football",
+    "countryId": "brazil",
+    "status": "active",
+    "role": "Winger",
+    "bio": "Vinícius Júnior is a left winger for Real Madrid and Brazil who began his career at Flamengo.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "jude-bellingham": {
+    "id": "jude-bellingham",
+    "name": "Jude Bellingham",
+    "sportId": "football",
+    "countryId": "england",
+    "status": "active",
+    "role": "Attacking midfielder",
+    "bio": "Jude Bellingham is an attacking midfielder for Real Madrid and England.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "joshua-kimmich": {
+    "id": "joshua-kimmich",
+    "name": "Joshua Kimmich",
+    "sportId": "football",
+    "countryId": "germany",
+    "status": "active",
+    "role": "Midfielder / captain",
+    "bio": "Joshua Kimmich captains Germany and plays for Bayern Munich as a midfielder or right-back.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "harry-kane": {
+    "id": "harry-kane",
+    "name": "Harry Kane",
+    "sportId": "football",
+    "countryId": "england",
+    "status": "active",
+    "role": "Striker / captain",
+    "bio": "Harry Kane captains England and plays as a striker for Bayern Munich.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "virgil-van-dijk": {
+    "id": "virgil-van-dijk",
+    "name": "Virgil van Dijk",
+    "sportId": "football",
+    "countryId": "netherlands",
+    "status": "active",
+    "role": "Centre-back / captain",
+    "bio": "Virgil van Dijk captains both Liverpool and the Netherlands.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "alisson-becker": {
+    "id": "alisson-becker",
+    "name": "Alisson Becker",
+    "sportId": "football",
+    "countryId": "brazil",
+    "status": "active",
+    "role": "Goalkeeper",
+    "bio": "Alisson is a goalkeeper for Liverpool and Brazil.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "dominik-szoboszlai": {
+    "id": "dominik-szoboszlai",
+    "name": "Dominik Szoboszlai",
+    "sportId": "football",
+    "countryId": "hungary",
+    "status": "active",
+    "role": "Midfielder",
+    "bio": "Dominik Szoboszlai plays for Liverpool and captains the Hungary national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "florian-wirtz": {
+    "id": "florian-wirtz",
+    "name": "Florian Wirtz",
+    "sportId": "football",
+    "countryId": "germany",
+    "status": "active",
+    "role": "Attacking midfielder",
+    "bio": "Florian Wirtz is an attacking midfielder for Liverpool and Germany who came through at Köln and Bayer Leverkusen.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "martin-degaard": {
+    "id": "martin-degaard",
+    "name": "Martin Ødegaard",
+    "sportId": "football",
+    "countryId": "norway",
+    "status": "active",
+    "role": "Midfielder / captain",
+    "bio": "Martin Ødegaard captains both Arsenal and the Norway national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "bukayo-saka": {
+    "id": "bukayo-saka",
+    "name": "Bukayo Saka",
+    "sportId": "football",
+    "countryId": "england",
+    "status": "active",
+    "role": "Winger",
+    "bio": "Bukayo Saka is a right winger for Arsenal and England who joined Arsenal aged seven.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "declan-rice": {
+    "id": "declan-rice",
+    "name": "Declan Rice",
+    "sportId": "football",
+    "countryId": "england",
+    "status": "active",
+    "role": "Defensive midfielder",
+    "bio": "Declan Rice is a midfielder for Arsenal and England.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "kai-havertz": {
+    "id": "kai-havertz",
+    "name": "Kai Havertz",
+    "sportId": "football",
+    "countryId": "germany",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Kai Havertz plays as a forward or attacking midfielder for Arsenal and Germany.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "bruno-fernandes": {
+    "id": "bruno-fernandes",
+    "name": "Bruno Fernandes",
+    "sportId": "football",
+    "countryId": "portugal",
+    "status": "active",
+    "role": "Attacking midfielder / captain",
+    "bio": "Bruno Fernandes captains Manchester United and plays for Portugal.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "matheus-cunha": {
+    "id": "matheus-cunha",
+    "name": "Matheus Cunha",
+    "sportId": "football",
+    "countryId": "brazil",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Matheus Cunha is a Brazilian forward who plays for Manchester United.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "lindsey-heaps": {
+    "id": "lindsey-heaps",
+    "name": "Lindsey Heaps",
+    "sportId": "football",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Midfielder / captain",
+    "bio": "Lindsey Heaps captains the United States women's national team and plays for Denver Summit FC.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "trinity-rodman": {
+    "id": "trinity-rodman",
+    "name": "Trinity Rodman",
+    "sportId": "football",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Trinity Rodman is a forward for the Washington Spirit and the United States.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "sophia-wilson": {
+    "id": "sophia-wilson",
+    "name": "Sophia Wilson",
+    "sportId": "football",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Sophia Wilson is a forward who represents the United States and has played for Portland Thorns FC.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "pedri": {
+    "id": "pedri",
+    "name": "Pedri",
+    "sportId": "football",
+    "countryId": "spain",
+    "status": "active",
+    "role": "Midfielder",
+    "bio": "Pedri is a midfielder for Barcelona and Spain who came through the Las Palmas youth system.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "lamine-yamal": {
+    "id": "lamine-yamal",
+    "name": "Lamine Yamal",
+    "sportId": "football",
+    "countryId": "spain",
+    "status": "active",
+    "role": "Winger",
+    "bio": "Lamine Yamal is a right winger for Barcelona and Spain who came through the La Masia academy.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "subhasish-bose": {
+    "id": "subhasish-bose",
+    "name": "Subhasish Bose",
+    "sportId": "football",
+    "countryId": "india",
+    "status": "active",
+    "role": "Defender / captain",
+    "bio": "Subhasish Bose is a defender who captains Mohun Bagan and plays for India.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "jamie-maclaren": {
+    "id": "jamie-maclaren",
+    "name": "Jamie Maclaren",
+    "sportId": "football",
+    "countryId": "australia",
+    "status": "active",
+    "role": "Striker",
+    "bio": "Jamie Maclaren is an Australian striker who plays for Mohun Bagan and previously played for Melbourne City.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "sahal-abdul-samad": {
+    "id": "sahal-abdul-samad",
+    "name": "Sahal Abdul Samad",
+    "sportId": "football",
+    "countryId": "india",
+    "status": "active",
+    "role": "Midfielder",
+    "bio": "Sahal Abdul Samad is a midfielder for Mohun Bagan and India.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "akash-mishra": {
+    "id": "akash-mishra",
+    "name": "Akash Mishra",
+    "sportId": "football",
+    "countryId": "india",
+    "status": "active",
+    "role": "Left-back / captain",
+    "bio": "Akash Mishra is a left-back who captains Mumbai City and plays for India.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "brandon-fernandes": {
+    "id": "brandon-fernandes",
+    "name": "Brandon Fernandes",
+    "sportId": "football",
+    "countryId": "india",
+    "status": "active",
+    "role": "Attacking midfielder",
+    "bio": "Brandon Fernandes is an attacking midfielder for Mumbai City and India.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "vibin-mohanan": {
+    "id": "vibin-mohanan",
+    "name": "Vibin Mohanan",
+    "sportId": "football",
+    "countryId": "india",
+    "status": "active",
+    "role": "Midfielder / captain",
+    "bio": "Vibin Mohanan is a midfielder who captains Kerala Blasters.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "adrian-luna": {
+    "id": "adrian-luna",
+    "name": "Adrián Luna",
+    "sportId": "football",
+    "countryId": "uruguay",
+    "status": "active",
+    "role": "Midfielder / winger",
+    "bio": "Adrián Luna is a Uruguayan attacking midfielder who signed for Kerala Blasters in 2021.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "luka-modric": {
+    "id": "luka-modric",
+    "name": "Luka Modrić",
+    "sportId": "football",
+    "countryId": "croatia",
+    "status": "active",
+    "role": "Midfielder / captain",
+    "bio": "Luka Modrić captains the Croatia national team and plays for AC Milan.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "achraf-hakimi": {
+    "id": "achraf-hakimi",
+    "name": "Achraf Hakimi",
+    "sportId": "football",
+    "countryId": "morocco",
+    "status": "active",
+    "role": "Right-back / captain",
+    "bio": "Achraf Hakimi captains the Morocco national team and plays for Paris Saint-Germain.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "son-heung-min": {
+    "id": "son-heung-min",
+    "name": "Son Heung-min",
+    "sportId": "football",
+    "countryId": "south-korea",
+    "status": "active",
+    "role": "Winger / captain",
+    "bio": "Son Heung-min captains South Korea, plays for Los Angeles FC and is the top Asian goalscorer in Premier League history.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "jayson-tatum": {
+    "id": "jayson-tatum",
+    "name": "Jayson Tatum",
+    "sportId": "basketball",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Jayson Tatum plays for the Boston Celtics and won Olympic gold with the United States in 2024.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "derrick-white": {
+    "id": "derrick-white",
+    "name": "Derrick White",
+    "sportId": "basketball",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Guard",
+    "bio": "Derrick White is a guard for the Boston Celtics.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "stephen-curry": {
+    "id": "stephen-curry",
+    "name": "Stephen Curry",
+    "sportId": "basketball",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Point guard",
+    "bio": "Stephen Curry plays point guard for the Golden State Warriors and is widely regarded as the greatest shooter in basketball history.",
+    "achievementCount": 3,
+    "statCount": 0
+  },
+  "draymond-green": {
+    "id": "draymond-green",
+    "name": "Draymond Green",
+    "sportId": "basketball",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Draymond Green is a forward for the Golden State Warriors.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "jimmy-butler": {
+    "id": "jimmy-butler",
+    "name": "Jimmy Butler",
+    "sportId": "basketball",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Jimmy Butler is a forward for the Golden State Warriors and a six-time NBA All-Star.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "lando-norris": {
+    "id": "lando-norris",
+    "name": "Lando Norris",
+    "sportId": "formula-1",
+    "countryId": "united-kingdom",
+    "status": "active",
+    "role": "Driver",
+    "bio": "Lando Norris drives for McLaren and won his first World Drivers' Championship in 2025.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "oscar-piastri": {
+    "id": "oscar-piastri",
+    "name": "Oscar Piastri",
+    "sportId": "formula-1",
+    "countryId": "australia",
+    "status": "active",
+    "role": "Driver",
+    "bio": "Oscar Piastri is an Australian driver who competes in Formula One for McLaren.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "kimi-antonelli": {
+    "id": "kimi-antonelli",
+    "name": "Kimi Antonelli",
+    "sportId": "formula-1",
+    "countryId": "italy",
+    "status": "active",
+    "role": "Driver",
+    "bio": "Kimi Antonelli drives for Mercedes and won the 2026 World Drivers' Championship, becoming the youngest champion.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "george-russell": {
+    "id": "george-russell",
+    "name": "George Russell",
+    "sportId": "formula-1",
+    "countryId": "united-kingdom",
+    "status": "active",
+    "role": "Driver",
+    "bio": "George Russell is a British driver who competes in Formula One for Mercedes.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "carlos-sainz-jr": {
+    "id": "carlos-sainz-jr",
+    "name": "Carlos Sainz Jr.",
+    "sportId": "formula-1",
+    "countryId": "spain",
+    "status": "active",
+    "role": "Driver",
+    "bio": "Carlos Sainz Jr. drives for Williams and is the son of two-time World Rally Champion Carlos Sainz.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "alexander-albon": {
+    "id": "alexander-albon",
+    "name": "Alexander Albon",
+    "sportId": "formula-1",
+    "countryId": "united-kingdom",
+    "status": "active",
+    "role": "Driver",
+    "bio": "Alexander Albon is a London-born Thai and British driver who competes under the Thai flag for Williams.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "harmanpreet-singh": {
+    "id": "harmanpreet-singh",
+    "name": "Harmanpreet Singh",
+    "sportId": "field-hockey",
+    "countryId": "india",
+    "status": "active",
+    "role": "Defender / captain",
+    "bio": "Harmanpreet Singh is a defender and penalty-corner specialist who captains India.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "hardik-singh": {
+    "id": "hardik-singh",
+    "name": "Hardik Singh",
+    "sportId": "field-hockey",
+    "countryId": "india",
+    "status": "active",
+    "role": "Midfielder",
+    "bio": "Hardik Singh is a midfielder for the India national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "abhishek-nain": {
+    "id": "abhishek-nain",
+    "name": "Abhishek Nain",
+    "sportId": "field-hockey",
+    "countryId": "india",
+    "status": "active",
+    "role": "Forward",
+    "bio": "Abhishek Nain is a forward for the India national team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "sunil-kumar": {
+    "id": "sunil-kumar",
+    "name": "Sunil Kumar",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "Defender / captain",
+    "bio": "Sunil Kumar is a defender who captained India to kabaddi gold at the 2026 Asian Games and plays for U Mumba.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "pawan-sehrawat": {
+    "id": "pawan-sehrawat",
+    "name": "Pawan Sehrawat",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "All-rounder",
+    "bio": "Pawan Sehrawat was vice-captain of India's 2026 Asian Games gold-winning kabaddi squad.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "arjun-deshwal": {
+    "id": "arjun-deshwal",
+    "name": "Arjun Deshwal",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "Raider",
+    "bio": "Arjun Deshwal is a raider from Uttar Pradesh who was part of India's 2026 Asian Games gold-winning team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "ankit-jaglan": {
+    "id": "ankit-jaglan",
+    "name": "Ankit Jaglan",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "All-rounder / captain",
+    "bio": "Ankit Jaglan is an all-rounder for Patna Pirates who was part of India's 2026 Asian Games gold-winning team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "maninder-singh": {
+    "id": "maninder-singh",
+    "name": "Maninder Singh",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "Raider",
+    "bio": "Maninder Singh is a raider for Patna Pirates who led Bengal Warriors to their first Pro Kabaddi League title.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "ayan-lohchab": {
+    "id": "ayan-lohchab",
+    "name": "Ayan Lohchab",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "Raider",
+    "bio": "Ayan Lohchab is a raider for Patna Pirates who was part of India's 2026 Asian Games gold-winning team.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "parvesh-bhainswal": {
+    "id": "parvesh-bhainswal",
+    "name": "Parvesh Bhainswal",
+    "sportId": "kabaddi",
+    "countryId": "india",
+    "status": "active",
+    "role": "Defender",
+    "bio": "Parvesh Bhainswal is a defender who plays for U Mumba.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "arshad-nadeem": {
+    "id": "arshad-nadeem",
+    "name": "Arshad Nadeem",
+    "sportId": "athletics",
+    "countryId": "pakistan",
+    "status": "active",
+    "role": "Javelin thrower",
+    "bio": "Arshad Nadeem is a Pakistani javelin thrower and the Olympic champion from Paris 2024, where he set the Olympic record.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "kenenisa-bekele": {
+    "id": "kenenisa-bekele",
+    "name": "Kenenisa Bekele",
+    "sportId": "athletics",
+    "countryId": "ethiopia",
+    "status": "unknown",
+    "role": "Long-distance runner",
+    "bio": "Kenenisa Bekele is an Ethiopian long-distance runner who held the 5,000 m and 10,000 m world records from 2004 until 2020.",
+    "achievementCount": 2,
+    "statCount": 0
+  },
+  "mutaz-essa-barshim": {
+    "id": "mutaz-essa-barshim",
+    "name": "Mutaz Essa Barshim",
+    "sportId": "athletics",
+    "countryId": "qatar",
+    "status": "unknown",
+    "role": "High jumper",
+    "bio": "Mutaz Essa Barshim is a Qatari high jumper, a former Olympic and world champion with a personal best of 2.43 m.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "taufik-hidayat": {
+    "id": "taufik-hidayat",
+    "name": "Taufik Hidayat",
+    "sportId": "badminton",
+    "countryId": "indonesia",
+    "status": "retired",
+    "role": "Singles",
+    "bio": "Taufik Hidayat is an Indonesian former badminton player and a world and Olympic champion.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "an-se-young": {
+    "id": "an-se-young",
+    "name": "An Se-young",
+    "sportId": "badminton",
+    "countryId": "south-korea",
+    "status": "active",
+    "role": "Singles",
+    "bio": "An Se-young is a South Korean badminton player ranked world number one in women's singles.",
+    "achievementCount": 2,
+    "statCount": 0
+  },
+  "katinka-hosszu": {
+    "id": "katinka-hosszu",
+    "name": "Katinka Hosszú",
+    "sportId": "swimming",
+    "countryId": "hungary",
+    "status": "retired",
+    "role": "Individual medley swimmer",
+    "bio": "Katinka Hosszú is a Hungarian former swimmer who specialised in individual medley events.",
+    "achievementCount": 2,
+    "statCount": 0
+  },
+  "canelo-alvarez": {
+    "id": "canelo-alvarez",
+    "name": "Canelo Álvarez",
+    "sportId": "boxing",
+    "countryId": "mexico",
+    "status": "active",
+    "role": "Boxer",
+    "bio": "Saúl \"Canelo\" Álvarez is a Mexican professional boxer who has held world championships in four weight classes.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "yukiko-ueno": {
+    "id": "yukiko-ueno",
+    "name": "Yukiko Ueno",
+    "sportId": "softball",
+    "countryId": "japan",
+    "status": "active",
+    "role": "Pitcher",
+    "bio": "Yukiko Ueno is a Japanese softball pitcher who threw the first perfect game at the Olympics.",
+    "achievementCount": 2,
+    "statCount": 0
+  },
+  "tom-kristensen": {
+    "id": "tom-kristensen",
+    "name": "Tom Kristensen",
+    "sportId": "endurance-racing",
+    "countryId": "denmark",
+    "status": "retired",
+    "role": "Driver",
+    "bio": "Tom Kristensen is a Danish former racing driver with a record nine wins at the 24 Hours of Le Mans.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "richard-petty": {
+    "id": "richard-petty",
+    "name": "Richard Petty",
+    "sportId": "nascar",
+    "countryId": "united-states",
+    "status": "retired",
+    "role": "Driver",
+    "bio": "Richard Petty, \"the King\", competed from 1958 to 1992 and was the first driver to win seven Cup Series championships.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "jimmie-johnson": {
+    "id": "jimmie-johnson",
+    "name": "Jimmie Johnson",
+    "sportId": "nascar",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Driver / team owner",
+    "bio": "Jimmie Johnson has won seven NASCAR Cup championships, including five in a row.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "amanda-nunes": {
+    "id": "amanda-nunes",
+    "name": "Amanda Nunes",
+    "sportId": "mma",
+    "countryId": "brazil",
+    "status": "active",
+    "role": "Bantamweight",
+    "bio": "Amanda Nunes is a Brazilian-American mixed martial artist and former UFC champion in two weight divisions.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "steven-lopez": {
+    "id": "steven-lopez",
+    "name": "Steven López",
+    "sportId": "taekwondo",
+    "countryId": "united-states",
+    "status": "unknown",
+    "role": "Taekwondo athlete",
+    "bio": "Steven López is an American taekwondo competitor who won Olympic gold in 2000 and 2004 and bronze in 2008.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "ryo-kiyuna": {
+    "id": "ryo-kiyuna",
+    "name": "Ryo Kiyuna",
+    "sportId": "karate",
+    "countryId": "japan",
+    "status": "unknown",
+    "role": "Kata",
+    "bio": "Ryo Kiyuna is an Okinawan karateka who won Olympic men's kata gold at Tokyo 2020.",
+    "achievementCount": 2,
+    "statCount": 0
+  },
+  "alistair-brownlee": {
+    "id": "alistair-brownlee",
+    "name": "Alistair Brownlee",
+    "sportId": "triathlon",
+    "countryId": "england",
+    "status": "retired",
+    "role": "Triathlete",
+    "bio": "Alistair Brownlee is an English former triathlete and the only athlete with two Olympic individual triathlon titles.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "steve-redgrave": {
+    "id": "steve-redgrave",
+    "name": "Steve Redgrave",
+    "sportId": "rowing",
+    "countryId": "united-kingdom",
+    "status": "retired",
+    "role": "Rower",
+    "bio": "Sir Steve Redgrave is a British former rower who won gold at five consecutive Olympic Games from 1984 to 2000.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "quan-hongchan": {
+    "id": "quan-hongchan",
+    "name": "Quan Hongchan",
+    "sportId": "diving",
+    "countryId": "china",
+    "status": "active",
+    "role": "Platform diver",
+    "bio": "Quan Hongchan is a Chinese diver who won the Olympic 10 metre platform title at Tokyo 2020 and Paris 2024.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "isabell-werth": {
+    "id": "isabell-werth",
+    "name": "Isabell Werth",
+    "sportId": "equestrian",
+    "countryId": "germany",
+    "status": "active",
+    "role": "Dressage rider",
+    "bio": "Isabell Werth is a German dressage rider who has competed at seven Olympic Games, winning 14 medals.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "ben-ainslie": {
+    "id": "ben-ainslie",
+    "name": "Ben Ainslie",
+    "sportId": "sailing",
+    "countryId": "united-kingdom",
+    "status": "unknown",
+    "role": "Sailor",
+    "bio": "Sir Ben Ainslie is the most successful sailor in Olympic history.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "chloe-kim": {
+    "id": "chloe-kim",
+    "name": "Chloe Kim",
+    "sportId": "snowboarding",
+    "countryId": "united-states",
+    "status": "active",
+    "role": "Halfpipe",
+    "bio": "Chloe Kim is an American snowboarder who won Olympic halfpipe gold in 2018 and 2022.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "pratik-waikar": {
+    "id": "pratik-waikar",
+    "name": "Pratik Waikar",
+    "sportId": "kho-kho",
+    "countryId": "india",
+    "status": "active",
+    "role": "Wazir",
+    "bio": "Pratik Waikar captained the Indian men's team that won the first Kho Kho World Cup in January 2025.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "sarika-kale": {
+    "id": "sarika-kale",
+    "name": "Sarika Kale",
+    "sportId": "kho-kho",
+    "countryId": "india",
+    "status": "unknown",
+    "role": "Kho kho player",
+    "bio": "Sarika Kale is a kho kho player from Maharashtra who captained India to victory at the 2016 South Asian Games.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "faker": {
+    "id": "faker",
+    "name": "Faker",
+    "sportId": "esports",
+    "countryId": "south-korea",
+    "status": "active",
+    "role": "Mid-laner (League of Legends)",
+    "bio": "Lee Sang-hyeok, known as Faker, has played mid lane for T1 since 2013.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "khushbu": {
+    "id": "khushbu",
+    "name": "Khushbu",
+    "sportId": "sepak-takraw",
+    "countryId": "india",
+    "status": "unknown",
+    "role": "Sepak takraw player",
+    "bio": "Khushbu is an Indian sepak takraw player who won women's regu bronze at the 2022 Asian Games.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "himani-parab": {
+    "id": "himani-parab",
+    "name": "Himani Parab",
+    "sportId": "mallakhamb",
+    "countryId": "india",
+    "status": "unknown",
+    "role": "Mallakhamb athlete",
+    "bio": "Himani Parab received the Arjuna Award for mallakhamb in 2021.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "rashmi-kumari": {
+    "id": "rashmi-kumari",
+    "name": "Rashmi Kumari",
+    "sportId": "carrom",
+    "countryId": "india",
+    "status": "unknown",
+    "role": "Carrom player",
+    "bio": "Rashmi Kumari is a carrom player from Bihar who has won multiple world titles and a record number of national titles.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "a-maria-irudayam": {
+    "id": "a-maria-irudayam",
+    "name": "A. Maria Irudayam",
+    "sportId": "carrom",
+    "countryId": "india",
+    "status": "unknown",
+    "role": "Carrom player",
+    "bio": "A. Maria Irudayam is a two-time world carrom champion and nine-time national champion of India.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "daniel-dias": {
+    "id": "daniel-dias",
+    "name": "Daniel Dias",
+    "sportId": "para-swimming",
+    "countryId": "brazil",
+    "status": "unknown",
+    "role": "Paralympic swimmer",
+    "bio": "Daniel Dias is a Brazilian Paralympic swimmer who won 27 medals, including 14 golds, between 2008 and 2020.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "trischa-zorn": {
+    "id": "trischa-zorn",
+    "name": "Trischa Zorn",
+    "sportId": "para-swimming",
+    "countryId": "united-states",
+    "status": "retired",
+    "role": "Paralympic swimmer",
+    "bio": "Trischa Zorn is the most successful athlete in Paralympic history, with 55 medals including 41 golds.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "patrick-anderson": {
+    "id": "patrick-anderson",
+    "name": "Patrick Anderson",
+    "sportId": "wheelchair-basketball",
+    "countryId": "canada",
+    "status": "unknown",
+    "role": "Wheelchair basketball player",
+    "bio": "Patrick Anderson is a Canadian wheelchair basketball player and a six-time Paralympic team member.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "shingo-kunieda": {
+    "id": "shingo-kunieda",
+    "name": "Shingo Kunieda",
+    "sportId": "wheelchair-tennis",
+    "countryId": "japan",
+    "status": "retired",
+    "role": "Wheelchair tennis player",
+    "bio": "Shingo Kunieda is a Japanese former wheelchair tennis player widely considered the greatest male wheelchair player.",
+    "achievementCount": 2,
+    "statCount": 0
+  },
+  "asya-miller": {
+    "id": "asya-miller",
+    "name": "Asya Miller",
+    "sportId": "goalball",
+    "countryId": "united-states",
+    "status": "unknown",
+    "role": "Goalball player",
+    "bio": "Asya Miller is an American five-time Paralympic medallist, with four of those medals in goalball.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "john-kusku": {
+    "id": "john-kusku",
+    "name": "John Kusku",
+    "sportId": "goalball",
+    "countryId": "united-states",
+    "status": "unknown",
+    "role": "Goalball player",
+    "bio": "John Kusku is an American goalball player who won Paralympic silver in 2016.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "david-smith": {
+    "id": "david-smith",
+    "name": "David Smith",
+    "sportId": "boccia",
+    "countryId": "united-kingdom",
+    "status": "unknown",
+    "role": "Boccia player",
+    "bio": "David Smith is the most successful British boccia athlete, with three Paralympic golds among five medals.",
+    "achievementCount": 0,
+    "statCount": 0
+  },
+  "lora-webster": {
+    "id": "lora-webster",
+    "name": "Lora Webster",
+    "sportId": "sitting-volleyball",
+    "countryId": "united-states",
+    "status": "unknown",
+    "role": "Sitting volleyball player",
+    "bio": "Lora Webster is an American sitting volleyball player who has won Paralympic gold, silver and bronze medals with the United States.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "pramod-bhagat": {
+    "id": "pramod-bhagat",
+    "name": "Pramod Bhagat",
+    "sportId": "para-badminton",
+    "countryId": "india",
+    "status": "unknown",
+    "role": "Singles SL3",
+    "bio": "Pramod Bhagat is an Indian para-badminton player from Bihar who won singles SL3 gold at the Tokyo 2020 Paralympics.",
+    "achievementCount": 1,
+    "statCount": 0
+  },
+  "amalia-perez": {
+    "id": "amalia-perez",
+    "name": "Amalia Pérez",
+    "sportId": "para-powerlifting",
+    "countryId": "mexico",
+    "status": "unknown",
+    "role": "Powerlifter",
+    "bio": "Amalia Pérez is a Mexican Paralympic powerlifter and four-time Paralympic champion.",
     "achievementCount": 1,
     "statCount": 0
   }

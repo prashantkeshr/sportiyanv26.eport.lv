@@ -1,0 +1,31 @@
+{
+  "id": "chloe-kim",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Torrance, California, United States",
+  "status": "active",
+  "role": "Halfpipe",
+  "bio": "Chloe Kim is an American snowboarder who won Olympic halfpipe gold in 2018 and 2022.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic halfpipe gold, 2018 and 2022"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Chloe Kim",
+      "url": "https://en.wikipedia.org/wiki/Chloe_Kim"
+    }
+  ],
+  "name": "Chloe Kim",
+  "sportId": "snowboarding",
+  "countryId": "united-states",
+  "birthDate": "2000-04-23"
+}

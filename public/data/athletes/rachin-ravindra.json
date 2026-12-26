@@ -1,0 +1,31 @@
+{
+  "id": "rachin-ravindra",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "new-zealand-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Wellington, New Zealand",
+  "status": "active",
+  "role": "All-rounder",
+  "bio": "Rachin Ravindra is a left-handed batter and left-arm spinner who represents New Zealand.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Rachin Ravindra",
+      "url": "https://en.wikipedia.org/wiki/Rachin_Ravindra"
+    }
+  ],
+  "name": "Rachin Ravindra",
+  "sportId": "cricket",
+  "countryId": "new-zealand",
+  "birthDate": "1999-11-18"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kai-havertz",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "arsenal-fc",
+    "germany-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Aachen, Germany",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Kai Havertz plays as a forward or attacking midfielder for Arsenal and Germany.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Kai Havertz",
+      "url": "https://en.wikipedia.org/wiki/Kai_Havertz"
+    }
+  ],
+  "name": "Kai Havertz",
+  "sportId": "football",
+  "countryId": "germany",
+  "birthDate": "1999-06-11"
+}

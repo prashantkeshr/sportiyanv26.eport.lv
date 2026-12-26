@@ -15,12 +15,48 @@
   "achievements": [
     "Player of the Tournament, 2024 T20 World Cup"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 54,
+      "scope": "Tests",
+      "asOf": "As of 22 December 2026"
+    },
+    {
+      "id": "test.wickets",
+      "label": "Test wickets",
+      "value": 241,
+      "scope": "Tests",
+      "asOf": "As of 22 December 2026"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 94,
+      "scope": "ODIs",
+      "asOf": "As of 22 December 2026"
+    },
+    {
+      "id": "odi.wickets",
+      "label": "ODI wickets",
+      "value": 156,
+      "scope": "ODIs",
+      "asOf": "As of 22 December 2026"
+    },
+    {
+      "id": "t20i.wickets",
+      "label": "T20I wickets",
+      "value": 126,
+      "scope": "T20Is",
+      "asOf": "As of 22 December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Jasprit Bumrah",

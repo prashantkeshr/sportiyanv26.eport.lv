@@ -1,0 +1,31 @@
+{
+  "id": "arjun-deshwal",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-kabaddi-men"
+  ],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Raider",
+  "bio": "Arjun Deshwal is a raider from Uttar Pradesh who was part of India's 2026 Asian Games gold-winning team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Arjun Deshwal",
+      "url": "https://en.wikipedia.org/wiki/Arjun_Deshwal"
+    }
+  ],
+  "name": "Arjun Deshwal",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": "1999-07-07"
+}

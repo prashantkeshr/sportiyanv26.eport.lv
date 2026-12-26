@@ -1,0 +1,31 @@
+{
+  "id": "jamie-maclaren",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mohun-bagan-sg"
+  ],
+  "gender": "men",
+  "birthPlace": "Sunbury, Australia",
+  "status": "active",
+  "role": "Striker",
+  "bio": "Jamie Maclaren is an Australian striker who plays for Mohun Bagan and previously played for Melbourne City.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Jamie Maclaren",
+      "url": "https://en.wikipedia.org/wiki/Jamie_Maclaren"
+    }
+  ],
+  "name": "Jamie Maclaren",
+  "sportId": "football",
+  "countryId": "australia",
+  "birthDate": "1993-07-29"
+}

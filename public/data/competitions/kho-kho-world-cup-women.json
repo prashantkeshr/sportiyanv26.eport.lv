@@ -1,0 +1,38 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "National teams.",
+  "frequency": null,
+  "firstEdition": 2025,
+  "officialSite": null,
+  "description": "Kho Kho World Cup, first held in Delhi in 2025.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2025",
+      "winner": "India",
+      "runnerUp": "Nepal",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Inaugural edition.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Kho Kho World Cup",
+      "url": "https://en.wikipedia.org/wiki/Kho_Kho_World_Cup"
+    }
+  ],
+  "id": "kho-kho-world-cup-women",
+  "name": "Kho Kho World Cup — Women",
+  "shortName": "Kho Kho World Cup — Women",
+  "sportId": "kho-kho"
+}

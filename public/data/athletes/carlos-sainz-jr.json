@@ -1,0 +1,31 @@
+{
+  "id": "carlos-sainz-jr",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "williams-f1"
+  ],
+  "gender": "men",
+  "birthPlace": "Madrid, Spain",
+  "status": "active",
+  "role": "Driver",
+  "bio": "Carlos Sainz Jr. drives for Williams and is the son of two-time World Rally Champion Carlos Sainz.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Carlos Sainz Jr.",
+      "url": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr."
+    }
+  ],
+  "name": "Carlos Sainz Jr.",
+  "sportId": "formula-1",
+  "countryId": "spain",
+  "birthDate": "1994-09-01"
+}

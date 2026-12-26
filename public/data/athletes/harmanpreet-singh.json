@@ -1,0 +1,33 @@
+{
+  "id": "harmanpreet-singh",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-hockey-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Amritsar, India",
+  "status": "active",
+  "role": "Defender / captain",
+  "bio": "Harmanpreet Singh is a defender and penalty-corner specialist who captains India.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic bronze, Paris 2024"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Harmanpreet Singh",
+      "url": "https://en.wikipedia.org/wiki/Harmanpreet_Singh"
+    }
+  ],
+  "name": "Harmanpreet Singh",
+  "sportId": "field-hockey",
+  "countryId": "india",
+  "birthDate": "1996-01-06"
+}

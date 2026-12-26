@@ -1,0 +1,31 @@
+{
+  "id": "adrian-luna",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "kerala-blasters"
+  ],
+  "gender": "men",
+  "birthPlace": "Tacuarembó, Uruguay",
+  "status": "active",
+  "role": "Midfielder / winger",
+  "bio": "Adrián Luna is a Uruguayan attacking midfielder who signed for Kerala Blasters in 2021.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Adrián Luna",
+      "url": "https://en.wikipedia.org/wiki/Adri%C3%A1n_Luna"
+    }
+  ],
+  "name": "Adrián Luna",
+  "sportId": "football",
+  "countryId": "uruguay",
+  "birthDate": "1992-04-12"
+}

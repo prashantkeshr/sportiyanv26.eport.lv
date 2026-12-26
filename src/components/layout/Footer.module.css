@@ -9,7 +9,8 @@
 .brand { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-3); max-width: 380px; }
 .note { font-size: var(--text-xs); color: var(--color-text-muted); }
 .links { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-5); }
-@media (min-width: 640px) { .links { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 640px) { .links { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1200px) { .links { grid-template-columns: repeat(5, 1fr); } }
 .col { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-1); font-size: var(--text-sm); color: var(--color-text-muted); }
 .col a:hover { color: var(--color-text); }
 .bottom {

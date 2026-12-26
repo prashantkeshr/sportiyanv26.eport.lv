@@ -1,0 +1,31 @@
+{
+  "id": "arshad-nadeem",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Mian Channu, Pakistan",
+  "status": "active",
+  "role": "Javelin thrower",
+  "bio": "Arshad Nadeem is a Pakistani javelin thrower and the Olympic champion from Paris 2024, where he set the Olympic record.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic gold, Paris 2024"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Arshad Nadeem",
+      "url": "https://en.wikipedia.org/wiki/Arshad_Nadeem"
+    }
+  ],
+  "name": "Arshad Nadeem",
+  "sportId": "athletics",
+  "countryId": "pakistan",
+  "birthDate": "1997-01-02"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "abhishek-nain",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-hockey-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Sonipat, India",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Abhishek Nain is a forward for the India national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Abhishek (field hockey)",
+      "url": "https://en.wikipedia.org/wiki/Abhishek_%28field_hockey%29"
+    }
+  ],
+  "name": "Abhishek Nain",
+  "sportId": "field-hockey",
+  "countryId": "india",
+  "birthDate": "1999-08-15"
+}

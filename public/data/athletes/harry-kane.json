@@ -1,0 +1,31 @@
+{
+  "id": "harry-kane",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "england-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "London, England",
+  "status": "active",
+  "role": "Striker / captain",
+  "bio": "Harry Kane captains England and plays as a striker for Bayern Munich.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Harry Kane",
+      "url": "https://en.wikipedia.org/wiki/Harry_Kane"
+    }
+  ],
+  "name": "Harry Kane",
+  "sportId": "football",
+  "countryId": "england",
+  "birthDate": "1993-07-28"
+}

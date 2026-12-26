@@ -1,0 +1,31 @@
+{
+  "id": "pramod-bhagat",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Hajipur, India",
+  "status": "unknown",
+  "role": "Singles SL3",
+  "bio": "Pramod Bhagat is an Indian para-badminton player from Bihar who won singles SL3 gold at the Tokyo 2020 Paralympics.",
+  "playingStyle": null,
+  "achievements": [
+    "Paralympic gold, Tokyo 2020"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Pramod Bhagat",
+      "url": "https://en.wikipedia.org/wiki/Pramod_Bhagat"
+    }
+  ],
+  "name": "Pramod Bhagat",
+  "sportId": "para-badminton",
+  "countryId": "india",
+  "birthDate": "1988-06-04"
+}

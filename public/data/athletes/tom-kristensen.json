@@ -1,0 +1,31 @@
+{
+  "id": "tom-kristensen",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Hobro, Denmark",
+  "status": "retired",
+  "role": "Driver",
+  "bio": "Tom Kristensen is a Danish former racing driver with a record nine wins at the 24 Hours of Le Mans.",
+  "playingStyle": null,
+  "achievements": [
+    "Nine 24 Hours of Le Mans wins"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Tom Kristensen",
+      "url": "https://en.wikipedia.org/wiki/Tom_Kristensen"
+    }
+  ],
+  "name": "Tom Kristensen",
+  "sportId": "endurance-racing",
+  "countryId": "denmark",
+  "birthDate": "1967-07-07"
+}

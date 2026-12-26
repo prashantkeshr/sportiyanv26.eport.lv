@@ -16,12 +16,69 @@
     "Highest ODI score: 264 (2014)",
     "Captain of India's 2024 T20 World Cup-winning team"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 67,
+      "scope": "Tests",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 4301,
+      "scope": "Tests",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 40.57,
+      "scope": "Tests",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 12,
+      "scope": "Tests",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 299,
+      "scope": "ODIs",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 12470,
+      "scope": "ODIs",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 49.28,
+      "scope": "ODIs",
+      "asOf": "As of 3 October 2026"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 37,
+      "scope": "ODIs",
+      "asOf": "As of 3 October 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Rohit Sharma",

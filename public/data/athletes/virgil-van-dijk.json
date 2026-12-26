@@ -1,0 +1,31 @@
+{
+  "id": "virgil-van-dijk",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "liverpool-fc"
+  ],
+  "gender": "men",
+  "birthPlace": "Breda, Netherlands",
+  "status": "active",
+  "role": "Centre-back / captain",
+  "bio": "Virgil van Dijk captains both Liverpool and the Netherlands.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Virgil van Dijk",
+      "url": "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+    }
+  ],
+  "name": "Virgil van Dijk",
+  "sportId": "football",
+  "countryId": "netherlands",
+  "birthDate": "1991-07-08"
+}

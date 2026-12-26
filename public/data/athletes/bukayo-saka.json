@@ -1,0 +1,32 @@
+{
+  "id": "bukayo-saka",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "arsenal-fc",
+    "england-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "London, England",
+  "status": "active",
+  "role": "Winger",
+  "bio": "Bukayo Saka is a right winger for Arsenal and England who joined Arsenal aged seven.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Bukayo Saka",
+      "url": "https://en.wikipedia.org/wiki/Bukayo_Saka"
+    }
+  ],
+  "name": "Bukayo Saka",
+  "sportId": "football",
+  "countryId": "england",
+  "birthDate": "2001-09-05"
+}

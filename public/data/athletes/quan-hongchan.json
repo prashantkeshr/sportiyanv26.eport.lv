@@ -1,0 +1,31 @@
+{
+  "id": "quan-hongchan",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Zhanjiang, China",
+  "status": "active",
+  "role": "Platform diver",
+  "bio": "Quan Hongchan is a Chinese diver who won the Olympic 10 metre platform title at Tokyo 2020 and Paris 2024.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic 10 m platform gold, 2020 and 2024"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Quan Hongchan",
+      "url": "https://en.wikipedia.org/wiki/Quan_Hongchan"
+    }
+  ],
+  "name": "Quan Hongchan",
+  "sportId": "diving",
+  "countryId": "china",
+  "birthDate": "2007-03-28"
+}

@@ -12,12 +12,20 @@
   "achievements": [
     "Three consecutive Pro Kabaddi League titles with Patna Pirates"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "pkl.titles",
+      "label": "Pro Kabaddi League titles (consecutive, Patna Pirates)",
+      "value": 3,
+      "scope": "Pro Kabaddi League",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Pardeep Narwal",

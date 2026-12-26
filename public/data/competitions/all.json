@@ -104,7 +104,7 @@
   },
   {
     "id": "wimbledon",
-    "name": "Wimbledon (The Championships)",
+    "name": "Wimbledon — Men's Singles",
     "shortName": "Wimbledon",
     "sportId": "tennis",
     "format": "Knockout draws on grass; men's best of five sets, women's best of three.",
@@ -112,7 +112,7 @@
   },
   {
     "id": "australian-open",
-    "name": "Australian Open",
+    "name": "Australian Open — Men's Singles",
     "shortName": "AO",
     "sportId": "tennis",
     "format": "Knockout draws on hard courts in Melbourne.",
@@ -120,7 +120,7 @@
   },
   {
     "id": "french-open",
-    "name": "French Open (Roland Garros)",
+    "name": "French Open (Roland Garros) — Men's Singles",
     "shortName": "Roland Garros",
     "sportId": "tennis",
     "format": "Knockout draws on clay in Paris.",
@@ -128,7 +128,7 @@
   },
   {
     "id": "us-open",
-    "name": "US Open",
+    "name": "US Open — Men's Singles",
     "shortName": "US Open",
     "sportId": "tennis",
     "format": "Knockout draws on hard courts in New York.",
@@ -208,7 +208,7 @@
   },
   {
     "id": "bwf-world-championships",
-    "name": "BWF World Championships",
+    "name": "BWF World Championships — Men's Singles",
     "shortName": "BWF Worlds",
     "sportId": "badminton",
     "format": "Knockout draws in singles, doubles and mixed doubles.",
@@ -240,10 +240,298 @@
   },
   {
     "id": "chess-olympiad",
-    "name": "Chess Olympiad",
+    "name": "Chess Olympiad — Open",
     "shortName": "Chess Olympiad",
     "sportId": "chess",
     "format": "Team event with Open and Women's sections.",
+    "winnersCount": 0
+  },
+  {
+    "id": "wimbledon-women",
+    "name": "Wimbledon — Women's Singles",
+    "shortName": "Wimbledon — Women's Singles",
+    "sportId": "tennis",
+    "format": "Knockout draw.",
+    "winnersCount": 0
+  },
+  {
+    "id": "australian-open-women",
+    "name": "Australian Open — Women's Singles",
+    "shortName": "Australian Open — Women's Singles",
+    "sportId": "tennis",
+    "format": "Knockout draw.",
+    "winnersCount": 0
+  },
+  {
+    "id": "french-open-women",
+    "name": "French Open (Roland Garros) — Women's Singles",
+    "shortName": "French Open (Roland Garros) — Women's Singles",
+    "sportId": "tennis",
+    "format": "Knockout draw.",
+    "winnersCount": 0
+  },
+  {
+    "id": "us-open-women",
+    "name": "US Open — Women's Singles",
+    "shortName": "US Open — Women's Singles",
+    "sportId": "tennis",
+    "format": "Knockout draw.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-karate-championships",
+    "name": "World Karate Championships",
+    "shortName": "World Karate Championships",
+    "sportId": "karate",
+    "format": "Kumite and kata events.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-rowing-championships",
+    "name": "World Rowing Championships",
+    "shortName": "World Rowing Championships",
+    "sportId": "rowing",
+    "format": "Multiple boat classes.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-diving",
+    "name": "World Aquatics Championships — Diving",
+    "shortName": "World Aquatics Championships — Diving",
+    "sportId": "diving",
+    "format": "Springboard and platform events.",
+    "winnersCount": 0
+  },
+  {
+    "id": "le-mans-24-hours",
+    "name": "24 Hours of Le Mans",
+    "shortName": "24 Hours of Le Mans",
+    "sportId": "endurance-racing",
+    "format": "A single 24-hour race; drivers share each car.",
+    "winnersCount": 0
+  },
+  {
+    "id": "nascar-cup-series",
+    "name": "NASCAR Cup Series",
+    "shortName": "NASCAR Cup Series",
+    "sportId": "nascar",
+    "format": "A season of races deciding a drivers' champion.",
+    "winnersCount": 0
+  },
+  {
+    "id": "womens-softball-world-cup",
+    "name": "Women's Softball World Cup",
+    "shortName": "Women's Softball World Cup",
+    "sportId": "softball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-taekwondo-championships-men",
+    "name": "World Taekwondo Championships — Men",
+    "shortName": "World Taekwondo Championships — Men",
+    "sportId": "taekwondo",
+    "format": "Weight categories; team title by nation.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-taekwondo-championships-women",
+    "name": "World Taekwondo Championships — Women",
+    "shortName": "World Taekwondo Championships — Women",
+    "sportId": "taekwondo",
+    "format": "Weight categories; team title by nation.",
+    "winnersCount": 0
+  },
+  {
+    "id": "goalball-world-championships-men",
+    "name": "IBSA Goalball World Championships — Men",
+    "shortName": "IBSA Goalball World Championships — Men",
+    "sportId": "goalball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "goalball-world-championships-women",
+    "name": "IBSA Goalball World Championships — Women",
+    "shortName": "IBSA Goalball World Championships — Women",
+    "sportId": "goalball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "wheelchair-basketball-world-championship-men",
+    "name": "Wheelchair Basketball World Championship — Men",
+    "shortName": "Wheelchair Basketball World Championship — Men",
+    "sportId": "wheelchair-basketball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "wheelchair-basketball-world-championship-women",
+    "name": "Wheelchair Basketball World Championship — Women",
+    "shortName": "Wheelchair Basketball World Championship — Women",
+    "sportId": "wheelchair-basketball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "wheelchair-tennis-masters-men",
+    "name": "Wheelchair Tennis Masters — Men's Singles",
+    "shortName": "Wheelchair Tennis Masters — Men's Singles",
+    "sportId": "wheelchair-tennis",
+    "format": "Singles event.",
+    "winnersCount": 0
+  },
+  {
+    "id": "wheelchair-tennis-masters-women",
+    "name": "Wheelchair Tennis Masters — Women's Singles",
+    "shortName": "Wheelchair Tennis Masters — Women's Singles",
+    "sportId": "wheelchair-tennis",
+    "format": "Singles event.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-para-swimming-championships",
+    "name": "World Para Swimming Championships",
+    "shortName": "World Para Swimming Championships",
+    "sportId": "para-swimming",
+    "format": "Long-course events across sport classes.",
+    "winnersCount": 0
+  },
+  {
+    "id": "para-badminton-world-championships",
+    "name": "BWF Para-Badminton World Championships",
+    "shortName": "BWF Para-Badminton World Championships",
+    "sportId": "para-badminton",
+    "format": "Singles and doubles across sport classes.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-para-powerlifting-championships",
+    "name": "World Para Powerlifting Championships",
+    "shortName": "World Para Powerlifting Championships",
+    "sportId": "para-powerlifting",
+    "format": "Bench press by weight category.",
+    "winnersCount": 0
+  },
+  {
+    "id": "asian-games-sepak-takraw",
+    "name": "Sepak Takraw at the Asian Games",
+    "shortName": "Sepak Takraw at the Asian Games",
+    "sportId": "sepak-takraw",
+    "format": "Regu and related team events.",
+    "winnersCount": 0
+  },
+  {
+    "id": "americas-cup",
+    "name": "America's Cup",
+    "shortName": "America's Cup",
+    "sportId": "sailing",
+    "format": "Match race between a defender and a challenger.",
+    "winnersCount": 0
+  },
+  {
+    "id": "kho-kho-world-cup-men",
+    "name": "Kho Kho World Cup — Men",
+    "shortName": "Kho Kho World Cup — Men",
+    "sportId": "kho-kho",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "kho-kho-world-cup-women",
+    "name": "Kho Kho World Cup — Women",
+    "shortName": "Kho Kho World Cup — Women",
+    "sportId": "kho-kho",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "sitting-volleyball-world-championships-men",
+    "name": "Sitting Volleyball World Championships — Men",
+    "shortName": "Sitting Volleyball World Championships — Men",
+    "sportId": "sitting-volleyball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "sitting-volleyball-world-championships-women",
+    "name": "Sitting Volleyball World Championships — Women",
+    "shortName": "Sitting Volleyball World Championships — Women",
+    "sportId": "sitting-volleyball",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "chess-olympiad-women",
+    "name": "Chess Olympiad — Women",
+    "shortName": "Chess Olympiad — Women",
+    "sportId": "chess",
+    "format": "Team event.",
+    "winnersCount": 0
+  },
+  {
+    "id": "bwf-world-championships-women",
+    "name": "BWF World Championships — Women's Singles",
+    "shortName": "BWF World Championships — Women's Singles",
+    "sportId": "badminton",
+    "format": "Knockout draw.",
+    "winnersCount": 0
+  },
+  {
+    "id": "fei-world-equestrian-games",
+    "name": "FEI World Equestrian Games",
+    "shortName": "FEI World Equestrian Games",
+    "sportId": "equestrian",
+    "format": "Multiple equestrian disciplines.",
+    "winnersCount": 0
+  },
+  {
+    "id": "boccia-paralympics",
+    "name": "Boccia at the Summer Paralympics",
+    "shortName": "Boccia at the Summer Paralympics",
+    "sportId": "boccia",
+    "format": "Individual, pairs and team events.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-triathlon-championship-series-men",
+    "name": "World Triathlon Championship Series — Men",
+    "shortName": "World Triathlon Championship Series — Men",
+    "sportId": "triathlon",
+    "format": "Series of races ending in a grand final.",
+    "winnersCount": 0
+  },
+  {
+    "id": "world-triathlon-championship-series-women",
+    "name": "World Triathlon Championship Series — Women",
+    "shortName": "World Triathlon Championship Series — Women",
+    "sportId": "triathlon",
+    "format": "Series of races ending in a grand final.",
+    "winnersCount": 0
+  },
+  {
+    "id": "carrom-world-cup-men",
+    "name": "Carrom World Cup — Men",
+    "shortName": "Carrom World Cup — Men",
+    "sportId": "carrom",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "carrom-world-cup-women",
+    "name": "Carrom World Cup — Women",
+    "shortName": "Carrom World Cup — Women",
+    "sportId": "carrom",
+    "format": "National teams.",
+    "winnersCount": 0
+  },
+  {
+    "id": "esports-world-cup",
+    "name": "Esports World Cup",
+    "shortName": "Esports World Cup",
+    "sportId": "esports",
+    "format": "Clubs earn points across game tournaments for the Club Championship.",
     "winnersCount": 0
   }
 ]

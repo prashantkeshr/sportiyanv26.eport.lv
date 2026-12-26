@@ -1,0 +1,31 @@
+{
+  "id": "tom-latham",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "new-zealand-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Christchurch, New Zealand",
+  "status": "active",
+  "role": "Wicketkeeper-batter / Test captain",
+  "bio": "Tom Latham has captained New Zealand's Test team since 2024.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Tom Latham (cricketer)",
+      "url": "https://en.wikipedia.org/wiki/Tom_Latham_%28cricketer%29"
+    }
+  ],
+  "name": "Tom Latham",
+  "sportId": "cricket",
+  "countryId": "new-zealand",
+  "birthDate": "1992-04-02"
+}

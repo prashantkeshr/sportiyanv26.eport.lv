@@ -13,20 +13,161 @@
   "officialSite": "https://www.rolandgarros.com",
   "description": "The clay-court Grand Slam in Paris.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": "Winner rolls are not yet loaded.",
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Roger Federer",
+      "runnerUp": "Robin Söderling",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Robin Söderling",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Roger Federer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Rafael Nadal",
+      "runnerUp": "David Ferrer",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Stan Wawrinka",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Andy Murray",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Stan Wawrinka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Dominic Thiem",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Dominic Thiem",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Novak Djokovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Stefanos Tsitsipas",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Rafael Nadal",
+      "runnerUp": "Casper Ruud",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Novak Djokovic",
+      "runnerUp": "Casper Ruud",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Alexander Zverev",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Carlos Alcaraz",
+      "runnerUp": "Jannik Sinner",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Alexander Zverev",
+      "runnerUp": "Flavio Cobolli",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Men's singles champions only, last 20 editions held.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: French Open",
-      "url": "https://en.wikipedia.org/wiki/French_Open"
+      "label": "Wikipedia: List of French Open men's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_French_Open_men's_singles_champions"
     }
   ],
   "id": "french-open",
-  "name": "French Open (Roland Garros)",
+  "name": "French Open (Roland Garros) — Men's Singles",
   "shortName": "Roland Garros",
   "sportId": "tennis"
 }

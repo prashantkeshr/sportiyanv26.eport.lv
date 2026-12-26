@@ -1,0 +1,38 @@
+{
+  "id": "stephen-curry",
+  "aliases": [
+    "Steph Curry"
+  ],
+  "disciplines": [],
+  "teamIds": [
+    "golden-state-warriors",
+    "usa-basketball-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Akron, Ohio, United States",
+  "status": "active",
+  "role": "Point guard",
+  "bio": "Stephen Curry plays point guard for the Golden State Warriors and is widely regarded as the greatest shooter in basketball history.",
+  "playingStyle": null,
+  "achievements": [
+    "Four NBA championships",
+    "Two-time NBA MVP",
+    "Olympic gold, Paris 2024"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Stephen Curry",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Curry"
+    }
+  ],
+  "name": "Stephen Curry",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1988-03-14"
+}

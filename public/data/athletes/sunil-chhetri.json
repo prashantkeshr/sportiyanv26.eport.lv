@@ -14,12 +14,27 @@
   "achievements": [
     "India's record international goalscorer"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "intl.caps",
+      "label": "India caps",
+      "value": 157,
+      "scope": "International football",
+      "asOf": "Career 2005 to 2025"
+    },
+    {
+      "id": "intl.goals",
+      "label": "India goals",
+      "value": 95,
+      "scope": "International football",
+      "asOf": "Career 2005 to 2025"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Sunil Chhetri",

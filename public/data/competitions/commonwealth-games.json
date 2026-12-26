@@ -11,16 +11,233 @@
   "officialSite": "https://thecgf.com",
   "description": "The Commonwealth Games bring together athletes from Commonwealth nations, first held in Hamilton, Canada in 1930.",
   "qualification": null,
-  "previousWinners": [],
-  "previousWinnersNote": null,
+  "previousWinners": [
+    {
+      "year": "1950",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1954",
+      "winner": "England",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1958",
+      "winner": "England",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1962",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1966",
+      "winner": "England",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1970",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1974",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1978",
+      "winner": "Canada",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1982",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1986",
+      "winner": "England",
+      "runnerUp": "Canada",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1990",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1994",
+      "winner": "Australia",
+      "runnerUp": "Canada",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "1998",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2002",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2006",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Australia",
+      "runnerUp": "India",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "England",
+      "runnerUp": "Australia",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Australia",
+      "runnerUp": "England",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Winner and runner-up are the first and second placed nations in the medal table of each edition.",
   "historyId": null,
   "editions": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
-      "label": "Wikipedia: Commonwealth Games",
-      "url": "https://en.wikipedia.org/wiki/Commonwealth_Games"
+      "label": "Wikipedia: 1950 British Empire Games",
+      "url": "https://en.wikipedia.org/wiki/1950_British_Empire_Games"
+    },
+    {
+      "label": "Wikipedia: 1954 British Empire and Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1954_British_Empire_and_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1958 British Empire and Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1958_British_Empire_and_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1962 British Empire and Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1962_British_Empire_and_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1966 British Empire and Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1966_British_Empire_and_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1970 British Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1970_British_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1974 British Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1974_British_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1978 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1978_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1982 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1982_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1986 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1986_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1990 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1990_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1994 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1994_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 1998 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/1998_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 2002 Commonwealth Games",
+      "url": "https://en.wikipedia.org/wiki/2002_Commonwealth_Games"
+    },
+    {
+      "label": "Wikipedia: 2006 Commonwealth Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2006_Commonwealth_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2010 Commonwealth Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2010_Commonwealth_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2014 Commonwealth Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2014_Commonwealth_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2018 Commonwealth Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2018_Commonwealth_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2022 Commonwealth Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2022_Commonwealth_Games_medal_table"
+    },
+    {
+      "label": "Wikipedia: 2026 Commonwealth Games medal table",
+      "url": "https://en.wikipedia.org/wiki/2026_Commonwealth_Games_medal_table"
     }
   ],
   "id": "commonwealth-games",

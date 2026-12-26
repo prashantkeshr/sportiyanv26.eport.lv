@@ -1,0 +1,31 @@
+{
+  "id": "patrick-anderson",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Edmonton, Canada",
+  "status": "unknown",
+  "role": "Wheelchair basketball player",
+  "bio": "Patrick Anderson is a Canadian wheelchair basketball player and a six-time Paralympic team member.",
+  "playingStyle": null,
+  "achievements": [
+    "Paralympic gold, 2000, 2004 and 2012"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Patrick Anderson (wheelchair basketball)",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Anderson_%28wheelchair_basketball%29"
+    }
+  ],
+  "name": "Patrick Anderson",
+  "sportId": "wheelchair-basketball",
+  "countryId": "canada",
+  "birthDate": "1979-08-22"
+}

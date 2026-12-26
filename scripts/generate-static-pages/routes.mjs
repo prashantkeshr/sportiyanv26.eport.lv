@@ -28,11 +28,15 @@ export function pages(root) {
     ['/credits', 'Photo credits', 'Authors and licences of the photographs used on Sportiya.'],
   ].map(([route, t, description, links]) => ({ route, title: t, description, links }));
 
+  const info = JSON.parse(fs.readFileSync(path.join(root, 'src', 'data', 'info.json'), 'utf8'));
+  const legal = Object.entries(info.pages).map(([key, p]) => ({ route: `/${key}`, title: p.title, description: p.summary }));
+
   const tools = [['/search', 'Search'], ['/compare', 'Compare'], ['/favorites', 'Favorites']]
     .map(([route, t]) => ({ route, title: t, description: `${t} on Sportiya.`, noindex: true }));
 
   return [
     ...sections,
+    ...legal,
     ...tools,
     ...sports.map(s => ({ route: `/sports/${s.id}`, title: s.name, description: s.description || s.tagline })),
     ...athletes.map(a => ({

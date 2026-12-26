@@ -1,0 +1,31 @@
+{
+  "id": "khushbu",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": null,
+  "status": "unknown",
+  "role": "Sepak takraw player",
+  "bio": "Khushbu is an Indian sepak takraw player who won women's regu bronze at the 2022 Asian Games.",
+  "playingStyle": null,
+  "achievements": [
+    "Asian Games regu bronze, 2022"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Khushbu (sepak takraw)",
+      "url": "https://en.wikipedia.org/wiki/Khushbu_%28sepak_takraw%29"
+    }
+  ],
+  "name": "Khushbu",
+  "sportId": "sepak-takraw",
+  "countryId": "india",
+  "birthDate": null
+}

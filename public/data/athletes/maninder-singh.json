@@ -1,0 +1,31 @@
+{
+  "id": "maninder-singh",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "patna-pirates"
+  ],
+  "gender": "men",
+  "birthPlace": "Dasuya, India",
+  "status": "active",
+  "role": "Raider",
+  "bio": "Maninder Singh is a raider for Patna Pirates who led Bengal Warriors to their first Pro Kabaddi League title.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Maninder Singh (kabaddi)",
+      "url": "https://en.wikipedia.org/wiki/Maninder_Singh_%28kabaddi%29"
+    }
+  ],
+  "name": "Maninder Singh",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": "1990-01-31"
+}

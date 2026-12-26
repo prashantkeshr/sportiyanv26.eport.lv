@@ -1,0 +1,31 @@
+{
+  "id": "trischa-zorn",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Orange, California, United States",
+  "status": "retired",
+  "role": "Paralympic swimmer",
+  "bio": "Trischa Zorn is the most successful athlete in Paralympic history, with 55 medals including 41 golds.",
+  "playingStyle": null,
+  "achievements": [
+    "41 Paralympic gold medals"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Trischa Zorn",
+      "url": "https://en.wikipedia.org/wiki/Trischa_Zorn"
+    }
+  ],
+  "name": "Trischa Zorn",
+  "sportId": "para-swimming",
+  "countryId": "united-states",
+  "birthDate": "1964-06-01"
+}

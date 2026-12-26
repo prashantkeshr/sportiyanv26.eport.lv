@@ -14,12 +14,20 @@
     "Khel Ratna Award (2022)",
     "Padma Shri (2019)"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "national.titles",
+      "label": "National championship titles",
+      "value": 10,
+      "scope": "India",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Sharath Kamal",

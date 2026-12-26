@@ -13,12 +13,27 @@
     "Record 11 world titles",
     "56 Championship Tour victories"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "world.titles",
+      "label": "World titles",
+      "value": 11,
+      "scope": "World Surf League",
+      "asOf": "As of December 2026"
+    },
+    {
+      "id": "ct.wins",
+      "label": "Championship Tour victories",
+      "value": 56,
+      "scope": "Championship Tour",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Kelly Slater",

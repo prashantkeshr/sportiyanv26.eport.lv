@@ -13,12 +13,27 @@
     "Six Olympic gold medals",
     "16 World Championship titles"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "olympic.golds",
+      "label": "Olympic gold medals",
+      "value": 6,
+      "scope": "Olympics",
+      "asOf": "Career total"
+    },
+    {
+      "id": "world.titles",
+      "label": "World Championship titles",
+      "value": 16,
+      "scope": "World Championships",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Valentina Vezzali",

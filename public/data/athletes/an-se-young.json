@@ -1,0 +1,32 @@
+{
+  "id": "an-se-young",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "women",
+  "birthPlace": "Gwangju, South Korea",
+  "status": "active",
+  "role": "Singles",
+  "bio": "An Se-young is a South Korean badminton player ranked world number one in women's singles.",
+  "playingStyle": null,
+  "achievements": [
+    "Olympic singles gold, 2024",
+    "World champion, 2023 and 2026"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: An Se-young",
+      "url": "https://en.wikipedia.org/wiki/An_Se-young"
+    }
+  ],
+  "name": "An Se-young",
+  "sportId": "badminton",
+  "countryId": "south-korea",
+  "birthDate": "2002-02-05"
+}

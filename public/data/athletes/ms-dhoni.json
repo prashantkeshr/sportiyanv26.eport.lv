@@ -19,12 +19,69 @@
   "achievements": [
     "Captain: 2007 T20 World Cup, 2011 ODI World Cup, 2013 Champions Trophy"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "test.matches",
+      "label": "Test matches",
+      "value": 90,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.runs",
+      "label": "Test runs",
+      "value": 4876,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.average",
+      "label": "Test batting average",
+      "value": 38.09,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "test.centuries",
+      "label": "Test centuries",
+      "value": 6,
+      "scope": "Tests",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.matches",
+      "label": "ODI matches",
+      "value": 350,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.runs",
+      "label": "ODI runs",
+      "value": 10773,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.average",
+      "label": "ODI batting average",
+      "value": 50.57,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    },
+    {
+      "id": "odi.centuries",
+      "label": "ODI centuries",
+      "value": 10,
+      "scope": "ODIs",
+      "asOf": "Career total at retirement"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: MS Dhoni",

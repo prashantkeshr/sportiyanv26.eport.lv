@@ -14,12 +14,27 @@
     "2000 U.S. Open champion by 15 strokes",
     "World Golf Hall of Fame inductee"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "golf.majors",
+      "label": "Major championships",
+      "value": 15,
+      "scope": "Golf majors",
+      "asOf": "As of December 2026"
+    },
+    {
+      "id": "pga.wins",
+      "label": "PGA Tour wins",
+      "value": 82,
+      "scope": "PGA Tour",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Tiger Woods",

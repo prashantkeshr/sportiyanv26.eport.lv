@@ -1,0 +1,29 @@
+{
+  "id": "achraf-hakimi",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [],
+  "gender": "men",
+  "birthPlace": "Madrid, Spain",
+  "status": "active",
+  "role": "Right-back / captain",
+  "bio": "Achraf Hakimi captains the Morocco national team and plays for Paris Saint-Germain.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Achraf Hakimi",
+      "url": "https://en.wikipedia.org/wiki/Achraf_Hakimi"
+    }
+  ],
+  "name": "Achraf Hakimi",
+  "sportId": "football",
+  "countryId": "morocco",
+  "birthDate": "1998-11-04"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "trinity-rodman",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "usa-football-women"
+  ],
+  "gender": "women",
+  "birthPlace": "Newport Beach, California, United States",
+  "status": "active",
+  "role": "Forward",
+  "bio": "Trinity Rodman is a forward for the Washington Spirit and the United States.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Trinity Rodman",
+      "url": "https://en.wikipedia.org/wiki/Trinity_Rodman"
+    }
+  ],
+  "name": "Trinity Rodman",
+  "sportId": "football",
+  "countryId": "united-states",
+  "birthDate": "2002-05-20"
+}

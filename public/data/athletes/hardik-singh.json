@@ -1,0 +1,31 @@
+{
+  "id": "hardik-singh",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "india-hockey-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Khusropur, India",
+  "status": "active",
+  "role": "Midfielder",
+  "bio": "Hardik Singh is a midfielder for the India national team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Hardik Singh",
+      "url": "https://en.wikipedia.org/wiki/Hardik_Singh"
+    }
+  ],
+  "name": "Hardik Singh",
+  "sportId": "field-hockey",
+  "countryId": "india",
+  "birthDate": "1998-09-23"
+}

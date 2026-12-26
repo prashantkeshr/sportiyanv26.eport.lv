@@ -1,0 +1,31 @@
+{
+  "id": "derrick-white",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "boston-celtics"
+  ],
+  "gender": "men",
+  "birthPlace": "Parker, Colorado, United States",
+  "status": "active",
+  "role": "Guard",
+  "bio": "Derrick White is a guard for the Boston Celtics.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Derrick White (basketball)",
+      "url": "https://en.wikipedia.org/wiki/Derrick_White_%28basketball%29"
+    }
+  ],
+  "name": "Derrick White",
+  "sportId": "basketball",
+  "countryId": "united-states",
+  "birthDate": "1994-07-02"
+}

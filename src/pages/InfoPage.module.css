@@ -1,0 +1,9 @@
+.page { max-width: 760px; padding-block: var(--space-4) var(--space-12); }
+.page h1 { font-size: var(--text-3xl); letter-spacing: -0.02em; margin-bottom: var(--space-2); }
+.page h2 { font-size: var(--text-lg); margin: var(--space-8) 0 var(--space-2); }
+.page p { margin-bottom: var(--space-3); color: var(--color-text-muted); }
+.page a { color: var(--color-brand); }
+.crumbs { font-size: var(--text-xs); color: var(--color-text-faint); margin-bottom: var(--space-3); }
+.page .summary { font-size: var(--text-lg); color: var(--color-text); }
+.page .updated { font-size: var(--text-xs); color: var(--color-text-faint); }
+.page .contact { margin-top: var(--space-8); padding-top: var(--space-4); border-top: 1px solid var(--color-border); }

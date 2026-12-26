@@ -17,12 +17,27 @@
     "2019 BWF World Champion",
     "Olympic silver (2016) and bronze (2020)"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "olympic.medals",
+      "label": "Olympic medals",
+      "value": 2,
+      "scope": "Olympics",
+      "asOf": "Through 2024"
+    },
+    {
+      "id": "world.medals",
+      "label": "World Championship medals",
+      "value": 5,
+      "scope": "BWF World Championships",
+      "asOf": "As of December 2026"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-23",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: P. V. Sindhu",

@@ -1,0 +1,33 @@
+{
+  "id": "kimi-antonelli",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mercedes-f1"
+  ],
+  "gender": "men",
+  "birthPlace": "Bologna, Italy",
+  "status": "active",
+  "role": "Driver",
+  "bio": "Kimi Antonelli drives for Mercedes and won the 2026 World Drivers' Championship, becoming the youngest champion.",
+  "playingStyle": null,
+  "achievements": [
+    "World Drivers' Champion, 2026"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Kimi Antonelli",
+      "url": "https://en.wikipedia.org/wiki/Kimi_Antonelli"
+    }
+  ],
+  "name": "Kimi Antonelli",
+  "sportId": "formula-1",
+  "countryId": "italy",
+  "birthDate": "2006-08-25"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "lando-norris",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mclaren"
+  ],
+  "gender": "men",
+  "birthPlace": "Bristol, England",
+  "status": "active",
+  "role": "Driver",
+  "bio": "Lando Norris drives for McLaren and won his first World Drivers' Championship in 2025.",
+  "playingStyle": null,
+  "achievements": [
+    "World Drivers' Champion, 2025"
+  ],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Lando Norris",
+      "url": "https://en.wikipedia.org/wiki/Lando_Norris"
+    }
+  ],
+  "name": "Lando Norris",
+  "sportId": "formula-1",
+  "countryId": "united-kingdom",
+  "birthDate": "1999-11-13"
+}

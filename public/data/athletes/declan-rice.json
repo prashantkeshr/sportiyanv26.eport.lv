@@ -1,0 +1,32 @@
+{
+  "id": "declan-rice",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "arsenal-fc",
+    "england-football-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Kingston upon Thames, England",
+  "status": "active",
+  "role": "Defensive midfielder",
+  "bio": "Declan Rice is a midfielder for Arsenal and England.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Declan Rice",
+      "url": "https://en.wikipedia.org/wiki/Declan_Rice"
+    }
+  ],
+  "name": "Declan Rice",
+  "sportId": "football",
+  "countryId": "england",
+  "birthDate": "1999-01-14"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "parvesh-bhainswal",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "u-mumba"
+  ],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "Defender",
+  "bio": "Parvesh Bhainswal is a defender who plays for U Mumba.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Parvesh Bhainswal",
+      "url": "https://en.wikipedia.org/wiki/Parvesh_Bhainswal"
+    }
+  ],
+  "name": "Parvesh Bhainswal",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": "1997-04-12"
+}

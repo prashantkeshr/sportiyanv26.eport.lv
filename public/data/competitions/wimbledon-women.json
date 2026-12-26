@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Knockout draw.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Women's singles event of the Wimbledon Grand Slam tournament.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2006",
+      "winner": "Amélie Mauresmo",
+      "runnerUp": "Justine Henin",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2007",
+      "winner": "Venus Williams",
+      "runnerUp": "Marion Bartoli",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Venus Williams",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Serena Williams",
+      "runnerUp": "Venus Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Serena Williams",
+      "runnerUp": "Vera Zvonareva",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Petra Kvitová",
+      "runnerUp": "Maria Sharapova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Serena Williams",
+      "runnerUp": "Agnieszka Radwańska",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Marion Bartoli",
+      "runnerUp": "Sabine Lisicki",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Petra Kvitová",
+      "runnerUp": "Eugenie Bouchard",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Serena Williams",
+      "runnerUp": "Garbiñe Muguruza",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Serena Williams",
+      "runnerUp": "Angelique Kerber",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Garbiñe Muguruza",
+      "runnerUp": "Venus Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Angelique Kerber",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Simona Halep",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Ashleigh Barty",
+      "runnerUp": "Karolína Plíšková",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Elena Rybakina",
+      "runnerUp": "Ons Jabeur",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Markéta Vondroušová",
+      "runnerUp": "Ons Jabeur",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Barbora Krejčíková",
+      "runnerUp": "Jasmine Paolini",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Iga Świątek",
+      "runnerUp": "Amanda Anisimova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Linda Nosková",
+      "runnerUp": "Karolína Muchová",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Ladies' singles champions only, last 20 editions held.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: List of Wimbledon ladies' singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Wimbledon_ladies'_singles_champions"
+    }
+  ],
+  "id": "wimbledon-women",
+  "name": "Wimbledon — Women's Singles",
+  "shortName": "Wimbledon — Women's Singles",
+  "sportId": "tennis"
+}

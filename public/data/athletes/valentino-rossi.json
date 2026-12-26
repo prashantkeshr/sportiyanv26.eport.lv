@@ -14,12 +14,34 @@
     "Seven premier-class titles",
     "89 premier-class victories"
   ],
-  "statistics": [],
+  "statistics": [
+    {
+      "id": "gp.titles",
+      "label": "Grand Prix world championships",
+      "value": 9,
+      "scope": "Grand Prix motorcycle racing",
+      "asOf": "Career total"
+    },
+    {
+      "id": "premier.wins",
+      "label": "Premier class wins",
+      "value": 89,
+      "scope": "500cc / MotoGP",
+      "asOf": "Career total"
+    },
+    {
+      "id": "premier.podiums",
+      "label": "Premier class podiums",
+      "value": 199,
+      "scope": "500cc / MotoGP",
+      "asOf": "Career total"
+    }
+  ],
   "timeline": [],
   "awards": [],
   "social": [],
   "dataStatus": "reference",
-  "lastVerified": "2026-12-22",
+  "lastVerified": "2026-12-26",
   "sources": [
     {
       "label": "Wikipedia: Valentino Rossi",

@@ -1,0 +1,31 @@
+{
+  "id": "george-russell",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "mercedes-f1"
+  ],
+  "gender": "men",
+  "birthPlace": "King's Lynn, England",
+  "status": "active",
+  "role": "Driver",
+  "bio": "George Russell is a British driver who competes in Formula One for Mercedes.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: George Russell (racing driver)",
+      "url": "https://en.wikipedia.org/wiki/George_Russell_%28racing_driver%29"
+    }
+  ],
+  "name": "George Russell",
+  "sportId": "formula-1",
+  "countryId": "united-kingdom",
+  "birthDate": "1998-02-15"
+}

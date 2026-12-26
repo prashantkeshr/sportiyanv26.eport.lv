@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Knockout draw.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Women's singles event of the Australian Open Grand Slam tournament.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Serena Williams",
+      "runnerUp": "Maria Sharapova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Maria Sharapova",
+      "runnerUp": "Ana Ivanovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Serena Williams",
+      "runnerUp": "Dinara Safina",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Serena Williams",
+      "runnerUp": "Justine Henin",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Kim Clijsters",
+      "runnerUp": "Li Na",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Victoria Azarenka",
+      "runnerUp": "Maria Sharapova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Victoria Azarenka",
+      "runnerUp": "Li Na",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Li Na",
+      "runnerUp": "Dominika Cibulková",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Serena Williams",
+      "runnerUp": "Maria Sharapova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Angelique Kerber",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Serena Williams",
+      "runnerUp": "Venus Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Caroline Wozniacki",
+      "runnerUp": "Simona Halep",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Naomi Osaka",
+      "runnerUp": "Petra Kvitová",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Sofia Kenin",
+      "runnerUp": "Garbiñe Muguruza",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Naomi Osaka",
+      "runnerUp": "Jennifer Brady",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Ashleigh Barty",
+      "runnerUp": "Danielle Collins",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Aryna Sabalenka",
+      "runnerUp": "Elena Rybakina",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Aryna Sabalenka",
+      "runnerUp": "Zheng Qinwen",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Madison Keys",
+      "runnerUp": "Aryna Sabalenka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Elena Rybakina",
+      "runnerUp": "Aryna Sabalenka",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's singles champions only, last 20 editions held.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: List of Australian Open women's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_Australian_Open_women's_singles_champions"
+    }
+  ],
+  "id": "australian-open-women",
+  "name": "Australian Open — Women's Singles",
+  "shortName": "Australian Open — Women's Singles",
+  "sportId": "tennis"
+}

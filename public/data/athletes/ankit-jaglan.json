@@ -1,0 +1,35 @@
+{
+  "id": "ankit-jaglan",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "patna-pirates"
+  ],
+  "gender": "men",
+  "birthPlace": null,
+  "status": "active",
+  "role": "All-rounder / captain",
+  "bio": "Ankit Jaglan is an all-rounder for Patna Pirates who was part of India's 2026 Asian Games gold-winning team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Ankit Jaglan",
+      "url": "https://en.wikipedia.org/wiki/Ankit_Jaglan"
+    },
+    {
+      "label": "Wikipedia: Patna Pirates",
+      "url": "https://en.wikipedia.org/wiki/Patna_Pirates"
+    }
+  ],
+  "name": "Ankit Jaglan",
+  "sportId": "kabaddi",
+  "countryId": "india",
+  "birthDate": null
+}

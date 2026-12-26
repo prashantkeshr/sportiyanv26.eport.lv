@@ -1,0 +1,31 @@
+{
+  "id": "babar-azam",
+  "aliases": [],
+  "disciplines": [],
+  "teamIds": [
+    "pakistan-cricket-men"
+  ],
+  "gender": "men",
+  "birthPlace": "Lahore, Pakistan",
+  "status": "active",
+  "role": "Batter / Test captain",
+  "bio": "Babar Azam is a right-handed top-order batter who was part of Pakistan's 2017 Champions Trophy-winning team.",
+  "playingStyle": null,
+  "achievements": [],
+  "statistics": [],
+  "timeline": [],
+  "awards": [],
+  "social": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: Babar Azam",
+      "url": "https://en.wikipedia.org/wiki/Babar_Azam"
+    }
+  ],
+  "name": "Babar Azam",
+  "sportId": "cricket",
+  "countryId": "pakistan",
+  "birthDate": "1994-10-15"
+}

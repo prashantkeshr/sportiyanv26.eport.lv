@@ -1,0 +1,171 @@
+{
+  "aliases": [],
+  "level": "international",
+  "gender": "women",
+  "countryId": null,
+  "regionLabel": null,
+  "organizer": null,
+  "format": "Knockout draw.",
+  "frequency": null,
+  "firstEdition": null,
+  "officialSite": null,
+  "description": "Women's singles event of the French Open (Roland Garros) Grand Slam tournament.",
+  "qualification": null,
+  "previousWinners": [
+    {
+      "year": "2007",
+      "winner": "Justine Henin",
+      "runnerUp": "Ana Ivanovic",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2008",
+      "winner": "Ana Ivanovic",
+      "runnerUp": "Dinara Safina",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2009",
+      "winner": "Svetlana Kuznetsova",
+      "runnerUp": "Dinara Safina",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2010",
+      "winner": "Francesca Schiavone",
+      "runnerUp": "Samantha Stosur",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2011",
+      "winner": "Li Na",
+      "runnerUp": "Francesca Schiavone",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2012",
+      "winner": "Maria Sharapova",
+      "runnerUp": "Sara Errani",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2013",
+      "winner": "Serena Williams",
+      "runnerUp": "Maria Sharapova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2014",
+      "winner": "Maria Sharapova",
+      "runnerUp": "Simona Halep",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2015",
+      "winner": "Serena Williams",
+      "runnerUp": "Lucie Šafářová",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2016",
+      "winner": "Garbiñe Muguruza",
+      "runnerUp": "Serena Williams",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2017",
+      "winner": "Jeļena Ostapenko",
+      "runnerUp": "Simona Halep",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2018",
+      "winner": "Simona Halep",
+      "runnerUp": "Sloane Stephens",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2019",
+      "winner": "Ashleigh Barty",
+      "runnerUp": "Markéta Vondroušová",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2020",
+      "winner": "Iga Świątek",
+      "runnerUp": "Sofia Kenin",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2021",
+      "winner": "Barbora Krejčíková",
+      "runnerUp": "Anastasia Pavlyuchenkova",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2022",
+      "winner": "Iga Świątek",
+      "runnerUp": "Coco Gauff",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2023",
+      "winner": "Iga Świątek",
+      "runnerUp": "Karolína Muchová",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2024",
+      "winner": "Iga Świątek",
+      "runnerUp": "Jasmine Paolini",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2025",
+      "winner": "Coco Gauff",
+      "runnerUp": "Aryna Sabalenka",
+      "host": null,
+      "winnerTeamId": null
+    },
+    {
+      "year": "2026",
+      "winner": "Mirra Andreeva",
+      "runnerUp": "Maja Chwalińska",
+      "host": null,
+      "winnerTeamId": null
+    }
+  ],
+  "previousWinnersNote": "Women's singles champions only, last 20 editions held.",
+  "historyId": null,
+  "editions": [],
+  "dataStatus": "reference",
+  "lastVerified": "2026-12-26",
+  "sources": [
+    {
+      "label": "Wikipedia: List of French Open women's singles champions",
+      "url": "https://en.wikipedia.org/wiki/List_of_French_Open_women's_singles_champions"
+    }
+  ],
+  "id": "french-open-women",
+  "name": "French Open (Roland Garros) — Women's Singles",
+  "shortName": "French Open (Roland Garros) — Women's Singles",
+  "sportId": "tennis"
+}
