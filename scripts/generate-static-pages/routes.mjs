@@ -8,6 +8,7 @@ export function pages(root) {
   const load = name => JSON.parse(fs.readFileSync(path.join(root, 'public', 'data', name, 'all.json'), 'utf8'));
   const [sports, countries, athletes, teams, competitions, matches] =
     ['sports', 'countries', 'athletes', 'teams', 'competitions', 'matches'].map(load);
+  const photos = JSON.parse(fs.readFileSync(path.join(root, 'public', 'media', 'athletes.json'), 'utf8'));
   const link = (base, list) => list.map(x => [x.name, `/${base}/${x.id}`]);
   const ld = (type, name, extra) => ({ '@context': 'https://schema.org', '@type': type, name, ...extra });
   const matchName = m => `${m.teams.map(t => t.label).join(' v ')}, ${m.matchType}`;
@@ -35,7 +36,7 @@ export function pages(root) {
     ...tools,
     ...sports.map(s => ({ route: `/sports/${s.id}`, title: s.name, description: s.description || s.tagline })),
     ...athletes.map(a => ({
-      route: `/athletes/${a.id}`, title: a.name,
+      route: `/athletes/${a.id}`, title: a.name, image: photos[a.id]?.url,
       description: a.bio || `${a.name}: ${title(a.sportId)}, ${title(a.countryId)}.`,
       jsonLd: ld('Person', a.name, { birthDate: a.birthDate || undefined, nationality: title(a.countryId) }),
     })),

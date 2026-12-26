@@ -12,8 +12,8 @@ import s from '../components/entity/entity.module.css';
 import styles from './SearchPage.module.css';
 
 const GROUPS: [string, string][] = [
-  ['athlete', 'Athletes'], ['team', 'Teams'], ['competition', 'Competitions'],
-  ['sport', 'Sports'], ['country', 'Countries'], ['venue', 'Venues'],
+  ['athlete', 'Athletes'], ['match', 'Matches'], ['team', 'Teams'], ['competition', 'Competitions'],
+  ['sport', 'Sports'], ['country', 'Countries'], ['venue', 'Venues'], ['record', 'Records'], ['ranking', 'Rankings'],
 ];
 const RECENT_KEY = 'sportiya:recent-searches';
 
@@ -29,10 +29,10 @@ function loadRecent(): string[] {
 /** Venues have no page of their own; send them to their country. */
 const routeOf = (e: SearchEntry) => (e.type === 'venue' ? `/countries/${e.tags[1]}` : e.route);
 const metaOf = (e: SearchEntry) =>
-  e.type === 'venue' ? e.tags.filter(Boolean).map(titleCase).join(', ') : titleCase(e.type);
+  e.meta ?? (e.type === 'venue' ? e.tags.filter(Boolean).map(titleCase).join(', ') : titleCase(e.type));
 
 export default function SearchPage() {
-  usePageMeta('Search', 'Search athletes, teams, competitions, sports and countries.');
+  usePageMeta('Search', 'Search athletes, matches, teams, competitions, sports, countries and records.');
   const [params, setParams] = useSearchParams();
   const navigate = useNavigate();
   const urlQ = params.get('q') ?? '';
@@ -90,7 +90,7 @@ export default function SearchPage() {
       <div className={styles.box}>
         <label className="sr-only" htmlFor="page-search">Search Sportiya</label>
         <input id="page-search" type="search" className={`input ${styles.input}`} autoFocus autoComplete="off"
-          placeholder="Athletes, teams, competitions, countries…"
+          placeholder="Athletes, matches, teams, competitions, countries…"
           role="combobox" aria-expanded={expanded} aria-controls="search-suggestions" aria-autocomplete="list"
           aria-activedescendant={expanded && cursor >= 0 ? `suggestion-${cursor}` : undefined}
           value={q} onKeyDown={onKey} onBlur={() => setOpen(false)}

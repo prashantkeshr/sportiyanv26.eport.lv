@@ -1,6 +1,7 @@
 {
   "sachin-tendulkar": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg/960px-The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg/500px-The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg/250px-The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit%2826271019082%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg",
     "author": "British High Commission, New Delhi",
@@ -9,6 +10,7 @@
   },
   "ricky-ponting": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Ricky_Ponting_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ricky_Ponting_2015.jpg/500px-Ricky_Ponting_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Ricky_Ponting_2015.jpg/250px-Ricky_Ponting_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ricky_Ponting_2015.jpg",
     "author": "Tourism Victoria",
@@ -17,6 +19,7 @@
   },
   "brian-lara": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/9/92/Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg/250px-Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg",
     "author": "Bollywood Hungama",
@@ -25,6 +28,7 @@
   },
   "jacques-kallis": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Jacques_Kallis_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jacques_Kallis_6.jpg/500px-Jacques_Kallis_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Jacques_Kallis_6.jpg/250px-Jacques_Kallis_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jacques_Kallis_6.jpg",
     "author": "Kolkata Knight Riders - Official",
@@ -33,6 +37,7 @@
   },
   "sunil-gavaskar": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anu_Ranjan%2C_Amruta_Fadnavis%2C_Sunil_Gavaskar%2C_Shashi_Ranjan_graces_the_Gr8_Beti_event_%2802%29_%28cropped_-_Gavaskar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anu_Ranjan%2C_Amruta_Fadnavis%2C_Sunil_Gavaskar%2C_Shashi_Ranjan_graces_the_Gr8_Beti_event_%2802%29_%28cropped_-_Gavaskar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Anu_Ranjan%2C_Amruta_Fadnavis%2C_Sunil_Gavaskar%2C_Shashi_Ranjan_graces_the_Gr8_Beti_event_%2802%29_%28cropped_-_Gavaskar%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Anu_Ranjan,_Amruta_Fadnavis,_Sunil_Gavaskar,_Shashi_Ranjan_graces_the_Gr8_Beti_event_(02)_(cropped_-_Gavaskar).jpg",
     "author": "Bollywood Hungama",
@@ -41,6 +46,7 @@
   },
   "kapil-dev": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kapil_Dev_at_Equation_sports_auction_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kapil_Dev_at_Equation_sports_auction_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kapil_Dev_at_Equation_sports_auction_%283x4_cropped%29.jpg/250px-Kapil_Dev_at_Equation_sports_auction_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction_(3x4_cropped).jpg",
     "author": "Bollywood Hungama",
@@ -49,6 +55,7 @@
   },
   "muttiah-muralitharan": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Photograph_of_Muttiah_Muralitharan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Photograph_of_Muttiah_Muralitharan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Photograph_of_Muttiah_Muralitharan.jpg/250px-Photograph_of_Muttiah_Muralitharan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Photograph_of_Muttiah_Muralitharan.jpg",
     "author": "Bollywood Hungama",
@@ -57,6 +64,7 @@
   },
   "shane-warne": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shane_Warne_February_2015.jpg/960px-Shane_Warne_February_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shane_Warne_February_2015.jpg/500px-Shane_Warne_February_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Shane_Warne_February_2015.jpg/250px-Shane_Warne_February_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Shane_Warne_February_2015.jpg",
     "author": "Tourism Victoria from Australia",
@@ -65,6 +73,7 @@
   },
   "ms-dhoni": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg/500px-MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg/250px-MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_%2723_-_RiGI_2023).jpg",
     "author": "RIGI",
@@ -73,6 +82,7 @@
   },
   "lionel-messi": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/960px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/500px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/250px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
     "author": "Bryan Berlin",
@@ -81,6 +91,7 @@
   },
   "cristiano-ronaldo": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/960px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/500px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/250px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
     "author": "Bryan Berlin",
@@ -89,6 +100,7 @@
   },
   "pele": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Pele_con_brasil_%28cropped%29.jpg/250px-Pele_con_brasil_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg",
     "author": "Unknown author",
@@ -96,6 +108,7 @@
   },
   "diego-maradona": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maradona_abraza_copa_mundo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maradona_abraza_copa_mundo.jpg/500px-Maradona_abraza_copa_mundo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Maradona_abraza_copa_mundo.jpg/250px-Maradona_abraza_copa_mundo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Maradona_abraza_copa_mundo.jpg",
     "author": "Unknown author",
@@ -103,6 +116,7 @@
   },
   "miroslav-klose": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg/960px-2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg/500px-2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg/250px-2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2016209185719_2016-07-27_Champions_for_Charity_-_Sven_-_1D_X_-_0149_-_DV3P4742_mod.jpg",
     "author": "Sven Mandel",
@@ -111,6 +125,7 @@
   },
   "kylian-mbappe": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/960px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/500px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/250px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
     "author": "Bryan Berlin",
@@ -119,6 +134,7 @@
   },
   "alexia-putellas": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_%28cropped%29.jpg/960px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_%28cropped%29.jpg/500px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_%28cropped%29.jpg/250px-Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Brann_-_Bar%C3%A7a_Femen%C3%AD_CG3A5851_(cropped).jpg",
     "author": "MichaelEmilio",
@@ -127,6 +143,7 @@
   },
   "roger-federer": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/960px-Roger_Federer_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/500px-Roger_Federer_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/250px-Roger_Federer_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg",
     "author": "Tatiana from Moscow, Russia",
@@ -135,6 +152,7 @@
   },
   "rafael-nadal": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/960px-Rafael_Nadal_en_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/500px-Rafael_Nadal_en_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg/250px-Rafael_Nadal_en_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg",
     "author": "Barcex",
@@ -143,6 +161,7 @@
   },
   "novak-djokovic": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/960px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/500px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg/250px-Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg",
     "author": "Andymiah",
@@ -151,6 +170,7 @@
   },
   "serena-williams": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Serena-Smiling-2020.png/960px-Serena-Smiling-2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Serena-Smiling-2020.png/500px-Serena-Smiling-2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Serena-Smiling-2020.png/250px-Serena-Smiling-2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png",
     "author": "AndrewHenkelman",
@@ -159,6 +179,7 @@
   },
   "usain-bolt": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/960px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/500px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg/250px-25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_(cropped).jpg",
     "author": "Barcex",
@@ -167,6 +188,7 @@
   },
   "neeraj-chopra": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Neeraj_Chopra_Olympic_gold_medalist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Neeraj_Chopra_Olympic_gold_medalist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Neeraj_Chopra_Olympic_gold_medalist.jpg/250px-Neeraj_Chopra_Olympic_gold_medalist.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Neeraj_Chopra_Olympic_gold_medalist.jpg",
     "author": "DD News (Ministry of Information & Broadcasting, Government of India)",
@@ -175,6 +197,7 @@
   },
   "michael-phelps": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg/960px-Michael_Phelps_Rio_Olympics_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg/500px-Michael_Phelps_Rio_Olympics_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg/250px-Michael_Phelps_Rio_Olympics_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg",
     "author": "Agência Brasil Fotografias",
@@ -183,6 +206,7 @@
   },
   "simone-biles": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/960px-Simone_Biles_National_Team_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/500px-Simone_Biles_National_Team_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/250px-Simone_Biles_National_Team_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg",
     "author": "Ocoudis",
@@ -191,6 +215,7 @@
   },
   "dhyan-chand": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Dhyan_Chand_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Dhyan_Chand_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Dhyan_Chand_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dhyan_Chand_closeup.jpg",
     "author": "The original uploader was Faizhaider at English Wikipedia .",
@@ -198,6 +223,7 @@
   },
   "p-v-sindhu": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg/960px-NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg/500px-NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg/250px-NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:NAC_Jewellers_Honors_Olympic_Silver_Medalist_PV_Sindhu.jpg",
     "author": "https://silverscreen.in",
@@ -206,6 +232,7 @@
   },
   "viktor-axelsen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Viktor_Axelsen_%282010_Dutch_Open%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/8/82/Viktor_Axelsen_%282010_Dutch_Open%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Viktor_Axelsen_%282010_Dutch_Open%29_%28cropped%29.jpg/250px-Viktor_Axelsen_%282010_Dutch_Open%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Viktor_Axelsen_(2010_Dutch_Open)_(cropped).jpg",
     "author": "Nardisoero",
@@ -214,6 +241,7 @@
   },
   "carolina-marin": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Carolina_Mar%C3%ADn_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Carolina_Mar%C3%ADn_2014_%28cropped%29.jpg/500px-Carolina_Mar%C3%ADn_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Carolina_Mar%C3%ADn_2014_%28cropped%29.jpg/250px-Carolina_Mar%C3%ADn_2014_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Carolina_Mar%C3%ADn_2014_(cropped).jpg",
     "author": "Junta Informa",
@@ -222,6 +250,7 @@
   },
   "lin-dan": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lin_Dan_photp_%28Cropped%29.jpg/960px-Lin_Dan_photp_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lin_Dan_photp_%28Cropped%29.jpg/500px-Lin_Dan_photp_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lin_Dan_photp_%28Cropped%29.jpg/250px-Lin_Dan_photp_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lin_Dan_photp_(Cropped).jpg",
     "author": "Idontknowwhatisit",
@@ -230,6 +259,7 @@
   },
   "michael-jordan": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Michael_Jordan_in_2014.jpg/250px-Michael_Jordan_in_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg",
     "author": "DOD photo by D. Myles Cullen",
@@ -237,6 +267,7 @@
   },
   "lebron-james": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/960px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/500px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg/250px-LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
     "author": "Erik Drost",
@@ -245,6 +276,7 @@
   },
   "kareem-abdul-jabbar": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg/960px-Kareem_Abdul-Jabbar_May_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg/500px-Kareem_Abdul-Jabbar_May_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kareem_Abdul-Jabbar_May_2014.jpg/250px-Kareem_Abdul-Jabbar_May_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kareem_Abdul-Jabbar_May_2014.jpg",
     "author": "Yahoo from Sunnyvale, California, USA",
@@ -253,6 +285,7 @@
   },
   "wilt-chamberlain": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg/960px-Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg/500px-Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg/250px-Wilt_Chamberlain_1960_%28cropped%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_1960_(cropped)_(cropped).jpg",
     "author": "Bill Allen",
@@ -260,6 +293,7 @@
   },
   "michael-schumacher": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Michael_Schumacher%2C_September_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Michael_Schumacher%2C_September_2005.jpg/500px-Michael_Schumacher%2C_September_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Michael_Schumacher%2C_September_2005.jpg/250px-Michael_Schumacher%2C_September_2005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg",
     "author": "Original: Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work: F1fans , FMSky",
@@ -268,6 +302,7 @@
   },
   "max-verstappen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/960px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/500px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/250px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg",
     "author": "Steffen Prößdorf",
@@ -276,6 +311,7 @@
   },
   "magnus-carlsen": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg/500px-Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg/250px-Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg",
     "author": "Frans Peeters Photography",
@@ -284,6 +320,7 @@
   },
   "viswanathan-anand": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Viswanathan_Anand_%282016%29_%28cropped%29.jpeg/960px-Viswanathan_Anand_%282016%29_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Viswanathan_Anand_%282016%29_%28cropped%29.jpeg/500px-Viswanathan_Anand_%282016%29_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Viswanathan_Anand_%282016%29_%28cropped%29.jpeg/250px-Viswanathan_Anand_%282016%29_%28cropped%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Viswanathan_Anand_(2016)_(cropped).jpeg",
     "author": "Wolfgang Jekel",
@@ -292,6 +329,7 @@
   },
   "d-gukesh": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/960px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/500px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Gukesh_in_2025_%28cropped%29.jpg/250px-Gukesh_in_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Gukesh_in_2025_(cropped).jpg",
     "author": "Frans Peeters",
@@ -300,6 +338,7 @@
   },
   "tiger-woods": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg/500px-President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg/250px-President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_(54341713089)_(cropped).jpg",
     "author": "The White House",
@@ -307,6 +346,7 @@
   },
   "jack-nicklaus": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg/960px-Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg/500px-Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg/250px-Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Panther_National_Jack_and_Justin-8452_(3x4_cropped).jpg",
     "author": "PantherNational",
@@ -315,6 +355,7 @@
   },
   "ma-long": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ma_Long_2013.jpg/960px-Ma_Long_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ma_Long_2013.jpg/500px-Ma_Long_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ma_Long_2013.jpg/250px-Ma_Long_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ma_Long_2013.jpg",
     "author": "Pierre-Yves Beaudouin",
@@ -323,6 +364,7 @@
   },
   "giacomo-agostini": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Giacomo_Agostini_%281968%29.jpg/960px-Giacomo_Agostini_%281968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Giacomo_Agostini_%281968%29.jpg/500px-Giacomo_Agostini_%281968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Giacomo_Agostini_%281968%29.jpg/250px-Giacomo_Agostini_%281968%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Giacomo_Agostini_(1968).jpg",
     "author": "Jack de Nijs for Anefo",
@@ -331,6 +373,7 @@
   },
   "valentino-rossi": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Valentino_Rossi_2024_WEC_Fuji_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Valentino_Rossi_2024_WEC_Fuji_6.jpg/500px-Valentino_Rossi_2024_WEC_Fuji_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Valentino_Rossi_2024_WEC_Fuji_6.jpg/250px-Valentino_Rossi_2024_WEC_Fuji_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Valentino_Rossi_2024_WEC_Fuji_6.jpg",
     "author": "Morio",
@@ -339,6 +382,7 @@
   },
   "saori-yoshida": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Saori_Yoshida_%28cropped%29.jpg/960px-Saori_Yoshida_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Saori_Yoshida_%28cropped%29.jpg/500px-Saori_Yoshida_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Saori_Yoshida_%28cropped%29.jpg/250px-Saori_Yoshida_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Saori_Yoshida_(cropped).jpg",
     "author": "Marcello Farina",
@@ -347,6 +391,7 @@
   },
   "pardeep-narwal": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pardeep_Narwal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pardeep_Narwal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Pardeep_Narwal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Pardeep_Narwal.png",
     "author": "Amardeep Johal",
@@ -355,6 +400,7 @@
   },
   "jonah-lomu": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Jonah_Lomu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Jonah_Lomu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Jonah_Lomu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jonah_Lomu_(cropped).jpg",
     "author": "Bjorn Bednarek from Brisbane, Australia",
@@ -363,6 +409,7 @@
   },
   "richie-mccaw": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Richie_McCaw_ONZ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Richie_McCaw_ONZ_%28cropped%29.jpg/500px-Richie_McCaw_ONZ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Richie_McCaw_ONZ_%28cropped%29.jpg/250px-Richie_McCaw_ONZ_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Richie_McCaw_ONZ_(cropped).jpg",
     "author": "New Zealand Government, Office of the Governor-General",
@@ -371,6 +418,7 @@
   },
   "babe-ruth": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/960px-Babe_Ruth2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/500px-Babe_Ruth2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/250px-Babe_Ruth2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg",
     "author": "Irwin, La Broad, & Pudlin.",
@@ -378,6 +426,7 @@
   },
   "shohei-ohtani": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg/960px-Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg/500px-Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg/250px-Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg",
     "author": "All-Pro Reels from District of Columbia, USA",
@@ -386,6 +435,7 @@
   },
   "giba": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gilberto_Godoy_Filho.jpg/960px-Gilberto_Godoy_Filho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gilberto_Godoy_Filho.jpg/500px-Gilberto_Godoy_Filho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Gilberto_Godoy_Filho.jpg/250px-Gilberto_Godoy_Filho.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Gilberto_Godoy_Filho.jpg",
     "author": "Jorge-11",
@@ -394,6 +444,7 @@
   },
   "paola-egonu": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_%2825%29.jpg/960px-Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_%2825%29.jpg/500px-Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_%2825%29.jpg/250px-Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_%2825%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Paola_Egonu_18_U.S._ProVictoria_Pallavolo_Monza_WV_CEV_WCL_20260107_(25).jpg",
     "author": "Zafer",
@@ -402,6 +453,7 @@
   },
   "wayne-gretzky": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg/960px-Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg/500px-Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg/250px-Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Andrew_Scheer_with_Wayne_Gretzky_(48055697168)_(cropped).jpg",
     "author": "Andre Forget - Andrew Scheer",
@@ -410,6 +462,7 @@
   },
   "marianne-vos": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Marianne_Vos_2015.jpg/960px-Marianne_Vos_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Marianne_Vos_2015.jpg/500px-Marianne_Vos_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Marianne_Vos_2015.jpg/250px-Marianne_Vos_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Marianne_Vos_2015.jpg",
     "author": "Victor van Werkhooven",
@@ -418,6 +471,7 @@
   },
   "eliud-kipchoge": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg/500px-Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg/250px-Eliud_Kipchoge_in_Berlin_-_2015_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_-_2015_(cropped).jpg",
     "author": "Denis Barthel",
@@ -426,6 +480,7 @@
   },
   "teddy-riner": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Teddy_Riner_Cannes_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Teddy_Riner_Cannes_2016.jpg/500px-Teddy_Riner_Cannes_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Teddy_Riner_Cannes_2016.jpg/250px-Teddy_Riner_Cannes_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
     "author": "Georges Biard",
@@ -434,6 +489,7 @@
   },
   "muhammad-ali": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/960px-Muhammad_Ali_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/500px-Muhammad_Ali_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/250px-Muhammad_Ali_NYWTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg",
     "author": "Ira Rosenberg",
@@ -441,6 +497,7 @@
   },
   "yuzuru-hanyu": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg/500px-2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg/250px-2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_Winter_Olympics_-_Yuzuru_Hanyu_(cropped).jpg",
     "author": "David W. Carmichael",
@@ -449,6 +506,7 @@
   },
   "mikaela-shiffrin": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mikaela_Shiffrin_%28Portrait%29.jpg/960px-Mikaela_Shiffrin_%28Portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mikaela_Shiffrin_%28Portrait%29.jpg/500px-Mikaela_Shiffrin_%28Portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mikaela_Shiffrin_%28Portrait%29.jpg/250px-Mikaela_Shiffrin_%28Portrait%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mikaela_Shiffrin_(Portrait).jpg",
     "author": "Manfred Werner (Tsui)",
@@ -457,6 +515,7 @@
   },
   "kelly-slater": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kelly_Slater_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kelly_Slater_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kelly_Slater_2017.jpg/250px-Kelly_Slater_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Kelly_Slater_2017.jpg",
     "author": "US Embassy in Fiji",
@@ -464,6 +523,7 @@
   },
   "tony-hawk": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tony_Hawk_2026.jpg/960px-Tony_Hawk_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tony_Hawk_2026.jpg/500px-Tony_Hawk_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tony_Hawk_2026.jpg/250px-Tony_Hawk_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Tony_Hawk_2026.jpg",
     "author": "Cmichel67",
@@ -472,6 +532,7 @@
   },
   "deepika-kumari": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Women_Archery_team_%28cropped_Deepika_Kumari%29.jpg/960px-Women_Archery_team_%28cropped_Deepika_Kumari%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Women_Archery_team_%28cropped_Deepika_Kumari%29.jpg/500px-Women_Archery_team_%28cropped_Deepika_Kumari%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Women_Archery_team_%28cropped_Deepika_Kumari%29.jpg/250px-Women_Archery_team_%28cropped_Deepika_Kumari%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Women_Archery_team_(cropped_Deepika_Kumari).jpg",
     "author": "Rajivranprasad",
@@ -480,6 +541,7 @@
   },
   "valentina-vezzali": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Valentina_Vezzali_daticamera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Valentina_Vezzali_daticamera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Valentina_Vezzali_daticamera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Valentina_Vezzali_daticamera.jpg",
     "author": "Camera dei deputati",
@@ -488,6 +550,7 @@
   },
   "mikkel-hansen": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG/960px-Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG/500px-Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG/250px-Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mikkel_Hansen-20160416-PSG-TOULOUSE.JPG",
     "author": "Wenflou",
@@ -496,6 +559,7 @@
   },
   "sebastien-loeb": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg/500px-Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg/250px-Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastien_Loeb_2014_WTCC_Race_of_Japan.jpg",
     "author": "Morio",
@@ -504,6 +568,7 @@
   },
   "rahul-dravid": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Rahul_Dravid_at_GQ_Men_Of_The_Year_2012_AWARD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Rahul_Dravid_at_GQ_Men_Of_The_Year_2012_AWARD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Rahul_Dravid_at_GQ_Men_Of_The_Year_2012_AWARD.jpg/250px-Rahul_Dravid_at_GQ_Men_Of_The_Year_2012_AWARD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Rahul_Dravid_at_GQ_Men_Of_The_Year_2012_AWARD.jpg",
     "author": "Bollywood Hungama",
@@ -512,6 +577,7 @@
   },
   "virat-kohli": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Virat_Kohli_June_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Virat_Kohli_June_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Virat_Kohli_June_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_June_2016_(cropped).jpg",
     "author": "Bollywood Hungama",
@@ -520,6 +586,7 @@
   },
   "rohit-sharma": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Rohit_Sharma_November_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Rohit_Sharma_November_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rohit_Sharma_November_2016_%28cropped%29.jpg/250px-Rohit_Sharma_November_2016_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_November_2016_(cropped).jpg",
     "author": "Bollywood Hungama",
@@ -528,6 +595,7 @@
   },
   "jasprit-bumrah": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Jasprit_Bumrah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Jasprit_Bumrah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Jasprit_Bumrah.jpg/250px-Jasprit_Bumrah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Jasprit_Bumrah.jpg",
     "author": "CRICKETNEXT",
@@ -536,6 +604,7 @@
   },
   "mithali-raj": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg/500px-Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg/250px-Mithali_Raj_with_Padma_Shri_Award_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mithali_Raj_with_Padma_Shri_Award_(cropped).jpg",
     "author": "President's Secretariat",
@@ -544,6 +613,7 @@
   },
   "smriti-mandhana": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Ms._Smriti_Mandhana%2C_Arjun_Awardee_%28Cricket%29%2C_in_New_Delhi_on_July_16%2C_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ms._Smriti_Mandhana%2C_Arjun_Awardee_%28Cricket%29%2C_in_New_Delhi_on_July_16%2C_2019_%28cropped%29.jpg/500px-Ms._Smriti_Mandhana%2C_Arjun_Awardee_%28Cricket%29%2C_in_New_Delhi_on_July_16%2C_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Ms._Smriti_Mandhana%2C_Arjun_Awardee_%28Cricket%29%2C_in_New_Delhi_on_July_16%2C_2019_%28cropped%29.jpg/250px-Ms._Smriti_Mandhana%2C_Arjun_Awardee_%28Cricket%29%2C_in_New_Delhi_on_July_16%2C_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Ms._Smriti_Mandhana,_Arjun_Awardee_(Cricket),_in_New_Delhi_on_July_16,_2019_(cropped).jpg",
     "author": "Ministry of Youth Affairs and Sports",
@@ -552,6 +622,7 @@
   },
   "sunil-chhetri": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sunil_Chhetri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sunil_Chhetri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sunil_Chhetri.jpg/250px-Sunil_Chhetri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunil_Chhetri.jpg",
     "author": "goal.com",
@@ -560,6 +631,7 @@
   },
   "mirabai-chanu": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Saikhom_Mirabai_Chanu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Saikhom_Mirabai_Chanu.jpg/500px-Saikhom_Mirabai_Chanu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Saikhom_Mirabai_Chanu.jpg/250px-Saikhom_Mirabai_Chanu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Saikhom_Mirabai_Chanu.jpg",
     "author": "Ministry of Youth Affairs and Sports",
@@ -568,6 +640,7 @@
   },
   "lewis-hamilton": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852497848109%29_%28cropped%29.jpg/960px-Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852497848109%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852497848109%29_%28cropped%29.jpg/500px-Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852497848109%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852497848109%29_%28cropped%29.jpg/250px-Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_%2852497848109%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Lewis_Hamilton_2022_S%C3%A3o_Paulo_Grand_Prix_(52497848109)_(cropped).jpg",
     "author": "Governo do Estado de São Paulo",
@@ -576,6 +649,7 @@
   },
   "devendra-jhajharia": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Devendra2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/9/90/Devendra2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Devendra2004.jpg/250px-Devendra2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Devendra2004.jpg",
     "author": "Indiansports",
@@ -584,6 +658,7 @@
   },
   "mary-kom": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Mary_Kom_with_Pranab_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mary_Kom_with_Pranab_%28cropped%29.jpg/500px-Mary_Kom_with_Pranab_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Mary_Kom_with_Pranab_%28cropped%29.jpg/250px-Mary_Kom_with_Pranab_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Mary_Kom_with_Pranab_(cropped).jpg",
     "author": "Press Information bureau",
@@ -592,6 +667,7 @@
   },
   "abhinav-bindra": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission%2C_Delhi%2C_27_July_2011_%28cropped%29.jpg/960px-Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission%2C_Delhi%2C_27_July_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission%2C_Delhi%2C_27_July_2011_%28cropped%29.jpg/500px-Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission%2C_Delhi%2C_27_July_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission%2C_Delhi%2C_27_July_2011_%28cropped%29.jpg/250px-Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission%2C_Delhi%2C_27_July_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Abhinav_Bindra_and_Mary_Kom_-_British_High_Commission,_Delhi,_27_July_2011_(cropped).jpg",
     "author": "British High Commission, India",
@@ -600,6 +676,7 @@
   },
   "sharath-kamal": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Achanta_Sarath_Kamal_at_Yamuna_Sports_Complex%2C_in_Delhi_on_October_13%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Achanta_Sarath_Kamal_at_Yamuna_Sports_Complex%2C_in_Delhi_on_October_13%2C_2010.jpg/500px-Achanta_Sarath_Kamal_at_Yamuna_Sports_Complex%2C_in_Delhi_on_October_13%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Achanta_Sarath_Kamal_at_Yamuna_Sports_Complex%2C_in_Delhi_on_October_13%2C_2010.jpg/250px-Achanta_Sarath_Kamal_at_Yamuna_Sports_Complex%2C_in_Delhi_on_October_13%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Achanta_Sarath_Kamal_at_Yamuna_Sports_Complex,_in_Delhi_on_October_13,_2010.jpg",
     "author": "Ministry of Youth Affairs and Sports",
@@ -608,6 +685,7 @@
   },
   "vinesh-phogat": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Vinesh_Phogat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "mid": "https://upload.wikimedia.org/wikipedia/commons/d/da/Vinesh_Phogat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/da/Vinesh_Phogat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Vinesh_Phogat.jpg",
     "author": "Prime Minister's Office",

@@ -26,6 +26,9 @@ function render(p) {
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:site_name" content="Sportiya" />`,
     `<meta property="og:type" content="website" />`,
+    `<meta property="og:image" content="${esc(p.image ?? `${origin}/brand/share.png`)}" />`,
+    p.image ? '' : '<meta property="og:image:width" content="1200" />\n    <meta property="og:image:height" content="630" />',
+    `<meta name="twitter:card" content="${p.image ? 'summary' : 'summary_large_image'}" />`,
     p.jsonLd ? `<script type="application/ld+json">${JSON.stringify(p.jsonLd).replace(/</g, '\\u003c')}</script>` : '',
   ].filter(Boolean).join('\n    ');
   const links = (p.links ?? []).map(([label, href]) => `<li><a href="${esc(href)}/">${esc(label)}</a></li>`).join('');

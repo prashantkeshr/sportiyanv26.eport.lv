@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 export interface MediaItem {
-  url: string; thumb?: string; pageUrl: string; author: string;
+  url: string; mid?: string; thumb?: string; pageUrl: string; author: string;
   license: string; licenseUrl?: string;
 }
 export type MediaMap = Record<string, MediaItem>;

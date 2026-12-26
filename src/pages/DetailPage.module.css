@@ -10,4 +10,4 @@
 .statsTable tr:last-child td { border-bottom: none; }
 .quickLinks { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-6); }
 .quickLink { padding: var(--space-2) var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: var(--text-sm); color: var(--color-text-muted); }
-.quickLink:hover { color: var(--color-accent); border-color: var(--color-accent); }
+.quickLink:hover { color: var(--color-brand); border-color: var(--color-accent); }

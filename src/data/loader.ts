@@ -58,5 +58,5 @@ export interface Record {
 }
 
 export interface SearchEntry {
-  id: string; type: string; label: string; tags: string[]; route: string;
+  id: string; type: string; label: string; tags: string[]; route: string; meta?: string;
 }

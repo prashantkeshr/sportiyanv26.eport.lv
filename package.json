@@ -10,7 +10,7 @@
     "data:indexes": "node scripts/generate-indexes/index.mjs",
     "data:search": "node scripts/generate-search-index/index.mjs",
     "data:sitemap": "node scripts/generate-sitemaps/index.mjs",
-    "data": "npm run data:seed && npm run data:validate && npm run data:sitemap",
+    "data": "npm run data:seed && npm run data:search && npm run data:validate && npm run data:sitemap",
     "predev": "npm run data:search",
     "dev": "vite",
     "typecheck": "tsc --noEmit",

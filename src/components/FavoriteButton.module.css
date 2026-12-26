@@ -13,4 +13,4 @@
   transition: color var(--transition), border-color var(--transition);
 }
 .btn:hover { color: var(--color-text); border-color: var(--color-accent); }
-.active, .active:hover { color: var(--color-accent); border-color: var(--color-accent); background: var(--color-accent-dim); }
+.active, .active:hover { color: var(--color-brand); border-color: var(--color-accent); background: var(--color-accent-dim); }

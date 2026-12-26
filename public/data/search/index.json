@@ -2682,5 +2682,944 @@
       "united-states"
     ],
     "route": "/venues/td-garden"
+  },
+  {
+    "id": "icc-cwc-2023-final",
+    "type": "match",
+    "label": "India v Australia, ODI Final",
+    "tags": [
+      "ICC Cricket World Cup",
+      "Cricket World Cup",
+      "cricket",
+      "2023"
+    ],
+    "meta": "19 Nov 2023",
+    "route": "/matches/icc-cwc-2023-final"
+  },
+  {
+    "id": "ipl-2024-final",
+    "type": "match",
+    "label": "KKR v SRH, T20 Final",
+    "tags": [
+      "Indian Premier League",
+      "IPL",
+      "cricket",
+      "2024"
+    ],
+    "meta": "26 May 2024",
+    "route": "/matches/ipl-2024-final"
+  },
+  {
+    "id": "t20wc-2024-final",
+    "type": "match",
+    "label": "India v South Africa, T20I Final",
+    "tags": [
+      "ICC Men's T20 World Cup",
+      "T20 World Cup",
+      "cricket",
+      "2024"
+    ],
+    "meta": "29 Jun 2024",
+    "route": "/matches/t20wc-2024-final"
+  },
+  {
+    "id": "ind-aus-melbourne-test-2024",
+    "type": "match",
+    "label": "India v Australia, Test Match (4th Test)",
+    "tags": [
+      "cricket",
+      "2024"
+    ],
+    "meta": "26 Dec 2024",
+    "route": "/matches/ind-aus-melbourne-test-2024"
+  },
+  {
+    "id": "ipl-2025-final",
+    "type": "match",
+    "label": "Royal Challengers Bengaluru v Punjab Kings, T20 Final",
+    "tags": [
+      "Indian Premier League",
+      "IPL",
+      "cricket",
+      "2025"
+    ],
+    "meta": "3 Jun 2025",
+    "route": "/matches/ipl-2025-final"
+  },
+  {
+    "id": "wtc-2025-final",
+    "type": "match",
+    "label": "Australia v South Africa, Test Final",
+    "tags": [
+      "ICC World Test Championship",
+      "WTC",
+      "cricket",
+      "2025"
+    ],
+    "meta": "11 Jun 2025",
+    "route": "/matches/wtc-2025-final"
+  },
+  {
+    "id": "womens-cwc-2025-final",
+    "type": "match",
+    "label": "India v South Africa, Women's ODI Final",
+    "tags": [
+      "ICC Women's Cricket World Cup",
+      "Women's Cricket World Cup",
+      "cricket",
+      "2025"
+    ],
+    "meta": "2 Nov 2025",
+    "route": "/matches/womens-cwc-2025-final"
+  },
+  {
+    "id": "t20wc-2026-final",
+    "type": "match",
+    "label": "India v New Zealand, T20I Final",
+    "tags": [
+      "ICC Men's T20 World Cup",
+      "T20 World Cup",
+      "cricket",
+      "2026"
+    ],
+    "meta": "8 Mar 2026",
+    "route": "/matches/t20wc-2026-final"
+  },
+  {
+    "id": "ipl-2026-final",
+    "type": "match",
+    "label": "Gujarat Titans v Royal Challengers Bengaluru, T20 Final",
+    "tags": [
+      "Indian Premier League",
+      "IPL",
+      "cricket",
+      "2026"
+    ],
+    "meta": "31 May 2026",
+    "route": "/matches/ipl-2026-final"
+  },
+  {
+    "id": "womens-t20wc-2026-final",
+    "type": "match",
+    "label": "England v Australia, Women's T20I Final",
+    "tags": [
+      "cricket",
+      "2026"
+    ],
+    "meta": "5 Jul 2026",
+    "route": "/matches/womens-t20wc-2026-final"
+  },
+  {
+    "id": "aus-nz-perth-test-2026",
+    "type": "match",
+    "label": "Australia v New Zealand, Test Match (1st Test)",
+    "tags": [
+      "cricket",
+      "2026"
+    ],
+    "meta": "9 Dec 2026",
+    "route": "/matches/aus-nz-perth-test-2026"
+  },
+  {
+    "id": "aus-nz-adelaide-test-2026",
+    "type": "match",
+    "label": "New Zealand v Australia, Test Match (2nd Test)",
+    "tags": [
+      "cricket",
+      "2026"
+    ],
+    "meta": "17 Dec 2026",
+    "route": "/matches/aus-nz-adelaide-test-2026"
+  },
+  {
+    "id": "fifa-wc-2022-final",
+    "type": "match",
+    "label": "Argentina v France, Final",
+    "tags": [
+      "FIFA World Cup",
+      "World Cup",
+      "football",
+      "2022"
+    ],
+    "meta": "18 Dec 2022",
+    "route": "/matches/fifa-wc-2022-final"
+  },
+  {
+    "id": "epl-man-city-arsenal-2024",
+    "type": "match",
+    "label": "Manchester City v Arsenal, League Match",
+    "tags": [
+      "English Premier League",
+      "Premier League",
+      "football",
+      "2024"
+    ],
+    "meta": "31 Mar 2024",
+    "route": "/matches/epl-man-city-arsenal-2024"
+  },
+  {
+    "id": "isl-2023-24-final",
+    "type": "match",
+    "label": "Mohun Bagan SG v Mumbai City FC, Final",
+    "tags": [
+      "Indian Super League",
+      "ISL",
+      "football",
+      "2024"
+    ],
+    "meta": "4 May 2024",
+    "route": "/matches/isl-2023-24-final"
+  },
+  {
+    "id": "euro-2024-final",
+    "type": "match",
+    "label": "Spain v England, Final",
+    "tags": [
+      "UEFA European Championship",
+      "Euros",
+      "football",
+      "2024"
+    ],
+    "meta": "14 Jul 2024",
+    "route": "/matches/euro-2024-final"
+  },
+  {
+    "id": "ucl-2024-25-final",
+    "type": "match",
+    "label": "PSG v Inter Milan, Final",
+    "tags": [
+      "UEFA Champions League",
+      "Champions League",
+      "football",
+      "2025"
+    ],
+    "meta": "31 May 2025",
+    "route": "/matches/ucl-2024-25-final"
+  },
+  {
+    "id": "ucl-2025-26-final",
+    "type": "match",
+    "label": "PSG v Arsenal, Final",
+    "tags": [
+      "UEFA Champions League",
+      "Champions League",
+      "football",
+      "2026"
+    ],
+    "meta": "30 May 2026",
+    "route": "/matches/ucl-2025-26-final"
+  },
+  {
+    "id": "fifa-wc-2026-final",
+    "type": "match",
+    "label": "Spain v Argentina, Final",
+    "tags": [
+      "FIFA World Cup",
+      "World Cup",
+      "football",
+      "2026"
+    ],
+    "meta": "19 Jul 2026",
+    "route": "/matches/fifa-wc-2026-final"
+  },
+  {
+    "id": "wimbledon-2024-mens-final",
+    "type": "match",
+    "label": "Carlos Alcaraz v Novak Djokovic, Men's Final",
+    "tags": [
+      "Wimbledon (The Championships)",
+      "Wimbledon",
+      "tennis",
+      "2024"
+    ],
+    "meta": "14 Jul 2024",
+    "route": "/matches/wimbledon-2024-mens-final"
+  },
+  {
+    "id": "ao-2025-mens-final",
+    "type": "match",
+    "label": "Jannik Sinner v Alexander Zverev, Men's Final",
+    "tags": [
+      "Australian Open",
+      "AO",
+      "tennis",
+      "2025"
+    ],
+    "meta": "26 Jan 2025",
+    "route": "/matches/ao-2025-mens-final"
+  },
+  {
+    "id": "wimbledon-2025-mens-final",
+    "type": "match",
+    "label": "Jannik Sinner v Carlos Alcaraz, Men's Final",
+    "tags": [
+      "Wimbledon (The Championships)",
+      "Wimbledon",
+      "tennis",
+      "2025"
+    ],
+    "meta": "13 Jul 2025",
+    "route": "/matches/wimbledon-2025-mens-final"
+  },
+  {
+    "id": "ao-2026-mens-final",
+    "type": "match",
+    "label": "Carlos Alcaraz v Novak Djokovic, Men's Final",
+    "tags": [
+      "Australian Open",
+      "AO",
+      "tennis",
+      "2026"
+    ],
+    "meta": "1 Feb 2026",
+    "route": "/matches/ao-2026-mens-final"
+  },
+  {
+    "id": "french-open-2026-mens-final",
+    "type": "match",
+    "label": "Alexander Zverev v Flavio Cobolli, Men's Final",
+    "tags": [
+      "French Open (Roland Garros)",
+      "Roland Garros",
+      "tennis",
+      "2026"
+    ],
+    "meta": "7 Jun 2026",
+    "route": "/matches/french-open-2026-mens-final"
+  },
+  {
+    "id": "wimbledon-2026-mens-final",
+    "type": "match",
+    "label": "Jannik Sinner v Alexander Zverev, Men's Final",
+    "tags": [
+      "Wimbledon (The Championships)",
+      "Wimbledon",
+      "tennis",
+      "2026"
+    ],
+    "meta": "12 Jul 2026",
+    "route": "/matches/wimbledon-2026-mens-final"
+  },
+  {
+    "id": "us-open-2026-mens-final",
+    "type": "match",
+    "label": "Alexander Zverev v Ben Shelton, Men's Final",
+    "tags": [
+      "US Open",
+      "US Open",
+      "tennis",
+      "2026"
+    ],
+    "meta": "13 Sept 2026",
+    "route": "/matches/us-open-2026-mens-final"
+  },
+  {
+    "id": "f1-2024-abu-dhabi-gp",
+    "type": "match",
+    "label": "Lando Norris (McLaren) v Carlos Sainz Jr. (Ferrari) v Charles Leclerc (Ferrari), Grand Prix",
+    "tags": [
+      "Formula 1 World Championship",
+      "Formula 1",
+      "formula-1",
+      "2024"
+    ],
+    "meta": "8 Dec 2024",
+    "route": "/matches/f1-2024-abu-dhabi-gp"
+  },
+  {
+    "id": "f1-2025-bahrain-gp",
+    "type": "match",
+    "label": "Oscar Piastri (McLaren) v George Russell (Mercedes) v Lando Norris (McLaren), Grand Prix",
+    "tags": [
+      "Formula 1 World Championship",
+      "Formula 1",
+      "formula-1",
+      "2025"
+    ],
+    "meta": "13 Apr 2025",
+    "route": "/matches/f1-2025-bahrain-gp"
+  },
+  {
+    "id": "f1-2025-abu-dhabi-gp",
+    "type": "match",
+    "label": "Max Verstappen (Red Bull) v Oscar Piastri (McLaren) v Lando Norris (McLaren), Grand Prix",
+    "tags": [
+      "Formula 1 World Championship",
+      "Formula 1",
+      "formula-1",
+      "2025"
+    ],
+    "meta": "7 Dec 2025",
+    "route": "/matches/f1-2025-abu-dhabi-gp"
+  },
+  {
+    "id": "f1-2026-abu-dhabi-gp",
+    "type": "match",
+    "label": "Max Verstappen (Red Bull) v Oscar Piastri (McLaren) v Kimi Antonelli (Mercedes), Grand Prix",
+    "tags": [
+      "Formula 1 World Championship",
+      "Formula 1",
+      "formula-1",
+      "2026"
+    ],
+    "meta": "6 Dec 2026",
+    "route": "/matches/f1-2026-abu-dhabi-gp"
+  },
+  {
+    "id": "pkl-s10-final",
+    "type": "match",
+    "label": "Puneri Paltan v Haryana Steelers, Final",
+    "tags": [
+      "Pro Kabaddi League",
+      "PKL",
+      "kabaddi",
+      "2024"
+    ],
+    "meta": "1 Mar 2024",
+    "route": "/matches/pkl-s10-final"
+  },
+  {
+    "id": "paris-2024-mens-100m-final",
+    "type": "match",
+    "label": "Noah Lyles v Kishane Thompson, Men's 100m Final",
+    "tags": [
+      "Olympic Games",
+      "Olympics",
+      "athletics",
+      "2024"
+    ],
+    "meta": "4 Aug 2024",
+    "route": "/matches/paris-2024-mens-100m-final"
+  },
+  {
+    "id": "paris-2024-mens-javelin-final",
+    "type": "match",
+    "label": "Arshad Nadeem v Neeraj Chopra, Men's Javelin Final",
+    "tags": [
+      "Olympic Games",
+      "Olympics",
+      "athletics",
+      "2024"
+    ],
+    "meta": "8 Aug 2024",
+    "route": "/matches/paris-2024-mens-javelin-final"
+  },
+  {
+    "id": "nba-finals-2024",
+    "type": "match",
+    "label": "Boston Celtics v Dallas Mavericks, NBA Finals Game 5",
+    "tags": [
+      "National Basketball Association",
+      "NBA",
+      "basketball",
+      "2024"
+    ],
+    "meta": "17 Jun 2024",
+    "route": "/matches/nba-finals-2024"
+  },
+  {
+    "id": "paris-2024-mens-basketball-final",
+    "type": "match",
+    "label": "USA v France, Men's Final",
+    "tags": [
+      "Olympic Games",
+      "Olympics",
+      "basketball",
+      "2024"
+    ],
+    "meta": "10 Aug 2024",
+    "route": "/matches/paris-2024-mens-basketball-final"
+  },
+  {
+    "id": "nba-finals-2026",
+    "type": "match",
+    "label": "New York Knicks v San Antonio Spurs, NBA Finals Game 5",
+    "tags": [
+      "National Basketball Association",
+      "NBA",
+      "basketball",
+      "2026"
+    ],
+    "meta": "13 Jun 2026",
+    "route": "/matches/nba-finals-2026"
+  },
+  {
+    "id": "aus-nz-melbourne-test-2026",
+    "type": "match",
+    "label": "Australia v New Zealand, Test Match (3rd Test)",
+    "tags": [
+      "cricket",
+      "2026"
+    ],
+    "meta": "26 Dec 2026",
+    "route": "/matches/aus-nz-melbourne-test-2026"
+  },
+  {
+    "id": "aus-nz-sydney-test-2027",
+    "type": "match",
+    "label": "Australia v New Zealand, Test Match (4th Test)",
+    "tags": [
+      "cricket",
+      "2027"
+    ],
+    "meta": "4 Jan 2027",
+    "route": "/matches/aus-nz-sydney-test-2027"
+  },
+  {
+    "id": "ao-2027-mens-final",
+    "type": "match",
+    "label": "TBD v TBD, Men's Final",
+    "tags": [
+      "Australian Open",
+      "AO",
+      "tennis",
+      "2027"
+    ],
+    "meta": "31 Jan 2027",
+    "route": "/matches/ao-2027-mens-final"
+  },
+  {
+    "id": "ipl-2027-final",
+    "type": "match",
+    "label": "TBD v TBD, T20 Final",
+    "tags": [
+      "Indian Premier League",
+      "IPL",
+      "cricket",
+      "2027"
+    ],
+    "meta": "30 May 2027",
+    "route": "/matches/ipl-2027-final"
+  },
+  {
+    "id": "wimbledon-2027-mens-final",
+    "type": "match",
+    "label": "TBD v TBD, Men's Final",
+    "tags": [
+      "Wimbledon (The Championships)",
+      "Wimbledon",
+      "tennis",
+      "2027"
+    ],
+    "meta": "11 Jul 2027",
+    "route": "/matches/wimbledon-2027-mens-final"
+  },
+  {
+    "id": "icc-cwc-2027-final",
+    "type": "match",
+    "label": "TBD v TBD, ODI Final",
+    "tags": [
+      "ICC Cricket World Cup",
+      "Cricket World Cup",
+      "cricket",
+      "2027"
+    ],
+    "meta": "21 Nov 2027",
+    "route": "/matches/icc-cwc-2027-final"
+  },
+  {
+    "id": "cricket-test-most-runs",
+    "type": "record",
+    "label": "Most Test Runs (Men)",
+    "tags": [
+      "Sachin Tendulkar",
+      "cricket"
+    ],
+    "meta": "Sachin Tendulkar",
+    "route": "/records"
+  },
+  {
+    "id": "cricket-test-most-wickets",
+    "type": "record",
+    "label": "Most Test Wickets (Men)",
+    "tags": [
+      "Muttiah Muralitharan",
+      "cricket"
+    ],
+    "meta": "Muttiah Muralitharan",
+    "route": "/records"
+  },
+  {
+    "id": "cricket-odi-most-runs",
+    "type": "record",
+    "label": "Most ODI Runs (Men)",
+    "tags": [
+      "Sachin Tendulkar",
+      "cricket"
+    ],
+    "meta": "Sachin Tendulkar",
+    "route": "/records"
+  },
+  {
+    "id": "cricket-odi-highest-score-individual",
+    "type": "record",
+    "label": "Highest Individual Score (Men's ODI)",
+    "tags": [
+      "Rohit Sharma",
+      "cricket"
+    ],
+    "meta": "Rohit Sharma",
+    "route": "/records"
+  },
+  {
+    "id": "cricket-t20i-fastest-fifty",
+    "type": "record",
+    "label": "Fastest T20I Fifty (Men)",
+    "tags": [
+      "Dipendra Singh Airee",
+      "cricket"
+    ],
+    "meta": "Dipendra Singh Airee",
+    "route": "/records"
+  },
+  {
+    "id": "cricket-test-highest-team",
+    "type": "record",
+    "label": "Highest Team Total (Test)",
+    "tags": [
+      "Sri Lanka",
+      "cricket"
+    ],
+    "meta": "Sri Lanka",
+    "route": "/records"
+  },
+  {
+    "id": "cricket-odi-highest-team",
+    "type": "record",
+    "label": "Highest Team Total (ODI)",
+    "tags": [
+      "England",
+      "cricket"
+    ],
+    "meta": "England",
+    "route": "/records"
+  },
+  {
+    "id": "football-wc-top-scorer-alltime",
+    "type": "record",
+    "label": "All-Time World Cup Top Scorer",
+    "tags": [
+      "Kylian Mbappé",
+      "football"
+    ],
+    "meta": "Kylian Mbappé",
+    "route": "/records"
+  },
+  {
+    "id": "football-cl-most-goals",
+    "type": "record",
+    "label": "All-Time UEFA Champions League Goals",
+    "tags": [
+      "Cristiano Ronaldo",
+      "football"
+    ],
+    "meta": "Cristiano Ronaldo",
+    "route": "/records"
+  },
+  {
+    "id": "football-most-international-goals-men",
+    "type": "record",
+    "label": "Most Men's International Goals",
+    "tags": [
+      "Cristiano Ronaldo",
+      "football"
+    ],
+    "meta": "Cristiano Ronaldo",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-mens-100m-wr",
+    "type": "record",
+    "label": "Men's 100m World Record",
+    "tags": [
+      "Usain Bolt",
+      "athletics"
+    ],
+    "meta": "Usain Bolt",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-womens-100m-wr",
+    "type": "record",
+    "label": "Women's 100m World Record",
+    "tags": [
+      "Florence Griffith-Joyner",
+      "athletics"
+    ],
+    "meta": "Florence Griffith-Joyner",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-mens-marathon-wr",
+    "type": "record",
+    "label": "Men's Marathon World Record",
+    "tags": [
+      "Sabastian Sawe",
+      "athletics"
+    ],
+    "meta": "Sabastian Sawe",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-womens-marathon-wr",
+    "type": "record",
+    "label": "Women's Marathon World Record",
+    "tags": [
+      "Ruth Chepngetich",
+      "athletics"
+    ],
+    "meta": "Ruth Chepngetich",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-mens-javelin-wr",
+    "type": "record",
+    "label": "Men's Javelin World Record",
+    "tags": [
+      "Jan Zelezny",
+      "athletics"
+    ],
+    "meta": "Jan Zelezny",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-mens-javelin-olympic",
+    "type": "record",
+    "label": "Men's Javelin Olympic Record",
+    "tags": [
+      "Arshad Nadeem",
+      "athletics"
+    ],
+    "meta": "Arshad Nadeem",
+    "route": "/records"
+  },
+  {
+    "id": "athletics-india-mens-javelin-nr",
+    "type": "record",
+    "label": "India Men's Javelin National Record",
+    "tags": [
+      "Neeraj Chopra",
+      "athletics"
+    ],
+    "meta": "Neeraj Chopra",
+    "route": "/records"
+  },
+  {
+    "id": "tennis-mens-most-gs",
+    "type": "record",
+    "label": "Men's Grand Slam Singles Titles",
+    "tags": [
+      "Novak Djokovic",
+      "tennis"
+    ],
+    "meta": "Novak Djokovic",
+    "route": "/records"
+  },
+  {
+    "id": "tennis-womens-most-gs",
+    "type": "record",
+    "label": "Women's Grand Slam Singles Titles",
+    "tags": [
+      "Margaret Court",
+      "tennis"
+    ],
+    "meta": "Margaret Court",
+    "route": "/records"
+  },
+  {
+    "id": "f1-most-wdc",
+    "type": "record",
+    "label": "Most Drivers World Championships",
+    "tags": [
+      "Lewis Hamilton / Michael Schumacher",
+      "formula-1"
+    ],
+    "meta": "Lewis Hamilton / Michael Schumacher",
+    "route": "/records"
+  },
+  {
+    "id": "f1-most-wins-career",
+    "type": "record",
+    "label": "Most Career Race Wins",
+    "tags": [
+      "Lewis Hamilton",
+      "formula-1"
+    ],
+    "meta": "Lewis Hamilton",
+    "route": "/records"
+  },
+  {
+    "id": "f1-most-poles-career",
+    "type": "record",
+    "label": "Most Career Pole Positions",
+    "tags": [
+      "Lewis Hamilton",
+      "formula-1"
+    ],
+    "meta": "Lewis Hamilton",
+    "route": "/records"
+  },
+  {
+    "id": "chess-highest-fide-rating",
+    "type": "record",
+    "label": "Highest FIDE Classical Rating (All-Time)",
+    "tags": [
+      "Magnus Carlsen",
+      "chess"
+    ],
+    "meta": "Magnus Carlsen",
+    "route": "/records"
+  },
+  {
+    "id": "kabaddi-pkls-most-titles",
+    "type": "record",
+    "label": "Most PKL Titles",
+    "tags": [
+      "Patna Pirates",
+      "kabaddi"
+    ],
+    "meta": "Patna Pirates",
+    "route": "/records"
+  },
+  {
+    "id": "hockey-india-most-olympic-golds",
+    "type": "record",
+    "label": "India Men's Hockey Olympic Golds",
+    "tags": [
+      "India",
+      "field-hockey"
+    ],
+    "meta": "India",
+    "route": "/records"
+  },
+  {
+    "id": "icc-mens-test-team",
+    "type": "ranking",
+    "label": "ICC Team – Test rankings",
+    "tags": [
+      "cricket"
+    ],
+    "meta": "25 Nov 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "icc-mens-odi-team",
+    "type": "ranking",
+    "label": "ICC Team – ODI rankings",
+    "tags": [
+      "cricket"
+    ],
+    "meta": "20 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "icc-mens-t20i-team",
+    "type": "ranking",
+    "label": "ICC Team – T20I rankings",
+    "tags": [
+      "cricket"
+    ],
+    "meta": "22 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "fifa-mens-world",
+    "type": "ranking",
+    "label": "FIFA Men's World Ranking rankings",
+    "tags": [
+      "football"
+    ],
+    "meta": "25 Nov 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "fifa-womens-world",
+    "type": "ranking",
+    "label": "FIFA Women's World Ranking rankings",
+    "tags": [
+      "football"
+    ],
+    "meta": "7 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "atp-mens-singles",
+    "type": "ranking",
+    "label": "ATP Men's Singles rankings",
+    "tags": [
+      "tennis"
+    ],
+    "meta": "7 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "wta-womens-singles",
+    "type": "ranking",
+    "label": "WTA Women's Singles rankings",
+    "tags": [
+      "tennis"
+    ],
+    "meta": "7 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "bwf-mens-singles",
+    "type": "ranking",
+    "label": "BWF Men's Singles rankings",
+    "tags": [
+      "badminton"
+    ],
+    "meta": "22 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "bwf-womens-singles",
+    "type": "ranking",
+    "label": "BWF Women's Singles rankings",
+    "tags": [
+      "badminton"
+    ],
+    "meta": "22 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "fide-chess-classical",
+    "type": "ranking",
+    "label": "FIDE Classical Chess rankings",
+    "tags": [
+      "chess"
+    ],
+    "meta": "1 Dec 2026",
+    "route": "/rankings"
+  },
+  {
+    "id": "f1-2024-drivers",
+    "type": "ranking",
+    "label": "FIA Drivers Championship 2024 rankings",
+    "tags": [
+      "formula-1"
+    ],
+    "meta": "8 Dec 2024",
+    "route": "/rankings"
+  },
+  {
+    "id": "f1-2024-constructors",
+    "type": "ranking",
+    "label": "FIA Constructors Championship 2024 rankings",
+    "tags": [
+      "formula-1"
+    ],
+    "meta": "8 Dec 2024",
+    "route": "/rankings"
+  },
+  {
+    "id": "wa-mens-100m-alltime",
+    "type": "ranking",
+    "label": "World Athletics Men's 100m All-Time rankings",
+    "tags": [
+      "athletics"
+    ],
+    "meta": "31 Jul 2026",
+    "route": "/rankings"
   }
 ]

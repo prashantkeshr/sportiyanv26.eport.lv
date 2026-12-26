@@ -126,7 +126,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .text-muted { color: var(--color-text-muted); }
 .text-faint { color: var(--color-text-faint); }
-.text-accent{ color: var(--color-accent); }
+.text-accent{ color: var(--color-brand); }
 .text-brand { color: var(--color-brand); }
 
 .num { font-variant-numeric: tabular-nums; }

@@ -129,7 +129,9 @@ export default function Spotlight(props: Props) {
               <Link to={s.to} className={`btn btn--primary ${styles.cta}`}>{s.cta}<ChevronRight size={15} aria-hidden /></Link>
             </div>
             <figure className={styles.media}>
-              <Photo item={s.photo} alt={s.alt} eager={i === 0} />
+              {/* Only the visible and neighbouring photos are fetched. */}
+              {((i - active + count) % count < 2 || (index > 0 && (i + 1) % count === active)) &&
+                <Photo item={s.photo} alt={s.alt} eager={i === 0} />}
               {s.photo && (
                 <figcaption>
                   <Link to="/credits">{s.illustrative ? 'Illustrative photo' : 'Photo'}: {s.photo.author}, {s.photo.license}</Link>

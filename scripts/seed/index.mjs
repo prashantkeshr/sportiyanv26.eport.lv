@@ -166,18 +166,6 @@ for (const [sportId, list] of Object.entries(recordsBySport)) {
   write(`records/${sportId}.json`, list);
 }
 
-// ── Global search index ──────────────────────────────────────────────────────
-const searchIndex = [
-  ...sports.map((s)      => ({ id: s.id, type: 'sport',      label: s.name, tags: s.aliases || [], route: `/sports/${s.id}` })),
-  ...countries.map((c)   => ({ id: c.id, type: 'country',    label: c.name, tags: [c.code], route: `/countries/${c.id}` })),
-  ...athletes.map((a)    => ({ id: a.id, type: 'athlete',    label: a.name, tags: [a.sportId, a.countryId], route: `/athletes/${a.id}` })),
-  ...teams.map((t)       => ({ id: t.id, type: 'team',       label: t.name, tags: [t.shortName, t.sportId, t.countryId], route: `/teams/${t.id}` })),
-  ...competitions.map((c)=> ({ id: c.id, type: 'competition',label: c.name, tags: [c.shortName, c.sportId], route: `/competitions/${c.id}` })),
-  ...venues.map((v)      => ({ id: v.id, type: 'venue',      label: v.name, tags: [v.city, v.countryId], route: `/venues/${v.id}` })),
-];
-
-write('search/index.json', searchIndex);
-
 // ── Meta manifest ─────────────────────────────────────────────────────────────
 const manifest = {
   generatedAt: new Date().toISOString(),
@@ -191,7 +179,6 @@ const manifest = {
     matches:      matches.length,
     rankings:     rankings.length,
     records:      records.length,
-    searchEntries: searchIndex.length,
   },
 };
 

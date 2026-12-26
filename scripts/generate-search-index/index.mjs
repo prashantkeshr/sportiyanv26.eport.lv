@@ -19,6 +19,11 @@ const athletes    = load('athletes/all.json');
 const teams       = load('teams/all.json');
 const competitions= load('competitions/all.json');
 const venues      = load('venues/all.json');
+const matches     = load('matches/all.json');
+const records     = load('records/all.json');
+const rankings    = load('rankings/all.json');
+const compById    = new Map(competitions.map(c => [c.id, c]));
+const day = iso => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
 const index = [
   ...sports.map(s       => ({ id: s.id, type: 'sport',       label: s.name, tags: s.aliases || [],            route: `/sports/${s.id}` })),
@@ -27,6 +32,16 @@ const index = [
   ...teams.map(t        => ({ id: t.id, type: 'team',        label: t.name, tags: [t.shortName, t.sportId, t.countryId], route: `/teams/${t.id}` })),
   ...competitions.map(c => ({ id: c.id, type: 'competition', label: c.name, tags: [c.shortName, c.sportId],  route: `/competitions/${c.id}` })),
   ...venues.map(v       => ({ id: v.id, type: 'venue',       label: v.name, tags: [v.city, v.countryId],     route: `/venues/${v.id}` })),
+  ...matches.map(m => {
+    const c = compById.get(m.competitionId);
+    return {
+      id: m.id, type: 'match', label: `${m.teams.map(t => t.label).join(' v ')}, ${m.matchType}`,
+      tags: [c?.name, c?.shortName, m.sportId, m.date.slice(0, 4)].filter(Boolean),
+      meta: day(m.date), route: `/matches/${m.id}`,
+    };
+  }),
+  ...records.map(r => ({ id: r.id, type: 'record', label: r.title, tags: [r.holder.name, r.sportId], meta: r.holder.name, route: '/records' })),
+  ...rankings.map(r => ({ id: r.id, type: 'ranking', label: `${r.governingBody} ${r.rankingType} rankings`, tags: [r.sportId], meta: day(r.asOf), route: '/rankings' })),
 ];
 
 fs.mkdirSync(path.join(DATA, 'search'), { recursive: true });
